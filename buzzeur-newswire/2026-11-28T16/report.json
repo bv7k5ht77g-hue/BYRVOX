@@ -1,0 +1,62 @@
+{
+  "hour": "2026-11-28T16",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-28T16:02:27Z",
+  "checkedAtBasis": "Horodatage fourni pour le passage; seconde exacte du contrôle non mesurée.",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745",
+      "read": true
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037",
+      "read": true
+    }
+  ],
+  "settings": {
+    "read": false,
+    "version": null,
+    "enabled": null,
+    "due": null,
+    "maxArticles": null
+  },
+  "session": {
+    "created": false,
+    "proofWritten": false,
+    "privateReportSent": false,
+    "receiptVerified": false
+  },
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "duplicateCheckPerformed": false,
+  "deliveryAttempted": false,
+  "manifestWritten": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "Découverte des capacités du passage via functions.exec",
+      "tool": "ALL_TOOLS (recherche mcp__cua_repl/cua et navigateur cloud)",
+      "time": "2026-11-28T16:02:27Z",
+      "error": "Aucun outil de navigateur cloud ou API cua exposé dans ce passage. Aucun test de navigation ni requête au portail exécuté.",
+      "availableCapabilities": [
+        "Connecteur GitHub (lecture confirmée, création de fichier disponible)",
+        "Connecteurs Vercel et autres applications",
+        "Recherche web publique",
+        "Outils fichiers et calcul locaux"
+      ],
+      "localProbesPerformed": false,
+      "publicOutageEstablished": false
+    }
+  ],
+  "notes": "Arrêt avant lecture des consignes privées, registre, flux et veille. Aucun secret lu ni enregistré. Aucun changement de code, déploiement, contenu BYRVOX, publicité ou tâche."
+}
