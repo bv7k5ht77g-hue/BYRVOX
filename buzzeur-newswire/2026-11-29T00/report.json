@@ -1,0 +1,48 @@
+{
+  "hour": "2026-11-29T00",
+  "origin": "automation",
+  "status": "blocked",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "ref": "main",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "ref": "main",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "registryChecked": false,
+  "feedChecked": false,
+  "sessionCreated": false,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "automation / commentary tool discovery",
+      "tool": "functions.exec / ALL_TOOLS",
+      "checkedAt": "2026-11-28T23:56:32Z",
+      "timestampBasis": "Horloge fournie au démarrage du passage; secondes exactes de la découverte non mesurées.",
+      "error": "Inventaire de ce passage : aucun outil mcp__cua_repl, cua ou navigateur interactif exposé. Aucune navigation ni sonde locale effectuée.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file, update_file)",
+        "Web research (not an interactive cloud browser)",
+        "Container (not used)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Consignes privées, due, registre, flux, comptes rendus privés et reçus non accessibles. Arrêt avant veille, rédaction, traduction et livraison. Aucune panne publique démontrée."
+    }
+  ]
+}
