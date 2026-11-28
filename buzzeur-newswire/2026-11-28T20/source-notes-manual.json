@@ -1,0 +1,64 @@
+{
+  "type": "evergreen-explainer",
+  "origin": "manual-user-request",
+  "photoCapturedAt": "2015-04-15",
+  "photoPublishedAt": "2015-05-08",
+  "publicationDateToronto": "2026-11-28",
+  "primarySources": [
+    {
+      "title": "Sunset in Mars’ Gale Crater — PIA19400",
+      "publisher": "NASA/JPL",
+      "url": "https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/",
+      "publishedAt": "2015-05-08"
+    },
+    {
+      "title": "NASA’s Curiosity Rover Views Serene Sundown on Mars",
+      "publisher": "NASA/JPL",
+      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/",
+      "publishedAt": "2015-05-08"
+    },
+    {
+      "title": "NASA’s Curiosity Sees Blue Sunset on Mars",
+      "publisher": "NASA Goddard Space Flight Center",
+      "url": "https://svs.gsfc.nasa.gov/11875",
+      "publishedAt": "2015-05-21"
+    }
+  ],
+  "editorialChecks": [
+    "Blue glow localized near the Sun; not an entirely blue Martian sky.",
+    "Fine dust scatters colors differently; longer atmospheric path near sunset.",
+    "Photo explicitly dated as 2015 archive in all nine language credits.",
+    "Mastcam color calibration and white balance adjustment disclosed.",
+    "NASA/JPL/Goddard materials concern the same mission and are not independent confirmations.",
+    "All six paragraphs fully translated into eight additional languages."
+  ],
+  "image": {
+    "source": "https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/",
+    "downloadUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19400.jpg",
+    "bytes": 47634,
+    "dimensions": [
+      1344,
+      1080
+    ],
+    "format": "JPEG",
+    "sha256": "cfb90122fb690c0661002606310bd20d5b236f2b628994494aa23503a2ad50be",
+    "changes": "Original JPG stored unchanged; visually checked.",
+    "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+  },
+  "deduplication": {
+    "registryChecked": true,
+    "frenchFeedCount": 59,
+    "frenchFeedHasMore": false,
+    "allExistingManifestsChecked": true,
+    "duplicateFound": false
+  },
+  "settings": {
+    "version": 1,
+    "enabled": true,
+    "due": true,
+    "maxArticles": 7,
+    "tone": "factuel",
+    "articleLength": "standard"
+  },
+  "automationRecoveryClaimed": false
+}

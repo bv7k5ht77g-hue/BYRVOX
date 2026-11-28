@@ -1,0 +1,170 @@
+{
+  "hour": "2026-11-28T20",
+  "articles": [
+    {
+      "eventKey": "mars-coucher-soleil-bleu-curiosity-explication",
+      "category": "insolite",
+      "tags": [
+        "buzz"
+      ],
+      "publishedAt": "2026-11-28",
+      "readMinutes": 2,
+      "verified": true,
+      "sources": [
+        {
+          "title": "Sunset in Mars’ Gale Crater — PIA19400",
+          "publisher": "NASA/JPL",
+          "url": "https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/",
+          "publishedAt": "2015-05-08"
+        },
+        {
+          "title": "NASA’s Curiosity Rover Views Serene Sundown on Mars",
+          "publisher": "NASA/JPL",
+          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/",
+          "publishedAt": "2015-05-08"
+        },
+        {
+          "title": "NASA’s Curiosity Sees Blue Sunset on Mars",
+          "publisher": "NASA Goddard Space Flight Center",
+          "url": "https://svs.gsfc.nasa.gov/11875",
+          "publishedAt": "2015-05-21"
+        }
+      ],
+      "photo": {
+        "download": "media/mars-sunset-curiosity-2015.jpg",
+        "sourceUrl": "https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/",
+        "credit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Curiosity, Gale Crater, 2015-04-15 (sol 956). Archival image; colors calibrated and white-balanced by the mission team.",
+        "license": "NASA/JPL Image Use Policy — editorial use with credit",
+        "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      },
+      "translations": {
+        "fr": {
+          "title": "Sur Mars, le Soleil se couche dans une lueur bleue : voici pourquoi",
+          "excerpt": "La planète rouge réserve un étonnant contraste au crépuscule. Une photo de Curiosity montre comment la poussière martienne dessine une lueur bleue près du Soleil.",
+          "body": [
+            "Sur Mars, le coucher du Soleil peut réserver une surprise : une lueur bleue apparaît près de l’astre, au-dessus d’un horizon sombre. Curiosity en a enregistré un exemple dans le cratère Gale le 15 avril 2015. La NASA a publié cette vue le 8 mai suivant. Cette photographie d’archive illustre un phénomène qui bouscule notre image de la planète rouge.",
+            "Le rôle principal revient à la poussière en suspension. Dans les explications publiées par le Jet Propulsion Laboratory, Mark Lemmon, membre de l’équipe scientifique de Curiosity, décrit des particules très fines dont la taille favorise le passage de la lumière bleue. Après diffusion sur ces poussières, le bleu reste davantage concentré dans la direction du Soleil que les autres couleurs.",
+            "Le rouge et le jaune se dispersent plus largement dans le ciel, qui peut ainsi conserver des teintes jaunes à orangées à distance de l’astre. Il faut donc regarder le bon endroit sur la photo : le phénomène remarquable est cette zone bleutée autour du Soleil. Dire que tout le ciel martien devient bleu ferait perdre une partie essentielle de l’explication.",
+            "L’effet ressort particulièrement au crépuscule, car les rayons solaires traversent alors un trajet plus long dans l’atmosphère qu’au milieu de la journée. Sur Terre, les molécules de l’air dispersent la lumière bleue, ce qui contribue aux teintes rouges de nos couchers de soleil. NASA Goddard souligne ce contraste avec Mars, où les poussières produisent une répartition différente des couleurs.",
+            "La vue présentée ici provient de la caméra gauche de Mastcam, installée sur Curiosity. Elle a été prise au terme du sol 956, c’est-à-dire le 956e jour martien de la mission. Les couleurs ont été calibrées et la balance des blancs ajustée pour corriger des artefacts de l’appareil. Selon JPL, Mastcam perçoit les couleurs de façon proche de l’œil humain, avec une sensibilité légèrement plus faible au bleu.",
+            "Cette observation possède aussi une utilité scientifique. Les images ont été réalisées entre des tempêtes de poussière, alors que des particules demeuraient en altitude. Étudier un coucher de soleil aide les chercheurs à évaluer comment cette poussière se répartit verticalement dans l’atmosphère. Derrière la beauté du paysage se trouve donc une façon de sonder l’air martien : la lumière raconte ce qu’elle a rencontré avant d’atteindre la caméra."
+          ],
+          "alt": "Un halo bleu entoure le Soleil couchant au-dessus de l’horizon sombre du cratère Gale, sur Mars.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Archive : Curiosity, cratère Gale, 15 avril 2015 (sol 956). Couleurs calibrées et balance des blancs ajustée par l’équipe de la mission."
+        },
+        "en": {
+          "title": "On Mars, the Sun sets in a blue glow: here is why",
+          "excerpt": "The red planet offers a surprising contrast at dusk. A Curiosity photograph shows how Martian dust creates a blue glow close to the Sun.",
+          "body": [
+            "A sunset on Mars can hold a surprise: a blue glow appears close to the Sun, above a dark horizon. Curiosity recorded an example in Gale Crater on April 15, 2015. NASA released the view on May 8 of that year. This archival photograph illustrates a phenomenon that challenges our mental picture of the red planet.",
+            "Suspended dust plays the leading role. In explanations published by the Jet Propulsion Laboratory, Mark Lemmon, a member of Curiosity’s science team, describes very fine particles whose size helps blue light pass through. After scattering off this dust, blue light stays more concentrated in the direction of the Sun than other colors do.",
+            "Red and yellow light spread more widely across the sky, which can therefore retain yellow to orange shades farther from the Sun. It is worth looking at the right part of the photograph: the striking feature is the bluish area around the Sun. Saying that the entire Martian sky turns blue would leave out an essential part of the explanation.",
+            "The effect becomes especially prominent at dusk, because sunlight then travels along a longer path through the atmosphere than it does at midday. On Earth, air molecules scatter blue light, contributing to the red shades of our sunsets. NASA Goddard highlights this contrast with Mars, where dust produces a different distribution of colors.",
+            "The view shown here comes from the left camera of Mastcam, mounted on Curiosity. It was taken at the end of sol 956, the mission’s 956th Martian day. The colors were calibrated and the white balance adjusted to correct camera artifacts. According to JPL, Mastcam sees colors in a way similar to the human eye, with slightly lower sensitivity to blue.",
+            "The observation also has scientific value. The images were taken between dust storms, while particles remained suspended at high altitudes. Studying a sunset helps researchers assess how that dust is distributed vertically through the atmosphere. Behind the beauty of the landscape is a way to investigate Martian air: the light tells a story about what it encountered before reaching the camera."
+          ],
+          "alt": "A blue halo surrounds the setting Sun above the dark horizon of Gale Crater on Mars.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Archive: Curiosity, Gale Crater, April 15, 2015 (sol 956). Colors calibrated and white balance adjusted by the mission team."
+        },
+        "es": {
+          "title": "En Marte, el Sol se pone entre un resplandor azul: esta es la explicación",
+          "excerpt": "El planeta rojo ofrece un sorprendente contraste al atardecer. Una foto de Curiosity muestra cómo el polvo marciano dibuja un resplandor azul cerca del Sol.",
+          "body": [
+            "En Marte, la puesta de sol puede deparar una sorpresa: un resplandor azul aparece cerca del astro, sobre un horizonte oscuro. Curiosity captó un ejemplo en el cráter Gale el 15 de abril de 2015. La NASA publicó esta imagen el 8 de mayo de ese mismo año. Esta fotografía de archivo ilustra un fenómeno que desafía nuestra imagen del planeta rojo.",
+            "El papel principal corresponde al polvo en suspensión. En las explicaciones publicadas por el Jet Propulsion Laboratory, Mark Lemmon, miembro del equipo científico de Curiosity, describe unas partículas muy finas cuyo tamaño favorece el paso de la luz azul. Tras dispersarse al interactuar con ese polvo, el azul permanece más concentrado en la dirección del Sol que los demás colores.",
+            "El rojo y el amarillo se dispersan más ampliamente por el cielo, que puede conservar así tonos amarillos y anaranjados lejos del astro. Por eso conviene fijarse en el lugar adecuado de la foto: el fenómeno llamativo es esa zona azulada alrededor del Sol. Decir que todo el cielo marciano se vuelve azul dejaría fuera una parte esencial de la explicación.",
+            "El efecto destaca especialmente al atardecer, porque los rayos solares recorren entonces una distancia mayor a través de la atmósfera que al mediodía. En la Tierra, las moléculas del aire dispersan la luz azul, lo que contribuye a los tonos rojos de nuestras puestas de sol. NASA Goddard destaca este contraste con Marte, donde el polvo produce una distribución diferente de los colores.",
+            "La imagen que se presenta aquí procede de la cámara izquierda de Mastcam, instalada en Curiosity. Se tomó al final del sol 956, es decir, del día marciano número 956 de la misión. Los colores se calibraron y se ajustó el balance de blancos para corregir artefactos de la cámara. Según JPL, Mastcam percibe los colores de una forma parecida al ojo humano, con una sensibilidad ligeramente menor al azul.",
+            "Esta observación también tiene utilidad científica. Las imágenes se tomaron entre tormentas de polvo, cuando todavía quedaban partículas suspendidas a gran altura. Estudiar una puesta de sol ayuda a los investigadores a evaluar cómo se distribuye ese polvo verticalmente en la atmósfera. Detrás de la belleza del paisaje hay, por tanto, una forma de explorar el aire marciano: la luz cuenta qué ha encontrado antes de llegar a la cámara."
+          ],
+          "alt": "Un halo azul rodea al Sol poniente sobre el horizonte oscuro del cráter Gale, en Marte.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Archivo: Curiosity, cráter Gale, 15 de abril de 2015 (sol 956). Colores calibrados y balance de blancos ajustado por el equipo de la misión."
+        },
+        "it": {
+          "title": "Su Marte il Sole tramonta in un bagliore blu: ecco perché",
+          "excerpt": "Il pianeta rosso riserva un sorprendente contrasto al crepuscolo. Una foto di Curiosity mostra come la polvere marziana disegni un bagliore blu vicino al Sole.",
+          "body": [
+            "Su Marte il tramonto può riservare una sorpresa: un bagliore blu appare vicino al Sole, sopra un orizzonte scuro. Curiosity ne ha ripreso un esempio nel cratere Gale il 15 aprile 2015. La NASA ha pubblicato questa immagine l’8 maggio dello stesso anno. La fotografia d’archivio illustra un fenomeno che mette in discussione la nostra immagine del pianeta rosso.",
+            "Il ruolo principale spetta alla polvere in sospensione. Nelle spiegazioni pubblicate dal Jet Propulsion Laboratory, Mark Lemmon, membro del gruppo scientifico di Curiosity, descrive particelle finissime le cui dimensioni favoriscono il passaggio della luce blu. Dopo la diffusione da parte di queste polveri, il blu rimane più concentrato nella direzione del Sole rispetto agli altri colori.",
+            "Il rosso e il giallo si diffondono più ampiamente nel cielo, che può così conservare tonalità dal giallo all’arancione lontano dal Sole. Bisogna quindi osservare il punto giusto della foto: il fenomeno notevole è quella zona azzurrata intorno al Sole. Dire che tutto il cielo marziano diventa blu farebbe perdere una parte essenziale della spiegazione.",
+            "L’effetto risalta soprattutto al crepuscolo, perché in quel momento i raggi solari percorrono un tragitto più lungo nell’atmosfera rispetto a mezzogiorno. Sulla Terra, le molecole dell’aria diffondono la luce blu, contribuendo alle tonalità rosse dei nostri tramonti. NASA Goddard sottolinea questo contrasto con Marte, dove le polveri producono una diversa distribuzione dei colori.",
+            "L’immagine qui presentata proviene dalla fotocamera sinistra di Mastcam, installata su Curiosity. È stata scattata al termine del sol 956, cioè il 956º giorno marziano della missione. I colori sono stati calibrati e il bilanciamento del bianco regolato per correggere gli artefatti della fotocamera. Secondo JPL, Mastcam percepisce i colori in modo simile all’occhio umano, con una sensibilità leggermente inferiore al blu.",
+            "Questa osservazione ha anche un’utilità scientifica. Le immagini sono state riprese tra una tempesta di polvere e l’altra, mentre alcune particelle rimanevano sospese in quota. Studiare un tramonto aiuta i ricercatori a valutare come questa polvere si distribuisce verticalmente nell’atmosfera. Dietro la bellezza del paesaggio c’è quindi un modo per sondare l’aria marziana: la luce racconta ciò che ha incontrato prima di raggiungere la fotocamera."
+          ],
+          "alt": "Un alone blu circonda il Sole al tramonto sopra l’orizzonte scuro del cratere Gale, su Marte.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Archivio: Curiosity, cratere Gale, 15 aprile 2015 (sol 956). Colori calibrati e bilanciamento del bianco regolato dal gruppo della missione."
+        },
+        "zh": {
+          "title": "火星日落时，太阳周围为何泛起蓝光？",
+          "excerpt": "红色星球的黄昏有一种出人意料的色彩对比。好奇号拍下的照片展示了火星尘埃如何在太阳附近形成蓝色微光。",
+          "body": [
+            "火星上的日落可能带来一个惊喜：在暗淡的地平线上方，太阳附近会泛起蓝色微光。2015年4月15日，好奇号在盖尔陨石坑记录下了这样的景象。NASA于同年5月8日发布了这幅画面。这张档案照片呈现的现象，打破了我们对红色星球的惯常印象。",
+            "关键在于悬浮的尘埃。在Jet Propulsion Laboratory（喷气推进实验室）发布的解释中，好奇号科学团队成员Mark Lemmon指出，这些极其细小的颗粒具有有利于蓝光穿过大气的尺寸。蓝光被这些尘埃散射后，相比其他颜色的光，仍会更集中在太阳所在的方向。",
+            "红光和黄光则在天空中散射得更广，因此，远离太阳的天空仍可能呈现黄色至橙色的色调。所以，观察照片时要找对位置：值得注意的是太阳周围的这片蓝色区域。若说整个火星天空都变成了蓝色，就会遗漏解释中至关重要的一点。",
+            "这一效果在黄昏时尤其明显，因为此时阳光在大气中经过的路径比正午更长。在地球上，空气分子会散射蓝光，这有助于形成我们日落时的红色。NASA Goddard强调了地球与火星的这一差异：在火星上，尘埃使不同颜色的光呈现出另一种分布。",
+            "本文展示的画面由好奇号搭载的Mastcam左侧相机拍摄，拍摄时间是任务的第956个火星日结束时，即sol 956。图像经过色彩校准和白平衡调整，以修正相机造成的成像偏差。据JPL介绍，Mastcam对颜色的感知与人眼相近，只是对蓝色的敏感度略低。",
+            "这次观测也具有科学价值。拍摄发生在沙尘暴之间的间歇期，当时仍有尘埃颗粒悬浮在高空。研究日落有助于科学家评估这些尘埃在大气中的垂直分布。因此，这幅美丽景象背后还藏着一种探测火星大气的方法：光线揭示了它在抵达相机之前遇到了什么。"
+          ],
+          "alt": "火星盖尔陨石坑暗淡的地平线上方，一圈蓝色光晕环绕着正在落下的太阳。",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — 档案照片：好奇号，盖尔陨石坑，2015年4月15日（sol 956）。任务团队进行了色彩校准和白平衡调整。"
+        },
+        "ko": {
+          "title": "화성의 해 질 무렵, 태양 주변이 푸르게 빛나는 이유",
+          "excerpt": "붉은 행성의 황혼에는 뜻밖의 색 대비가 나타납니다. 큐리오시티가 촬영한 사진은 화성의 먼지가 태양 근처에 어떻게 푸른빛을 만드는지 보여줍니다.",
+          "body": [
+            "화성의 일몰에는 뜻밖의 장면이 펼쳐지기도 한다. 어두운 지평선 위로 태양 주변에 푸른빛이 나타나는 것이다. 큐리오시티는 2015년 4월 15일 게일 분화구에서 이런 모습을 기록했다. NASA는 같은 해 5월 8일 이 사진을 공개했다. 이 자료 사진에 담긴 현상은 붉은 행성에 대한 우리의 익숙한 이미지를 흔든다.",
+            "핵심 역할을 하는 것은 대기 중에 떠 있는 먼지다. Jet Propulsion Laboratory(제트추진연구소)가 공개한 설명에서 큐리오시티 과학팀의 Mark Lemmon은 매우 미세한 먼지 입자의 크기가 푸른빛이 대기를 통과하는 데 유리하게 작용한다고 설명한다. 이 먼지에 산란된 뒤에도 푸른빛은 다른 색의 빛보다 태양이 있는 방향에 더 집중되어 남는다.",
+            "빨간빛과 노란빛은 하늘에 더 넓게 퍼진다. 따라서 태양에서 떨어진 하늘은 노란색에서 주황색에 이르는 빛깔을 유지할 수 있다. 사진에서 살펴봐야 할 부분도 바로 여기에 있다. 눈여겨볼 현상은 태양 주변의 푸른 영역이다. 화성의 하늘 전체가 파랗게 변한다고 말하면 설명의 중요한 부분을 놓치게 된다.",
+            "이 효과는 해 질 무렵에 특히 두드러진다. 이때 햇빛이 대기 속을 지나는 경로가 한낮보다 길어지기 때문이다. 지구에서는 공기 분자가 푸른빛을 산란시키며, 이는 일몰의 붉은 빛깔이 나타나는 데 기여한다. NASA Goddard는 이러한 지구와 화성의 차이를 강조한다. 화성에서는 먼지가 빛의 색을 다른 방식으로 분포시키는 것이다.",
+            "여기 소개한 사진은 큐리오시티에 설치된 Mastcam의 왼쪽 카메라로 촬영했다. 촬영 시점은 임무의 956번째 화성일인 솔 956이 끝날 무렵이다. 카메라로 인한 영상의 왜곡을 바로잡기 위해 색을 보정하고 화이트 밸런스를 조정했다. JPL에 따르면 Mastcam은 사람의 눈과 비슷하게 색을 인식하지만, 파란색에 대한 민감도는 조금 낮다.",
+            "이 관측에는 과학적 가치도 있다. 사진은 먼지 폭풍 사이의 잠잠한 시기에 촬영됐으며, 당시에도 높은 고도에는 먼지 입자가 떠 있었다. 일몰을 연구하면 과학자들이 먼지가 대기에서 수직으로 어떻게 분포하는지 평가하는 데 도움이 된다. 아름다운 풍경에는 화성의 대기를 살펴보는 방법도 담겨 있는 셈이다. 빛은 카메라에 도달하기 전에 무엇을 만났는지 알려준다."
+          ],
+          "alt": "화성 게일 분화구의 어두운 지평선 위로 지는 태양을 푸른 후광이 감싸고 있다.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — 자료 사진: 큐리오시티, 게일 분화구, 2015년 4월 15일(솔 956). 임무 팀이 색 보정과 화이트 밸런스 조정을 수행했다."
+        },
+        "ru": {
+          "title": "На Марсе Солнце заходит в голубом сиянии: вот почему",
+          "excerpt": "В сумерках Красная планета удивляет неожиданным контрастом. Снимок Curiosity показывает, как марсианская пыль создаёт голубое сияние вблизи Солнца.",
+          "body": [
+            "Закат на Марсе может преподнести сюрприз: рядом с Солнцем, над тёмным горизонтом, появляется голубое сияние. Curiosity запечатлел такой закат в кратере Гейла 15 апреля 2015 года. NASA опубликовало этот снимок 8 мая того же года. Архивная фотография показывает явление, которое меняет привычное представление о Красной планете.",
+            "Главную роль играет пыль, взвешенная в атмосфере. В пояснениях, опубликованных Лабораторией реактивного движения, участник научной команды Curiosity Марк Леммон описывает очень мелкие частицы, размер которых способствует прохождению синего света. После рассеяния на этих пылинках синий свет остаётся сильнее сосредоточенным в направлении Солнца, чем свет других цветов.",
+            "Красный и жёлтый свет рассеиваются по небу шире, поэтому вдали от Солнца небо может сохранять жёлтые и оранжевые оттенки. На фотографии стоит обратить внимание именно на нужную область: примечательное явление — голубоватая зона вокруг Солнца. Утверждение, что всё марсианское небо становится синим, упустило бы существенную часть объяснения.",
+            "Эффект особенно заметен в сумерках, поскольку солнечные лучи проходят в атмосфере более длинный путь, чем в середине дня. На Земле молекулы воздуха рассеивают синий свет, что способствует появлению красных оттенков наших закатов. Центр космических полётов имени Годдарда NASA подчёркивает это отличие от Марса, где пыль создаёт иное распределение цветов.",
+            "Представленный здесь снимок сделан левой камерой системы Mastcam, установленной на Curiosity. Он был получен в конце сола 956, то есть 956-го марсианского дня миссии. Цвета откалибровали, а баланс белого скорректировали, чтобы устранить артефакты камеры. По данным JPL, Mastcam воспринимает цвета примерно так же, как человеческий глаз, но обладает немного меньшей чувствительностью к синему.",
+            "У этого наблюдения есть и научная ценность. Снимки были сделаны между пылевыми бурями, когда частицы ещё оставались на высоте. Изучение заката помогает исследователям оценить, как эта пыль распределяется по вертикали в атмосфере. За красотой пейзажа скрывается способ исследовать марсианский воздух: свет рассказывает о том, что встретилось ему на пути к камере."
+          ],
+          "alt": "Голубой ореол окружает заходящее Солнце над тёмным горизонтом кратера Гейла на Марсе.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Архив: Curiosity, кратер Гейла, 15 апреля 2015 года (сол 956). Цвета откалиброваны, баланс белого скорректирован командой миссии."
+        },
+        "ar": {
+          "title": "على المريخ، تغرب الشمس وسط وهج أزرق: إليك السبب",
+          "excerpt": "يكشف الكوكب الأحمر عن تباين مدهش عند الغسق. وتُظهر صورة التقطها كيوريوسيتي كيف يرسم الغبار المريخي وهجًا أزرق قرب الشمس.",
+          "body": [
+            "قد يحمل غروب الشمس على المريخ مفاجأة: يظهر وهج أزرق قرب الشمس، فوق أفق داكن. وقد سجّل كيوريوسيتي مثالًا على ذلك في فوهة غيل يوم 15 أبريل 2015. ونشرت ناسا هذه الصورة في 8 مايو من العام نفسه. وتُبرز هذه الصورة الأرشيفية ظاهرة تغيّر تصوّرنا المعتاد للكوكب الأحمر.",
+            "يؤدي الغبار العالق في الجو الدور الرئيسي. ففي الشرح الذي نشره مختبر الدفع النفاث، يصف مارك ليمون، عضو الفريق العلمي لكيوريوسيتي، جسيمات بالغة الدقة يساعد حجمها على مرور الضوء الأزرق. وبعد تشتته على هذه الجسيمات، يبقى الضوء الأزرق أكثر تركّزًا باتجاه الشمس مقارنة بالألوان الأخرى.",
+            "ينتشر الضوء الأحمر والأصفر على نطاق أوسع في السماء، التي قد تحتفظ بذلك بدرجات من الأصفر إلى البرتقالي بعيدًا عن الشمس. لذا ينبغي التركيز على الموضع الصحيح في الصورة: فالظاهرة اللافتة هي هذه المنطقة المائلة إلى الأزرق حول الشمس. أما القول إن سماء المريخ بأكملها تصبح زرقاء، فيُغفل جزءًا أساسيًا من التفسير.",
+            "يبرز هذا التأثير خصوصًا عند الغسق، لأن أشعة الشمس تقطع حينها مسارًا أطول في الغلاف الجوي مقارنة بمنتصف النهار. وعلى الأرض، تشتّت جزيئات الهواء الضوء الأزرق، ما يسهم في ظهور درجات الأحمر عند الغروب. ويشير مركز غودارد التابع لناسا إلى هذا التباين مع المريخ، حيث ينتج الغبار توزيعًا مختلفًا للألوان.",
+            "التُقطت الصورة المعروضة هنا بالكاميرا اليسرى من منظومة ماستكام المثبّتة على كيوريوسيتي. وقد أُخذت في نهاية سول 956، أي اليوم المريخي رقم 956 من عمر المهمة. وعُيّرت الألوان وضُبط توازن اللون الأبيض لتصحيح آثار غير مرغوبة ناتجة عن الكاميرا. ووفقًا لمختبر الدفع النفاث، ترصد ماستكام الألوان بطريقة قريبة من العين البشرية، مع حساسية أقل قليلًا للون الأزرق.",
+            "لهذا الرصد فائدة علمية أيضًا. فقد التُقطت الصور بين عواصف غبارية، حين كانت بعض الجسيمات لا تزال عالقة على ارتفاعات عالية. وتساعد دراسة غروب الشمس الباحثين على تقدير كيفية توزّع هذا الغبار رأسيًا في الغلاف الجوي. وهكذا، تخفي روعة المشهد وسيلة لاستكشاف هواء المريخ: فالضوء يروي ما صادفه قبل أن يصل إلى الكاميرا."
+          ],
+          "alt": "هالة زرقاء تحيط بالشمس الغاربة فوق الأفق الداكن لفوهة غيل على المريخ.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — أرشيف: كيوريوسيتي، فوهة غيل، 15 أبريل 2015 (اليوم المريخي 956). عاير فريق المهمة الألوان وضبط توازن اللون الأبيض."
+        },
+        "sw": {
+          "title": "Kwenye Mirihi, Jua huzama katika mwanga wa bluu: hii ndiyo sababu",
+          "excerpt": "Sayari nyekundu huonyesha tofauti ya kushangaza wakati wa machweo. Picha ya Curiosity inaonyesha jinsi vumbi la Mirihi linavyotengeneza mwanga wa bluu karibu na Jua.",
+          "body": [
+            "Machweo kwenye Mirihi yanaweza kuwa na jambo la kushangaza: mwanga wa bluu huonekana karibu na Jua, juu ya upeo wenye giza. Curiosity ilirekodi mfano wa hali hiyo katika kreta ya Gale tarehe 15 Aprili 2015. NASA ilichapisha picha hiyo tarehe 8 Mei mwaka huohuo. Picha hii ya kumbukumbu inaonyesha jambo linalobadili taswira yetu ya kawaida ya sayari nyekundu.",
+            "Jukumu kuu linatokana na vumbi lililo hewani. Katika maelezo yaliyochapishwa na Jet Propulsion Laboratory, Mark Lemmon, mwanachama wa timu ya kisayansi ya Curiosity, anaeleza kuhusu chembe ndogo sana ambazo ukubwa wake hurahisisha kupita kwa mwanga wa bluu. Baada ya kutawanywa na chembe hizo za vumbi, mwanga wa bluu hubaki umejikusanya zaidi katika mwelekeo wa Jua kuliko mwanga wa rangi nyingine.",
+            "Mwanga mwekundu na wa manjano hutawanyika katika eneo pana zaidi la anga, ambalo kwa hiyo linaweza kubaki na rangi za manjano hadi machungwa katika sehemu zilizo mbali na Jua. Hivyo, ni muhimu kutazama sehemu sahihi kwenye picha: jambo la pekee ni eneo hilo la kibluu linalozunguka Jua. Kusema kwamba anga lote la Mirihi huwa la bluu kungeacha sehemu muhimu ya maelezo haya.",
+            "Athari hii huonekana wazi hasa wakati wa machweo, kwa sababu miale ya Jua husafiri umbali mrefu zaidi katika angahewa kuliko wakati wa adhuhuri. Duniani, molekuli za hewa hutawanya mwanga wa bluu, jambo linalochangia rangi nyekundu za machweo yetu. Kituo cha Goddard cha NASA kinaangazia tofauti hii na Mirihi, ambako vumbi husababisha mgawanyo tofauti wa rangi.",
+            "Picha iliyoonyeshwa hapa ilipigwa na kamera ya kushoto ya mfumo wa Mastcam uliowekwa kwenye Curiosity. Ilipigwa mwishoni mwa sol 956, yaani siku ya 956 ya Mirihi tangu kuanza kwa misheni. Rangi zilifanyiwa kalibresheni na uwiano wa rangi nyeupe ukarekebishwa ili kusahihisha dosari za picha zinazotokana na kamera. Kulingana na JPL, Mastcam hutambua rangi kwa namna inayokaribiana na jicho la binadamu, huku ikiwa na uwezo mdogo kidogo wa kuhisi mwanga wa bluu.",
+            "Uchunguzi huu pia una manufaa ya kisayansi. Picha zilipigwa katika kipindi kati ya dhoruba za vumbi, wakati chembe fulani zilipokuwa bado zimesalia juu angani. Kuchunguza machweo huwasaidia watafiti kukadiria jinsi vumbi hilo linavyosambaa katika viwango tofauti vya kimo ndani ya angahewa. Kwa hiyo, nyuma ya mandhari hiyo nzuri kuna njia ya kuchunguza hewa ya Mirihi: mwanga hueleza kile ulichokutana nacho kabla ya kufika kwenye kamera."
+          ],
+          "alt": "Duara la mwanga wa bluu linazunguka Jua linalozama juu ya upeo wenye giza wa kreta ya Gale, kwenye Mirihi.",
+          "imageCredit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ. — Kumbukumbu: Curiosity, kreta ya Gale, 15 Aprili 2015 (sol 956). Rangi zilifanyiwa kalibresheni na uwiano wa rangi nyeupe ukarekebishwa na timu ya misheni."
+        }
+      }
+    }
+  ]
+}
