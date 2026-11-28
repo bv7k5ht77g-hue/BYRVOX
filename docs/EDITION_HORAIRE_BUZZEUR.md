@@ -18,15 +18,19 @@ Depuis le 28 novembre 2026, commencer le passage par [AGENT_BUZZEUR.md](AGENT_BU
 ## Commencer un passage
 
 1. Utiliser l’heure planifiée UTC comme identifiant `YYYY-MM-DDTHH`. L’horaire humain est celui de `America/Toronto` ; l’UTC évite les doublons au changement d’heure. En cas de reprise, conserver l’identifiant et les rangs existants.
-2. Lire la configuration. Si `agent.enabled` est `false`, s’arrêter sans rédiger ni publier. Si la configuration est inaccessible, signaler l’obstacle et ne pas supposer que l’agent est actif. Respecter le champ `agent.region` comme priorité éditoriale complémentaire à la veille internationale ci-dessous. L’objectif est quinze articles au maximum.
+2. Lire les consignes privées selon AGENT_BUZZEUR.md. Si `settings.value.enabled` est `false` ou `due` est `false`, signaler `skipped` puis s’arrêter. Si les consignes sont inaccessibles, signaler l’obstacle sans supposer l’agent actif. Respecter `settings.value.regionPriority`, les thèmes, le ton, la longueur et `maxArticles` effectivement enregistrés.
 3. Lire le registre, le flux français (avec pagination) et les manifestes récents sur GitHub. Vérifier les doublons par événement, URL de source principale et titre, au minimum sur les dernières 72 heures. Un sujet ancien ne redevient publiable qu’avec un développement substantiel, explicitement expliqué et doté d’une source précise nouvelle.
 4. Vérifier que le connecteur GitHub peut lire et écrire dans le dépôt approuvé. Il s’agit du droit de publication. Ne stocker aucun jeton, mot de passe ou cookie dans les fichiers, les instructions ou les rapports.
 
-### Accès réseau aux API publiques
+### Accès à la liaison, au registre et à la livraison
 
-Utiliser une requête HTTP réelle (client Python du dépôt, ou équivalent avec `User-Agent: BUZZEUR-Publisher/1.0`) pour les API ; l’échec du moteur de recherche à ouvrir une URL d’API n’est pas un diagnostic DNS. L’origine principale reste `https://byrvox.noventra.ca`. Si une requête échoue pour une raison DNS ou réseau, le domaine plateforme du même backend, `https://byrvox.h2y4xnnm6g.chatgpt.site`, peut servir de repli pour les mêmes endpoints publics `/api/buzzeur/config`, `/api/buzzeur/feed` et `/api/buzzeur/newswire`. Leur configuration et leur registre ont été comparés et étaient identiques le 27 novembre 2026.
+Appliquer d’abord le moyen d’accès de [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md) : navigateur cloud fourni par `mcp__cua_repl`/`cua`, lorsque cette capacité est exposée. Ne pas démarrer un Chromium local depuis le terminal ni rendre une sonde cURL obligatoire.
 
-Avant toute livraison sur ce repli, relire sa configuration et son registre ; respecter `agent.enabled:false`, `status:"paused"` et les reçus existants. Utiliser la même heure et le même rang après une interruption : ne pas créer un autre article pour réessayer. Un refus d’accès HTTP 401/403 n’autorise pas le repli. Ce dispositif ne concerne aucun endpoint privé du portail. Si les deux origines sont inaccessibles, s’arrêter et enregistrer l’obstacle sans annoncer une publication.
+La liaison https://byrvox.today/agent-session?site=buzzeur fournit les consignes privées après autorisation. Utiliser `settings.value`, `settings.version` et `due` ; une lecture privée réussie suffit. Le maximum de 1 à 15 articles est la valeur réellement enregistrée, pas un quota fixé à quinze.
+
+Le registre https://byrvox.today/api/buzzeur/newswire et le flux https://byrvox.today/api/buzzeur/feed?lang=fr&limit=200 se consultent dans le navigateur. La livraison normale passe par https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N après approbation du manifeste. Conserver la même heure et les mêmes rangs lors d’une reprise.
+
+Le client Python reste facultatif dans un environnement qui autorise déjà l’accès HTTP direct. Une erreur DNS locale n’établit pas une panne publique ; elle ne doit pas invalider une session cloud fonctionnelle. Un refus 401/403 ou une restriction de sécurité n’autorise aucun contournement. Si la capacité nécessaire manque ou si l’accès reste refusé, consigner l’outil et l’erreur réellement observés puis arrêter sans publier sous des consignes inconnues.
 
 ## Veille demandée
 
