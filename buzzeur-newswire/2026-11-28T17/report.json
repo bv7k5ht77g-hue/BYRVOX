@@ -1,0 +1,47 @@
+{
+  "hour": "2026-11-28T17",
+  "origin": "automation",
+  "status": "blocked",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "ref": "main",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "ref": "main",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "registryChecked": false,
+  "feedChecked": false,
+  "sessionCreated": false,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "automation tool discovery",
+      "tool": "functions.exec / ALL_TOOLS",
+      "checkedAt": "2026-11-28T16:58:21Z",
+      "timestampBasis": "run start",
+      "error": "No mcp__cua_repl or cua/browser tool exposed in this run. GitHub connector available and both protocols successfully read. No browser navigation or local HTTP/DNS probe attempted.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file)",
+        "web research (not a cloud browser session)",
+        "container (not used as a browser)"
+      ],
+      "impact": "Private settings and due cannot be validated; stopped before editorial research or publication."
+    }
+  ]
+}
