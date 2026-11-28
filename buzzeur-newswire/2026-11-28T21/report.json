@@ -1,0 +1,48 @@
+{
+  "hour": "2026-11-28T21",
+  "origin": "automation",
+  "status": "blocked",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "ref": "main",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "ref": "main",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "registryChecked": false,
+  "feedChecked": false,
+  "sessionCreated": false,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "automation tool discovery",
+      "tool": "functions.exec / ALL_TOOLS",
+      "checkedAt": "2026-11-28T20:59:06Z",
+      "timestampBasis": "Run context clock at start; exact discovery seconds not measured.",
+      "error": "Current tool inventory contains no mcp__cua_repl or cua API; no browser navigation or HTTP/DNS test attempted.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file, update_file)",
+        "Web research (not interactive cloud browser)",
+        "Container (not used)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Private settings, due, portal reports and receipt, registry and feed unavailable; stopped before research, writing or delivery. No public outage established."
+    }
+  ]
+}
