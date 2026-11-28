@@ -1,0 +1,93 @@
+{
+  "hour": "2026-11-28T20",
+  "origin": "manual-user-request",
+  "status": "completed",
+  "request": "Publier au moins un article insolite sur BUZZEUR",
+  "publishedCount": 1,
+  "translationsPublished": 9,
+  "published": [
+    {
+      "articleId": "mars-coucher-soleil-bleu-curiosity-explication",
+      "category": "insolite",
+      "title": "Sur Mars, le Soleil se couche dans une lueur bleue : voici pourquoi",
+      "url": "https://buzzeur.byrvox.today/article/?id=mars-coucher-soleil-bleu-curiosity-explication&lang=fr",
+      "receipt": {
+        "id": "wire:2026-11-28T20:1",
+        "status": "published",
+        "rank": 1,
+        "createdAt": "2026-11-28T21:04:09.759Z"
+      },
+      "localPublicationTime": "2026-11-28T16:04:09-05:00"
+    }
+  ],
+  "zonesConsulted": [
+    "Sources scientifiques américaines : NASA/JPL et NASA Goddard"
+  ],
+  "zonesRepresented": [
+    "Espace — Mars ; intérêt international"
+  ],
+  "sources": [
+    {
+      "title": "Sunset in Mars’ Gale Crater — PIA19400",
+      "publisher": "NASA/JPL",
+      "url": "https://www.jpl.nasa.gov/images/pia19400-sunset-in-mars-gale-crater/",
+      "publishedAt": "2015-05-08"
+    },
+    {
+      "title": "NASA’s Curiosity Rover Views Serene Sundown on Mars",
+      "publisher": "NASA/JPL",
+      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/",
+      "publishedAt": "2015-05-08"
+    },
+    {
+      "title": "NASA’s Curiosity Sees Blue Sunset on Mars",
+      "publisher": "NASA Goddard Space Flight Center",
+      "url": "https://svs.gsfc.nasa.gov/11875",
+      "publishedAt": "2015-05-21"
+    }
+  ],
+  "duplicates": [],
+  "discarded": [],
+  "obstacles": [],
+  "verification": {
+    "privateSettingsRead": true,
+    "settingsVersion": 1,
+    "enabled": true,
+    "due": true,
+    "maxArticles": 7,
+    "registryChecked": true,
+    "feedCheckedBeforePublication": true,
+    "existingManifestsChecked": true,
+    "publicArticleVerified": true,
+    "photoLoaded": true,
+    "imageDimensions": [
+      1344,
+      1080
+    ],
+    "imageSha256": "cfb90122fb690c0661002606310bd20d5b236f2b628994494aa23503a2ad50be",
+    "translatedPublicPagesVerified": [
+      "fr",
+      "en",
+      "es",
+      "it",
+      "zh",
+      "ko",
+      "ru",
+      "ar",
+      "sw"
+    ],
+    "openGraphTitleVerified": true,
+    "openGraphDescriptionVerified": true,
+    "openGraphImageVerified": true
+  },
+  "privateCheckReceipt": {
+    "id": "2026-11-28T20:manual-check",
+    "origin": "manual-check",
+    "stage": "completed",
+    "updatedAt": "2026-11-28T21:05:55.634Z"
+  },
+  "sessionClosed": true,
+  "scheduledAutomationRun": false,
+  "priorScheduledReport": "report.json",
+  "note": "La publication répond directement à une demande de l’utilisateur. Le rapport du passage automatique antérieur reste distinct ; cette publication manuelle ne démontre pas le rétablissement de l’exécution horaire."
+}
