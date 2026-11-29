@@ -1,0 +1,532 @@
+{
+  "project": "Rockhaven One",
+  "version": "0.33.0",
+  "archiveKind": "exact_binary_patch",
+  "siteSourceCommit": "029e6b942df173fac0eed44e49b1eb3116984e96",
+  "siteSourceBaseCommit": "abab9b9983d6e5e2d0f4da74b5d78712d3605298",
+  "siteSourceTree": "de621ce45846935f37c91386a4480b64a4e7714f",
+  "siteVersion": 77,
+  "githubParentCommit": "dd7813a82692f3754a1ac739c0378f070e2d0374",
+  "archiveBranch": "rockhaven-one-0.33.0",
+  "patchFile": "rockhaven-one-0.33.0.patch",
+  "patchBytes": 1295751,
+  "patchSha256": "ba2212ab34d229f061d81d5f01a5083509760ef5abe0911a5261bda13677c891",
+  "patchGitBlobSha": "c52e5a1a1ec8b06fcc73fc8ebf153884ef30d906",
+  "verifiedExactTreeReconstruction": true,
+  "openaiFilesChanged": false,
+  "statusAtBackup": "Saved only; production deployment awaits domain verification.",
+  "integrationNote": "GitHub application source is version 0.12.0, while this patch requires the Sites source base 0.32.0. The branch preserves all original GitHub source files and adds this archive only; it is not an integrated application release.",
+  "comparison": {
+    "initialGithubMain": "6a52d2dc319a87813eacbfd95705ebe322e8a96f",
+    "filesMatchingSitesBase": 7,
+    "newFilesInPatch": 13,
+    "sitesBaseFilesAbsentFromGithub": 43,
+    "existingFilesDifferingFromSitesBase": 9
+  },
+  "changedFiles": [
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "baseBlob": "affe2e2594663f4fda751a28bffd0b9abb1d948a",
+      "resultBlob": "3bbe1d04556e2e8fea636a48fa05faa325bd22a9",
+      "bytes": 3756
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "baseBlob": "32e25bade5a7be7fa6f18fb5ce5a559b55a4d795",
+      "resultBlob": "81896dec2a39bed5f7b92a4fb82414e8b26f8e9e",
+      "bytes": 8161
+    },
+    {
+      "path": "app/admin/ad-portal-sign-in.tsx",
+      "mode": "100644",
+      "baseBlob": "d7cb0d5a27650397f75af01c4cbd798efe03dc28",
+      "resultBlob": "dfc9c34af6fa8afa210d66fea89adcc736db11c3",
+      "bytes": 1808
+    },
+    {
+      "path": "app/admin/branding.tsx",
+      "mode": "100644",
+      "baseBlob": "07cfed0d255029c7d8ccb9c112e3ae3a3ec5c1ce",
+      "resultBlob": "0e9c1c11b731c955ab2264818a09f69040ab5f7b",
+      "bytes": 1911
+    },
+    {
+      "path": "app/admin/navigation.tsx",
+      "mode": "100644",
+      "baseBlob": "ba5a6fe2a60d83000bf996b29d23f68dee38ac78",
+      "resultBlob": "f77b8f19714f1b040a004d8f938a25bab66c551f",
+      "bytes": 5381
+    },
+    {
+      "path": "app/admin/page.tsx",
+      "mode": "100644",
+      "baseBlob": "54f92af9e943170006782dc3be58685212f85c18",
+      "resultBlob": "732a98e0aff485b4619d7470ff3bef3c14750535",
+      "bytes": 393
+    },
+    {
+      "path": "app/admin/portal.css",
+      "mode": "100644",
+      "baseBlob": "9d4f695236a4d15b6302b0701e0e5302ee6cfb2a",
+      "resultBlob": "551a81e736953f6ba8467b91ee7fef996a44a56d",
+      "bytes": 24245
+    },
+    {
+      "path": "app/admin/ui.tsx",
+      "mode": "100644",
+      "baseBlob": "6af293ed3482ed36f1f191795927bd21bdd19414",
+      "resultBlob": "a96ceaf322d81ac785d95a75769483fcc1edea98",
+      "bytes": 34546
+    },
+    {
+      "path": "app/api/editor-session/[action]/route.ts",
+      "mode": "100644",
+      "baseBlob": "6ab41c773126272fe67f2984fdf0650fa369241f",
+      "resultBlob": "b0d68ebf4704370741fd3724bf55c085f0c2430c",
+      "bytes": 4372
+    },
+    {
+      "path": "app/api/newsroom/adn/beehiiv/route.ts",
+      "mode": "100644",
+      "baseBlob": "5f31f30b606c8c5c8a736f806bd555fc667c327e",
+      "resultBlob": "c9f4bf8ae5645b39e3f9f6f0a5800007f78767f7",
+      "bytes": 4026
+    },
+    {
+      "path": "app/api/newsroom/adn/facebook/route.ts",
+      "mode": "100644",
+      "baseBlob": "d5c6b3d423613c28cdef9bb9ad0c7782ab3ccf8c",
+      "resultBlob": "27532549bf08d3d8fe3b900e2028c2fc91688e3d",
+      "bytes": 6001
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/actions/route.ts",
+      "mode": "100644",
+      "baseBlob": "bb8f6d8aa0d95f4a5dabe58da6a3a2c4c0ab8990",
+      "resultBlob": "751bb5b03f1ecf103840cf457566d3579580ee2b",
+      "bytes": 1494
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/amazon/route.ts",
+      "mode": "100644",
+      "baseBlob": "6506d9117218a3bb78e5bfd2b9d6365fd2f85205",
+      "resultBlob": "3f8d0f81bbc0b3e8ada71803dc0bf1231f7db5fb",
+      "bytes": 3894
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/apple/route.ts",
+      "mode": "100644",
+      "baseBlob": "05b743b6eeb640ef590cb666f59c292999835a77",
+      "resultBlob": "f3edd84c297d3ec86669167bb70abdadd61402f6",
+      "bytes": 3860
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/integrations/route.ts",
+      "mode": "100644",
+      "baseBlob": "86c062a559f6bc2bf67db1b6ff768e6588203894",
+      "resultBlob": "a928e2b677c94055eadb2df1701d7e300432e2d7",
+      "bytes": 905
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/reports/daily/prepare/route.ts",
+      "mode": "100644",
+      "baseBlob": "afe663554ab7e31ee86062e79f143eed911770c2",
+      "resultBlob": "dd04ca01bb82af7f210eec65bae5d1810b10fad5",
+      "bytes": 1626
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/reports/prepare/route.ts",
+      "mode": "100644",
+      "baseBlob": "c8f9f0ef1f9cf647a1a0f2aa550c172ef15bc625",
+      "resultBlob": "ce5923a2b53006c31e355947e835db7ee61f195a",
+      "bytes": 1410
+    },
+    {
+      "path": "app/api/newsroom/adn/hmib/reports/route.ts",
+      "mode": "100644",
+      "baseBlob": "afd65aeb3d53b82c5b379f961976152f0298fa21",
+      "resultBlob": "04af5cc50f0b5499ee7aaa629e9c8d1b57ddafdd",
+      "bytes": 2139
+    },
+    {
+      "path": "app/api/newsroom/adn/spotify/route.ts",
+      "mode": "100644",
+      "baseBlob": "328270744864ec76bb4175aaf06a8677f7d87090",
+      "resultBlob": "49fda6aee7b11ad57a53c0f3e6ca1ae16a224a45",
+      "bytes": 3039
+    },
+    {
+      "path": "app/api/newsroom/adn/supporters/instagram/route.ts",
+      "mode": "100644",
+      "baseBlob": "7010e3b156909bc656c5ae9c650323c005810cbf",
+      "resultBlob": "f26ea3260bd96247fad2fa27c0506d84e8df0e14",
+      "bytes": 4170
+    },
+    {
+      "path": "app/api/newsroom/adn/supporters/route.ts",
+      "mode": "100644",
+      "baseBlob": "81c2eb68079f5d3479509b807c902738d9c45f2d",
+      "resultBlob": "adbc359bd8cc603b3b4911ad42b84ae0ddd3ea08",
+      "bytes": 2347
+    },
+    {
+      "path": "app/api/newsroom/adn/youtube/route.ts",
+      "mode": "100644",
+      "baseBlob": "acd696559db621349b88817fc90845c2f1e48d53",
+      "resultBlob": "eaa86504b73fd73a17df88a71f728856950e48da",
+      "bytes": 2796
+    },
+    {
+      "path": "app/api/newsroom/agent/route.ts",
+      "mode": "100644",
+      "baseBlob": "b7db2ea10e6cf5a01d87f8bc20dbad430cffac5c",
+      "resultBlob": "f14f39ea52f3e0ee926419452d050d3b49938e3e",
+      "bytes": 1895
+    },
+    {
+      "path": "app/api/newsroom/buzzeur/facebook/route.ts",
+      "mode": "100644",
+      "baseBlob": "4a82153e43f302896cef845c6cc7f4ee8a490048",
+      "resultBlob": "f1ac82f2a3d0f63f8437a073be97b16d20622cce",
+      "bytes": 5669
+    },
+    {
+      "path": "app/api/newsroom/facebook/route.ts",
+      "mode": "100644",
+      "baseBlob": "b168db5029e2987fb6dde98d863a57b901abd3d2",
+      "resultBlob": "0ac4554786cb4b519a5d16ec556a8c1588aed602",
+      "bytes": 5595
+    },
+    {
+      "path": "app/editeur/page.tsx",
+      "mode": "100644",
+      "baseBlob": "9936273a6a6b4086b28a55ccbcfe1b8ad3f7731b",
+      "resultBlob": "4f4d9c9a2ba1980ad20205bc76046ea5736a4510",
+      "bytes": 283
+    },
+    {
+      "path": "app/layout.tsx",
+      "mode": "100644",
+      "baseBlob": "0dba036e1ff11be78b6c20efa6cc9a341f6404fb",
+      "resultBlob": "121b26f3111eaac09ca61935e35ce370e96dd471",
+      "bytes": 2434
+    },
+    {
+      "path": "components/editor-portal.tsx",
+      "mode": "100644",
+      "baseBlob": "e5bc65b60e2b92a9667a8e6d2e4bdf77348ae07b",
+      "resultBlob": "98291468c3310517744b52694f24d84c336916b8",
+      "bytes": 1537
+    },
+    {
+      "path": "docs/ROCKHAVEN_ONE.md",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "bdfe2553f63a40dd84d0efa175f330a606c96131",
+      "bytes": 2721
+    },
+    {
+      "path": "lib/access.ts",
+      "mode": "100644",
+      "baseBlob": "6e9a9206a48440b1fbce95eefb0c5fcff340ab2e",
+      "resultBlob": "37dca9ff1a281082b5864b878e9a15d8b4d4d08e",
+      "bytes": 3751
+    },
+    {
+      "path": "lib/ad-frame.mjs",
+      "mode": "100644",
+      "baseBlob": "3ae9ace1f98a6a23b36de32d6f8ccdeb31194370",
+      "resultBlob": "d4ebc8f5b77588b7b2263bd9957641ce2e46f37b",
+      "bytes": 3955
+    },
+    {
+      "path": "lib/adn/server.ts",
+      "mode": "100644",
+      "baseBlob": "b65a16fbf7e175b290d87a43409579e37e70775f",
+      "resultBlob": "923ef34a9af25a5cc0bcd6420bfefe24e096e9c3",
+      "bytes": 25027
+    },
+    {
+      "path": "lib/buzzeur/server.ts",
+      "mode": "100644",
+      "baseBlob": "56a98149dab97c68d27bd7834af8e11a6b222e92",
+      "resultBlob": "9484b7111c7c0c786dec1d5a9f937ae160be3738",
+      "bytes": 26493
+    },
+    {
+      "path": "lib/portal-branding.ts",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "e383b4c43e9b11cc2efabeab673f469ab0e5d9db",
+      "bytes": 580
+    },
+    {
+      "path": "lib/portal-routing.mjs",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "ed8a331dd7cb956a3ebfecd0c470b9a8d06f7a0d",
+      "bytes": 1698
+    },
+    {
+      "path": "lib/site-url.ts",
+      "mode": "100644",
+      "baseBlob": "312a8bd1f8b5187bc09aeaf7e35d47303e9701e2",
+      "resultBlob": "efe5360fb2c40a3654dc6da1a58bafb6af02c2d4",
+      "bytes": 832
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "baseBlob": "71ac8490b9f13eca54b48fc9f8a41eee98e28739",
+      "resultBlob": "4008c36728d43db8b6ed99e0eeef81f302fc326f",
+      "bytes": 2178
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-apple-touch-icon.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "f5bcc48d82eff829f45d91e656119217052b4a46",
+      "bytes": 19484
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-favicon-dark.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "a6fcbcb19026e9a31365ea80c5935c76514c24f0",
+      "bytes": 11624
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-favicon-light.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "49ba154ff8fc4842476e4934d1285677ac2cf315",
+      "bytes": 10183
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-favicon.ico",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "1066278ae7d799f0f21067aa297b5f2c6e967728",
+      "bytes": 32038
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-favicon.svg",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "3cce9291fe034c4bcef805d09acb669f41cb0778",
+      "bytes": 29475
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-logo-dark.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "6b88f92f63063082c472d880f2e3b487c47fcf4b",
+      "bytes": 388134
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-logo-light.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "68c662876a1399de07e27c65c153dd0e31839731",
+      "bytes": 386342
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-symbol-dark.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "b298a2822f2e8baa5ed5964ffc33c4300d78ebd9",
+      "bytes": 33723
+    },
+    {
+      "path": "public/brand/rockhaven-one/rockhaven-one-symbol-light.png",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "5117f95f9c58add71c6fe561bf352d8a21522db1",
+      "bytes": 31203
+    },
+    {
+      "path": "tests/ad-frame.test.mjs",
+      "mode": "100644",
+      "baseBlob": "edbd417ce9199bb8da90c1dca80b6c3dfc5cbf6f",
+      "resultBlob": "9d844206aa5001a2eb34627f14ac2b8a57b6944f",
+      "bytes": 3902
+    },
+    {
+      "path": "tests/adn-agent.mjs",
+      "mode": "100644",
+      "baseBlob": "ac6310939d85faeb173b39c2d0ba1485c7381878",
+      "resultBlob": "0a99c4c6f9ff5d2e9bbf4af1304519c0498805d1",
+      "bytes": 22220
+    },
+    {
+      "path": "tests/adn-amazon-music.test.mjs",
+      "mode": "100644",
+      "baseBlob": "6e4aaffada9a328a6b9583dc01f79e4175fb0741",
+      "resultBlob": "1f7ca55d50534417d0b0916382bb106e280d3470",
+      "bytes": 13857
+    },
+    {
+      "path": "tests/adn-apple-analytics.test.mjs",
+      "mode": "100644",
+      "baseBlob": "77d67b899b3975ca5fc2d3c3065f5f450d07bf45",
+      "resultBlob": "2757c195ad2837557e62877ad01393621bf50d99",
+      "bytes": 14862
+    },
+    {
+      "path": "tests/adn-facebook-api.test.mjs",
+      "mode": "100644",
+      "baseBlob": "d8112816efc29a13c1497a98dd2dda603eb21e9b",
+      "resultBlob": "47a97c8379cd12ae7b6c32dab3603bfe320b0cf0",
+      "bytes": 21146
+    },
+    {
+      "path": "tests/adn-hmib-daily.test.mjs",
+      "mode": "100644",
+      "baseBlob": "479611cfba23971706d60df23d4d9dbb73b22930",
+      "resultBlob": "0d8a848b011c483b3d10f43a34347bf4c34592cc",
+      "bytes": 14440
+    },
+    {
+      "path": "tests/adn-hmib-management.test.mjs",
+      "mode": "100644",
+      "baseBlob": "b9a49fa2cf73e4a4a863790d91ec8cb183bc0bb0",
+      "resultBlob": "e5ffd4410423e433cb716af459cfc432ae57f8f2",
+      "bytes": 8137
+    },
+    {
+      "path": "tests/adn-hmib-reports.test.mjs",
+      "mode": "100644",
+      "baseBlob": "91aac3f8d77f1daa00f82b39219880cbb4aac9ad",
+      "resultBlob": "3252590d5956cd46580c1ab38937c2aed56722e4",
+      "bytes": 9706
+    },
+    {
+      "path": "tests/adn-instagram-supporters.test.mjs",
+      "mode": "100644",
+      "baseBlob": "e96e757cffe9cd2ba15ab5e3c1256cd6dd0002e6",
+      "resultBlob": "d589e20c420f40231712fe9e77377619888eb1a2",
+      "bytes": 21488
+    },
+    {
+      "path": "tests/adn-portal.mjs",
+      "mode": "100644",
+      "baseBlob": "541fc1ef4c37580ce51b5841f13ae875867a2186",
+      "resultBlob": "817e61cdb3b285c3627f25696fc2cbdec07f53f8",
+      "bytes": 15425
+    },
+    {
+      "path": "tests/adn-spotify-api.test.mjs",
+      "mode": "100644",
+      "baseBlob": "2d3d32272cb44f6139268781ecee7b69f014edef",
+      "resultBlob": "ea85b0f5d66264d3dbe32058dacda62307a0b99c",
+      "bytes": 16041
+    },
+    {
+      "path": "tests/adn-supporters.test.mjs",
+      "mode": "100644",
+      "baseBlob": "91a8965f06ce412a5b7c282fde8021056feceb19",
+      "resultBlob": "57b162e7851017a5ed12c062448b3f0f9af735f6",
+      "bytes": 6458
+    },
+    {
+      "path": "tests/adn-youtube-api.test.mjs",
+      "mode": "100644",
+      "baseBlob": "1900d50286f5adbc61db4f98616698cdbba891d8",
+      "resultBlob": "1747c6903d21cf5a09f11aaad96e3aabd8ad9d11",
+      "bytes": 14599
+    },
+    {
+      "path": "tests/buzzeur-ad-inspection.test.mjs",
+      "mode": "100644",
+      "baseBlob": "cd05a2e5f1e05e361cfaa092ff3dd87a66a3c561",
+      "resultBlob": "ca4dd8b58df8230792fc4ffe60f6ffa224a8461f",
+      "bytes": 8245
+    },
+    {
+      "path": "tests/buzzeur-agent.mjs",
+      "mode": "100644",
+      "baseBlob": "e9ba72df0aaba21fc229997ccb5eb8d4a4874c10",
+      "resultBlob": "3e32a018503b233da3ad28a3e85177390d832ea6",
+      "bytes": 28156
+    },
+    {
+      "path": "tests/buzzeur-cms.mjs",
+      "mode": "100644",
+      "baseBlob": "475c5af66f3b7cda757bdb3f6ccc0c18ebfa2414",
+      "resultBlob": "0affc74e8deddc3db175956c790d907b835234e5",
+      "bytes": 22786
+    },
+    {
+      "path": "tests/buzzeur-community.mjs",
+      "mode": "100644",
+      "baseBlob": "05cb8929159592a99dac1f850a7ec84d1117c2e1",
+      "resultBlob": "bf885bd04699880469075445ed2d799c218e21fb",
+      "bytes": 9051
+    },
+    {
+      "path": "tests/buzzeur-editorial.mjs",
+      "mode": "100644",
+      "baseBlob": "17780f63874e95c8c5b58b07ae54061806d82db1",
+      "resultBlob": "b395899dd28f9179e37c2d1810f47c8fa6dd7c81",
+      "bytes": 33190
+    },
+    {
+      "path": "tests/buzzeur-facebook-api.test.mjs",
+      "mode": "100644",
+      "baseBlob": "a3fc215ef822addf19ac96510d88ae356ff9c569",
+      "resultBlob": "08e6e07e58bf550020cbef89083aa4640648a21a",
+      "bytes": 13196
+    },
+    {
+      "path": "tests/buzzeur-facebook-publication.test.mjs",
+      "mode": "100644",
+      "baseBlob": "eb29c1117e59402dee7732cef674bc99b75fb143",
+      "resultBlob": "ef1fe16d0e9a50368f7cadfcfd4745d95b0fcedb",
+      "bytes": 9750
+    },
+    {
+      "path": "tests/buzzeur-lead.mjs",
+      "mode": "100644",
+      "baseBlob": "563388c179305d27634c8c61a8d5043af4dfccd2",
+      "resultBlob": "550f9feec2ee1d915c40fa86ad62e645dd17dff2",
+      "bytes": 9109
+    },
+    {
+      "path": "tests/byrvox-agent.mjs",
+      "mode": "100644",
+      "baseBlob": "131d3afae16adc4016c2438a8f6596c18487f3f8",
+      "resultBlob": "2dc7e884693a7eabb18efeb646e2eb89af948a6f",
+      "bytes": 22792
+    },
+    {
+      "path": "tests/facebook-config.test.mjs",
+      "mode": "100644",
+      "baseBlob": "80bd884550aba89bea6410f90017624cf08a4a4d",
+      "resultBlob": "6ce7c6782469574bce81f5194bd7785bc67e8138",
+      "bytes": 9689
+    },
+    {
+      "path": "tests/portal-routing.test.mjs",
+      "mode": "100644",
+      "baseBlob": null,
+      "resultBlob": "6014b6bb4e4003407089d46f3e9c0c440d5e8c74",
+      "bytes": 3160
+    },
+    {
+      "path": "tests/worker-cms.mjs",
+      "mode": "100644",
+      "baseBlob": "225800222bdc2bafe7265cdb2e7cf0154d843f94",
+      "resultBlob": "6cfe05807617b3ea25761051990f12d41cd3d1f4",
+      "bytes": 129843
+    },
+    {
+      "path": "worker/index.ts",
+      "mode": "100644",
+      "baseBlob": "105de32d3f4869b0a266686fd6899ea9a983c8d1",
+      "resultBlob": "78773a97ba8b613a963e15de7dfce195d20e2de5",
+      "bytes": 4906
+    }
+  ]
+}
