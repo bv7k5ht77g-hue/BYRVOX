@@ -1,0 +1,61 @@
+{
+  "hour": "2026-11-29T10",
+  "site": "buzzeur",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T09:57:06.646Z",
+  "protocolsRead": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsRead": false,
+  "settingsVersion": null,
+  "due": null,
+  "sessionCreated": false,
+  "privateReportsSent": [],
+  "privateReceiptVerified": false,
+  "registryRead": false,
+  "feedRead": false,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "deliveryReceipts": [],
+  "manifestCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "tool discovery via functions.exec",
+      "checkedAt": "2026-11-29T09:57:06.646Z",
+      "error": "No matching cua_repl or browser tool in this run's exposed inventory; no browser invocation or site request was made.",
+      "availableCapabilities": [
+        "GitHub connector (both protocols read successfully)",
+        "web search/open (not a private browser session)",
+        "container/Python (not used as browser substitute)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Private settings and due cannot be established. Startup and blocked reports cannot be sent privately. No editorial research or delivery initiated."
+    },
+    {
+      "code": "report_not_found_before_creation",
+      "tool": "mcp__GitHub__fetch_file",
+      "channel": "GitHub connector via functions.exec",
+      "checkedAt": "2026-11-29T09:57:24.590Z",
+      "error": "NOT_FOUND: GitHub API error 404 for current edition report.json",
+      "impact": "No existing report at the scheduled edition path."
+    }
+  ],
+  "notes": "No evidence of a public site outage or HTTP refusal. No local network probes or changes to network, authentication, code, deployment, automation, BYRVOX content or advertising. No private titles disclosed. No duplicate check performed."
+}
