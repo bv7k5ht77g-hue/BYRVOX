@@ -1,0 +1,55 @@
+{
+  "hour": "2026-11-29T23",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T22:58:30Z",
+  "checkedAtPrecision": "Horodatage fourni au démarrage du passage ; secondes du contrôle non mesurées séparément.",
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "settingsVersion": null,
+  "due": null,
+  "privateSession": {
+    "created": false,
+    "settingsRead": false,
+    "reportSent": false,
+    "receiptVerified": false
+  },
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire functions.exec (commentary)",
+      "checkedAt": "2026-11-29T22:58:30Z",
+      "error": "Inventaire actuel : aucun outil mcp__cua_repl ni cua exposé. Aucun navigateur ni test HTTP du site lancé.",
+      "availableCapabilities": [
+        "GitHub fetch_file/create_file/update_file",
+        "Recherche web publique",
+        "Connecteur Vercel, y compris desktop sandbox distinct du navigateur prescrit",
+        "Outils locaux de traitement de fichiers"
+      ],
+      "impact": "Impossible de lire les consignes privées, de transmettre les étapes, de consulter le registre et le flux dans le navigateur prescrit ou de livrer. Arrêt avant veille."
+    }
+  ],
+  "publicSiteOutageConfirmed": false,
+  "notes": "GitHub fetch_file (commentary), lors du passage démarré à 22:58:30 UTC : HTTP 404 NOT_FOUND pour le rapport de 23 h avant création. Aucun manifeste, preuve de session, changement de code, déploiement, tâche ou publicité."
+}
