@@ -1,0 +1,63 @@
+{
+  "hour": "2026-11-29T06",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T05:57:30Z",
+  "checkedAtNote": "Heure de référence du démarrage du passage, non horodatage exact des réponses.",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "enabled": null,
+  "capabilities": {
+    "github_connector": true,
+    "public_web_read_search": true,
+    "python_container": true,
+    "vercel_connector": true,
+    "vercel_sandbox_desktop_tools_exposed": true,
+    "cua_repl": false,
+    "cua": false
+  },
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "duplicateCheckPerformed": false,
+  "receipts": [],
+  "privateReportSent": false,
+  "sessionCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire des capacités du passage (functions.exec)",
+      "at": "2026-11-29T05:57:30Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé. Aucun test de navigateur ni réponse HTTP du site.",
+      "impact": "Consignes privées, registre, flux, rapports privés et livraison non accessibles par le parcours autorisé."
+    },
+    {
+      "code": "github_transient_error",
+      "tool": "GitHub fetch_file",
+      "channel": "Connecteur GitHub",
+      "at": "2026-11-29T05:57:30Z",
+      "error": "RemoteProtocolError: Server disconnected without sending a response.",
+      "impact": "Première lecture du rapport du créneau interrompue; nouvelle tentative effectuée."
+    },
+    {
+      "code": "report_not_found",
+      "tool": "GitHub fetch_file",
+      "channel": "Connecteur GitHub",
+      "at": "2026-11-29T05:57:30Z",
+      "error": "404 Not Found sur report.json lors de la seconde tentative.",
+      "impact": "Création du rapport nécessaire."
+    }
+  ],
+  "notes": "Arrêt avant veille, rédaction et livraison. Aucun manifeste ni preuve fictive, aucun test DNS/cURL, aucun navigateur de substitution. Aucun changement du code, des déploiements, des tâches ou de la publicité. Aucune panne publique établie."
+}
