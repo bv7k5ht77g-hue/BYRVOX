@@ -1,0 +1,55 @@
+{
+  "hour": "2026-11-29T07",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T06:59:13Z",
+  "checkedAtNote": "Heure de référence du début du passage; les réponses des outils ne fournissent pas d'horodatage exact.",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "enabled": null,
+  "capabilities": {
+    "github_connector": true,
+    "public_web_read_search": true,
+    "python_container": true,
+    "vercel_connector": true,
+    "vercel_sandbox_desktop_tools_exposed": true,
+    "cua_repl": false,
+    "cua": false
+  },
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "duplicateCheckPerformed": false,
+  "receipts": [],
+  "privateReportSent": false,
+  "sessionCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire des capacités (functions.exec)",
+      "at": "2026-11-29T06:59:13Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua dans l'inventaire de ce passage. Aucun navigateur testé, aucune réponse HTTP du site.",
+      "impact": "Impossible de lire les consignes privées, le registre, le flux ou de transmettre les comptes rendus et livrer."
+    },
+    {
+      "code": "report_not_found",
+      "tool": "GitHub fetch_file",
+      "channel": "Connecteur GitHub",
+      "at": "2026-11-29T06:59:13Z",
+      "error": "NOT_FOUND: GitHub API error 404: Not Found pour le rapport du créneau.",
+      "impact": "Création du rapport nécessaire."
+    }
+  ],
+  "notes": "Arrêt avant veille, rédaction et livraison. Aucun manifeste ou preuve fictive, aucun test DNS/cURL, aucun navigateur de substitution. Aucun changement du code, des déploiements, de la tâche ou de la publicité. Aucune panne publique établie."
+}
