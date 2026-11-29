@@ -1,0 +1,61 @@
+{
+  "hour": "2026-11-29T08",
+  "site": "buzzeur",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T08:04:59Z",
+  "protocolsRead": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsRead": false,
+  "settingsVersion": null,
+  "due": null,
+  "sessionCreated": false,
+  "privateReportsSent": [],
+  "privateReceiptVerified": false,
+  "registryRead": false,
+  "feedRead": false,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "deliveryReceipts": [],
+  "manifestCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "tool discovery (functions.exec)",
+      "checkedAt": "2026-11-29T08:04:59Z",
+      "error": "No matching cloud browser/computer-use tool exposed in this run; no browser session or HTTP request attempted.",
+      "availableCapabilities": [
+        "GitHub connector (read confirmed)",
+        "web search/open (not a private cloud browser session)",
+        "container/Python (not used as browser substitute)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Private settings and due unavailable; stopped before research, writing or delivery."
+    },
+    {
+      "code": "report_not_found_before_creation",
+      "tool": "mcp__GitHub__fetch_file",
+      "channel": "GitHub connector via functions.exec",
+      "checkedAt": "2026-11-29T08:04:59Z",
+      "error": "NOT_FOUND: GitHub API 404 for this edition's report.json before creation",
+      "impact": "New report may be created without replacing an existing report."
+    }
+  ],
+  "notes": "No site outage or HTTP refusal established. No local network probes, authentication changes, code changes, deployment changes, task changes or advertising changes. Private startup and blocked reports could not be sent without the session."
+}
