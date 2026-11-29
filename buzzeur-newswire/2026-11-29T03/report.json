@@ -1,0 +1,56 @@
+{
+  "hour": "2026-11-29T03",
+  "origin": "automation",
+  "status": "blocked",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "ref": "main",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "ref": "main",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "registryChecked": false,
+  "feedChecked": false,
+  "sessionCreated": false,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "automation / commentary",
+      "tool": "functions.exec / ALL_TOOLS",
+      "checkedAt": "2026-11-29T02:57:54Z",
+      "timestampBasis": "Heure UTC de référence du démarrage du passage; instant exact du contrôle non mesuré.",
+      "error": "La recherche des outils cua/browser a retourné []; l'inventaire des espaces d'outils exposés ne contient ni mcp__cua_repl ni API cua. Aucun navigateur ni accès réseau local testé.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file, update_file)",
+        "Recherche web (pas le navigateur cloud interactif requis)",
+        "Container (non utilisé)",
+        "Connecteur Vercel (non utilisé)"
+      ],
+      "impact": "Impossible de créer une session, lire settings.value/settings.version/due, vérifier le registre et le flux ou transmettre le bilan privé. Arrêt avant la veille, la rédaction, la traduction et la livraison. Aucune panne du site démontrée."
+    }
+  ],
+  "reportPreflight": {
+    "tool": "mcp__GitHub__fetch_file",
+    "channel": "automation / commentary",
+    "checkedAt": "2026-11-29T02:57:54Z",
+    "timestampBasis": "Heure de référence du passage, instant exact non mesuré.",
+    "result": "404 NOT_FOUND: GitHub API error 404, Not Found; rapport du créneau absent, création sans remplacement."
+  }
+}
