@@ -1,0 +1,63 @@
+{
+  "hour": "2026-11-29T12",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T11:56:29.851Z",
+  "reason": "browser_capability_unavailable",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "recorded": [],
+  "counts": {
+    "published": 0,
+    "translationsPublished": 0,
+    "duplicate": 0,
+    "recorded": 0
+  },
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "inventaire des outils disponibles",
+      "at": "2026-11-29T11:56:29.851Z",
+      "error": "Aucun outil de navigateur cloud correspondant exposé dans ce passage.",
+      "availableCapabilities": [
+        "Connecteur GitHub (lecture confirmée)",
+        "Recherche web publique",
+        "Outils fichiers et calcul locaux"
+      ],
+      "browserAttempted": false
+    },
+    {
+      "code": "report_path_not_found",
+      "tool": "GitHub fetch_file",
+      "channel": "connecteur GitHub",
+      "at": "2026-11-29T11:56:43.270Z",
+      "error": "HTTP 404 NOT_FOUND sur report.json de ce créneau avant création."
+    }
+  ],
+  "privateSessionCreated": false,
+  "privateReportDelivered": false,
+  "privateReceiptVerified": false,
+  "registryChecked": false,
+  "feedChecked": false,
+  "publicationAttempted": false,
+  "publicOutageEstablished": false,
+  "notes": "Arrêt avant veille ou rédaction : consignes privées inconnues. Aucun contournement ni sonde locale. Aucun manifeste vide. Aucun changement de code, de déploiement, de tâche ou de publicité."
+}
