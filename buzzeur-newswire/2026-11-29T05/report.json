@@ -1,0 +1,53 @@
+{
+  "hour": "2026-11-29T05",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T04:59:14Z",
+  "checkedAtNote": "Horodatage de référence du passage fourni au démarrage; minute de contrôle, pas un horodatage de réponse HTTP.",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "enabled": null,
+  "capabilities": {
+    "github_connector": true,
+    "public_web_read_search": true,
+    "python_container": true,
+    "vercel_connector": true,
+    "cua_repl": false,
+    "cua": false
+  },
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "duplicateCheckPerformed": false,
+  "receipts": [],
+  "privateReportSent": false,
+  "sessionCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire des capacités de ce passage (functions.exec)",
+      "at": "2026-11-29T04:59:14Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé dans l’inventaire. Aucun navigateur testé, aucun statut HTTP observé.",
+      "impact": "Lecture des consignes privées, registre, flux, rapports privés et livraison impossibles selon le parcours requis."
+    },
+    {
+      "code": "report_not_found",
+      "tool": "GitHub fetch_file",
+      "channel": "Connecteur GitHub",
+      "at": "2026-11-29T04:59:14Z",
+      "error": "404 Not Found sur report.json du créneau; création du nouveau rapport autorisée."
+    }
+  ],
+  "notes": "Arrêt avant veille et rédaction conformément aux protocoles. Pas de sonde DNS/cURL, pas de navigateur de substitution, pas de manifeste ni preuve de session fictive, pas de modification du code, déploiement, tâche ou paramètres publicitaires. Aucune panne publique établie."
+}
