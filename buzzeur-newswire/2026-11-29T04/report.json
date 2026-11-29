@@ -1,0 +1,67 @@
+{
+  "hour": "2026-11-29T04",
+  "checkedAt": "2026-11-29T03:59:51.113Z",
+  "origin": "automation",
+  "status": "blocked",
+  "reason": "browser_capability_unavailable",
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "receipts": [],
+  "privateSettings": {
+    "read": false,
+    "version": null,
+    "due": null,
+    "enabled": null
+  },
+  "privateReportSent": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "inventaire des outils de ce passage (functions.exec, commentary)",
+      "checkedAt": "2026-11-29T03:59:51.113Z",
+      "error": "Aucun outil de navigateur cloud ou API cua exposé ; aucune session créée, aucun test HTTP ou navigateur effectué.",
+      "availableCapabilities": [
+        "files__create_reference_image",
+        "files__delete_reference_image",
+        "files__find",
+        "files__list",
+        "files__list_reference_images",
+        "files__manage_library",
+        "files__materialize",
+        "files__read",
+        "files__search",
+        "files__share",
+        "files__update_reference_image",
+        "mcp__Automations",
+        "mcp__ChatGPT_Space",
+        "mcp__GitHub",
+        "mcp__Gmail",
+        "mcp__Google_Calendar",
+        "mcp__Google_Contacts",
+        "mcp__Microsoft_Outlook_Calendar",
+        "mcp__Microsoft_Outlook_Email",
+        "mcp__Microsoft_SharePoint",
+        "mcp__OpenAI_Platform",
+        "mcp__Plugin_Management",
+        "mcp__Vercel",
+        "skills__list",
+        "skills__read",
+        "user_settings__get_user_settings",
+        "user_settings__set_setting"
+      ]
+    }
+  ],
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "notes": "Arrêt avant la veille et la rédaction conformément aux protocoles. Registre et flux non consultés. Aucun manifeste ni preuve de session. Aucune panne du site démontrée."
+}
