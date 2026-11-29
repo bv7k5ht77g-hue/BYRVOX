@@ -1,0 +1,54 @@
+{
+  "hour": "2026-11-29T20",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-29T20:00:47Z",
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "settingsVersion": null,
+  "due": null,
+  "privateSession": {
+    "created": false,
+    "settingsRead": false,
+    "reportSent": false,
+    "receiptVerified": false
+  },
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire des outils du passage via functions.exec (commentary)",
+      "checkedAt": "2026-11-29T20:00:47Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé dans l’inventaire de ce passage. Aucun appel navigateur ni test HTTP effectué.",
+      "availableCapabilities": [
+        "Connecteur GitHub (lecture et écriture de fichiers)",
+        "Recherche web publique",
+        "Outils Vercel (dont bureau sandbox, non utilisé car distinct du parcours prescrit)",
+        "Outils locaux de traitement de fichiers (non utilisés pour le navigateur)"
+      ],
+      "impact": "Consignes privées, registre, flux, livraison et compte rendu privé non accessibles par le parcours prescrit. Arrêt avant veille et rédaction."
+    }
+  ],
+  "publicSiteOutageConfirmed": false,
+  "notes": "Le contrôle préalable du chemin de rapport via GitHub fetch_file (commentary) a renvoyé 404 NOT_FOUND pour buzzeur-newswire/2026-11-29T20/report.json lors du passage de 20 h UTC. Aucun manifeste ni preuve de session créé. Aucun changement de code, de déploiement, d’automatisation ou de publicité."
+}
