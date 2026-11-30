@@ -1,0 +1,57 @@
+{
+  "hour": "2026-11-30T15",
+  "origin": "automation",
+  "status": "blocked",
+  "reason": "browser_capability_unavailable",
+  "checkedAt": "2026-11-30T14:59:31.637Z",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settings": null,
+  "due": null,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "counts": {
+    "published": 0,
+    "recorded": 0,
+    "duplicate": 0,
+    "no_entry": 0,
+    "paused": 0
+  },
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec / ALL_TOOLS",
+      "channel": "commentary",
+      "checkedAt": "2026-11-30T14:59:31.637Z",
+      "error": "Aucun outil mcp__cua_repl ou API cua exposé dans la découverte de ce passage. Aucun test navigateur ni requête HTTP au site effectué.",
+      "availableCapabilities": [
+        "GitHub fetch_file/create_file/update_file",
+        "Vercel (connecteur de gestion, pas le parcours cua requis)",
+        "web (recherche publique)",
+        "container (exécution locale, non utilisé)"
+      ]
+    }
+  ],
+  "privateReport": {
+    "sent": false,
+    "reason": "Session privée non créée; consignes non lues."
+  },
+  "registryChecked": false,
+  "feedChecked": false,
+  "manifestWritten": false,
+  "deliveryAttempted": false,
+  "publicSiteOutageEstablished": false
+}
