@@ -1,0 +1,60 @@
+{
+  "hour": "2026-11-30T03",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T03:01:59.218Z",
+  "protocolsRead": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "counts": {
+    "published": 0,
+    "recorded": 0,
+    "duplicate": 0,
+    "no_entry": 0,
+    "paused": 0,
+    "translations": 0
+  },
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "checkedAt": "2026-11-30T03:01:59.218Z",
+      "tool": "functions.exec — inventaire ALL_TOOLS",
+      "channel": "commentary",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé dans l'inventaire de ce passage. Aucun navigateur n'a été lancé, aucune réponse HTTP ni panne publique constatée.",
+      "availableCapabilities": [
+        "GitHub (lecture/écriture via connecteur)",
+        "Vercel",
+        "recherche web",
+        "outils de fichiers",
+        "Automations",
+        "connecteurs de messagerie, calendrier et espace de travail"
+      ],
+      "impact": "Liaison privée, paramètres, calendrier, registre et flux non consultés ; rédaction, traduction et livraison non démarrées."
+    }
+  ],
+  "privateSession": {
+    "created": false,
+    "settingsRead": false,
+    "version": null,
+    "due": null,
+    "reportDelivered": false,
+    "receiptVerified": false
+  },
+  "manifestWritten": false,
+  "deliveryAttempted": false,
+  "notes": "Arrêt conforme aux protocoles avant toute veille ou publication. Aucun contournement, aucun changement de code, de déploiement, de publicité, de tâche ou de contenu BYRVOX."
+}
