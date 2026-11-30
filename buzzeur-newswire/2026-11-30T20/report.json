@@ -1,0 +1,52 @@
+{
+  "hour": "2026-11-30T20",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T20:03:08Z",
+  "protocolsRead": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsRead": false,
+  "settingsVersion": null,
+  "due": null,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "duplicates": [],
+  "translationsPublished": 0,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec / ALL_TOOLS",
+      "channel": "découverte des capacités",
+      "checkedAt": "2026-11-30T20:03:08Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé lors de ce passage. Aucun navigateur requis testé.",
+      "availableCapabilities": [
+        "GitHub (lecture confirmée, création exposée)",
+        "recherche web publique",
+        "bureau Vercel distinct exposé, non utilisé car hors parcours autorisé"
+      ],
+      "browserTestPerformed": false,
+      "httpTestPerformed": false
+    }
+  ],
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "sessionCreated": false,
+  "registryRead": false,
+  "feedRead": false,
+  "manifestWritten": false,
+  "deliveryAttempted": false,
+  "note": "Heure de contrôle référencée au démarrage du passage. Arrêt avant veille et rédaction conformément aux protocoles. Aucun contournement, aucune modification de code, de déploiement, de publicité ou de tâche."
+}
