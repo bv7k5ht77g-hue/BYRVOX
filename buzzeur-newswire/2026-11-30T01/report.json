@@ -1,0 +1,55 @@
+{
+  "hour": "2026-11-30T01",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T01:01:30Z",
+  "timestampNote": "Heure UTC fournie au démarrage du passage; heure exacte de chaque appel non exposée.",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "recorded": [],
+  "noEntry": [],
+  "paused": null,
+  "privateSettings": null,
+  "due": null,
+  "registryChecked": false,
+  "feedChecked": false,
+  "privateReportDelivered": false,
+  "sessionCreated": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "inventaire des outils du passage",
+      "tool": "functions.exec / ALL_TOOLS",
+      "checkedAt": "2026-11-30T01:01:30Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé; aucun test de navigateur ni requête HTTP vers le site effectué.",
+      "availableCapabilities": [
+        "GitHub (lecture des deux protocoles main confirmée)",
+        "Vercel",
+        "Web de recherche public",
+        "outils fichiers et exécution locale (non substitués au navigateur requis)"
+      ],
+      "impact": "Consignes privées, registre, flux et liaison de suivi non accessibles par le parcours prescrit. Arrêt avant veille, rédaction ou publication."
+    }
+  ],
+  "notes": [
+    "Le rapport de cette heure n'existait pas au contrôle préalable GitHub (404, fetch_file sur main).",
+    "Aucune panne du site démontrée; aucun changement de code, déploiement, publicité ou tâche. Aucun manifeste vide créé."
+  ]
+}
