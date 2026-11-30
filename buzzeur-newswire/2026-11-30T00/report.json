@@ -1,0 +1,55 @@
+{
+  "hour": "2026-11-30T00",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T00:02:08Z",
+  "checkedAtPrecision": "Heure de démarrage fournie pour ce passage ; heure exacte de l'inventaire non mesurée séparément.",
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "settingsVersion": null,
+  "due": null,
+  "privateSession": {
+    "created": false,
+    "settingsRead": false,
+    "reportSent": false,
+    "receiptVerified": false
+  },
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Inventaire functions.exec (commentary)",
+      "checkedAt": "2026-11-30T00:02:08Z",
+      "error": "Aucun outil correspondant au navigateur cloud prescrit dans l'inventaire de ce passage. Aucun test navigateur ou HTTP du site effectué.",
+      "availableCapabilities": [
+        "Connecteur GitHub : lecture et écriture de fichiers",
+        "Recherche web publique",
+        "Connecteur Vercel",
+        "Outils de traitement de fichiers locaux"
+      ],
+      "impact": "Liaison privée, consignes, rapports privés, registre, flux et livraison non accessibles par le parcours prescrit. Arrêt avant veille."
+    }
+  ],
+  "publicSiteOutageConfirmed": false,
+  "notes": "Aucun manifeste, aucune preuve de session, aucun changement de code, déploiement, tâche ou publicité."
+}
