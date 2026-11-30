@@ -1,0 +1,60 @@
+{
+  "hour": "2026-11-30T23",
+  "origin": "automation",
+  "status": "blocked",
+  "startedAt": "2026-11-30T23:01:33Z",
+  "checkedAt": "2026-11-30T23:01:52.122Z",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settings": {
+    "accessible": false,
+    "version": null,
+    "enabled": null,
+    "due": null,
+    "maxArticles": null
+  },
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "translationsPublished": 0,
+  "duplicates": [],
+  "recorded": [],
+  "no_entry": [],
+  "paused": null,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "functions.exec — découverte des outils exposés",
+      "checkedAt": "2026-11-30T23:01:52.122Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé dans ce passage. Aucun navigateur lancé et aucune requête HTTP au site effectuée.",
+      "availableCapabilities": [
+        "Connecteur GitHub (lecture des deux protocoles réussie, écriture de rapport disponible)",
+        "Recherche web publique (non utilisée)",
+        "Terminal local (non utilisé)",
+        "Connecteur Vercel (non utilisé)"
+      ],
+      "impact": "Consignes privées, registre, flux et liaison de suivi non consultés. Arrêt avant veille, rédaction, traduction et publication."
+    }
+  ],
+  "privateReporting": {
+    "sent": false,
+    "receipt": null,
+    "sessionCreated": false
+  },
+  "manifestCreated": false,
+  "siteOutageEstablished": false,
+  "notes": "Le contrôle GitHub du chemin du rapport courant a renvoyé 404 (fichier absent avant création). Aucun changement de code, déploiement, publicité ou tâche. Aucun contournement. Pas de manifeste vide."
+}
