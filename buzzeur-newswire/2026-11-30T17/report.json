@@ -1,0 +1,53 @@
+{
+  "hour": "2026-11-30T17",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T16:56:07.338Z",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "settings": {
+    "accessible": false,
+    "version": null,
+    "due": null
+  },
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "counts": {
+    "published": 0,
+    "recorded": 0,
+    "duplicate": 0,
+    "no_entry": 0,
+    "paused": 0,
+    "translations": 0
+  },
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "functions.exec — découverte ALL_TOOLS",
+      "at": "2026-11-30T16:56:07.338Z",
+      "error": "Aucun outil de navigateur cloud ou de contrôle du navigateur exposé dans ce passage. Aucun test navigateur ni requête HTTP au site effectué.",
+      "availableCapabilities": [
+        "mcp__GitHub__fetch_file",
+        "mcp__GitHub__create_file",
+        "mcp__GitHub__update_file",
+        "web.run (recherche publique, non utilisé)"
+      ],
+      "impact": "Liaison privée, registre, flux, preuve et compte rendu privé inaccessibles. Arrêt avant veille et rédaction."
+    }
+  ],
+  "privateReport": {
+    "sent": false,
+    "receiptVerified": false,
+    "sessionCreated": false
+  },
+  "manifestCreated": false,
+  "notes": "Le contrôle GitHub préalable du chemin de rapport a retourné 404 (fichier absent), à 16:56:07 UTC via mcp__GitHub__fetch_file dans functions.exec ; création du rapport uniquement. Aucune panne du site démontrée. Aucun changement de code, déploiement, tâche ou publicité."
+}
