@@ -1,0 +1,59 @@
+{
+  "hour": "2026-11-30T21",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-11-30T21:01:19Z",
+  "protocolsRead": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsRead": false,
+  "settingsVersion": null,
+  "due": null,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "duplicates": [],
+  "translationsPublished": 0,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec / ALL_TOOLS",
+      "channel": "découverte des capacités",
+      "checkedAt": "2026-11-30T21:01:19Z",
+      "error": "Aucun outil mcp__cua_repl ni API cua exposé dans ce passage. Aucun test du navigateur requis réalisé.",
+      "availableCapabilities": [
+        "GitHub (lecture confirmée, création exposée)",
+        "Recherche web publique (non utilisée)",
+        "Connecteur Vercel distinct (non utilisé)"
+      ],
+      "browserTestPerformed": false,
+      "httpTestPerformed": false
+    },
+    {
+      "code": "report_not_found_before_creation",
+      "tool": "mcp__GitHub__fetch_file",
+      "channel": "connecteur GitHub",
+      "checkedAt": "2026-11-30T21:01:19Z",
+      "error": "HTTP 404 NOT_FOUND pour report.json de cette édition avant création; rapport précédent accessible."
+    }
+  ],
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "sessionCreated": false,
+  "registryRead": false,
+  "feedRead": false,
+  "manifestWritten": false,
+  "deliveryAttempted": false,
+  "note": "Horodatage référencé au début du passage. Arrêt avant veille et rédaction selon les protocoles. Aucun contournement ni changement de code, de déploiement, de publicité ou de tâche."
+}
