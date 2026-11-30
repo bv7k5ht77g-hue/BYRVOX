@@ -1,0 +1,51 @@
+{
+  "hour": "2026-11-30T09",
+  "origin": "automation",
+  "status": "blocked",
+  "reason": "browser_capability_unavailable",
+  "checkedAt": "2026-11-30T09:04:17Z",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": [],
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "functions.exec / inventaire ALL_TOOLS",
+      "tool": "mcp__cua_repl / cua",
+      "checkedAt": "2026-11-30T09:04:17Z",
+      "error": "Inventaire du passage : aucun nom d’outil correspondant à cua ou browser. Aucun navigateur lancé, aucun test HTTP du site effectué.",
+      "availableCapabilities": [
+        "GitHub fetch_file (deux protocoles lus sur main)",
+        "GitHub create_file et update_file (exposés)",
+        "Recherche web publique (disponible, non utilisée)"
+      ],
+      "consequence": "Liaison privée, registre, flux et livraison non accessibles par le parcours requis. Arrêt avant recherche et rédaction. Aucun compte rendu privé envoyé."
+    }
+  ],
+  "privateSessionCreated": false,
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "manifestCreated": false,
+  "publicationAttempted": false,
+  "publicSiteOutageEstablished": false
+}
