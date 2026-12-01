@@ -44,7 +44,7 @@ def review(candidate):
         body = item.get('body')
         if (not all(isinstance(item.get(k), str) and item[k].strip()
                     for k in ('title', 'excerpt', 'alt', 'imageCredit'))
-                or not isinstance(body, list) or len(body) != 5
+                or not isinstance(body, list) or len(body) != 6
                 or not all(isinstance(p, str) and len(p.strip()) > 50 for p in body)):
             raise ApprovalError('commissioned_translation_incomplete')
         text = ' '.join(body).casefold()
