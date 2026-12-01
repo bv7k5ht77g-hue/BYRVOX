@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-01T12",
+  "articles": [
+    {
+      "eventKey": "cour-supreme-title-ix-salaries-georgie-audience-2026",
+      "category": "Justice",
+      "title": "Aux États-Unis, la Cour suprême examine le recours des salariés au titre IX",
+      "summary": "À Washington, deux anciens salariés d’universités publiques de Géorgie défendent le droit de poursuivre leur employeur sur le fondement de la loi qui interdit la discrimination sexuelle dans l’enseignement financé par l’État fédéral.",
+      "body": "La Cour suprême des États-Unis a entendu le 30 novembre à Washington les arguments de Thomas Crowther, ancien professeur, et de MaChelle Joseph, ancienne entraîneuse de basket à Georgia Tech. Au cœur de l’audience, une question commune à leurs affaires : un salarié peut-il invoquer directement le titre IX pour poursuivre un établissement qui reçoit des fonds fédéraux et qu’il accuse de discrimination sexuelle au travail ?\n\nD’après la transcription de l’audience et le compte rendu de Reuters, les salariés demandent que la voie de recours déjà ouverte aux étudiants leur soit également reconnue. La cour d’appel fédérale du onzième circuit les avait renvoyés vers le titre VII, qui régit la discrimination dans l’emploi. Le choix du texte détermine donc la procédure que peut engager un salarié. La Cour suprême n’a rendu aucune décision à l’audience sur cette question ni sur les accusations individuelles.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Cour suprême des États-Unis — transcription de l’audience",
+          "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-183_n7ip.pdf",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-supreme-court-case-tests-limits-title-ix-protections-workers-2026-11-30/",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "photo": {
+        "download": "media/cour.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_-_2026_(55256067436).jpg",
+        "credit": "ajay_suresh / Wikimedia Commons (WebP)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "Cour suprême des États-Unis",
+        "context": "Washington",
+        "capturedOn": "2026-05-01",
+        "alt": "Façade à colonnes et grand escalier de la Cour suprême des États-Unis à Washington.",
+        "caption": "Archive du 1er mai 2026. La façade de la Cour suprême des États-Unis à Washington. Photo : ajay_suresh."
+      },
+      "translations": {
+        "en": {
+          "title": "US Supreme Court hears case on employees’ right to sue under Title IX",
+          "summary": "In Washington, two former employees of Georgia public universities argued that they should be able to sue their employer under the law barring sex discrimination in federally funded education.",
+          "body": "The US Supreme Court heard arguments in Washington on November 30 in cases brought by Thomas Crowther, a former professor, and MaChelle Joseph, a former basketball coach at Georgia Tech. Both cases raise the same question: can an employee invoke Title IX directly to sue a federally funded institution over alleged sex discrimination at work?\n\nAccording to the hearing transcript and Reuters, the employees want access to the same legal remedy already available to students. The US Court of Appeals for the Eleventh Circuit had directed them to Title VII, the law governing employment discrimination. The choice of statute therefore determines the procedure an employee can pursue. The Supreme Court issued no ruling at the hearing on that question or on the individual allegations.",
+          "photoAlt": "Columned façade and broad steps of the US Supreme Court in Washington.",
+          "photoCaption": "Archive photo, May 1, 2026. The façade of the US Supreme Court in Washington. Photo by ajay_suresh."
+        },
+        "es": {
+          "title": "La Corte Suprema de EE. UU. examina si los empleados pueden demandar al amparo del Título IX",
+          "summary": "En Washington, dos exempleados de universidades públicas de Georgia defendieron su derecho a demandar a su empleador en virtud de la ley que prohíbe la discriminación por sexo en la enseñanza que recibe fondos federales.",
+          "body": "La Corte Suprema de Estados Unidos escuchó el 30 de noviembre en Washington los argumentos en los casos de Thomas Crowther, exprofesor, y MaChelle Joseph, exentrenadora de baloncesto de Georgia Tech. Ambos plantean la misma cuestión: ¿puede un empleado invocar directamente el Título IX para demandar a una institución que recibe fondos federales por presunta discriminación por sexo en el trabajo?\n\nSegún la transcripción de la audiencia y la crónica de Reuters, los exempleados reclaman acceso a la vía judicial que ya está abierta a los estudiantes. El Tribunal de Apelaciones del Undécimo Circuito los había remitido al Título VII, que regula la discriminación laboral. La ley aplicable determina así el procedimiento que puede seguir un trabajador. La Corte Suprema no se pronunció en la audiencia sobre esa cuestión ni sobre las acusaciones individuales.",
+          "photoAlt": "Fachada con columnas y amplia escalinata de la Corte Suprema de Estados Unidos en Washington.",
+          "photoCaption": "Archivo del 1 de mayo de 2026. Fachada de la Corte Suprema de Estados Unidos en Washington. Foto de ajay_suresh."
+        },
+        "ar": {
+          "title": "المحكمة العليا الأميركية تنظر في حق الموظفين في التقاضي بموجب الباب التاسع",
+          "summary": "دافع موظفان سابقان في جامعات حكومية بولاية جورجيا، خلال جلسة في واشنطن، عن حقهما في مقاضاة جهة العمل بموجب القانون الذي يحظر التمييز على أساس الجنس في التعليم المموّل اتحادياً.",
+          "body": "استمعت المحكمة العليا الأميركية في واشنطن يوم 30 نوفمبر إلى المرافعات في قضيتي الأستاذ السابق توماس كروثر وماتشيل جوزيف، المدربة السابقة لكرة السلة بمعهد جورجيا للتكنولوجيا. وتطرح القضيتان سؤالاً مشتركاً: هل يحق للموظف الاستناد مباشرة إلى الباب التاسع لمقاضاة مؤسسة تتلقى تمويلاً اتحادياً بتهمة التمييز على أساس الجنس في مكان العمل؟\n\nوفقاً لمحضر الجلسة وتغطية رويترز، يطالب الموظفان بإتاحة سبيل التقاضي المتاح للطلاب أمام العاملين أيضاً. وكانت محكمة الاستئناف الاتحادية للدائرة الحادية عشرة قد أحالتهما إلى الباب السابع الذي ينظّم قضايا التمييز في العمل. ومن ثم فإن تحديد النص الذي ينطبق على القضية يحدد الإجراءات التي يمكن للموظف اتباعها. ولم تصدر المحكمة العليا خلال الجلسة حكماً في هذه المسألة أو في الادعاءات الفردية.",
+          "photoAlt": "واجهة المحكمة العليا الأميركية بأعمدتها ودرجها العريض في واشنطن.",
+          "photoCaption": "صورة أرشيفية في 1 مايو 2026 لواجهة المحكمة العليا الأميركية في واشنطن. تصوير: ajay_suresh."
+        },
+        "zh-CN": {
+          "title": "美国最高法院审理高校员工能否依据《教育法修正案》第九条起诉雇主",
+          "summary": "在华盛顿，佐治亚州公立大学的两名前雇员主张，他们有权依据禁止接受联邦资助的教育机构实施性别歧视的法律起诉雇主。",
+          "body": "美国最高法院11月30日在华盛顿听取了前教授托马斯·克劳瑟和佐治亚理工学院前篮球教练玛谢尔·约瑟夫两起案件的辩论。两案涉及同一个问题：如果员工指控一家接受联邦资助的教育机构在工作中实施性别歧视，能否直接依据《教育法修正案》第九条起诉该机构？\n\n据庭审记录和路透社报道，两名前雇员主张，法律已允许学生通过这条途径提起诉讼，员工也应享有同样的权利。此前，联邦第十一巡回上诉法院认为，他们应依据规范就业歧视的《民权法》第七章寻求救济。适用哪部法律，决定了员工可以采用何种诉讼程序。最高法院在此次庭审中没有对这一问题或个人指控作出裁决。",
+          "photoAlt": "美国最高法院在华盛顿的正面外观，可见立柱和宽阔的台阶。",
+          "photoCaption": "资料照片摄于2026年5月1日，图为位于华盛顿的美国最高法院正面。摄影：ajay_suresh。"
+        },
+        "ru": {
+          "title": "Верховный суд США рассмотрел доводы о праве работников на иск по разделу IX",
+          "summary": "В Вашингтоне двое бывших сотрудников государственных университетов Джорджии отстаивали право судиться с работодателем на основании закона, запрещающего дискриминацию по признаку пола в образовании при федеральном финансировании.",
+          "body": "30 ноября Верховный суд США в Вашингтоне заслушал доводы по делам бывшего преподавателя Томаса Кроутера и бывшего баскетбольного тренера Технологического института Джорджии МаШелл Джозеф. Оба дела ставят один вопрос: может ли работник напрямую сослаться на раздел IX, чтобы предъявить иск получающему федеральные средства учебному заведению, которое он обвиняет в дискриминации по признаку пола на работе?\n\nСогласно стенограмме заседания и сообщению Reuters, заявители просят предоставить работникам тот же способ судебной защиты, которым уже могут воспользоваться студенты. Федеральный апелляционный суд одиннадцатого округа указал, что им следовало обратиться к разделу VII, регулирующему дискриминацию в сфере занятости. От выбора закона зависит порядок обращения работника в суд. На слушаниях Верховный суд не вынес решения ни по этому вопросу, ни по индивидуальным обвинениям.",
+          "photoAlt": "Фасад Верховного суда США в Вашингтоне с колоннами и широкой лестницей.",
+          "photoCaption": "Архивный снимок от 1 мая 2026 года. Фасад Верховного суда США в Вашингтоне. Фото: ajay_suresh."
+        },
+        "ko": {
+          "title": "미 연방대법원, 대학 직원이 타이틀 IX에 근거해 고용주를 제소할 수 있는지 심리",
+          "summary": "조지아주 공립대학의 전직 직원 두 명은 워싱턴에서 연방 자금을 받는 교육기관의 성차별을 금지하는 법률에 따라 고용주를 상대로 소송을 낼 수 있어야 한다고 주장했다.",
+          "body": "미국 연방대법원은 11월 30일 워싱턴에서 전직 교수 토머스 크라우더와 조지아공대 전 농구 감독 마셸 조지프가 낸 사건의 변론을 들었다. 두 사건의 공통 쟁점은 연방 자금을 받는 교육기관에서 성차별을 당했다고 주장하는 직원이 교육법 개정안 제9편(타이틀 IX)에 직접 근거해 해당 기관을 제소할 수 있는지다.\n\n변론 기록과 로이터 보도에 따르면 두 사람은 학생에게 이미 열려 있는 소송 절차를 직원에게도 인정해 달라고 요청했다. 앞서 연방 제11순회항소법원은 두 사람이 고용 차별을 다루는 민권법 제7편에 따라 구제를 청구해야 한다고 판단했다. 어떤 법이 적용되느냐에 따라 직원이 밟을 수 있는 절차가 달라진다. 대법원은 이날 해당 쟁점이나 개별 차별 주장에 대해 판결을 내리지 않았다.",
+          "photoAlt": "워싱턴에 있는 미국 연방대법원 청사의 기둥과 넓은 계단.",
+          "photoCaption": "2026년 5월 1일에 촬영한 자료 사진. 워싱턴에 있는 미국 연방대법원 청사 정면. 사진: ajay_suresh."
+        }
+      }
+    },
+    {
+      "eventKey": "chili-imacec-octobre-activite-miniere-2026",
+      "category": "Économie",
+      "title": "Au Chili, l’activité économique recule de 1,7 % en octobre sur un an",
+      "summary": "La production minière a pesé sur l’indicateur mensuel de la Banque centrale du Chili. Sur un mois, l’extraction a pourtant rebondi, tandis que l’activité totale a légèrement diminué.",
+      "body": "La Banque centrale du Chili a annoncé le 1er décembre que son indicateur mensuel d’activité économique, l’Imacec, avait reculé de 1,7 % en octobre par rapport à octobre 2025. Pour la banque, dont le siège se trouve à Santiago, la baisse de la teneur du minerai de cuivre a notamment pesé sur la production minière. Celle-ci a diminué de 7,2 % sur un an. Hors mines, l’activité a aussi baissé, de 1,0 %.\n\nLa comparaison avec septembre donne une autre lecture du mois. Une fois corrigée des variations saisonnières, l’activité minière a augmenté de 6,2 %, alors que l’indice global a fléchi de 0,1 %. Les mines ont donc produit davantage qu’en septembre, mais moins qu’en octobre de l’an dernier. Les chiffres de la banque ont également été rapportés par Emol et La Tercera.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Banco Central de Chile — Imacec octubre 2026",
+          "url": "https://www.bcentral.cl/documents/33528/8839685/Imacec%2Boctubre%2B2026.pdf/4710d592-9331-3cc3-995a-610b6aaee9f8?t=1796073315076",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Emol",
+          "url": "https://www.emol.com/noticias/Economia/2026/12/01/1218694/imacec-octubre-caida.html",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "La Tercera / Pulso",
+          "url": "https://www.latercera.com/pulso/noticia/imacec-cae-1-coma-7-por-ciento-en-octubre/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/36/Puerta_Banco_Central.jpg",
+        "credit": "Banco Central de Chile / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerta_Banco_Central.jpg",
+        "capturedOn": "2018-04-03",
+        "subject": "Banque centrale du Chili",
+        "context": "Santiago",
+        "alt": "La porte d’entrée de la Banque centrale du Chili à Santiago, encadrée de deux lampadaires.",
+        "caption": "Archive du 3 avril 2018. Entrée de la Banque centrale du Chili à Santiago, lors de l’inauguration de la façade restaurée. Photo : Banco Central de Chile."
+      },
+      "translations": {
+        "en": {
+          "title": "Chile’s economic activity fell 1.7% in October from a year earlier",
+          "summary": "Mining weighed on the Central Bank of Chile’s monthly activity indicator. Compared with the previous month, however, mining rebounded while overall activity edged down.",
+          "body": "The Central Bank of Chile reported on December 1 that its monthly economic activity indicator, Imacec, fell 1.7% in October compared with October 2025. The Santiago-based bank said lower copper ore grades were among the factors weighing on mining output, which fell 7.2% year over year. Activity outside mining also declined, by 1.0%.\n\nA comparison with September gives a different picture. After seasonal adjustment, mining activity rose 6.2% while the overall index edged down 0.1%. Mines therefore produced more than in September but less than in October last year. Chilean outlets Emol and La Tercera also reported the bank’s figures.",
+          "photoAlt": "The entrance doors to the Central Bank of Chile in Santiago, flanked by two lamps.",
+          "photoCaption": "Archive photo, April 3, 2018. The entrance to the Central Bank of Chile in Santiago at the unveiling of its restored façade. Photo by Banco Central de Chile."
+        },
+        "es": {
+          "title": "La actividad económica de Chile cayó un 1,7 % interanual en octubre",
+          "summary": "La minería lastró el indicador mensual del Banco Central de Chile. Frente al mes anterior, sin embargo, la actividad minera repuntó mientras que la actividad total registró un ligero descenso.",
+          "body": "El Banco Central de Chile informó el 1 de diciembre de que su Indicador Mensual de Actividad Económica (Imacec) cayó un 1,7 % en octubre frente al mismo mes de 2025. Según el instituto emisor, con sede en Santiago, la menor ley del mineral de cobre fue uno de los factores que afectaron a la producción minera. Esta cayó un 7,2 % interanual. Fuera de la minería, la actividad también retrocedió, un 1,0 %.\n\nLa comparación con septiembre ofrece otra perspectiva. En términos desestacionalizados, la actividad minera aumentó un 6,2 %, mientras que el índice general bajó un 0,1 %. Así, las minas produjeron más que en septiembre, pero menos que en octubre del año anterior. Emol y La Tercera también informaron de las cifras del banco.",
+          "photoAlt": "Puerta de entrada al Banco Central de Chile en Santiago, flanqueada por dos farolas.",
+          "photoCaption": "Archivo del 3 de abril de 2018. Entrada del Banco Central de Chile en Santiago durante la inauguración de la fachada restaurada. Foto del Banco Central de Chile."
+        },
+        "ar": {
+          "title": "النشاط الاقتصادي في تشيلي يتراجع 1.7% على أساس سنوي في أكتوبر",
+          "summary": "أثّر ضعف الإنتاج المنجمي في مؤشر النشاط الشهري للبنك المركزي التشيلي. لكن مقارنة بالشهر السابق انتعش التعدين، فيما انخفض النشاط الإجمالي قليلاً.",
+          "body": "أعلن البنك المركزي التشيلي في 1 ديسمبر أن مؤشره الشهري للنشاط الاقتصادي «إيماسيك» تراجع 1.7% في أكتوبر مقارنة بأكتوبر 2025. وقال البنك، الذي يتخذ من سانتياغو مقراً له، إن انخفاض تركيز النحاس في الخام كان من العوامل التي أثّرت في إنتاج قطاع التعدين، الذي هبط 7.2% على أساس سنوي. كما تراجع النشاط خارج قطاع التعدين بنسبة 1.0%.\n\nوترسم المقارنة مع سبتمبر صورة مختلفة. فبعد تعديل البيانات موسمياً، ارتفع النشاط المنجمي 6.2% فيما انخفض المؤشر العام 0.1%. وهكذا زاد إنتاج المناجم مقارنة بسبتمبر لكنه ظل دون مستوى أكتوبر من العام الماضي. ونقلت وسيلتا الإعلام التشيليتان «إيمول» و«لا تيرسيرا» أيضاً أرقام البنك.",
+          "photoAlt": "باب مدخل البنك المركزي التشيلي في سانتياغو وعلى جانبيه مصباحان.",
+          "photoCaption": "صورة أرشيفية في 3 أبريل 2018. مدخل البنك المركزي التشيلي في سانتياغو خلال تدشين الواجهة بعد ترميمها. تصوير: البنك المركزي التشيلي."
+        },
+        "zh-CN": {
+          "title": "智利10月经济活动同比下降1.7%",
+          "summary": "矿业生产拖累智利央行月度经济活动指标。不过，与上月相比，采矿活动出现反弹，整体经济活动则小幅下降。",
+          "body": "智利中央银行12月1日公布，10月月度经济活动指标（Imacec）较2025年10月下降1.7%。这家总部设在圣地亚哥的央行表示，铜矿石品位下降是影响矿业生产的因素之一。矿业产出同比下降7.2%，非矿业部门的经济活动也下降了1.0%。\n\n与9月相比，情况有所不同。经季节调整，采矿活动环比增长6.2%，而整体指标环比微降0.1%。因此，矿业产出高于9月，但仍低于去年10月。智利媒体Emol和《第三版时报》（La Tercera）也报道了央行的数据。",
+          "photoAlt": "圣地亚哥的智利中央银行入口，两侧各有一盏灯。",
+          "photoCaption": "资料照片摄于2018年4月3日。智利中央银行在圣地亚哥为修复后的建筑立面举行揭幕仪式，图为银行入口。摄影：智利中央银行。"
+        },
+        "ru": {
+          "title": "Экономическая активность в Чили в октябре снизилась на 1,7% в годовом выражении",
+          "summary": "Добывающий сектор потянул вниз ежемесячный показатель Центрального банка Чили. При этом по сравнению с сентябрём добыча восстановилась, а совокупная активность немного снизилась.",
+          "body": "1 декабря Центральный банк Чили сообщил, что в октябре его ежемесячный индекс экономической активности Imacec снизился на 1,7% по сравнению с октябрём 2025 года. По данным банка, штаб-квартира которого находится в Сантьяго, одним из факторов снижения добычи стало уменьшение содержания меди в руде. Выпуск добывающего сектора сократился на 7,2% за год. Активность в остальных отраслях также уменьшилась — на 1,0%.\n\nСравнение с сентябрём даёт иную картину. С поправкой на сезонность активность в добывающем секторе выросла на 6,2%, тогда как общий индекс снизился на 0,1%. Таким образом, объём добычи превысил сентябрьский уровень, но остался ниже показателя октября прошлого года. Данные банка также опубликовали чилийские издания Emol и La Tercera.",
+          "photoAlt": "Входная дверь Центрального банка Чили в Сантьяго, по обе стороны от неё стоят фонари.",
+          "photoCaption": "Архивный снимок от 3 апреля 2018 года. Вход в Центральный банк Чили в Сантьяго в день открытия отреставрированного фасада. Фото: Banco Central de Chile."
+        },
+        "ko": {
+          "title": "칠레 10월 경제활동, 전년 동월 대비 1.7% 감소",
+          "summary": "광업 생산 감소가 칠레 중앙은행의 월간 경제활동지표를 끌어내렸다. 다만 전월과 비교하면 광업은 반등했고 전체 경제활동은 소폭 줄었다.",
+          "body": "칠레 중앙은행은 12월 1일 발표한 10월 월간 경제활동지표(Imacec)가 2025년 10월보다 1.7% 하락했다고 밝혔다. 산티아고에 본부를 둔 중앙은행은 구리 광석의 품위 하락을 광업 생산 감소 요인 중 하나로 꼽았다. 광업 생산은 전년 동월보다 7.2% 감소했고, 광업을 제외한 경제활동도 1.0% 줄었다.\n\n9월과 비교하면 양상이 달라진다. 계절 조정 후 광업 활동은 전월보다 6.2% 증가한 반면 전체 지표는 0.1% 하락했다. 즉, 광업 생산은 9월보다 늘었지만 지난해 10월 수준에는 못 미쳤다. 칠레 언론 에몰과 라 테르세라도 중앙은행의 수치를 보도했다.",
+          "photoAlt": "산티아고의 칠레 중앙은행 출입문. 양쪽에 가로등이 하나씩 서 있다.",
+          "photoCaption": "2018년 4월 3일 자료 사진. 복원된 건물 정면을 공개하는 행사 당시 산티아고의 칠레 중앙은행 입구. 사진: 칠레 중앙은행."
+        }
+      }
+    }
+  ]
+}
