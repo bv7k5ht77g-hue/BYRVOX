@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-01T14",
+  "articles": [
+    {
+      "eventKey": "texas-dallas-industrie-manufacturiere-novembre-2026",
+      "title": "Au Texas, la croissance de la production manufacturière ralentit en novembre",
+      "summary": "Dans cet État du sud des États-Unis, 57 % des industriels interrogés signalent une production stable. Les entreprises qui produisent davantage restent un peu plus nombreuses que celles qui enregistrent un recul.",
+      "body": "La Réserve fédérale de Dallas a publié le 30 novembre son enquête mensuelle auprès des industriels du Texas. Son indice de production est passé de 15,8 en octobre à 4,4 en novembre, sous sa moyenne historique de 9,7. Parmi les répondants, 23,7 % ont augmenté leur production, 19,3 % l’ont réduite et 57 % l’ont maintenue. L’écart entre les deux premiers groupes donne les 4,4 points de l’indice.\n\nDu côté des nouvelles commandes, la balance a légèrement penché dans l’autre sens. L’indice est passé de 9,3 à −1 en un mois. Comme le relève Dow Jones, cette valeur proche de zéro indique que la demande a peu évolué chez les fabricants interrogés.",
+      "category": "Économie",
+      "photo": {
+        "download": "media/dallas.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_Dallas_02.jpg",
+        "credit": "Joe Mabel / Wikimedia Commons · redimensionnement et conversion WebP",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "capturedOn": "2013-02-02",
+        "subject": "Réserve fédérale de Dallas",
+        "context": "Texas",
+        "alt": "Façade de la Réserve fédérale de Dallas, au Texas, vue depuis le parc Klyde Warren.",
+        "caption": "Archive du 2 février 2013. La Réserve fédérale de Dallas, au Texas, vue depuis le parc Klyde Warren. Photo de Joe Mabel."
+      },
+      "verified": true,
+      "sources": [
+        {
+          "name": "Federal Reserve Bank of Dallas",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611/2611summ",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Dow Jones – Dean Seal (MarketScreener)",
+          "url": "https://www.marketscreener.com/news/texas-factory-business-activity-slowed-in-november-ce7851dede80f123",
+          "publishedAt": "2026-11-30T11:04:00-05:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Texas factory output growth slows in November",
+          "summary": "In the southern US state, 57% of manufacturers surveyed reported steady output. Companies that increased production still slightly outnumbered those that cut it.",
+          "body": "The Federal Reserve Bank of Dallas released its monthly survey of Texas manufacturers on November 30. Its production index fell from 15.8 in October to 4.4 in November, below its historical average of 9.7. Among respondents, 23.7% increased production, 19.3% reduced it and 57% held it steady. The gap between the first two groups accounts for the index reading of 4.4 points.\n\nThe balance tipped slightly the other way for new orders. That index went from 9.3 to −1 in a month. As Dow Jones reported, a reading this close to zero indicates little change in demand among the manufacturers surveyed.",
+          "photoAlt": "Facade of the Federal Reserve Bank of Dallas in Texas, seen from Klyde Warren Park.",
+          "photoCaption": "Archive photo taken February 2, 2013. The Federal Reserve Bank of Dallas in Texas, seen from Klyde Warren Park. Photo by Joe Mabel."
+        },
+        "es": {
+          "title": "La producción manufacturera de Texas crece a menor ritmo en noviembre",
+          "summary": "En este estado del sur de Estados Unidos, el 57 % de los fabricantes encuestados mantuvo estable su producción. Las empresas que produjeron más aún superaron por poco a las que registraron una caída.",
+          "body": "El Banco de la Reserva Federal de Dallas publicó el 30 de noviembre su encuesta mensual a los fabricantes de Texas. El índice de producción pasó de 15,8 en octubre a 4,4 en noviembre, por debajo de su media histórica de 9,7. El 23,7 % de los encuestados aumentó la producción, el 19,3 % la redujo y el 57 % la mantuvo. La diferencia entre los dos primeros grupos da los 4,4 puntos del índice.\n\nEn los nuevos pedidos, la balanza se inclinó ligeramente en sentido contrario. El índice pasó de 9,3 a −1 en un mes. Según señaló Dow Jones, un valor tan cercano a cero indica que la demanda apenas varió entre los fabricantes encuestados.",
+          "photoAlt": "Fachada del Banco de la Reserva Federal de Dallas, en Texas, vista desde el parque Klyde Warren.",
+          "photoCaption": "Foto de archivo del 2 de febrero de 2013. El Banco de la Reserva Federal de Dallas, en Texas, visto desde el parque Klyde Warren. Foto de Joe Mabel."
+        },
+        "ar": {
+          "title": "تباطؤ نمو إنتاج المصانع في تكساس خلال نوفمبر",
+          "summary": "أفاد 57٪ من المصنّعين المشاركين في الاستطلاع في هذه الولاية الواقعة في جنوب الولايات المتحدة بأن إنتاجهم استقر. وظل عدد الشركات التي زادت إنتاجها أكبر بقليل من عدد الشركات التي خفّضته.",
+          "body": "نشر بنك الاحتياطي الفدرالي في دالاس في 30 نوفمبر استطلاعه الشهري لآراء المصنّعين في تكساس. وانخفض مؤشر الإنتاج من 15.8 نقطة في أكتوبر إلى 4.4 نقاط في نوفمبر، دون متوسطه التاريخي البالغ 9.7 نقاط. وزاد الإنتاج لدى 23.7٪ من المشاركين وتراجع لدى 19.3٪ منهم واستقر لدى 57٪. والفارق بين نسبتي الزيادة والتراجع هو ما يعطي المؤشر قيمته البالغة 4.4 نقاط.\n\nأما في الطلبات الجديدة فمالت الكفة قليلاً في الاتجاه الآخر. وهبط مؤشرها من 9.3 نقاط إلى سالب نقطة واحدة خلال شهر. وكما أشارت داو جونز، تدل هذه القراءة القريبة من الصفر على أن الطلب لم يتغير كثيراً لدى المصنّعين المشاركين.",
+          "photoAlt": "واجهة بنك الاحتياطي الفدرالي في دالاس بولاية تكساس كما تبدو من متنزه كلايد وارن.",
+          "photoCaption": "صورة أرشيفية التُقطت في 2 فبراير 2013 لبنك الاحتياطي الفدرالي في دالاس بولاية تكساس من متنزه كلايد وارن. تصوير جو مابل."
+        },
+        "zh-CN": {
+          "title": "得克萨斯州11月制造业生产增速放缓",
+          "summary": "在美国南部的得克萨斯州，57%的受访制造商表示产量持平。增产企业仍略多于减产企业。",
+          "body": "达拉斯联邦储备银行11月30日发布了对得克萨斯州制造商的月度调查。生产指数从10月的15.8降至11月的4.4，低于9.7的历史均值。受访企业中，23.7%增产，19.3%减产，57%产量持平。增产和减产企业占比相差4.4个百分点，由此得出当月生产指数。\n\n新订单则略微向相反方向倾斜。新订单指数在一个月内从9.3降至负1。正如道琼斯通讯社报道，这一读数接近零，表明受访制造商的需求变化很小。",
+          "photoAlt": "从克莱德·沃伦公园望向得克萨斯州达拉斯联邦储备银行的外墙。",
+          "photoCaption": "资料照片摄于2013年2月2日。从克莱德·沃伦公园望向得克萨斯州的达拉斯联邦储备银行。摄影：Joe Mabel。"
+        },
+        "ru": {
+          "title": "Рост промышленного производства в Техасе замедлился в ноябре",
+          "summary": "В этом штате на юге США 57 % опрошенных производителей сохранили прежние объёмы выпуска. Компаний, нарастивших производство, по-прежнему чуть больше, чем тех, кто его сократил.",
+          "body": "Федеральный резервный банк Далласа 30 ноября опубликовал результаты ежемесячного опроса производителей Техаса. Индекс производства снизился с 15,8 в октябре до 4,4 в ноябре, опустившись ниже своего исторического среднего значения 9,7. Среди респондентов 23,7 % увеличили выпуск, 19,3 % его сократили, а у 57 % он не изменился. Разность между долями первых двух групп и даёт значение индекса в 4,4 пункта.\n\nС новыми заказами перевес оказался небольшим, но уже в другую сторону. За месяц индекс новых заказов снизился с 9,3 до −1. Как отмечает Dow Jones, столь близкое к нулю значение указывает, что спрос у опрошенных производителей почти не изменился.",
+          "photoAlt": "Фасад Федерального резервного банка Далласа в Техасе, вид из парка Клайда Уоррена.",
+          "photoCaption": "Архивный снимок от 2 февраля 2013 года. Федеральный резервный банк Далласа в Техасе, вид из парка Клайда Уоррена. Фото Джо Мейбла."
+        },
+        "ko": {
+          "title": "미국 텍사스주 11월 제조업 생산 증가세 둔화",
+          "summary": "미국 남부 텍사스주의 조사 대상 제조업체 가운데 57%가 생산량에 변화가 없었다고 답했다. 생산을 늘린 업체가 줄인 업체보다 여전히 조금 많았다.",
+          "body": "댈러스 연방준비은행은 11월 30일 텍사스주 제조업체를 대상으로 한 월간 조사 결과를 발표했다. 생산지수는 10월 15.8에서 11월 4.4로 내려가 장기 평균인 9.7을 밑돌았다. 생산을 늘린 업체는 응답자의 23.7%, 줄인 업체는 19.3%였고 57%는 생산량을 유지했다. 증가 응답률과 감소 응답률의 차이가 지수 값인 4.4포인트다.\n\n신규 주문에서는 감소 응답이 근소하게 앞섰다. 신규 주문 지수는 한 달 사이 9.3에서 마이너스 1로 떨어졌다. 다우존스가 전했듯이 0에 가까운 수치는 조사에 참여한 제조업체의 수요가 거의 변하지 않았음을 뜻한다.",
+          "photoAlt": "클라이드 워런 공원에서 바라본 미국 텍사스주 댈러스 연방준비은행 건물 정면.",
+          "photoCaption": "2013년 2월 2일 촬영한 자료 사진. 클라이드 워런 공원에서 바라본 텍사스주 댈러스 연방준비은행. 사진 조 메이블."
+        }
+      }
+    },
+    {
+      "eventKey": "japon-chomage-octobre-2026-enquete-emploi",
+      "title": "Au Japon, le taux de chômage reste à 2,4 % en octobre et l’emploi progresse",
+      "summary": "Le Japon comptait 110 000 personnes en emploi de plus qu’en septembre, après correction des variations saisonnières. Le nombre de chômeurs a lui aussi augmenté, de 30 000.",
+      "body": "Le taux de chômage japonais s’est établi à 2,4 % en octobre, comme en septembre, selon l’enquête sur la population active publiée le 1er décembre par le ministère des Affaires intérieures et des Communications. Dans son analyse des chiffres corrigés des variations saisonnières, l’Institut de recherche Daiwa relève que le nombre de personnes en emploi a augmenté pour le troisième mois consécutif.\n\nLa population active comprend à la fois les personnes qui travaillent et celles qui cherchent un emploi et sont disponibles pour travailler. En octobre, ces deux groupes ont grandi. La part des chômeurs dans l’ensemble, arrondie au dixième de point, est restée stable. Les chiffres portent sur tout le Japon. L’agence publique pour l’emploi Hello Work Shinjuku, à Tokyo, illustre l’article.",
+      "category": "Économie",
+      "photo": {
+        "download": "media/shinjuku.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hello_Work_Shinjuku_2024-07-04.jpg",
+        "credit": "Asanagi / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "capturedOn": "2024-07-04",
+        "subject": "Hello Work Shinjuku",
+        "context": "Tokyo",
+        "alt": "Façade vitrée du bâtiment qui abrite l’agence publique pour l’emploi Hello Work Shinjuku, à Tokyo.",
+        "caption": "Photo d’archives du 4 juillet 2024. Le bâtiment de l’agence publique pour l’emploi Hello Work Shinjuku, à Tokyo. Photo d’Asanagi."
+      },
+      "verified": true,
+      "sources": [
+        {
+          "name": "Ministère japonais des Affaires intérieures et des Communications – enquête sur la population active",
+          "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040536481",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Daiwa Institute of Research",
+          "url": "https://www.dir.co.jp/report/research/economics/japan/20261201_026222.pdf",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Japan’s unemployment rate holds at 2.4% in October as employment rises",
+          "summary": "Japan had 110,000 more people in work than in September after seasonal adjustment. The number of unemployed people also rose, by 30,000.",
+          "body": "Japan’s unemployment rate stood at 2.4% in October, unchanged from September, according to the Labour Force Survey released December 1 by the Ministry of Internal Affairs and Communications. In its analysis of the seasonally adjusted figures, the Daiwa Institute of Research found that the number of people in work had risen for the third consecutive month.\n\nThe labour force includes both people who work and people who are looking for a job and are available to work. Both groups grew in October. The unemployed share of the total, rounded to one decimal place, held steady. The figures cover all of Japan. The photograph shows the Hello Work Shinjuku public employment office in Tokyo.",
+          "photoAlt": "Glass facade of the building housing the Hello Work Shinjuku public employment office in Tokyo.",
+          "photoCaption": "Archive photo taken July 4, 2024. The building housing the Hello Work Shinjuku public employment office in Tokyo. Photo by Asanagi."
+        },
+        "es": {
+          "title": "La tasa de desempleo de Japón se mantiene en el 2,4 % en octubre y crece el empleo",
+          "summary": "En Japón había 110 000 personas ocupadas más que en septiembre, según los datos ajustados por estacionalidad. El número de desempleados también aumentó, en 30 000 personas.",
+          "body": "La tasa de desempleo de Japón se situó en el 2,4 % en octubre, al igual que en septiembre, según la encuesta de población activa publicada el 1 de diciembre por el Ministerio de Asuntos Internos y Comunicaciones. En su análisis de las cifras desestacionalizadas, el Instituto de Investigación Daiwa señala que el número de personas ocupadas aumentó por tercer mes consecutivo.\n\nLa población activa incluye tanto a quienes trabajan como a quienes buscan empleo y están disponibles para trabajar. Ambos grupos crecieron en octubre. La proporción de desempleados sobre el total, redondeada a una décima, se mantuvo estable. Los datos abarcan todo Japón. La fotografía muestra la oficina pública de empleo Hello Work Shinjuku, en Tokio.",
+          "photoAlt": "Fachada acristalada del edificio que alberga la oficina pública de empleo Hello Work Shinjuku, en Tokio.",
+          "photoCaption": "Foto de archivo del 4 de julio de 2024. Edificio de la oficina pública de empleo Hello Work Shinjuku, en Tokio. Foto de Asanagi."
+        },
+        "ar": {
+          "title": "استقرار معدل البطالة في اليابان عند 2.4٪ في أكتوبر مع ارتفاع عدد المشتغلين",
+          "summary": "زاد عدد المشتغلين في اليابان بمقدار 110 آلاف شخص عن سبتمبر بعد التعديل الموسمي. وارتفع عدد العاطلين عن العمل أيضاً بمقدار 30 ألف شخص.",
+          "body": "بلغ معدل البطالة في اليابان 2.4٪ في أكتوبر، وهو المستوى نفسه المسجل في سبتمبر، وفق مسح القوى العاملة الذي نشرته وزارة الشؤون الداخلية والاتصالات في الأول من ديسمبر. وفي تحليله للبيانات المعدّلة موسمياً، أشار معهد دايوا للأبحاث إلى أن عدد المشتغلين ارتفع للشهر الثالث على التوالي.\n\nتشمل القوى العاملة المشتغلين والباحثين عن وظائف من المتاحين للعمل. وزاد عدد الأفراد في كلتا المجموعتين في أكتوبر. وظلت نسبة العاطلين من مجموع القوى العاملة مستقرة عند تقريبها إلى أقرب عُشر نقطة مئوية. وتشمل الأرقام اليابان كلها. وتُظهر الصورة مكتب التوظيف العام «هالو وورك شينجوكو» في طوكيو.",
+          "photoAlt": "الواجهة الزجاجية للمبنى الذي يضم مكتب التوظيف العام «هالو وورك شينجوكو» في طوكيو.",
+          "photoCaption": "صورة أرشيفية التُقطت في 4 يوليو 2024 لمبنى مكتب التوظيف العام «هالو وورك شينجوكو» في طوكيو. تصوير أساناغي."
+        },
+        "zh-CN": {
+          "title": "日本10月失业率维持在2.4%，就业人数增加",
+          "summary": "经季节调整，日本10月就业人数较9月增加11万人。失业人数也增加了3万人。",
+          "body": "日本总务省12月1日发布的劳动力调查显示，10月失业率为2.4%，与9月持平。大和综研在分析经季节调整的数据时指出，日本就业人数已连续第三个月增加。\n\n劳动力人口既包括已经就业的人，也包括正在找工作且可以上岗的人。10月这两类人群的人数均有所增加。失业人数占全部劳动力人口的比重四舍五入至小数点后一位后保持不变。统计数据覆盖日本全国。配图为东京的新宿公共职业介绍所（Hello Work Shinjuku）。",
+          "photoAlt": "东京新宿公共职业介绍所所在大楼的玻璃外墙。",
+          "photoCaption": "资料照片摄于2024年7月4日。图为东京新宿公共职业介绍所所在的大楼。摄影：Asanagi。"
+        },
+        "ru": {
+          "title": "Безработица в Японии в октябре осталась на уровне 2,4 % при росте занятости",
+          "summary": "С учётом сезонных колебаний в Японии работали на 110 тысяч человек больше, чем в сентябре. Число безработных также выросло — на 30 тысяч.",
+          "body": "В октябре уровень безработицы в Японии составил 2,4 %, как и в сентябре. Об этом свидетельствуют данные обследования рабочей силы, опубликованные 1 декабря Министерством внутренних дел и коммуникаций. Анализ данных с сезонной корректировкой, проведённый исследовательским институтом Daiwa, показал, что число занятых росло третий месяц подряд.\n\nВ состав рабочей силы входят как работающие люди, так и те, кто ищет работу и готов к ней приступить. В октябре обе группы выросли. Доля безработных в общей численности рабочей силы при округлении до десятых долей процента осталась прежней. Данные относятся ко всей Японии. На фотографии показан государственный центр занятости Hello Work Shinjuku в Токио.",
+          "photoAlt": "Стеклянный фасад здания государственного центра занятости Hello Work Shinjuku в Токио.",
+          "photoCaption": "Архивный снимок от 4 июля 2024 года. Здание государственного центра занятости Hello Work Shinjuku в Токио. Фото Asanagi."
+        },
+        "ko": {
+          "title": "일본 10월 실업률 2.4% 유지, 취업자 수 증가",
+          "summary": "계절 조정 기준으로 일본의 10월 취업자는 9월보다 11만 명 늘었다. 실업자 수도 3만 명 증가했다.",
+          "body": "일본 총무성이 12월 1일 발표한 노동력조사에 따르면 10월 실업률은 9월과 같은 2.4%였다. 다이와종합연구소는 계절 조정 수치를 분석한 결과 취업자 수가 석 달 연속 늘었다고 밝혔다.\n\n경제활동인구에는 일하는 사람뿐만 아니라 일자리를 찾고 있고 취업이 가능한 사람도 포함된다. 10월에는 두 집단의 인원이 모두 늘었다. 전체 경제활동인구에서 실업자가 차지하는 비율은 소수점 첫째 자리로 반올림했을 때 전월과 같았다. 통계는 일본 전역을 대상으로 한다. 사진은 도쿄의 공공 고용기관인 헬로워크 신주쿠를 보여준다.",
+          "photoAlt": "도쿄의 공공 고용기관 헬로워크 신주쿠가 입주한 건물의 유리 외벽.",
+          "photoCaption": "2024년 7월 4일 촬영한 자료 사진. 도쿄의 공공 고용기관 헬로워크 신주쿠가 입주한 건물. 사진 아사나기."
+        }
+      }
+    }
+  ]
+}
