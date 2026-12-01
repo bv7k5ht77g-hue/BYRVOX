@@ -1,0 +1,59 @@
+{
+  "hour": "2026-12-01T00",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-12-01T00:04:58Z",
+  "checkedAtBasis": "Horodatage fourni au démarrage du passage; contrôle effectué pendant ce passage.",
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745",
+      "status": "read"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037",
+      "status": "read"
+    }
+  ],
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "duplicates": [],
+  "translationsPublished": 0,
+  "receipts": [],
+  "settings": {
+    "status": "unavailable",
+    "version": null,
+    "enabled": null,
+    "due": null,
+    "maxArticles": null
+  },
+  "registryChecked": false,
+  "feedChecked": false,
+  "privateReport": {
+    "status": "not_sent",
+    "receiptVerified": false,
+    "sessionCreated": false
+  },
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "mcp__cua_repl / cua",
+      "channel": "Découverte des outils du passage via functions.exec",
+      "checkedAt": "2026-12-01T00:04:58Z",
+      "error": "Aucun outil de navigateur cloud ou de contrôle d’ordinateur correspondant n'est exposé. Aucun navigateur ni accès HTTP au site testé; aucun refus HTTP ou panne du site établi.",
+      "availableCapabilities": [
+        "GitHub (lecture confirmée)",
+        "Recherche web publique",
+        "Vercel",
+        "Outils de fichiers et d'exécution locale (non utilisés pour remplacer le navigateur)"
+      ]
+    }
+  ],
+  "notes": "Arrêt avant recherche éditoriale, rédaction, traduction et livraison conformément aux protocoles. Aucun manifeste, preuve de session ou changement de code, de déploiement ou de publicité."
+}
