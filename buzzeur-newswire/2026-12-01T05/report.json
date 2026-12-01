@@ -1,0 +1,39 @@
+{
+  "hour": "2026-12-01T05",
+  "checkedAt": "2026-12-01T05:56:21Z",
+  "timestampBasis": "run context at start",
+  "origin": "automation",
+  "status": "blocked",
+  "reason": "browser_capability_unavailable",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "privateConfigRead": false,
+  "settingsVersion": null,
+  "due": null,
+  "privateReportSent": false,
+  "zonesConsulted": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "publishedCount": 0,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "channel": "cloud browser",
+      "tool": "mcp__cua_repl / cua",
+      "error": "No interactive cloud browser tool exposed in the current capability inventory. Browser list_tabs and get_tab_context are read-only; no session was attempted.",
+      "available": [
+        "mcp__Browser__list_tabs",
+        "mcp__Browser__get_tab_context",
+        "mcp__GitHub__fetch_file",
+        "mcp__GitHub__create_file"
+      ]
+    }
+  ],
+  "manifestCreated": false,
+  "deliveryAttempted": false
+}
