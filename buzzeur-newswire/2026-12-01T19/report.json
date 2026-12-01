@@ -26,6 +26,30 @@
         },
         "checkedAt": "2026-12-01T19:02:36.567340+00:00"
       }
+    ],
+    "46720771995/2": [
+      {
+        "status": "blocked",
+        "regions": [],
+        "obstacles": [
+          "operation_blocked"
+        ],
+        "results": [],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 0,
+          "recorded": 0,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 0,
+          "discarded": 1,
+          "written": 1,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-01T19:45:59.385778+00:00"
+      }
     ]
   },
   "status": "blocked",
