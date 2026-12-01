@@ -2,7 +2,8 @@ import { ImageResponse } from '@vercel/og';
 import { createElement as h } from 'react';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { buildCampaign } from '../lib/campaign.mjs';
+import { buildCampaign, fixedProduct } from '../lib/campaign.mjs';
+import { getAguavaImage, getAguavaProduct, validProductId } from '../lib/aguava-catalogue.mjs';
 
 const policies = {
   'cache-control': 'private, no-store, max-age=0',
@@ -24,22 +25,28 @@ const badge = (value, style) => h('div', {
 
 const pictures = new Map();
 
-function picture(id, layout) {
+function localPicture(id) {
   if (!pictures.has(id)) {
     const image = readFileSync(join(process.cwd(), 'assets', id + '.png'));
     const ratio = image.readUInt32BE(16) / image.readUInt32BE(20);
     pictures.set(id, { ratio, src: 'data:image/png;base64,' + image.toString('base64') });
   }
-  const { ratio, src } = pictures.get(id);
+  return pictures.get(id);
+}
+
+function picture(asset, layout) {
+  if (!asset) return null;
+  const { ratio, src } = asset;
   const bounds = layout === 'square' ? { width: 630, height: 425 } : { width: 350, height: 285 };
   const width = Math.min(bounds.width, bounds.height * ratio);
   return h('img', { src, width, height: width / ratio, alt: '' });
 }
 
-function advertisingImage(view) {
+function advertisingImage(view, asset) {
   const { style, size } = view;
   const isSquare = view.format === 'square';
-  const image = picture(view.id, view.format);
+  const image = picture(asset, view.format);
+  const longTitle = view.title.length > 42;
   return h('div', {
     style: {
       display: 'flex', flexDirection: 'column', color: style.text, backgroundColor: style.bg,
@@ -71,7 +78,7 @@ function advertisingImage(view) {
         width: isSquare || !image ? '100%' : 662,
       },
     },
-      h('div', { style: { display: 'flex', fontWeight: 900, fontSize: isSquare ? 82 : 56, letterSpacing: -1.5, lineHeight: 1.04 } }, view.title),
+      h('div', { style: { display: 'flex', fontWeight: 900, fontSize: longTitle ? (isSquare ? 62 : 43) : (isSquare ? 82 : 56), letterSpacing: -1.5, lineHeight: 1.04 } }, view.title),
       h('div', { style: { display: 'flex', fontSize: isSquare ? 35 : 25 } }, view.subtitle),
       h('div', { style: { display: 'flex', alignItems: 'center', gap: isSquare ? 27 : 20, marginTop: 9 } },
         h('div', {
@@ -110,7 +117,17 @@ async function fetch(request) {
   const url = new URL(request.url);
   if (url.search.length > 2048) return new Response('Paramètres trop longs', { status: 414, headers: policies });
 
-  const campaign = buildCampaign(url, request.headers);
+  const id = url.searchParams.get('product') ?? 'altiere-ph9-750';
+  const local = fixedProduct(id);
+  let catalogueProduct = null;
+  if (!local && validProductId(id)) {
+    try {
+      catalogueProduct = await getAguavaProduct(id);
+    } catch {
+      return new Response('Catalogue AGUAVA indisponible', { status: 503, headers: policies });
+    }
+  }
+  const campaign = buildCampaign(url, request.headers, new Date(), catalogueProduct);
   if (campaign.error) return new Response(campaign.error, { status: campaign.status, headers: policies });
 
   const responseHeaders = {
@@ -124,7 +141,8 @@ async function fetch(request) {
   };
   if (request.method === 'HEAD') return new Response(null, { headers: responseHeaders });
 
-  return new ImageResponse(advertisingImage(campaign), { ...campaign.size, headers: responseHeaders });
+  const asset = local ? localPicture(id) : await getAguavaImage(campaign.imageUrl);
+  return new ImageResponse(advertisingImage(campaign, asset), { ...campaign.size, headers: responseHeaders });
 }
 
 export default { fetch };

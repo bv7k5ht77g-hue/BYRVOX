@@ -40,10 +40,15 @@ function validMarket(market) {
   return key && calendar.currencyForMarket(key) ? key : null;
 }
 
-export function buildCampaign(url, headers, now = new Date()) {
+export function fixedProduct(id) {
+  return Object.hasOwn(products, id) ? products[id] : null;
+}
+
+export function buildCampaign(url, headers, now = new Date(), catalogueProduct = null) {
   const query = url.searchParams;
   const id = query.get('product') ?? 'altiere-ph9-750';
-  if (!Object.hasOwn(products, id)) return { error: 'Produit inconnu', status: 404 };
+  const product = fixedProduct(id) ?? catalogueProduct;
+  if (!product) return { error: 'Produit inconnu', status: 404 };
   if (query.has('market') && !validMarket(query.get('market'))) {
     return { error: 'Marché invalide', status: 400 };
   }
@@ -79,7 +84,6 @@ export function buildCampaign(url, headers, now = new Date()) {
   const price = amount && amount.length <= 14
     ? calendar.formatPrice({ [currency]: amount }, currency, locale, 'code')
     : null;
-  const product = products[id];
   const style = calendar.resolveTheme(now, theme, timeZone, color);
   const text = copy[language];
 
@@ -90,6 +94,7 @@ export function buildCampaign(url, headers, now = new Date()) {
     brand: product.brand,
     title: product.title,
     subtitle: product.copy[language] ?? product.copy.en,
+    imageUrl: product.imageUrl,
     action: id === 'taktiboom' ? text.taktiboom : text.product,
     disclosure: text.disclosure,
     link: typeof product.link === 'string' ? product.link : product.link[language] ?? product.link.en,
