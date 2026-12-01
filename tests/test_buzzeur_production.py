@@ -235,5 +235,31 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(len(self.observations), 3)
 
 
+
+class CommissioningGuardTests(unittest.TestCase):
+    def test_unqualified_translation_blocks_due_hour_and_pause_takes_priority(self):
+        from contextlib import nullcontext, redirect_stdout
+        from io import StringIO
+        import buzzeur_hourly as hourly
+        for due, enabled, expected in ((True, True, 'blocked'), (False, True, 'skipped'),
+                                       (True, False, 'skipped')):
+            with self.subTest(due=due, enabled=enabled), ExitStack() as scope:
+                session = Session()
+                scope.enter_context(patch('buzzeur_approval.existing_edition', return_value=None))
+                session.due = due
+                session.value['enabled'] = enabled
+                scope.enter_context(patch.object(hourly, 'PortalSession', return_value=nullcontext(session)))
+                scope.enter_context(patch.object(hourly, 'EDITORIAL_BLOCKER', 'editorial_swahili_fidelity_unverified'))
+                stored = scope.enter_context(patch('buzzeur_run_report.save_report', return_value={'counts':{}}))
+                scope.enter_context(redirect_stdout(StringIO()))
+                if expected == 'blocked':
+                    with self.assertRaises(SystemExit) as failure:
+                        hourly.preflight(HOUR)
+                    self.assertEqual(failure.exception.code, 1)
+                else:
+                    hourly.preflight(HOUR)
+                self.assertEqual(session.reports, [('automation', expected, [])])
+                self.assertEqual(stored.call_args.args[1:3], (expected, {'selected':0}))
+
 if __name__ == '__main__':
     unittest.main()

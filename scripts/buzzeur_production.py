@@ -138,8 +138,9 @@ def historical_receipts(hour, articles, origin):
     return evidence
 
 class Edition:
-    def __init__(self, hour, session):
+    def __init__(self, hour, session, generation_blocker=None):
         self.hour, self.session = hour, session
+        self.generation_blocker = generation_blocker
         self.config = None
         self.plans = []
         self.observed = dict.fromkeys(COUNTERS, 0)
@@ -184,6 +185,8 @@ class Edition:
             existing = existing_edition(self.hour)
             if existing is not None:
                 return existing, True
+            if self.generation_blocker:
+                raise ApprovalError(self.generation_blocker)
             self.plans = []
             try:
                 def notify(stage, plans):
@@ -383,5 +386,5 @@ class Edition:
         return saved
 
 
-def run(hour, session):
-    return Edition(hour, session).execute()
+def run(hour, session, generation_blocker=None):
+    return Edition(hour, session, generation_blocker).execute()

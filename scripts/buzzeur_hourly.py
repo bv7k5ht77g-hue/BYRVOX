@@ -11,8 +11,8 @@ from buzzeur_portal_session import PortalError, PortalSession, REPO
 
 
 # Keep a commissioned clock event replayable against the current owner-approved main.
-EDITION_MODE = 'diagnostic'
-EDITORIAL_BLOCKER = None
+EDITION_MODE = 'publication'
+EDITORIAL_BLOCKER = 'editorial_swahili_fidelity_unverified'
 
 
 def scheduled_hour():
@@ -41,6 +41,7 @@ def scheduled_hour():
 
 def preflight(hour):
     from buzzeur_production import record_blocked
+    from buzzeur_approval import ApprovalError, existing_edition
     from buzzeur_run_report import save_report
     try:
         with PortalSession(hour) as session:
@@ -48,9 +49,11 @@ def preflight(hour):
                 config = session.config()
                 version = config['settings']['version']
                 eligible = config['due'] and config['settings']['value']['enabled']
-                if eligible and not EDITORIAL_BLOCKER:
+                approved = eligible and EDITORIAL_BLOCKER and existing_edition(hour) is not None
+                if eligible and (not EDITORIAL_BLOCKER or approved):
                     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
                         print('edition_needed=true', file=output)
+                        print('drafting_needed=' + ('false' if approved else 'true'), file=output)
                     print(json.dumps({'mode': 'eligibility', 'hour': hour, 'due': True, 'version': version}))
                     return
                 status = 'blocked' if eligible else 'skipped'
@@ -70,7 +73,7 @@ def preflight(hour):
                     raise SystemExit(1)
                 return
             raise PortalError('settings_version_unstable')
-    except PortalError as exc:
+    except (PortalError, ApprovalError) as exc:
         print(json.dumps({'mode': 'edition', **record_blocked(hour, exc)}))
         raise SystemExit(1) from None
 
@@ -108,7 +111,7 @@ def main():
     summary = None
     try:
         with PortalSession(hour) as session:
-            summary = run(hour, session)
+            summary = run(hour, session, generation_blocker=EDITORIAL_BLOCKER)
     except PortalError as exc:
         if summary is None:
             summary = record_blocked(hour, exc)

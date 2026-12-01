@@ -41,12 +41,12 @@ jobs:
           path: ${{ runner.temp }}/buzzeur-gguf
           key: buzzeur-llama-b12887-qwen3vl4b-1cd86af-v1
       - uses: actions/cache@v5
-        if: steps.gate.outputs.edition_needed == 'true'
+        if: steps.gate.outputs.drafting_needed == 'true'
         with:
           path: ${{ runner.temp }}/buzzeur-mt
           key: buzzeur-cross-mt-02969629-dc87a252-v1
       - name: Préparer la traduction et la validation des photos
-        if: steps.gate.outputs.edition_needed == 'true'
+        if: steps.gate.outputs.drafting_needed == 'true'
         env:
           BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
         run: |
