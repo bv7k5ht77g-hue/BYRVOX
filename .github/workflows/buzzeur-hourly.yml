@@ -147,6 +147,20 @@ jobs:
         run: |
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py prepare
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py self-test
+          PYTHONPATH=scripts "$RUNNER_TEMP/buzzeur-py/bin/python" - <<'PY'
+          import time
+          import buzzeur_swahili as mt
+          samples = ["The singer postponed the concert because the venue flooded.",
+                     "The exhibition opens on 12 March in Nairobi and admission is free.",
+                     "Two volunteers photographed a turtle before returning it to the sea."]
+          deadline = time.monotonic() + 140
+          for source in samples:
+              try:
+                  translated = mt.translate_fields([source], deadline)[0]
+                  print('Synthetic editorial check:', source, '|', translated)
+              except mt.TranslationError as error:
+                  print('Synthetic editorial check withheld:', source, '|', str(error))
+          PY
       - name: Contrôler le format des reçus publics
         if: always()
         env:

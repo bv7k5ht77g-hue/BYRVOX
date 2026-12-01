@@ -150,10 +150,10 @@ def validate(source, sw, back):
         raise TranslationError('sw_untranslated_segment')
 
 
-def generation(texts, direction, deadline):
+def generation(texts, direction, deadline, alternatives=1):
     check_time(deadline)
     tokenizer, translator = model()
-    tag = {'en-sw': '<2sw>', 'sw-en': '<2en>'}[direction]
+    tag = {'en-sw': '<2sw>', 'fr-sw': '<2sw>', 'sw-en': '<2en>', 'en-fr': '<2fr>', 'fr-en': '<2en>'}[direction]
     results = []
     for index in range(0, len(texts), 4):
         check_time(deadline)
@@ -163,18 +163,75 @@ def generation(texts, direction, deadline):
         if width > 375:
             raise TranslationError('sw_segment_too_long')
         cap = min(460, max(30, math.ceil(2.5 * width) + 12))
-        jobs = translator.translate_batch(tokens, beam_size=4, max_decoding_length=cap,
-                                          max_input_length=0, asynchronous=True)
+        jobs = translator.translate_batch(tokens, beam_size=max(5, alternatives), num_hypotheses=alternatives,
+                                          max_decoding_length=cap, max_input_length=0, asynchronous=True)
         for job in jobs:
             while not job.done():
                 check_time(deadline)
                 time.sleep(.15)
             check_time(deadline)
-            pieces = job.result().hypotheses[0]
-            if len(pieces) >= cap or '<unk>' in pieces:
+            options = [tokenizer.decode([p for p in words if p not in ('<pad>', '</s>')])
+                       for words in job.result().hypotheses if len(words) < cap and '<unk>' not in words]
+            if not options:
                 raise TranslationError('sw_generation_incomplete')
-            results.append(tokenizer.decode([t for t in pieces if t not in ('<pad>', '</s>')]))
+            results.append(options if alternatives > 1 else options[0])
     return results
+
+
+def semantic_overlap(source, back):
+    expected, actual = lexical(source), lexical(back)
+    if not expected and not actual:
+        return 1.0
+    return 2 * len(expected & actual) / max(1, len(expected) + len(actual))
+
+
+def select_translation(units, deadline, *, diagnostic=False):
+    """Rank local hypotheses by the retained English meaning, including a French pivot if needed."""
+    result = []
+    for start in range(0, len(units), 4):
+        source_batch = units[start:start + 4]
+        choices = [[] for _ in source_batch]
+        direct = generation(source_batch, 'en-sw', deadline, alternatives=5)
+
+        def compare(options, positions):
+            candidates = [(position, target) for position, group in zip(positions, options, strict=True)
+                          for target in dict.fromkeys(group) if target.strip()]
+            backs = generation([sw for _, sw in candidates], 'sw-en', deadline)
+            for (position, sw), back in zip(candidates, backs, strict=True):
+                source = source_batch[position]
+                try:
+                    validate(source, sw, back)
+                except TranslationError:
+                    continue
+                score = semantic_overlap(source, back)
+                choices[position].append((score, sw, back))
+
+        compare(direct, range(len(source_batch)))
+        needs_pivot = [pos for pos, valid in enumerate(choices) if not valid or max(c[0] for c in valid) < .78]
+        if needs_pivot:
+            sources = [source_batch[pos] for pos in needs_pivot]
+            french = generation(sources, 'en-fr', deadline)
+            english_check = generation(french, 'fr-en', deadline)
+            retained, positions = [], []
+            for pos, source, intermediate, returned in zip(needs_pivot, sources, french, english_check, strict=True):
+                try:
+                    validate(source, intermediate, returned)
+                except TranslationError:
+                    continue
+                retained.append(intermediate)
+                positions.append(pos)
+            if retained:
+                compare(generation(retained, 'fr-sw', deadline, alternatives=5), positions)
+        for pos, valid in enumerate(choices):
+            if not valid:
+                if diagnostic:
+                    print('Rejected synthetic translations:', repr(source_batch[pos]), repr(direct[pos]), flush=True)
+                raise TranslationError('sw_no_faithful_hypothesis')
+            score, target, back = max(valid, key=lambda entry: entry[0])
+            if diagnostic:
+                print('Synthetic check:', repr(source_batch[pos]), repr(target), repr(back), flush=True)
+            result.append(target)
+    return result
 
 
 def translate_fields(fields, deadline):
@@ -202,10 +259,7 @@ def translate_fields(fields, deadline):
                 layout.append(' ')
         layouts.append(layout)
     if units:
-        translated = generation(units, 'en-sw', deadline)
-        back_translated = generation(translated, 'sw-en', deadline)
-        for src, target, back in zip(units, translated, back_translated, strict=True):
-            validate(src, target, back)
+        translated = select_translation(units, deadline)
     else:
         translated = []
     return [''.join(translated[p].strip() if isinstance(p, int) else p for p in layout).strip()
@@ -227,12 +281,7 @@ def self_test():
     inputs = ['The library displayed 17 maps.', 'Amina visited Nairobi in 2024.',
               'The museum did not sell the photographs.']
     deadline = time.monotonic() + 210
-    sw = generation(inputs, 'en-sw', deadline)
-    back = generation(sw, 'sw-en', deadline)
-    for src, target, en in zip(inputs, sw, back, strict=True):
-        print('Synthetic check:', repr(src), repr(target), repr(en), flush=True)
-    for src, target, en in zip(inputs, sw, back, strict=True):
-        validate(src, target, en)
+    sw = select_translation(inputs, deadline, diagnostic=True)
     # These lexical families are part of the synthetic diagnostic only. An
     # unchanged number, generic back-translation, or transliteration cannot pass it.
     if not all(re.search(term, sw[0], re.I) for term in ('maktaba', r'\bramani\b', 'onyesh|onesh')):
