@@ -65,8 +65,82 @@ def review_caine(candidate):
     return True
 
 
+NETFLIX_KEY = 'netflix-david-michel-ange-420000-euros-2026'
+NETFLIX_IMAGE = (
+    'https://commons.wikimedia.org/wiki/'
+    'File:Cast_of_David_by_Michelangelo_Buonarroti_in_the_Victoria_and_Albert_Museum.jpg'
+)
+# The quantities are expressed in thousands in Russian and Arabic, and in
+# ten-thousands in Chinese and Korean. Keep the original language units.
+NETFLIX_TERMS = {
+    'fr': ('recours', 'moulage', 'non l’original'),
+    'en': ('appeal', 'cast', 'not the original'),
+    'es': ('recurr', 'vaciado', 'no el original'),
+    'it': ('ricorso', 'calco', 'non l’originale'),
+    'zh': ('上诉', '复制', '并非'),
+    'ko': ('불복', '복제품', '아닌'),
+    'ru': ('обжал', 'слепок', 'не оригинал'),
+    'ar': ('الطعن', 'النسخة', 'ليست'),
+}
+
+
+def review_netflix(candidate):
+    """Review the owner's commissioned Netflix/David story, not other drafts."""
+    if (candidate.get('eventDate') != '2026-10-08'
+            or candidate.get('verified') is not True
+            or candidate.get('category') != 'cine-series'):
+        raise ApprovalError('commissioned_identity_unverified')
+    translations = candidate.get('translations')
+    if not isinstance(translations, dict) or set(translations) != set(LANGUAGES):
+        raise ApprovalError('commissioned_eight_languages_required')
+    distinct = set()
+    for lang in LANGUAGES:
+        item = translations.get(lang)
+        if not isinstance(item, dict):
+            raise ApprovalError('commissioned_translation_incomplete')
+        body = item.get('body')
+        if (not all(isinstance(item.get(k), str) and item[k].strip()
+                    for k in ('title', 'excerpt', 'alt', 'imageCredit'))
+                or not isinstance(body, list) or len(body) != 4
+                or not all(isinstance(p, str) and len(p.strip()) > 50 for p in body)):
+            raise ApprovalError('commissioned_translation_incomplete')
+        text = ' '.join(body).casefold()
+        appeal, replica, not_original = NETFLIX_TERMS[lang]
+        if lang in ('zh', 'ko'):
+            unit = '万' if lang == 'zh' else '만'
+            amounts = [rf'(?<!\d){n}\s*{unit}' for n in (42, 32, 10)]
+        elif lang in ('ru', 'ar'):
+            unit = 'тысяч' if lang == 'ru' else 'ألف'
+            amounts = [rf'(?<!\d){n}\s+{unit}' for n in (420, 320, 100)]
+        else:
+            amounts = [rf'(?<!\d){n}[ ,.\u00a0\u202f]?000(?!\d)' for n in (420, 320, 100)]
+        if (not all(term in text for term in ('2019', '2026', 'netflix services italy',
+                                               'eagle pictures', 'panorama films', appeal))
+                or not all(re.search(amount, text) for amount in amounts)):
+            raise ApprovalError('commissioned_translation_facts_unconfirmed')
+        if text in distinct:
+            raise ApprovalError('commissioned_duplicate_translation')
+        distinct.add(text)
+        credit = item['imageCredit'].casefold()
+        if (replica not in credit or not_original not in credit
+                or 'apk' not in credit or 'cc by 4.0' not in credit):
+            raise ApprovalError('commissioned_photo_attribution_unverified')
+    photo = candidate.get('photo')
+    if (not isinstance(photo, dict)
+            or photo.get('sourceUrl') != NETFLIX_IMAGE
+            or photo.get('credit') != 'APK'
+            or photo.get('license') != 'CC BY 4.0'
+            or photo.get('licenseUrl') != 'https://creativecommons.org/licenses/by/4.0/'):
+        raise ApprovalError('commissioned_photo_attribution_unverified')
+    # The shared approval stage still verifies live sources, downloads and
+    # decodes the actual photo, checks duplicates and checks owner settings.
+    return True
+
+
 def review(candidate):
     """Check this commissioned copy without substituting model-generated text."""
+    if isinstance(candidate, dict) and candidate.get('eventKey') == NETFLIX_KEY:
+        return review_netflix(candidate)
     if isinstance(candidate, dict) and candidate.get('eventKey') == 'michael-caine-alfie-batman-mort-93-ans-2026':
         return review_caine(candidate)
     if (not isinstance(candidate, dict)
