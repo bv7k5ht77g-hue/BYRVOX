@@ -73,7 +73,7 @@ def fetch(url, accept, *, body=None, limit, prefix=False, before_attempt=None):
                                     detail = ':' + canonical
                                 elif exc.code == 422:
                                     # Public diagnostics only: mask URLs, secrets and long identifiers.
-                                    redacted = re.sub(r'https?://\\S+', '[url]', value)
+                                    redacted = re.sub(r'https?://[^ ]+', '[url]', value)
                                     redacted = re.sub(r'[A-Za-z0-9_=-]{20,}', '[redacted]', redacted)
                                     safe = re.sub(r'[^A-Za-z0-9 _.,:;()/-]', ' ', redacted)
                                     print('BUZZEUR CMS 422 validation:', safe[:160], flush=True)
