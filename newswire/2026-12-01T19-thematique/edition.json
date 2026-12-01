@@ -1,0 +1,91 @@
+{
+  "hour": "2026-12-01T19-thematique",
+  "articles": [
+    {
+      "eventKey": "etats-unis-jolts-postes-vacants-octobre-2026",
+      "category": "Économie",
+      "title": "États-Unis : les postes vacants bondissent à 7,74 millions, un sommet depuis mai 2024",
+      "summary": "La demande de main-d’œuvre américaine dépasse les prévisions des économistes en octobre 2026. Toutefois, le recul des embauches effectives révèle un marché du travail contrasté.",
+      "body": "Le marché du travail américain surprend de nouveau les économistes. Selon l’enquête JOLTS publiée le 1er décembre 2026 par le Bureau of Labor Statistics (BLS), les États-Unis comptaient 7,739 millions de postes vacants à la fin d’octobre, contre 7,525 millions en septembre.\n\nLa progression mensuelle de 214 000 postes porte cet indicateur à son niveau le plus élevé depuis mai 2024. Le consensus Reuters anticipait 7,45 millions de postes et le résultat dépasse toutes les estimations recueillies par Bloomberg. Le BLS qualifie néanmoins la variation mensuelle globale de limitée sur le plan statistique.\n\nLa finance et les assurances (+162 000), les services professionnels et aux entreprises (+108 000), la santé et l’assistance sociale (+85 000) ainsi que l’administration fédérale (+28 000) contribuent à la hausse. À l’inverse, les postes vacants reculent dans la construction, l’industrie manufacturière et le transport. Sur un an, leur nombre total augmente de 569 000, soit près de 8 %.\n\nDerrière ces chiffres subsiste un paradoxe : les besoins en personnel progressent, mais les embauches effectives diminuent de 104 000 en octobre, à 5,365 millions. Les licenciements et congédiements reculent à 1,567 million, tandis que le taux de départs volontaires s’établit à 2,1 %. Ces indicateurs suggèrent que les employeurs restent relativement prudents dans leurs décisions de recrutement.\n\nUn marché du travail résilient peut donner à la Réserve fédérale davantage de latitude pour combattre l’inflation. Toutefois, le recul des embauches invite à ne pas interpréter la hausse des postes vacants comme une accélération généralisée de l’emploi. La prochaine publication JOLTS, portant sur novembre, est prévue le 5 janvier 2027.\n\nLa photo d’archive illustre un salon de l’emploi dans les services publics à Washington, D.C., et non une scène liée à la publication de ces statistiques. La question centrale demeure la capacité des entreprises à transformer les postes disponibles en recrutements effectifs.",
+      "sources": [
+        {
+          "name": "Bureau of Labor Statistics — JOLTS",
+          "url": "https://www.bls.gov/news.release/jolts.htm",
+          "publishedAt": "2026-12-01T10:00:00-05:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Bloomberg News",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/us-job-openings-rise-to-highest-since-2024-layoffs-drop-4",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/f19b7adb0a9baabfa7a349a5421f40bc",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "photo": {
+        "subject": "salon de l’emploi",
+        "context": "Washington, D.C.",
+        "capturedOn": "2026-10-30",
+        "download": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10060543/1000w_q95.jpg",
+        "sourceUrl": "https://www.dvidshub.net/image/10060543/dc-national-guard-hosts-fall-law-enforcement-career-fair",
+        "credit": "Master Sgt. Arthur M. Wright / U.S. Air National Guard / DVIDS",
+        "license": "Public domain",
+        "licenseUrl": "https://www.dvidshub.net/about/copyright",
+        "alt": "Des candidats et des recruteurs échangent lors d’un salon de l’emploi dans les services publics à Washington, D.C.",
+        "caption": "Photo d’archive du 30 octobre 2026 : salon de l’emploi dans les services publics organisé par la Garde nationale du district de Columbia à Washington, D.C. Crédit : Arthur M. Wright / U.S. Air National Guard / DVIDS. Cette image n’implique aucun soutien du département de la Défense américain."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "U.S. job openings climb to 7.74 million, the highest since May 2024",
+          "summary": "U.S. labor demand exceeded economists’ forecasts in October 2026, although a decline in actual hiring reveals a mixed labor market.",
+          "body": "The U.S. labor market has once again surprised economists. According to the JOLTS survey released on December 1, 2026 by the Bureau of Labor Statistics (BLS), there were 7.739 million job openings at the end of October, compared with 7.525 million in September.\n\nThe monthly increase of 214,000 took vacancies to their highest level since May 2024. The Reuters consensus forecast was 7.45 million, and the figure exceeded every estimate collected by Bloomberg. The BLS nevertheless characterized the overall monthly change as statistically limited.\n\nFinance and insurance (+162,000), professional and business services (+108,000), health care and social assistance (+85,000), and the federal government (+28,000) contributed to the increase. Vacancies declined in construction, manufacturing and transportation. Total openings rose by 569,000 over the year, nearly 8%.\n\nDespite the increase in vacancies, actual hires fell by 104,000 in October to 5.365 million. Layoffs and discharges declined to 1.567 million, while the quits rate stood at 2.1%. These indicators suggest employers remain relatively cautious about hiring.\n\nA resilient labor market may give the Federal Reserve more room to fight inflation. However, the fall in hiring cautions against interpreting rising vacancies as a broad acceleration in employment. The next JOLTS release, covering November, is scheduled for January 5, 2027.\n\nThe archive photograph depicts a public-service job fair in Washington, D.C., not a scene associated with the release of these statistics. The key question remains whether employers can turn vacancies into actual hires.",
+          "photoAlt": "Applicants and recruiters talk at a public-service job fair in Washington, D.C.",
+          "photoCaption": "Archive, October 30, 2026: public-service job fair hosted by the District of Columbia National Guard in Washington, D.C. Arthur M. Wright / U.S. Air National Guard / DVIDS. No U.S. Department of Defense endorsement is implied."
+        },
+        "es": {
+          "title": "Estados Unidos: las vacantes suben a 7,74 millones, el máximo desde mayo de 2024",
+          "summary": "La demanda laboral estadounidense superó las previsiones de los economistas en octubre de 2026, aunque la caída de las contrataciones refleja un mercado desigual.",
+          "body": "El mercado laboral estadounidense vuelve a sorprender a los economistas. Según la encuesta JOLTS publicada el 1 de diciembre de 2026 por la Oficina de Estadísticas Laborales (BLS), Estados Unidos registró 7,739 millones de vacantes al cierre de octubre, frente a 7,525 millones en septiembre.\n\nEl aumento mensual de 214.000 puestos situó el indicador en su nivel más alto desde mayo de 2024. El consenso de Reuters preveía 7,45 millones y el dato superó todas las estimaciones recopiladas por Bloomberg. No obstante, el BLS calificó la variación mensual global de limitada en términos estadísticos.\n\nLas finanzas y los seguros (+162.000), los servicios profesionales y empresariales (+108.000), la salud y la asistencia social (+85.000) y el Gobierno federal (+28.000) contribuyeron al aumento. Las vacantes disminuyeron en la construcción, la industria manufacturera y el transporte. En un año, el total creció en 569.000, casi un 8 %.\n\nPese al aumento de las vacantes, las contrataciones efectivas disminuyeron en 104.000 en octubre, hasta 5,365 millones. Los despidos y ceses bajaron a 1,567 millones y la tasa de renuncias se situó en el 2,1 %. Los indicadores sugieren que los empleadores mantienen una relativa cautela al contratar.\n\nUn mercado laboral resiliente podría dar a la Reserva Federal más margen para combatir la inflación. Sin embargo, la caída de las contrataciones aconseja no interpretar el incremento de las vacantes como una aceleración generalizada del empleo. La próxima publicación JOLTS, correspondiente a noviembre, está prevista para el 5 de enero de 2027.\n\nLa fotografía de archivo muestra una feria de empleo en los servicios públicos en Washington D. C., no una escena relacionada con la publicación de estas estadísticas. La pregunta clave es si los empleadores podrán convertir las vacantes en contrataciones efectivas.",
+          "photoAlt": "Candidatos y reclutadores conversan en una feria de empleo público en Washington D. C.",
+          "photoCaption": "Archivo, 30 de octubre de 2026: feria de empleo público organizada por la Guardia Nacional del Distrito de Columbia en Washington D. C. Arthur M. Wright / U.S. Air National Guard / DVIDS. No implica respaldo del Departamento de Defensa estadounidense."
+        },
+        "ar": {
+          "title": "الولايات المتحدة: الوظائف الشاغرة ترتفع إلى 7.74 مليون، الأعلى منذ مايو 2024",
+          "summary": "تجاوز الطلب على العمالة في الولايات المتحدة توقعات الاقتصاديين في أكتوبر 2026، لكن تراجع التوظيف الفعلي يكشف عن صورة متباينة لسوق العمل.",
+          "body": "فاجأت سوق العمل الأمريكية الاقتصاديين مجدداً. فوفقاً لمسح فرص العمل ودوران العمالة (JOLTS) الذي نشره مكتب إحصاءات العمل في الأول من ديسمبر 2026، بلغ عدد الوظائف الشاغرة في نهاية أكتوبر 7.739 مليون، مقابل 7.525 مليون في سبتمبر.\n\nوبزيادة شهرية قدرها 214 ألف وظيفة، بلغ المؤشر أعلى مستوى منذ مايو 2024. وكان متوسط توقعات الاقتصاديين الذين استطلعت رويترز آراءهم 7.45 مليون، كما تجاوز الرقم جميع التقديرات التي جمعتها بلومبرغ. ومع ذلك وصف مكتب الإحصاءات التغير الشهري الإجمالي بأنه محدود إحصائياً.\n\nساهمت قطاعات التمويل والتأمين (162 ألفاً)، والخدمات المهنية وخدمات الأعمال (108 آلاف)، والصحة والمساعدة الاجتماعية (85 ألفاً)، والحكومة الفيدرالية (28 ألفاً) في الزيادة. وفي المقابل تراجعت الشواغر في البناء والتصنيع والنقل. وارتفع العدد الإجمالي خلال عام بمقدار 569 ألفاً، أي نحو 8%.\n\nعلى الرغم من ارتفاع الشواغر، انخفض التوظيف الفعلي في أكتوبر بمقدار 104 آلاف إلى 5.365 مليون. وتراجعت حالات التسريح والفصل إلى 1.567 مليون، فيما بلغ معدل ترك العمل طوعاً 2.1%. وتشير هذه المؤشرات إلى استمرار الحذر النسبي لدى أرباب العمل في التوظيف.\n\nقد تمنح متانة سوق العمل الاحتياطي الفيدرالي مجالاً أكبر لمكافحة التضخم. لكن تراجع التوظيف يستدعي الحذر من تفسير زيادة الشواغر على أنها تسارع عام في نمو الوظائف. ومن المقرر نشر بيانات نوفمبر في 5 يناير 2027.\n\nتُظهر الصورة الأرشيفية معرضاً للتوظيف في الخدمات العامة في واشنطن العاصمة، وليس مشهداً مرتبطاً بإعلان الإحصاءات. ويبقى السؤال الأساسي مدى قدرة أرباب العمل على تحويل الشواغر إلى تعيينات فعلية.",
+          "photoAlt": "باحثون عن عمل ومسؤولون عن التوظيف يتحدثون في معرض للوظائف العامة في واشنطن العاصمة.",
+          "photoCaption": "صورة أرشيفية، 30 أكتوبر 2026: معرض للتوظيف في الخدمات العامة نظمه الحرس الوطني لمقاطعة كولومبيا في واشنطن العاصمة. Arthur M. Wright / U.S. Air National Guard / DVIDS. لا تعني الصورة تأييد وزارة الدفاع الأمريكية."
+        },
+        "zh-CN": {
+          "title": "美国职位空缺升至774万，创2024年5月以来新高",
+          "summary": "2026年10月美国劳动力需求超过经济学家预期，但实际招聘人数下降，反映出劳动力市场表现分化。",
+          "body": "美国劳动力市场再次令经济学家感到意外。美国劳工统计局（BLS）于2026年12月1日发布的职位空缺与劳动力流动调查（JOLTS）显示，截至10月底，美国职位空缺为773.9万个，高于9月的752.5万个。\n\n职位空缺环比增加21.4万个，创2024年5月以来新高。路透社调查的共识预测为745万个，实际数据也超过彭博调查中的所有预测。不过，劳工统计局指出，整体月度变化在统计意义上较为有限。\n\n金融和保险业（增加16.2万个）、专业和商业服务（增加10.8万个）、医疗保健和社会援助（增加8.5万个）以及联邦政府（增加2.8万个）推动了增长。建筑业、制造业和运输业的职位空缺有所下降。与上年同期相比，职位空缺总量增加56.9万个，接近8%。\n\n尽管职位空缺增加，10月实际招聘人数却减少10.4万，降至536.5万。裁员和解雇人数降至156.7万，主动离职率为2.1%。这些数据表明，雇主在招聘决策方面仍相对谨慎。\n\n有韧性的劳动力市场可能为美联储抗击通胀提供更多空间，但实际招聘减少意味着不能把职位空缺增加视为就业普遍加速增长。下一份涵盖11月数据的JOLTS报告定于2027年1月5日发布。\n\n档案照片拍摄于华盛顿特区的一场公共服务招聘会，并非统计数据发布现场。关键问题仍是雇主能否将空缺岗位转化为实际招聘。",
+          "photoAlt": "求职者与招聘人员在华盛顿特区的公共服务招聘会上交流。",
+          "photoCaption": "档案照片，2026年10月30日：哥伦比亚特区国民警卫队在华盛顿特区举办公共服务招聘会。Arthur M. Wright / U.S. Air National Guard / DVIDS。照片不代表美国国防部背书。"
+        },
+        "ru": {
+          "title": "Число вакансий в США выросло до 7,74 млн — максимума с мая 2024 года",
+          "summary": "Спрос на работников в США в октябре 2026 года превысил прогнозы экономистов, однако сокращение фактического найма указывает на неоднозначную ситуацию на рынке труда.",
+          "body": "Рынок труда США вновь удивил экономистов. Согласно исследованию JOLTS, опубликованному Бюро трудовой статистики США (BLS) 1 декабря 2026 года, на конец октября насчитывалось 7,739 млн вакансий против 7,525 млн в сентябре.\n\nМесячный прирост на 214 тыс. вакансий вывел показатель на максимум с мая 2024 года. Консенсус-прогноз Reuters составлял 7,45 млн, а результат превысил все оценки, собранные Bloomberg. При этом BLS охарактеризовало общее месячное изменение как статистически ограниченное.\n\nРосту способствовали финансы и страхование (+162 тыс.), профессиональные и деловые услуги (+108 тыс.), здравоохранение и социальная помощь (+85 тыс.), а также федеральное правительство (+28 тыс.). В строительстве, обрабатывающей промышленности и транспорте число вакансий сократилось. За год общий показатель вырос на 569 тыс., почти на 8%.\n\nНесмотря на увеличение числа вакансий, фактический найм в октябре сократился на 104 тыс. до 5,365 млн. Число увольнений по инициативе работодателя снизилось до 1,567 млн, а доля добровольных увольнений составила 2,1%. Это указывает на сохраняющуюся осторожность работодателей при найме.\n\nУстойчивость рынка труда может дать Федеральной резервной системе больше возможностей для борьбы с инфляцией. Однако спад найма не позволяет трактовать рост вакансий как всеобщее ускорение занятости. Следующий отчет JOLTS за ноябрь запланирован на 5 января 2027 года.\n\nАрхивная фотография показывает ярмарку вакансий в сфере государственной службы в Вашингтоне, округ Колумбия, а не событие, связанное с публикацией статистики. Главный вопрос — смогут ли работодатели превратить вакансии в реальные рабочие места.",
+          "photoAlt": "Соискатели и рекрутеры общаются на ярмарке вакансий государственной службы в Вашингтоне, округ Колумбия.",
+          "photoCaption": "Архив, 30 октября 2026 года: ярмарка вакансий государственной службы, организованная Национальной гвардией округа Колумбия в Вашингтоне. Arthur M. Wright / U.S. Air National Guard / DVIDS. Изображение не означает одобрения Министерством обороны США."
+        },
+        "ko": {
+          "title": "미국 구인 건수 774만 건으로 증가…2024년 5월 이후 최고",
+          "summary": "2026년 10월 미국의 노동 수요가 경제학자들의 예상을 웃돌았지만 실제 채용은 감소해 노동시장의 엇갈린 흐름을 보여준다.",
+          "body": "미국 노동시장이 다시 경제학자들의 예상을 뛰어넘었다. 미국 노동통계국(BLS)이 2026년 12월 1일 발표한 구인·이직 보고서(JOLTS)에 따르면 10월 말 구인 건수는 773만 9천 건으로 9월의 752만 5천 건보다 많았다.\n\n전월 대비 21만 4천 건 증가하면서 2024년 5월 이후 최고치를 기록했다. 로이터의 전망치 중간 수준인 745만 건을 넘어섰으며 블룸버그가 조사한 모든 전망치도 웃돌았다. 다만 BLS는 전체 월간 변동이 통계적으로 제한적이라고 설명했다.\n\n금융·보험업(16만 2천 건 증가), 전문·기업 서비스업(10만 8천 건), 보건·사회복지업(8만 5천 건), 연방정부(2만 8천 건)가 증가에 기여했다. 건설업과 제조업, 운송업의 구인 건수는 감소했다. 전체 구인 건수는 전년보다 56만 9천 건, 약 8% 늘었다.\n\n구인 건수가 늘었지만 10월 실제 채용은 10만 4천 건 감소한 536만 5천 건을 기록했다. 해고 건수는 156만 7천 건으로 줄었고 자발적 퇴직률은 2.1%였다. 이는 고용주들이 채용에 여전히 비교적 신중하다는 점을 시사한다.\n\n견조한 노동시장은 연방준비제도가 인플레이션에 대응할 여력을 확대할 수 있다. 그러나 실제 채용 감소를 고려하면 구인 증가를 전반적인 고용 성장 가속으로 해석하기는 어렵다. 11월 JOLTS 보고서는 2027년 1월 5일 발표될 예정이다.\n\n자료 사진은 워싱턴 D.C.의 공공서비스 채용박람회를 보여주며 통계 발표 현장이 아니다. 핵심은 고용주들이 공석을 실제 채용으로 연결할 수 있는지 여부다.",
+          "photoAlt": "워싱턴 D.C.의 공공서비스 채용박람회에서 구직자와 채용 담당자가 대화하는 모습.",
+          "photoCaption": "자료 사진, 2026년 10월 30일: 컬럼비아 특별구 주방위군이 워싱턴 D.C.에서 개최한 공공서비스 채용박람회. Arthur M. Wright / U.S. Air National Guard / DVIDS. 미국 국방부의 지지를 의미하지 않는다."
+        }
+      }
+    }
+  ]
+}
