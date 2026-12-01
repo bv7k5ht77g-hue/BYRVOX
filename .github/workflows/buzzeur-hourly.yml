@@ -80,3 +80,37 @@ jobs:
       - run: python3 tests/test_buzzeur_production.py
       - name: Compiler les modules de l'édition
         run: python3 -m compileall -q scripts/buzzeur_*.py scripts/publish-buzzeur.py
+  swahili-test:
+    if: startsWith(github.event.head_commit.message, 'BUZZEUR test swahili')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    permissions:
+      contents: read
+    env:
+      BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/buzzeur-mt
+          key: buzzeur-hplt-2cdd1693-f8567553-v1
+      - name: Installer les outils de traduction hors ligne
+        run: |
+          python3 -m venv "$RUNNER_TEMP/buzzeur-py"
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.56.2 sentencepiece==0.2.1 sacremoses==0.1.1 pillow
+      - name: Vérifier le sens, les quantités, les noms et la négation
+        run: |
+          "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py prepare
+          "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py self-test
+      - name: Contrôler le format des reçus publics
+        env:
+          PYTHONPATH: scripts
+        run: |
+          python3 - <<'PY'
+          from buzzeur_approval import read_api
+          recent = read_api("https://byrvox.today","/api/buzzeur/newswire")["recent"]
+          print("Public registry receipt fields:", sorted(recent[0]) if recent else [])
+          PY

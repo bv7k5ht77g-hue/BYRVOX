@@ -13,24 +13,22 @@ Les tables, médias, réglages et éditions de BUZZEUR sont indépendants de ceu
 
 ## Suivi privé dans le portail
 
-Depuis le 28 novembre 2026, commencer le passage par [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Lire les consignes privées et signaler les étapes réelles dans l’espace Agent BUZZEUR. Le portail règle la pause, les créneaux, le plafond, le ton, la longueur, les zones et les thèmes. Le plafond initial reste quinze ; appliquer la valeur effectivement enregistrée. Une configuration privée lue et validée remplace le contrôle de la configuration publique pour ce passage. Le parcours navigateur est disponible sans connexion personnelle au portail éditeur ; aucune modification du code n’est nécessaire.
+Depuis le 28 novembre 2026, commencer le passage par [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Lire les consignes privées et signaler les étapes réelles dans l’espace Agent BUZZEUR. Le portail règle la pause, les créneaux, le plafond, le ton, la longueur, les zones et les thèmes. Le plafond initial reste quinze ; appliquer la valeur effectivement enregistrée. Une configuration privée lue et validée remplace le contrôle de la configuration publique pour ce passage. La session HTTP du workflow hébergé fournit cette configuration à chaque passage.
 
 ## Commencer un passage
 
-1. Utiliser l’heure planifiée UTC comme identifiant `YYYY-MM-DDTHH`. L’horaire humain est celui de `America/Toronto` ; l’UTC évite les doublons au changement d’heure. En cas de reprise, conserver l’identifiant et les rangs existants.
+1. L’unique tâche horaire « Publier BUZZEUR chaque heure » se réveille en `America/Toronto`. Son `scheduled_for` en UTC donne l’identifiant `YYYY-MM-DDTHH`, stable lors des changements d’heure. Le commit `BUZZEUR clock YYYY-MM-DDTHH` sur `main` reprend l’arbre de son parent et transmet ce créneau au workflow hébergé **BUZZEUR · Édition horaire**. En cas de reprise, conserver l’identifiant et les rangs existants.
 2. Lire les consignes privées selon AGENT_BUZZEUR.md. Si `settings.value.enabled` est `false` ou `due` est `false`, signaler `skipped` puis s’arrêter. Si les consignes sont inaccessibles, signaler l’obstacle sans supposer l’agent actif. Respecter `settings.value.regionPriority`, les thèmes, le ton, la longueur et `maxArticles` effectivement enregistrés.
 3. Lire le registre, le flux français (avec pagination) et les manifestes récents sur GitHub. Vérifier les doublons par événement, URL de source principale et titre, au minimum sur les dernières 72 heures. Un sujet ancien ne redevient publiable qu’avec un développement substantiel, explicitement expliqué et doté d’une source précise nouvelle.
 4. Vérifier que le connecteur GitHub peut lire et écrire dans le dépôt approuvé. Il s’agit du droit de publication. Ne stocker aucun jeton, mot de passe ou cookie dans les fichiers, les instructions ou les rapports.
 
 ### Accès à la liaison, au registre et à la livraison
 
-Appliquer d’abord le moyen d’accès de [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md) : navigateur cloud fourni par `mcp__cua_repl`/`cua`, lorsque cette capacité est exposée. Ne pas démarrer un Chromium local depuis le terminal ni rendre une sonde cURL obligatoire.
+Sur GitHub Actions, ouvrir la session HTTP officielle avec `scripts/byrvox-agent-session.py --media buzzeur --hour YYYY-MM-DDTHH` et suivre [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Le secret reste en mémoire du client. Garder les préférences et les sujets en préparation hors des journaux publics. Respecter tout refus 401/403. Si les consignes sont inaccessibles, consigner l’étape, l’outil et l’erreur observée, puis terminer.
 
-La liaison https://byrvox.today/agent-session?site=buzzeur fournit les consignes privées après autorisation. Utiliser `settings.value`, `settings.version` et `due` ; une lecture privée réussie suffit. Le maximum de 1 à 15 articles est la valeur réellement enregistrée, pas un quota fixé à quinze.
+En mode diagnostic, lire la configuration et obtenir le reçu `manual-check` dans la même session, puis la fermer. Le contrôle s’arrête avant la veille, la rédaction du manifeste et la livraison. En mode édition, employer `origin=automation`. Le portail fixe `enabled`, `due` et le plafond effectif de 1 à 15. Relire la version avant livraison. Si elle a changé ou si le portail renvoie 409, relire les consignes et adapter l’édition avant de poursuivre.
 
-Le registre https://byrvox.today/api/buzzeur/newswire et le flux https://byrvox.today/api/buzzeur/feed?lang=fr&limit=200 se consultent dans le navigateur. La livraison normale passe par https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N après approbation du manifeste. Conserver la même heure et les mêmes rangs lors d’une reprise.
-
-Le client Python reste facultatif dans un environnement qui autorise déjà l’accès HTTP direct. Une erreur DNS locale n’établit pas une panne publique ; elle ne doit pas invalider une session cloud fonctionnelle. Un refus 401/403 ou une restriction de sécurité n’autorise aucun contournement. Si la capacité nécessaire manque ou si l’accès reste refusé, consigner l’outil et l’erreur réellement observés puis arrêter sans publier sous des consignes inconnues.
+Lire le registre https://byrvox.today/api/buzzeur/newswire et le flux français paginé https://byrvox.today/api/buzzeur/feed?lang=fr&limit=200 par HTTP. Les opérateurs disposent également de la page manuelle https://byrvox.today/agent-session?site=buzzeur.
 
 ## Veille demandée
 
@@ -129,14 +127,14 @@ Les suffixes `-initial-1`, `-initial-2` et `-lancement` sont réservés à l’a
 
 ## Livrer et relire
 
-Le navigateur peut livrer le même manifeste approuvé depuis https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N, avec le nombre réel d’articles N dans le plafond autorisé. Cette page utilise les mêmes contrôles serveur que le client HTTP. Lire le registre et le flux dans le navigateur lorsque l’environnement ne dispose pas d’accès HTTP direct, sans contourner un refus du site. Signaler les étapes et le résultat via la liaison privée avant de fermer la session.
+Le livreur hébergé utilise `scripts/publish-buzzeur.py`. La page https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N reste disponible pour une livraison manuelle du même manifeste avec ses rangs approuvés. Signaler les étapes et le résultat via la liaison privée avant de fermer la session.
 
 Après avoir écrit l’édition et vérifié son contenu sur `main` :
 
 1. Envoyer `POST https://byrvox.noventra.ca/api/buzzeur/newswire` avec `Content-Type: application/json` et `{"hour":"YYYY-MM-DDTHH","rank":N}` pour chaque rang, du dernier au premier. Le serveur lit exclusivement les fichiers du dépôt approuvé ; ce point d’entrée n’accepte aucun texte arbitraire ni secret de session.
 2. Le serveur contrôle de nouveau l’état activé/en pause et valide sources, neuf langues, photo et taille. Il conserve les articles et images dans les tables et le stockage dédiés BUZZEUR. `published` signifie une nouvelle insertion, `duplicate` ou `recorded` une reprise déjà traitée, `no_entry` un rang absent et `paused` un arrêt demandé par l’éditeur. Vérifier la réponse JSON ; un simple succès HTTP ne prouve pas une nouvelle publication.
 3. En cas d’interruption réseau ou d’erreur temporaire 503, réessayer le même rang sans changer son contenu. Une erreur 400/422 demande une correction de données, pas une boucle de tentatives. Les manifestes peuvent être mis en cache jusqu’à une minute. Un conflit GitHub demande de relire la branche. Ne contourner aucune limite ni aucun contrôle d’accès.
-4. Relire le registre puis chaque article via `/api/buzzeur/feed?lang=fr&id=<eventKey>`, vérifier son image, ses sources et les neuf langues. Le lien public des nouvelles publications est `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Les 25 articles historiques conservent aussi leur ancien chemin.
+4. Relire le registre puis les neuf versions de chaque article dans le flux public, par exemple `/api/buzzeur/feed?lang=fr&id=<eventKey>`. Vérifier les sources et la photographie, et ouvrir le lien public `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Compter un rang comme nouvellement publié après son reçu `published` et la réussite de toutes ces relectures. Consigner séparément `duplicate`, `recorded`, `paused`, `no_entry` et les vérifications incomplètes. Les 25 articles historiques conservent aussi leur ancien chemin.
 5. Consigner dans `buzzeur-newswire/<hour>/report.json` l’heure, les zones consultées, les sujets retenus et écartés, les sources, les publications réellement obtenues, les doublons et obstacles. Si aucun sujet n’est suffisamment prêt, écrire un rapport sans inventer de manifeste vide. Le portail conserve également le journal des opérations réellement effectuées.
 
 Le processus ne requiert aucun accès interactif au portail éditeur : l’écriture approuvée sur GitHub autorise les données, et le serveur assure leur livraison. En cas de connexion GitHub manquante ou d’accès refusé, conserver les brouillons et signaler l’action nécessaire au lieu de prétendre avoir publié.
