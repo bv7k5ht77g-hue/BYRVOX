@@ -3,10 +3,9 @@ import json
 import re
 import time
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from zoneinfo import ZoneInfo
 
 from buzzeur_portal_session import PortalError, PortalSession, REPO
 
@@ -32,25 +31,46 @@ def scheduled_hour():
                                        'User-Agent': 'BUZZEUR-hourly'})
     with urlopen(request, timeout=20) as response:
         created = datetime.fromisoformat(json.load(response)['created_at'].replace('Z', '+00:00'))
-    if os.environ['GITHUB_EVENT_NAME'] == 'schedule':
-        # Each trigger names its local hour, so a delayed start or retry keeps the intended slot.
-        hour = int(event['schedule'].split()[1])
-        zone = ZoneInfo('America/Toronto')
-        slot = created.astimezone(timezone.utc).replace(minute=0, second=0, microsecond=0)
-        for back in range(25):
-            candidate = slot - timedelta(hours=back)
-            if candidate.astimezone(zone).hour == hour:
-                return candidate.strftime('%Y-%m-%dT%H')
-        raise PortalError('scheduled_hour_unresolved')
     return created.astimezone(timezone.utc).strftime('%Y-%m-%dT%H')
 
 
 def main():
+    # The only editorial entry point is the scheduler's exact empty clock commit.
+    event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+    clock = os.environ['GITHUB_EVENT_NAME'] == 'push' and re.fullmatch(
+        r'BUZZEUR clock \d{4}-\d{2}-\d{2}T\d{2}', event.get('head_commit', {}).get('message', ''))
+    if clock:
+        touched = event['head_commit']
+        if any(touched.get(key) for key in ('added', 'removed', 'modified')):
+            raise PortalError('clock_commit_must_be_empty')
     hour = scheduled_hour()
-    with PortalSession(hour) as session:
-        result = session.diagnostic()
-    print(json.dumps({'mode': 'diagnostic', 'sessionClosed': True, 'articles': 0,
-                      'manifests': 0, 'deliveryRequests': 0, **result}, ensure_ascii=False))
+    publication = bool(clock) and os.environ.get('BUZZEUR_EDITION_MODE') == 'publication'
+    docs = Path(__file__).resolve().parents[1] / 'docs'
+    for name in ('AGENT_BUZZEUR.md', 'EDITION_HORAIRE_BUZZEUR.md'):
+        if not (docs / name).read_text(encoding='utf-8').strip():
+            raise PortalError('editorial_protocol_unavailable')
+    if not publication:
+        with PortalSession(hour) as session:
+            result = session.diagnostic()
+        print(json.dumps({'mode': 'diagnostic', 'sessionClosed': True, 'articles': 0,
+                          'manifests': 0, 'deliveryRequests': 0, **result}, ensure_ascii=False))
+        return
+    from buzzeur_production import run, record_blocked
+    summary = None
+    try:
+        with PortalSession(hour) as session:
+            summary = run(hour, session)
+    except PortalError as exc:
+        if summary is None:
+            summary = record_blocked(hour, exc)
+        else:
+            summary['status'] = 'blocked'
+            summary['obstacles'].append(exc.code)
+        print(json.dumps({'mode': 'edition', **summary}, ensure_ascii=False))
+        raise SystemExit(1) from None
+    print(json.dumps({'mode': 'edition', 'sessionClosed': True, **summary}, ensure_ascii=False))
+    if summary['status'] == 'blocked':
+        raise SystemExit(1)
 
 
 if __name__ == '__main__':

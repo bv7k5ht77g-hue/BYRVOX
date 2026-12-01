@@ -1,0 +1,325 @@
+"""Run an approved BUZZEUR edition under the owner's current private settings."""
+from copy import deepcopy
+from datetime import datetime, timezone
+import importlib.util
+from pathlib import Path
+import re
+
+from buzzeur_approval import (ApprovalError, approve_edition, edition_time, existing_edition,
+                              load_recent, recent_public)
+from buzzeur_editorial import EditorialError, prepare_edition
+from buzzeur_portal_session import PortalError
+from buzzeur_run_report import read_report, save_report
+
+
+PUBLISHER = Path(__file__).with_name('publish-buzzeur.py')
+STAGES = {
+    'researching': 'Veille documentaire en cours.',
+    'verifying': 'Vérification des sources et des photographies.',
+    'writing': 'Rédaction du sujet vérifié.',
+    'translating': 'Préparation des versions linguistiques.',
+    'ready': 'Vérifications éditoriales effectuées.',
+    'publishing': 'Livraison des rangs approuvés.',
+}
+COUNTERS = ('publishedReceipts', 'newlyPublished', 'duplicates', 'recorded', 'verifiedPublic',
+            'previousWithoutPublicReadback', 'pausedCount', 'noEntry', 'selected', 'discarded', 'written')
+
+
+class Changed(Exception):
+    """The work prepared against a previous version needs to be reconsidered."""
+
+
+class Paused(Exception):
+    """The private portal does not authorize this slot."""
+
+
+def reason(exc):
+    status = getattr(exc, 'status', None)
+    if isinstance(exc, PortalError):
+        code = exc.code
+    elif isinstance(exc, EditorialError):
+        code = 'editorial_' + exc.code
+    elif isinstance(exc, ApprovalError):
+        code = str(exc)
+    else:
+        return 'execution_failed'
+    if not isinstance(code, str) or not re.fullmatch(r'[a-z][a-z0-9_]{1,90}', code):
+        return 'execution_failed'
+    if type(status) is int and 100 <= status <= 599:
+        return code + '_http_' + str(status)
+    return code
+
+
+def store_result(hour, status, observed, regions, obstacles, results, receipt=None):
+    obstacles = list(dict.fromkeys(obstacles))
+    result = {'hour': hour, 'status': status, 'observed': dict(observed),
+              'counts': None, 'reportPath': None, 'reportCommit': None,
+              'receipt': receipt, 'obstacles': obstacles}
+    try:
+        saved = save_report(hour, status, observed, regions, obstacles, results)
+        result.update(counts=saved['counts'], reportPath=saved['path'], reportCommit=saved.get('commit'))
+    except Exception as exc:
+        result['status'] = 'blocked'
+        result['obstacles'] = list(dict.fromkeys(obstacles + ['report_write_failed', reason(exc)]))
+    return result
+
+
+def record_blocked(hour, exc):
+    """Record a session startup failure without attempting a private portal request."""
+    return store_result(hour, 'blocked', dict.fromkeys(COUNTERS, 0), [], [reason(exc)], [])
+
+
+def load_publisher():
+    spec = importlib.util.spec_from_file_location('buzzeur_http_publisher', PUBLISHER)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def review_rank(article, settings):
+    """Evaluate an immutable approved rank again when its original preferences are unknown."""
+    try:
+        from buzzeur_editorial import review_approved_rank
+    except ImportError:
+        raise EditorialError('rank_review_unavailable') from None
+    return review_approved_rank(article, settings) is True
+
+
+def content_preferences(value):
+    # Eligibility and cap are enforced separately for each actual delivery.
+    return {k: v for k, v in value.items() if k not in {'enabled', 'maxArticles', 'schedule'}}
+
+
+def historical_ranks(hour, articles, origin):
+    # Account for earlier deliveries even if the publisher was interrupted before saving a ledger.
+    ids = {row['eventKey']: rank for rank, row in enumerate(articles, 1)}
+    ranks = {ids[row['eventKey']] for row in recent_public(origin) if row.get('eventKey') in ids}
+    for filename in ('report.json', 'automation-report.json'):
+        _, doc = read_report(f'buzzeur-newswire/{hour}/{filename}')
+        if not isinstance(doc, dict) or doc.get('hour') != hour:
+            continue
+        batches = [doc.get('results', []), doc.get('priorReceipts', [])]
+        for observations in (doc.get('attempts') or {}).values():
+            batches.extend(row.get('results', []) for row in observations if isinstance(row, dict))
+        for batch in batches:
+            for row in batch or []:
+                if not isinstance(row, dict) or row.get('status') not in {'published', 'recorded', 'duplicate'}:
+                    continue
+                rank = row.get('rank')
+                if type(rank) is int and 1 <= rank <= len(articles):
+                    ranks.add(rank)
+    return ranks
+
+
+class Edition:
+    def __init__(self, hour, session):
+        self.hour, self.session = hour, session
+        self.config = None
+        self.plans = []
+        self.observed = dict.fromkeys(COUNTERS, 0)
+        self.results, self.regions, self.obstacles = [], [], []
+        self.no_portal = False
+        self.known_preferences = {}
+        self.editorial_discarded = 0
+
+    def refresh(self, expected=None):
+        try:
+            config = self.session.config()
+        except Exception:
+            self.no_portal = True
+            raise
+        self.config = config
+        if not config['settings']['value']['enabled'] or not config['due']:
+            self.plans = []
+            raise Paused()
+        version = config['settings']['version']
+        preferences = content_preferences(config['settings']['value'])
+        if version in self.known_preferences and self.known_preferences[version] != preferences:
+            raise PortalError('settings_changed_without_version')
+        self.known_preferences[version] = deepcopy(preferences)
+        if expected is not None and expected != version:
+            raise Changed()
+        return config['settings']
+
+    def post(self, version, stage, detail, plans):
+        try:
+            return self.session.report(version, 'automation', stage, detail, plans=plans)
+        except PortalError as exc:
+            if exc.status == 409:
+                raise Changed() from None
+            if exc.status in (401, 403):
+                self.no_portal = True
+            raise
+
+    def prepare(self):
+        for attempt in range(3):
+            owner = self.refresh()
+            version, settings = owner['version'], owner['value']
+            existing = existing_edition(self.hour)
+            if existing is not None:
+                return existing, True
+            self.plans = []
+            try:
+                def notify(stage, plans):
+                    self.refresh(version)
+                    self.plans = deepcopy(plans)
+                    self.post(version, stage, STAGES[stage], self.plans)
+
+                recent = load_recent(self.hour, self.session.origin)
+                draft = prepare_edition(self.hour, settings, recent, on_stage=notify)
+                self.regions.extend(draft['regionsSearched'])
+                codes = [str(c) for c in draft['discarded'] if re.fullmatch(r'[a-z][a-z0-9_]{1,70}', str(c))]
+                self.obstacles.extend('editorial_' + c for c in dict.fromkeys(codes))
+                self.editorial_discarded += len(draft['discarded'])
+                self.observed['written'] = len(draft['articles'])
+                self.observed['discarded'] = self.editorial_discarded
+                self.refresh(version)
+                if not draft['articles']:
+                    self.obstacles.append('no_approved_candidates')
+                    self.plans = []
+                    return None, False
+                approval = approve_edition(self.hour, draft['articles'], origin=self.session.origin,
+                                           max_articles=settings['maxArticles'], settings_version=version,
+                                           before_commit=lambda: self.refresh(version))
+                self.observed['discarded'] += len(approval['discarded'])
+                self.obstacles.extend('approval_' + c for c in dict.fromkeys(approval['discarded'])
+                                      if isinstance(c, str) and re.fullmatch(r'[a-z][a-z0-9_]{1,70}', c))
+                return approval['manifest'], approval['reused']
+            except Changed:
+                self.plans = []
+                self.editorial_discarded += self.observed['written']
+                self.observed.update(written=0, discarded=self.editorial_discarded)
+        raise PortalError('settings_version_unstable')
+
+    def deliver(self, manifest, reused):
+        articles = manifest['articles']
+        if not 1 <= len(articles) <= 15 or any(not isinstance(a, dict) for a in articles):
+            raise ApprovalError('invalid_approved_manifest')
+        self.observed['selected'] = len(articles)
+        if edition_time(self.hour) > datetime.now(timezone.utc):
+            raise PortalError('edition_hour_not_reached')
+        approved_version = manifest.get('settingsVersion')
+        known = self.known_preferences.get(approved_version)
+        if not self.plans:
+            for article in articles:
+                french = (article.get('translations') or {}).get('fr') or {}
+                if not all(isinstance(french.get(k), str) for k in ('title', 'excerpt')):
+                    continue
+                self.plans.append({'id': article['eventKey'], 'title': french['title'][:200],
+                                   'category': article['category'], 'stage': 'ready',
+                                   'tone': self.config['settings']['value'].get('tone', 'factuel'),
+                                   'angle': french['excerpt'][:320], 'sourceCount': len(article.get('sources') or []),
+                                   'plannedFor': self.hour + ':00:00Z'})
+        accepted = {}
+        submitted, skipped = set(), set()
+        historical_loaded = False
+        announced_version = None
+        stop = None
+
+        def allow(rank):
+            nonlocal stop, historical_loaded, announced_version
+            try:
+                for _ in range(3):
+                    owner = self.refresh()
+                    version, prefs = owner['version'], owner['value']
+                    cap = prefs['maxArticles']
+                    if rank > cap:
+                        skipped.add(rank)
+                        return False
+                    if reused and cap < len(articles) and not historical_loaded:
+                        submitted.update(historical_ranks(self.hour, articles, self.session.origin))
+                        historical_loaded = True
+                    if rank not in submitted and len(submitted) >= cap:
+                        skipped.add(rank)
+                        return False
+                    if existing_edition(self.hour) != manifest:
+                        raise ApprovalError('manifest_changed_before_delivery')
+                    if version != approved_version and known != content_preferences(prefs):
+                        key = (version, rank)
+                        if key not in accepted:
+                            accepted[key] = review_rank(articles[rank-1], prefs)
+                        if not accepted[key]:
+                            skipped.add(rank)
+                            return False
+                    try:
+                        if announced_version != version:
+                            selected = {a['eventKey'] for a in articles[:cap]}
+                            self.plans = [p for p in self.plans if p['id'] in selected]
+                            self.post(version, 'publishing', STAGES['publishing'], self.plans)
+                            announced_version = version
+                        self.refresh(version)
+                    except Changed:
+                        continue
+                    submitted.add(rank)
+                    return True
+                raise PortalError('settings_version_unstable')
+            except Exception as exc:
+                stop = exc
+                raise
+
+        delivery = load_publisher().run_edition(self.hour, origin=self.session.origin, before_rank=allow)
+        self.results = delivery['results']
+        self.observed.update({k: v for k, v in delivery.items()
+                              if k in (*COUNTERS, 'pausedAtRank') and type(v) is int})
+        self.observed['discarded'] += len(skipped)
+        if skipped:
+            self.obstacles.append('settings_excluded_approved_ranks')
+        if delivery.get('accessDenied'):
+            self.no_portal = True
+            self.obstacles.append('delivery_access_denied')
+        if stop is not None:
+            raise stop
+        if delivery.get('errors'):
+            self.obstacles.extend('delivery_' + p for p in dict.fromkeys(
+                e.get('phase') for e in delivery['errors']) if p in
+                {'manifest', 'configuration', 'delivery', 'preflight', 'verification'})
+            raise ApprovalError('delivery_or_verification_failed')
+        if delivery.get('paused'):
+            self.plans = []
+            raise Paused()
+
+    def execute(self):
+        status = 'completed'
+        try:
+            manifest, reused = self.prepare()
+            if manifest is not None:
+                self.deliver(manifest, reused)
+        except Paused:
+            status = 'skipped'
+            if not self.results:
+                self.observed['selected'] = 0
+        except Exception as exc:
+            status = 'blocked'
+            self.obstacles.append(reason(exc))
+            if getattr(exc, 'status', None) in (401, 403):
+                self.no_portal = True
+        receipt = None
+        if self.config is not None and not self.no_portal:
+            for attempt in range(3):
+                version = self.config['settings']['version']
+                count = self.observed
+                detail = (f"Passage {status}. Nouvelles publications vérifiées : {count['newlyPublished']}. "
+                          f"Reçus recorded : {count['recorded']}, duplicate : {count['duplicates']}, "
+                          f"paused : {count['pausedCount']}.")
+                if self.obstacles:
+                    detail += ' Contrôles : ' + ', '.join(dict.fromkeys(self.obstacles))[:240] + '.'
+                try:
+                    receipt = self.post(version, status, detail, [])
+                    break
+                except Changed:
+                    if attempt < 2:
+                        try:
+                            self.config = self.session.config()
+                            continue
+                        except Exception as exc:
+                            self.obstacles.append(reason(exc))
+                    self.obstacles.append('settings_version_unstable')
+                except Exception as exc:
+                    self.obstacles.append(reason(exc))
+                status = 'blocked'
+                break
+        return store_result(self.hour, status, self.observed, self.regions, self.obstacles, self.results, receipt)
+
+
+def run(hour, session):
+    return Edition(hour, session).execute()

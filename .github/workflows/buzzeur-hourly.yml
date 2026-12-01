@@ -25,6 +25,7 @@ jobs:
       - name: Contrôler la liaison privée BUZZEUR
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          BUZZEUR_EDITION_MODE: diagnostic
         run: python3 scripts/buzzeur_hourly.py
   model-test:
     if: startsWith(github.event.head_commit.message, 'BUZZEUR test model')
@@ -67,3 +68,15 @@ jobs:
               publisher['verify_image'](urllib.parse.urljoin(origin, image))
           print("Previously published article verified:", article_id, len(versions), "languages; new articles: 0")
           PY
+  protocol-tests:
+    if: startsWith(github.event.head_commit.message, 'BUZZEUR test protocol')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 tests/test_buzzeur_production.py
+      - name: Compiler les modules de l'édition
+        run: python3 -m compileall -q scripts/buzzeur_*.py scripts/publish-buzzeur.py
