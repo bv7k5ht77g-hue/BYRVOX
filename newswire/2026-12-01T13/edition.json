@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-01T13",
+  "articles": [
+    {
+      "eventKey": "floride-miami-dernier-bulletin-saison-cyclonique-isaias-2026",
+      "category": "États-Unis",
+      "title": "En Floride, Miami clôt sa veille cyclonique régulière après une saison marquée par Isaias",
+      "summary": "Le centre américain des ouragans a émis son dernier bulletin régulier de la saison le 30 novembre. Sur les dix tempêtes nommées dans l’Atlantique, une seule est devenue un ouragan. Elle a touché terre près de Destin.",
+      "body": "À Miami, le National Hurricane Center a diffusé le 30 novembre à 19 h, heure locale, son dernier bulletin régulier de la saison cyclonique 2026 dans l’Atlantique. Le centre prévoit de reprendre ces bulletins le 15 mai 2027. Entre-temps, il pourra publier des avis spéciaux si les conditions le justifient.\n\nSur les dix tempêtes nommées cette saison, seul Isaias a atteint le stade d’ouragan, contre sept ouragans en moyenne par saison selon la NOAA. Le 9 octobre, Isaias a touché terre près de Destin, dans le nord-ouest de la Floride, en catégorie 2. La chaîne locale WJHG rapporte que les vents, la montée des eaux et les inondations ont frappé cette partie de la côte.",
+      "sources": [
+        {
+          "name": "National Hurricane Center, Miami",
+          "publishedAt": "2026-11-30T19:00:00-05:00",
+          "url": "https://forecast.weather.gov/product.php?format=CI&glossary=0&issuedby=AT&product=TWO&site=MFL&version=1"
+        },
+        {
+          "name": "WJHG / WECP",
+          "publishedAt": "2026-11-30T22:43:00-06:00",
+          "url": "https://www.wjhg.com/2026/12/01/atlantic-season-ends-with-10-named-storms-one-hurricane/"
+        },
+        {
+          "name": "NOAA",
+          "publishedAt": "2026-11-24",
+          "url": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic"
+        }
+      ],
+      "verified": true,
+      "photo": {
+        "subject": "Isaias",
+        "context": "Floride",
+        "capturedOn": "2026-10-09",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaias_2026-10-09_2100Z.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Isaias_2026-10-09_2100Z.jpg",
+        "credit": "GOES-East / ABI, NASA Worldview",
+        "license": "Domaine public aux États-Unis",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+        "alt": "Vue satellite des nuages en spirale de l’ouragan Isaias à l’approche de la Floride.",
+        "caption": "Archive du 9 octobre 2026. Isaias approche des côtes de la Floride. Image satellite GOES-East / ABI, NASA Worldview."
+      },
+      "translations": {
+        "en": {
+          "title": "Miami ends routine Atlantic hurricane outlooks after a season marked by Isaias",
+          "summary": "The US hurricane center issued its final routine outlook on November 30. Of the ten named Atlantic storms, only one became a hurricane. It made landfall near Destin, Florida.",
+          "body": "At 7 p.m. local time on November 30, the National Hurricane Center in Miami issued its final regular outlook of the 2026 Atlantic hurricane season. Routine outlooks are set to resume on May 15, 2027. In the meantime, the center can issue special outlooks when conditions warrant.\n\nOnly Isaias reached hurricane strength among the season’s ten named storms, compared with an average of seven hurricanes per season, according to NOAA. Isaias made landfall near Destin in northwestern Florida on October 9 as a Category 2 hurricane. Local broadcaster WJHG reported that winds, storm surge and flooding hit that stretch of coast.",
+          "photoAlt": "Satellite view of Hurricane Isaias’s spiraling clouds as it approaches Florida.",
+          "photoCaption": "Archive image, October 9, 2026. Isaias approaches the Florida coast. Satellite image: GOES-East / ABI, NASA Worldview."
+        },
+        "es": {
+          "title": "Miami cierra los boletines regulares del Atlántico tras una temporada marcada por Isaias",
+          "summary": "El centro estadounidense de huracanes emitió su último boletín regular el 30 de noviembre. De las diez tormentas con nombre del Atlántico, solo una se convirtió en huracán. Tocó tierra cerca de Destin, en Florida.",
+          "body": "El Centro Nacional de Huracanes de Miami emitió el 30 de noviembre a las 19:00, hora local, su último boletín regular de la temporada ciclónica de 2026 en el Atlántico. Está previsto que los boletines se reanuden el 15 de mayo de 2027. Mientras tanto, el centro podrá emitir avisos especiales cuando las condiciones lo justifiquen.\n\nDe las diez tormentas con nombre, solo Isaias alcanzó la categoría de huracán, frente a una media de siete huracanes por temporada, según la NOAA. El 9 de octubre, Isaias tocó tierra cerca de Destin, en el noroeste de Florida, como huracán de categoría 2. La cadena local WJHG informó de vientos, marejada ciclónica e inundaciones en ese tramo de costa.",
+          "photoAlt": "Vista satelital de las nubes en espiral del huracán Isaias al acercarse a Florida.",
+          "photoCaption": "Imagen de archivo del 9 de octubre de 2026. Isaias se acerca a la costa de Florida. Imagen satelital: GOES-East / ABI, NASA Worldview."
+        },
+        "ar": {
+          "title": "ميامي تختتم نشراتها الدورية للأعاصير الأطلسية بعد موسم طبعَه إعصار إيساياس",
+          "summary": "أصدر المركز الأميركي للأعاصير آخر نشراته الدورية في 30 نوفمبر. ومن بين عشر عواصف مسماة في الأطلسي، تحولت واحدة فقط إلى إعصار، وصل إلى اليابسة قرب ديستين في فلوريدا.",
+          "body": "أصدر المركز الوطني للأعاصير في ميامي في السابعة مساء بالتوقيت المحلي يوم 30 نوفمبر آخر نشراته الدورية لموسم أعاصير الأطلسي لعام 2026. ومن المقرر استئناف النشرات في 15 مايو 2027. ويمكن للمركز إصدار نشرات خاصة في الفترة الفاصلة إذا استدعت الظروف ذلك.\n\nمن بين العواصف العشر المسماة، بلغ إيساياس وحده قوة إعصار، مقابل متوسط سبعة أعاصير في الموسم وفق الإدارة الوطنية الأميركية للمحيطات والغلاف الجوي. وفي 9 أكتوبر وصل إلى اليابسة قرب ديستين شمال غربي فلوريدا إعصاراً من الفئة الثانية. وأفادت قناة WJHG المحلية بأن الرياح وارتفاع مياه البحر والفيضانات ضربت هذا الجزء من الساحل.",
+          "photoAlt": "صورة فضائية لسحب إعصار إيساياس الحلزونية مع اقترابه من فلوريدا.",
+          "photoCaption": "أرشيف 9 أكتوبر 2026. إيساياس يقترب من ساحل فلوريدا. صورة فضائية: GOES-East / ABI، NASA Worldview."
+        },
+        "zh-CN": {
+          "title": "迈阿密结束大西洋飓风季例行展望，伊萨亚斯是本季唯一飓风",
+          "summary": "美国国家飓风中心11月30日发布本季最后一期例行展望。大西洋十个命名风暴中，只有一个增强为飓风，在佛罗里达州德斯廷附近登陆。",
+          "body": "当地时间11月30日晚7时，位于迈阿密的美国国家飓风中心发布了2026年大西洋飓风季最后一期例行热带天气展望。中心计划于2027年5月15日恢复例行发布。在此期间，如气象条件需要，中心仍可发布特别展望。\n\n据美国国家海洋和大气管理局统计，本季十个命名风暴中，只有伊萨亚斯达到飓风强度，而平均每季有七个飓风。10月9日，伊萨亚斯以二级飓风强度在佛罗里达州西北部德斯廷附近登陆。当地电视台WJHG报道，这段海岸遭遇大风、风暴潮和洪水。",
+          "photoAlt": "卫星图像显示，飓风伊萨亚斯的螺旋云带正逼近佛罗里达州。",
+          "photoCaption": "资料图摄于2026年10月9日。伊萨亚斯逼近佛罗里达海岸。卫星影像：GOES-East / ABI，NASA Worldview。"
+        },
+        "ru": {
+          "title": "Майами завершил выпуск регулярных обзоров после сезона урагана «Исайас»",
+          "summary": "Американский центр ураганов выпустил последний регулярный обзор 30 ноября. Из десяти атлантических штормов, получивших имена, только один стал ураганом. Он вышел на берег близ Дестина во Флориде.",
+          "body": "30 ноября в 19:00 по местному времени Национальный центр ураганов в Майами выпустил последний регулярный обзор сезона ураганов 2026 года в Атлантике. Центр планирует возобновить регулярные выпуски 15 мая 2027 года. До этого при необходимости могут выходить специальные обзоры.\n\nПо данным Национального управления океанических и атмосферных исследований США, из десяти именованных штормов сезона только «Исайас» достиг силы урагана. В среднем за сезон наблюдается семь ураганов. 9 октября «Исайас» вышел на берег близ Дестина на северо-западе Флориды как ураган второй категории. По сообщению местного телеканала WJHG, этот участок побережья пострадал от ветра, штормового нагона и наводнений.",
+          "photoAlt": "Спутниковый снимок спиральных облаков урагана «Исайас» у берегов Флориды.",
+          "photoCaption": "Архивный снимок от 9 октября 2026 года. «Исайас» приближается к берегам Флориды. Снимок: GOES-East / ABI, NASA Worldview."
+        },
+        "ko": {
+          "title": "마이애미 허리케인센터, 이사이아스가 상륙한 대서양 시즌 정기 전망 종료",
+          "summary": "미국 국립허리케인센터가 11월 30일 시즌 마지막 정기 전망을 발표했다. 대서양에서 이름이 붙은 폭풍 열 개 중 허리케인으로 발달한 것은 플로리다주 데스틴 인근에 상륙한 이사이아스 하나였다.",
+          "body": "마이애미에 있는 미국 국립허리케인센터는 현지 시간 11월 30일 오후 7시, 2026년 대서양 허리케인 시즌의 마지막 정기 열대기상전망을 발표했다. 정기 발표는 2027년 5월 15일 재개할 예정이다. 그전에도 기상 상황에 따라 특별 전망을 발표할 수 있다.\n\n미국 해양대기청에 따르면 이번 시즌 이름이 붙은 폭풍 열 개 중 이사이아스만 허리케인으로 발달했다. 한 시즌 평균 허리케인은 일곱 개다. 이사이아스는 10월 9일 2등급 허리케인으로 플로리다 북서부 데스틴 인근에 상륙했다. 현지 방송 WJHG는 강풍과 폭풍해일, 홍수가 이 일대 해안을 덮쳤다고 보도했다.",
+          "photoAlt": "플로리다로 접근하는 허리케인 이사이아스의 나선형 구름을 포착한 위성 영상.",
+          "photoCaption": "2026년 10월 9일 자료 사진. 플로리다 해안으로 접근하는 이사이아스. 위성 영상: GOES-East / ABI, NASA Worldview."
+        }
+      }
+    },
+    {
+      "eventKey": "zone-euro-inflation-novembre-2026-estimation-eurostat",
+      "category": "Économie",
+      "title": "Zone euro : la hausse annuelle des prix ralentit à 3,7 % en novembre",
+      "summary": "Dans les 21 pays de la monnaie unique, la hausse des prix de l’énergie a ralenti tout en restant nettement supérieure à celle de l’ensemble du panier de consommation.",
+      "body": "Les prix à la consommation dans la zone euro ont augmenté de 3,7 % en novembre par rapport à novembre 2025, selon la première estimation publiée le 1er décembre par Eurostat, l’office statistique européen établi au Luxembourg. En octobre, la hausse sur un an atteignait 4,0 %. Ce recul de trois dixièmes de point signifie que les prix ont continué de monter sur un an, à un rythme moins rapide.\n\nL’énergie explique une partie du ralentissement. Ses prix ont augmenté de 18,1 % sur un an en novembre, après 21,0 % en octobre, selon les données également rapportées par l’AFP. Ces taux portent sur l’ensemble des 21 pays. La galerie du Kirchberg photographiée au Luxembourg illustre le commerce de détail ; la statistique porte sur un panier de biens et de services bien plus large.",
+      "sources": [
+        {
+          "name": "Eurostat",
+          "publishedAt": "2026-12-01",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "name": "AFP / Boursorama",
+          "publishedAt": "2026-12-01",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/zone-euro-l-inflation-ralentit-en-novembre-a-3-7-sur-un-an-bc5ad236332eef8f21f194e85cba2080"
+        },
+        {
+          "name": "Reuters",
+          "publishedAt": "2026-12-01",
+          "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/"
+        }
+      ],
+      "verified": true,
+      "photo": {
+        "subject": "galerie du Kirchberg",
+        "context": "Luxembourg",
+        "capturedOn": "2025-03-06",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kirchberg_District_Centre.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirchberg_District_Centre.jpg",
+        "credit": "TCsongor / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Étages et verrière de la galerie du Kirchberg à Luxembourg.",
+        "caption": "Photo d’archives du 6 mars 2025. Intérieur de la galerie du Kirchberg à Luxembourg. Photo : TCsongor."
+      },
+      "translations": {
+        "en": {
+          "title": "Euro area annual inflation slows to 3.7% in November",
+          "summary": "Across the 21 countries that share the euro, energy prices rose more slowly but still far outpaced the overall cost of the consumer basket.",
+          "body": "Euro area consumer prices were 3.7% higher in November than in November 2025, according to the flash estimate published on December 1 by Eurostat, the European statistical office based in Luxembourg. The annual increase in October was 4.0%. The decline of three tenths of a percentage point means prices continued to rise year on year, at a slower pace.\n\nEnergy accounted for part of the slowdown. Energy prices rose 18.1% year on year in November after a 21.0% rise in October, according to figures also reported by AFP. These rates cover all 21 countries. The Kirchberg shopping gallery pictured in Luxembourg illustrates retail trade. The index covers a much wider basket of goods and services.",
+          "photoAlt": "Levels of the Kirchberg shopping gallery beneath its glass roof in Luxembourg.",
+          "photoCaption": "Archive photo, March 6, 2025. Inside the Kirchberg shopping gallery in Luxembourg. Photo by TCsongor."
+        },
+        "es": {
+          "title": "La inflación anual de la zona euro baja al 3,7 % en noviembre",
+          "summary": "En los 21 países que comparten el euro, los precios de la energía subieron a un ritmo menor, aunque todavía muy superior al del conjunto de la cesta de consumo.",
+          "body": "Los precios de consumo de la zona euro aumentaron un 3,7 % en noviembre frente al mismo mes de 2025, según la estimación preliminar publicada el 1 de diciembre por Eurostat, la oficina estadística europea con sede en Luxemburgo. En octubre, la subida interanual fue del 4,0 %. El descenso de tres décimas de punto significa que los precios siguieron subiendo en términos interanuales, aunque con menor rapidez.\n\nLa energía explica parte de la desaceleración. Sus precios aumentaron un 18,1 % interanual en noviembre, tras el 21,0 % de octubre, según las cifras recogidas también por AFP. Las tasas abarcan los 21 países. La galería comercial de Kirchberg, fotografiada en Luxemburgo, ilustra el comercio minorista. El índice comprende una cesta mucho más amplia de bienes y servicios.",
+          "photoAlt": "Plantas y cubierta de cristal de la galería comercial de Kirchberg en Luxemburgo.",
+          "photoCaption": "Archivo del 6 de marzo de 2025. Interior de la galería comercial de Kirchberg en Luxemburgo. Foto de TCsongor."
+        },
+        "ar": {
+          "title": "التضخم السنوي في منطقة اليورو يتباطأ إلى 3.7% في نوفمبر",
+          "summary": "تباطأت وتيرة ارتفاع أسعار الطاقة في الدول الإحدى والعشرين التي تستخدم العملة الموحدة، لكنها بقيت أعلى بكثير من وتيرة ارتفاع أسعار سلة الاستهلاك ككل.",
+          "body": "ارتفعت أسعار المستهلك في منطقة اليورو بنسبة 3.7% في نوفمبر مقارنة بنوفمبر 2025، بحسب التقدير الأولي الذي نشره في 1 ديسمبر مكتب الإحصاء الأوروبي «يوروستات» ومقره لوكسمبورغ. وبلغت الزيادة السنوية في أكتوبر 4.0%. ويعني التراجع بثلاثة أعشار نقطة مئوية أن الأسعار واصلت الارتفاع على أساس سنوي بوتيرة أبطأ.\n\nوتفسر الطاقة جانباً من التباطؤ. فقد ارتفعت أسعارها 18.1% سنوياً في نوفمبر بعد 21.0% في أكتوبر، وفق الأرقام التي نقلتها أيضاً وكالة فرانس برس. وتشمل هذه المعدلات الدول الإحدى والعشرين مجتمعة. ويظهر مجمع كيرشبرغ التجاري المصوّر في لوكسمبورغ جانباً من تجارة التجزئة، بينما يغطي المؤشر سلة أوسع بكثير من السلع والخدمات.",
+          "photoAlt": "طوابق مجمع كيرشبرغ التجاري في لوكسمبورغ تحت سقفه الزجاجي.",
+          "photoCaption": "صورة أرشيفية في 6 مارس 2025 من داخل مجمع كيرشبرغ التجاري في لوكسمبورغ. تصوير: TCsongor."
+        },
+        "zh-CN": {
+          "title": "欧元区11月通胀放缓，消费价格同比上涨3.7%",
+          "summary": "在使用欧元的21个国家，能源价格同比涨幅收窄，但仍远高于整体消费篮子的价格涨幅。",
+          "body": "总部位于卢森堡的欧盟统计局12月1日公布初步估计，欧元区11月消费价格较2025年11月上涨3.7%，10月同比涨幅为4.0%。涨幅回落0.3个百分点，意味着价格仍高于一年前，只是上涨速度放慢。\n\n能源是通胀放缓的部分原因。法新社也报道了这组数据：11月能源价格同比上涨18.1%，10月涨幅为21.0%。这些数字反映21个国家的整体情况。照片中的卢森堡基希贝格购物中心展示的是零售场景，这项指标所涵盖的商品和服务要广泛得多。",
+          "photoAlt": "卢森堡基希贝格购物中心的楼层和玻璃屋顶。",
+          "photoCaption": "资料照片摄于2025年3月6日，图为卢森堡基希贝格购物中心内部。摄影：TCsongor。"
+        },
+        "ru": {
+          "title": "Годовая инфляция в зоне евро замедлилась до 3,7% в ноябре",
+          "summary": "В 21 стране с единой валютой цены на энергию росли медленнее, но по-прежнему намного быстрее стоимости всей потребительской корзины.",
+          "body": "Потребительские цены в зоне евро в ноябре выросли на 3,7% по сравнению с ноябрём 2025 года. Такова предварительная оценка, опубликованная 1 декабря европейской статистической службой Eurostat, расположенной в Люксембурге. В октябре годовой рост составлял 4,0%. Снижение на три десятых процентного пункта означает, что год к году цены продолжили расти, хотя и медленнее.\n\nЗамедление отчасти связано с энергоносителями. Их цены выросли на 18,1% в годовом выражении в ноябре после 21,0% в октябре, как также сообщило агентство AFP. Показатели рассчитаны для 21 страны в совокупности. На фотографии торговой галереи Кирхберга в Люксембурге показана розничная торговля. Индекс охватывает гораздо более широкий круг товаров и услуг.",
+          "photoAlt": "Этажи торговой галереи Кирхберга в Люксембурге под стеклянной крышей.",
+          "photoCaption": "Архивный снимок от 6 марта 2025 года. Интерьер торговой галереи Кирхберга в Люксембурге. Фото: TCsongor."
+        },
+        "ko": {
+          "title": "유로존 11월 소비자물가 상승률 3.7%로 둔화",
+          "summary": "유로를 사용하는 21개국에서 에너지 가격 상승세가 둔화했지만, 상승률은 전체 소비 품목의 물가 상승률을 여전히 크게 웃돌았다.",
+          "body": "룩셈부르크에 본부를 둔 유럽연합 통계청(유로스타트)이 12월 1일 발표한 잠정치에 따르면 유로존의 11월 소비자물가는 2025년 11월보다 3.7% 올랐다. 10월의 전년 동월 대비 상승률은 4.0%였다. 상승률이 0.3%포인트 낮아졌다는 것은 물가가 1년 전보다 계속 오르되 그 속도가 느려졌다는 뜻이다.\n\n에너지가 둔화의 한 요인이었다. AFP도 보도한 통계에 따르면 에너지 가격의 전년 동월 대비 상승률은 10월 21.0%에서 11월 18.1%로 낮아졌다. 이 수치는 21개국 전체를 대상으로 한다. 사진은 룩셈부르크 키르히베르크 쇼핑센터의 소매 공간을 보여준다. 지수는 이보다 훨씬 폭넓은 상품과 서비스를 포괄한다.",
+          "photoAlt": "룩셈부르크 키르히베르크 쇼핑센터의 여러 층과 유리 지붕.",
+          "photoCaption": "2025년 3월 6일 자료 사진. 룩셈부르크 키르히베르크 쇼핑센터 내부. 사진: TCsongor."
+        }
+      }
+    }
+  ]
+}
