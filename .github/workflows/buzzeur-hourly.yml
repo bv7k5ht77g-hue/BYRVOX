@@ -1,64 +1,11 @@
 name: BUZZEUR · Édition horaire
 on:
-  workflow_dispatch:
-  # A change to the portal code exercises the same session on the hosted runner.
-  # Pushes are always diagnostics and never deliver an edition.
   push:
     branches: [main]
-    paths:
-      - '.github/workflows/buzzeur-hourly.yml'
-      - 'scripts/buzzeur_portal_session.py'
+  workflow_dispatch:
+  # Commissioning only; the Sites task supplies the regular hourly signal.
   schedule:
-    # One commissioning check, removed after its scheduled receipt.
     - cron: '14 2 1 12 *'
-      timezone: America/Toronto
-    - cron: '0 0 * * *'
-      timezone: America/Toronto
-    - cron: '0 1 * * *'
-      timezone: America/Toronto
-    - cron: '0 2 * * *'
-      timezone: America/Toronto
-    - cron: '0 3 * * *'
-      timezone: America/Toronto
-    - cron: '0 4 * * *'
-      timezone: America/Toronto
-    - cron: '0 5 * * *'
-      timezone: America/Toronto
-    - cron: '0 6 * * *'
-      timezone: America/Toronto
-    - cron: '0 7 * * *'
-      timezone: America/Toronto
-    - cron: '0 8 * * *'
-      timezone: America/Toronto
-    - cron: '0 9 * * *'
-      timezone: America/Toronto
-    - cron: '0 10 * * *'
-      timezone: America/Toronto
-    - cron: '0 11 * * *'
-      timezone: America/Toronto
-    - cron: '0 12 * * *'
-      timezone: America/Toronto
-    - cron: '0 13 * * *'
-      timezone: America/Toronto
-    - cron: '0 14 * * *'
-      timezone: America/Toronto
-    - cron: '0 15 * * *'
-      timezone: America/Toronto
-    - cron: '0 16 * * *'
-      timezone: America/Toronto
-    - cron: '0 17 * * *'
-      timezone: America/Toronto
-    - cron: '0 18 * * *'
-      timezone: America/Toronto
-    - cron: '0 19 * * *'
-      timezone: America/Toronto
-    - cron: '0 20 * * *'
-      timezone: America/Toronto
-    - cron: '0 21 * * *'
-      timezone: America/Toronto
-    - cron: '0 22 * * *'
-      timezone: America/Toronto
-    - cron: '0 23 * * *'
       timezone: America/Toronto
 
 permissions:
@@ -71,7 +18,10 @@ concurrency:
 
 jobs:
   edition:
-    if: github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'BUZZEUR clock ') ||
+       startsWith(github.event.head_commit.message, 'BUZZEUR test '))
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
@@ -83,7 +33,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/buzzeur_hourly.py
       - name: Vérifier les entrées de la rédaction en lecture seule
-        if: github.event_name == 'push'
+        if: startsWith(github.event.head_commit.message, 'BUZZEUR test ')
         env:
           GITHUB_TOKEN: ${{ github.token }}
           PYTHONPATH: scripts
@@ -99,3 +49,19 @@ jobs:
           existing = a.load_recent(now, "https://byrvox.today")
           print("Public deduplication entries read:", len(existing))
           PY
+  model-test:
+    if: startsWith(github.event.head_commit.message, 'BUZZEUR test model')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/buzzeur-gguf
+          key: buzzeur-llama-b12887-qwen3vl4b-1cd86af-v1
+      - name: Vérifier le modèle sur une image et une phrase synthétiques
+        run: python3 scripts/buzzeur_local_model.py --probe --cache "$RUNNER_TEMP/buzzeur-gguf"

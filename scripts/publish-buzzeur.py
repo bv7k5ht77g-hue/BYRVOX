@@ -244,8 +244,8 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None):
                 raise RequestFailure('Invalid approved edition')
             for rank in range(len(articles), 0, -1):
                 phase = 'preflight'
-                if before_rank is not None:
-                    before_rank(rank)
+                if before_rank is not None and before_rank(rank) is False:
+                    continue
                 phase = 'delivery'
                 receipt = request_json(origin + '/api/buzzeur/newswire', {'hour': hour, 'rank': rank})
                 status = receipt.get('status')

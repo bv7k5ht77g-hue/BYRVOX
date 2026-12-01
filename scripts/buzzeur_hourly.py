@@ -1,5 +1,7 @@
 """Run a BUZZEUR portal diagnostic on the hourly publishing runner."""
 import json
+import re
+import time
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -11,6 +13,20 @@ from buzzeur_portal_session import PortalError, PortalSession, REPO
 
 def scheduled_hour():
     event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+    if os.environ['GITHUB_EVENT_NAME'] == 'push':
+        title = event['head_commit']['message'].splitlines()[0]
+        if title.startswith('BUZZEUR clock '):
+            match = re.fullmatch(r'BUZZEUR clock (\d{4}-\d{2}-\d{2}T\d{2})', title)
+            if not match:
+                raise PortalError('invalid_scheduled_clock_signal')
+            hour = match[1]
+            slot = datetime.strptime(hour, '%Y-%m-%dT%H').replace(tzinfo=timezone.utc)
+            wait = (slot - datetime.now(timezone.utc)).total_seconds()
+            if wait > 900 or wait < -72 * 3600:
+                raise PortalError('scheduled_hour_outside_delivery_window')
+            if wait > 0:
+                time.sleep(wait)
+            return hour
     run_url = f"https://api.github.com/repos/{REPO}/actions/runs/{int(os.environ['GITHUB_RUN_ID'])}"
     request = Request(run_url, headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'],
                                        'User-Agent': 'BUZZEUR-hourly'})
