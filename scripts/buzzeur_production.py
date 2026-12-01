@@ -272,6 +272,11 @@ class Edition:
             raise PortalError('edition_hour_not_reached')
         approved_version = manifest.get('settingsVersion')
         known = self.known_preferences.get(approved_version)
+        if approved_version is None:
+            # Legacy two-field CMS manifests do not carry private settings.
+            # Continue enforcing the current owner configuration each rank.
+            approved_version = self.config['settings']['version']
+            known = content_preferences(self.config['settings']['value'])
         if not self.plans:
             for article in articles:
                 french = (article.get('translations') or {}).get('fr') or {}
