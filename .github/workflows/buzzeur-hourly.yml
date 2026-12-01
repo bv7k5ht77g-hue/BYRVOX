@@ -3,25 +3,19 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Commissioning only; the Sites task supplies the regular hourly signal.
-  schedule:
-    - cron: '14 2 1 12 *'
-      timezone: America/Toronto
 
 permissions:
   contents: write
   actions: read
 
-concurrency:
-  group: buzzeur-hourly-portal
-  cancel-in-progress: false
-
 jobs:
   edition:
+    concurrency:
+      group: buzzeur-hourly-portal
+      cancel-in-progress: false
     if: >-
       github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main' &&
-      (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'BUZZEUR clock ') ||
-       startsWith(github.event.head_commit.message, 'BUZZEUR test '))
+      (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'BUZZEUR clock '))
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
@@ -32,23 +26,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/buzzeur_hourly.py
-      - name: Vérifier les entrées de la rédaction en lecture seule
-        if: startsWith(github.event.head_commit.message, 'BUZZEUR test ')
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          PYTHONPATH: scripts
-        run: |
-          python3 - <<'PY'
-          import datetime
-          import buzzeur_approval as a
-          import buzzeur_editorial, buzzeur_run_report
-          now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H')
-          for path in ("/api/buzzeur/newswire","/api/buzzeur/feed?lang=fr&limit=1"):
-              data = a.read_api("https://byrvox.today", path)
-              print("Public BUZZEUR schema", path, sorted(data) if isinstance(data, dict) else "list")
-          existing = a.load_recent(now, "https://byrvox.today")
-          print("Public deduplication entries read:", len(existing))
-          PY
   model-test:
     if: startsWith(github.event.head_commit.message, 'BUZZEUR test model')
     runs-on: ubuntu-24.04
@@ -65,3 +42,28 @@ jobs:
           key: buzzeur-llama-b12887-qwen3vl4b-1cd86af-v1
       - name: Vérifier le modèle sur une image et une phrase synthétiques
         run: python3 scripts/buzzeur_local_model.py --probe --cache "$RUNNER_TEMP/buzzeur-gguf"
+  readback-test:
+    if: startsWith(github.event.head_commit.message, 'BUZZEUR test readback')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Relire un article existant sans livraison
+        env:
+          PYTHONPATH: scripts
+        run: |
+          python3 - <<'PY'
+          import runpy
+          publisher = runpy.run_path("scripts/publish-buzzeur.py")
+          origin = 'https://byrvox.today'
+          fr = publisher['request_json'](origin+'/api/buzzeur/feed?lang=fr&limit=1')['articles'][0]
+          article_id = fr['id']
+          versions = [publisher['verify_language'](lang, article_id, origin, False) for lang in publisher['LANGUAGES']]
+          for image in {entry['image'] for entry in versions}:
+              import urllib.parse
+              publisher['verify_image'](urllib.parse.urljoin(origin, image))
+          print("Previously published article verified:", article_id, len(versions), "languages; new articles: 0")
+          PY
