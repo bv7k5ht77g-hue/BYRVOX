@@ -1,6 +1,13 @@
 name: BUZZEUR · Édition horaire
 on:
   workflow_dispatch:
+  # A change to the portal code exercises the same session on the hosted runner.
+  # Pushes are always diagnostics and never deliver an edition.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/buzzeur-hourly.yml'
+      - 'scripts/buzzeur_portal_session.py'
   schedule:
     - cron: '0 0 * * *'
       timezone: America/Toronto
