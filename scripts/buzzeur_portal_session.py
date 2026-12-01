@@ -84,6 +84,22 @@ def register_proof(proof, hour):
     return commit
 
 
+def matched_plans(actual, expected):
+    if not isinstance(actual, list) or len(actual) != len(expected):
+        return False
+    by_id = {p.get('id'): p for p in actual if isinstance(p, dict)}
+    for plan in expected:
+        observed = by_id.get(plan['id'], {})
+        for field, wanted in plan.items():
+            got = observed.get(field)
+            if field == 'plannedFor' and wanted and got:
+                if timestamp(got, 'invalid_plan_timestamp') != timestamp(wanted, 'invalid_plan_timestamp'):
+                    return False
+            elif got != wanted:
+                return False
+    return True
+
+
 class PortalSession:
     def __init__(self, hour, origin=ORIGINS[0]):
         try:
@@ -198,7 +214,7 @@ class PortalSession:
         for receipt in candidates:
             if (any(receipt.get(k) != v for k, v in expected.items())
                     or type(receipt.get('settingsVersion')) is not int
-                    or receipt.get('detail') != detail or receipt.get('plans') != plans):
+                    or receipt.get('detail') != detail or not matched_plans(receipt.get('plans'), plans)):
                 continue
             updated = timestamp(receipt.get('updatedAt'), 'invalid_portal_receipt_timestamp')
             if not before - timedelta(seconds=60) <= updated <= after + timedelta(seconds=60):

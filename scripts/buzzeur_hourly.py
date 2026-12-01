@@ -1,4 +1,4 @@
-"""Run a BUZZEUR portal diagnostic on the hourly publishing runner."""
+"""Validate the BUZZEUR clock and run its diagnostic or authorized edition."""
 import json
 import re
 import time
@@ -34,6 +34,36 @@ def scheduled_hour():
     return created.astimezone(timezone.utc).strftime('%Y-%m-%dT%H')
 
 
+def preflight(hour):
+    from buzzeur_production import record_blocked
+    from buzzeur_run_report import save_report
+    try:
+        with PortalSession(hour) as session:
+            for _ in range(3):
+                config = session.config()
+                version = config['settings']['version']
+                if config['due'] and config['settings']['value']['enabled']:
+                    with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+                        print('edition_needed=true', file=output)
+                    print(json.dumps({'mode': 'eligibility', 'hour': hour, 'due': True, 'version': version}))
+                    return
+                try:
+                    receipt = session.report(version, 'automation', 'skipped',
+                                             'Créneau inactif ou agent en pause. Zéro sujet.', [])
+                except PortalError as exc:
+                    if exc.status == 409:
+                        continue
+                    raise
+                saved = save_report(hour, 'skipped', {'selected': 0}, [], [], [])
+                print(json.dumps({'mode':'edition', 'status':'skipped', 'hour':hour, 'due':config['due'],
+                                  'receipt':receipt, 'counts':saved['counts']}))
+                return
+            raise PortalError('settings_version_unstable')
+    except PortalError as exc:
+        print(json.dumps({'mode': 'edition', **record_blocked(hour, exc)}))
+        raise SystemExit(1) from None
+
+
 def main():
     # The only editorial entry point is the scheduler's exact empty clock commit.
     event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
@@ -55,7 +85,15 @@ def main():
         print(json.dumps({'mode': 'diagnostic', 'sessionClosed': True, 'articles': 0,
                           'manifests': 0, 'deliveryRequests': 0, **result}, ensure_ascii=False))
         return
+    phase = os.environ.get('BUZZEUR_PHASE')
+    if phase == 'preflight':
+        return preflight(hour)
     from buzzeur_production import run, record_blocked
+    if phase == 'preparation_failure':
+        print(json.dumps({'mode':'edition', **record_blocked(hour, PortalError('editorial_runtime_setup_failed'))}))
+        raise SystemExit(1)
+    if phase != 'edition':
+        raise PortalError('invalid_edition_phase')
     summary = None
     try:
         with PortalSession(hour) as session:

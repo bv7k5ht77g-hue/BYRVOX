@@ -1,9 +1,8 @@
 """Offline BUZZEUR English–Swahili translation and back-translation checks.
 
-Weights: HPLT (High Performance Language Technologies), HPLT MT v1.0 OPUS,
-https://huggingface.co/HPLT/translate-en-sw-v1.0-hplt_opus and
-https://huggingface.co/HPLT/translate-sw-en-v1.0-hplt_opus, CC BY 4.0
-(https://creativecommons.org/licenses/by/4.0/). We use the unmodified weights.
+Weights: Google MADLAD-400-3B-MT, Apache License 2.0, CTranslate2 int8
+conversion by Zoowr, https://huggingface.co/Zoowr/madlad400-3b-mt-ct2-int8.
+We use the unmodified converted weights and include the original license.
 Only 'prepare' downloads files. No article or private setting is sent anywhere.
 """
 import argparse
@@ -23,14 +22,15 @@ class TranslationError(RuntimeError):
     pass
 
 
-MODELS = {
-    'en-sw': ('2cdd1693a45d123c73b07677f94abb4d6c662b4a', 'model.safetensors',
-              '61c7e10271cfd5ff285d2113d8f4751df11ad84edc5ff76411052bdf5de2ff2b'),
-    'sw-en': ('f8567553f81176b1a1af2c68c1ee7f119e5687f4', 'pytorch_model.bin',
-              'ebf86ff92f984d5a1dc3f8fd23c28b7649b8a99324aa641997d84bab29195176'),
+REVISION = 'dc87a252892a42d835675f68543d574709d1d8f1'
+REPOSITORY = 'Zoowr/madlad400-3b-mt-ct2-int8'
+FILES = {
+    'config.json': (234, '5b74d87fd940afd7074813842dd5ca399fe288381e5a35d73fdef957cb6083b9'),
+    'model.bin': (2_950_208_324, '2725586867e4ed59b2d16ecdfb58ed80086c9d60084572e64afd8765d62cac3f'),
+    'shared_vocabulary.json': (5_733_100, '96a87e56790161e612568fd3a9917c3eb05100632dbda0eb0f202dfc1890d91d'),
+    'spiece.model': (4_427_844, 'ef11ac9a22c7503492f56d48dce53be20e339b63605983e9f27d2cd0e0f3922c'),
+    'LICENSE': (11_358, 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'),
 }
-FILES = ('README.md', 'config.json', 'generation_config.json', 'source.spm', 'target.spm',
-         'special_tokens_map.json', 'tokenizer_config.json', 'vocab.json')
 FIELDS = ('title', 'excerpt', 'body', 'alt', 'imageCredit')
 PROTECTED = re.compile(r'(https?://[^\s<>]+|©\s*[0-9]{4}|(?<!\w)CC(?:0| BY(?:-SA)?)(?: [0-9]\.[0-9])?(?!\w))')
 TOKEN = re.compile(r"[^\W\d_]+(?:[-’'][^\W\d_]+)*", re.UNICODE)
@@ -46,9 +46,9 @@ def check_time(deadline):
         raise TranslationError('sw_translation_deadline')
 
 
-def model_dir(direction):
+def model_dir():
     root = Path(os.environ.get('BUZZEUR_MT_DIR', Path.home() / '.cache' / 'buzzeur-mt'))
-    return root / direction / MODELS[direction][0]
+    return root / 'madlad400-3b' / REVISION
 
 
 def checksum(path):
@@ -60,58 +60,51 @@ def checksum(path):
 
 
 def prepare(deadline):
-    # Immutable revisions and an explicit allowlist keep each model below 245 MB.
-    for direction, (revision, weights, expected) in MODELS.items():
-        dest = model_dir(direction)
-        dest.mkdir(parents=True, exist_ok=True)
-        for name in (*FILES, weights):
-            check_time(deadline)
-            path = dest / name
-            bound = 230_000_000 if name == weights else (2_000_000 if name in ('vocab.json', 'source.spm', 'target.spm') else 100_000)
-            if path.is_file() and 0 < path.stat().st_size <= bound:
-                if name != weights or checksum(path) == expected:
-                    continue
-            url = f'https://huggingface.co/HPLT/translate-{direction}-v1.0-hplt_opus/resolve/{revision}/{name}'
-            with tempfile.NamedTemporaryFile(dir=dest, delete=False) as out:
-                temp = Path(out.name)
-            try:
-                with urllib.request.urlopen(url, timeout=30) as response, temp.open('wb') as out:
-                    total = 0
-                    while True:
-                        check_time(deadline)
-                        chunk = response.read(1024 * 1024)
-                        if not chunk:
-                            break
-                        total += len(chunk)
-                        if total > bound:
-                            raise TranslationError('sw_model_download_size')
-                        out.write(chunk)
-                if not total or (name == weights and checksum(temp) != expected):
-                    raise TranslationError('sw_model_download_integrity')
-                temp.replace(path)
-            finally:
-                temp.unlink(missing_ok=True)
+    dest = model_dir()
+    dest.mkdir(parents=True, exist_ok=True)
+    for name, (bound, expected) in FILES.items():
+        check_time(deadline)
+        path = dest / name
+        if path.is_file() and path.stat().st_size == bound and checksum(path) == expected:
+            continue
+        url = f'https://huggingface.co/{REPOSITORY}/resolve/{REVISION}/{name}'
+        with tempfile.NamedTemporaryFile(dir=dest, delete=False) as out:
+            temp = Path(out.name)
+        try:
+            digest = hashlib.sha256()
+            total = 0
+            with urllib.request.urlopen(url, timeout=45) as response, temp.open('wb') as out:
+                while True:
+                    check_time(deadline)
+                    chunk = response.read(4 * 1024 * 1024)
+                    if not chunk:
+                        break
+                    total += len(chunk)
+                    if total > bound:
+                        raise TranslationError('sw_model_download_size')
+                    digest.update(chunk)
+                    out.write(chunk)
+            if total != bound or digest.hexdigest() != expected:
+                raise TranslationError('sw_model_download_integrity')
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
 
 
-@lru_cache(maxsize=2)
-def model(direction):
-    os.environ['HF_HUB_OFFLINE'] = '1'
-    os.environ['HF_HUB_DISABLE_TELEMETRY'] = '1'
-    os.environ['TRANSFORMERS_OFFLINE'] = '1'
-    os.environ['TORCH_FORCE_WEIGHTS_ONLY_LOAD'] = '1'
+@lru_cache(maxsize=1)
+def model():
     try:
-        import torch
-        from transformers import MarianMTModel, MarianTokenizer
-        path = model_dir(direction)
-        _, weight, digest = MODELS[direction]
-        if not path.is_dir() or checksum(path / weight) != digest:
-            raise TranslationError('sw_model_integrity')
-        torch.set_num_threads(max(1, min(4, os.cpu_count() or 1)))
-        tokenizer = MarianTokenizer.from_pretrained(path, local_files_only=True)
-        # Each directory holds precisely one pinned weight format. PyTorch's
-        # restricted loader is forced for the upstream reverse-model checkpoint.
-        translator = MarianMTModel.from_pretrained(path, local_files_only=True).float().eval()
-        return torch, tokenizer, translator
+        import ctranslate2
+        import sentencepiece
+        path = model_dir()
+        for name, (size, digest) in FILES.items():
+            local = path / name
+            if local.stat().st_size != size or checksum(local) != digest:
+                raise TranslationError('sw_model_integrity')
+        tokenizer = sentencepiece.SentencePieceProcessor(model_file=str(path / 'spiece.model'))
+        translator = ctranslate2.Translator(str(path), device='cpu', compute_type='int8',
+                                            inter_threads=1, intra_threads=min(4, os.cpu_count() or 1))
+        return tokenizer, translator
     except (ImportError, OSError, ValueError, RuntimeError):
         raise TranslationError('sw_local_model_unavailable') from None
 
@@ -159,25 +152,28 @@ def validate(source, sw, back):
 
 def generation(texts, direction, deadline):
     check_time(deadline)
-    torch, tokenizer, translator = model(direction)
+    tokenizer, translator = model()
+    tag = {'en-sw': '<2sw>', 'sw-en': '<2en>'}[direction]
     results = []
     for index in range(0, len(texts), 4):
         check_time(deadline)
         batch = texts[index:index + 4]
-        tokens = tokenizer(batch, return_tensors='pt', padding=True, truncation=False)
-        width = int(tokens['input_ids'].shape[1])
+        tokens = [tokenizer.encode(tag + ' ' + text, out_type=str) + ['</s>'] for text in batch]
+        width = max(map(len, tokens))
         if width > 375:
             raise TranslationError('sw_segment_too_long')
-        max_new = min(460, max(30, math.ceil(2.5 * width) + 12))
-        with torch.inference_mode():
-            ids = translator.generate(**tokens, do_sample=False, num_beams=4, max_new_tokens=max_new,
-                                      max_time=max(1., deadline - time.monotonic()), early_stopping=True)
-        check_time(deadline)
-        for row in ids:
-            # A forced terminal token at the configured limit can conceal truncation.
-            if len(row) >= max_new + 1 and int(row[-2]) not in (tokenizer.eos_token_id, tokenizer.pad_token_id):
-                raise TranslationError('sw_generation_truncated')
-        results.extend(tokenizer.batch_decode(ids, skip_special_tokens=True))
+        cap = min(460, max(30, math.ceil(2.5 * width) + 12))
+        jobs = translator.translate_batch(tokens, beam_size=4, max_decoding_length=cap,
+                                          max_input_length=0, asynchronous=True)
+        for job in jobs:
+            while not job.done():
+                check_time(deadline)
+                time.sleep(.15)
+            check_time(deadline)
+            pieces = job.result().hypotheses[0]
+            if len(pieces) >= cap or '<unk>' in pieces:
+                raise TranslationError('sw_generation_incomplete')
+            results.append(tokenizer.decode([t for t in pieces if t not in ('<pad>', '</s>')]))
     return results
 
 
@@ -254,6 +250,6 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.mode == 'prepare':
         prepare(time.monotonic() + 420)
-        print('Pinned HPLT English–Swahili models are ready.')
+        print('Pinned MADLAD-400 local translation model is ready.')
     else:
         self_test()

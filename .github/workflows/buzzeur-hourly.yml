@@ -16,16 +16,56 @@ jobs:
     if: >-
       github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main' &&
       (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'BUZZEUR clock '))
-    runs-on: ubuntu-latest
-    timeout-minutes: 50
+    runs-on: ubuntu-24.04
+    timeout-minutes: 49
+    env:
+      BUZZEUR_EDITION_MODE: diagnostic
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Contrôler la liaison privée BUZZEUR
+      - name: Lire le calendrier BUZZEUR
+        id: gate
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          BUZZEUR_EDITION_MODE: diagnostic
+          BUZZEUR_PHASE: preflight
+        run: python3 scripts/buzzeur_hourly.py
+      - uses: actions/setup-python@v6
+        if: steps.gate.outputs.edition_needed == 'true'
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: scripts/buzzeur_swahili.py
+      - uses: actions/cache@v5
+        if: steps.gate.outputs.edition_needed == 'true'
+        with:
+          path: ${{ runner.temp }}/buzzeur-gguf
+          key: buzzeur-llama-b12887-qwen3vl4b-1cd86af-v1
+      - uses: actions/cache@v5
+        if: steps.gate.outputs.edition_needed == 'true'
+        with:
+          path: ${{ runner.temp }}/buzzeur-mt
+          key: buzzeur-madlad-3b-ct2-dc87a252-v1
+      - name: Préparer la traduction et la validation des photos
+        if: steps.gate.outputs.edition_needed == 'true'
+        env:
+          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
+        run: |
+          python -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
+          python scripts/buzzeur_swahili.py prepare
+      - name: Rédiger et livrer les rangs autorisés
+        id: edition
+        if: steps.gate.outputs.edition_needed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
+          BUZZEUR_PHASE: edition
+        run: python scripts/buzzeur_hourly.py
+      - name: Enregistrer un échec de préparation du runner
+        if: failure() && steps.gate.outputs.edition_needed == 'true' && steps.edition.outcome == 'skipped'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BUZZEUR_PHASE: preparation_failure
         run: python3 scripts/buzzeur_hourly.py
   model-test:
     if: startsWith(github.event.head_commit.message, 'BUZZEUR test model')
@@ -93,15 +133,14 @@ jobs:
       - uses: actions/cache@v5
         with:
           path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-hplt-2cdd1693-f8567553-v1
+          key: buzzeur-madlad-3b-ct2-dc87a252-v1
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - name: Installer les outils de traduction hors ligne
         run: |
           python3 -m venv "$RUNNER_TEMP/buzzeur-py"
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.28.1 huggingface-hub==0.34.4 tokenizers==0.13.3 safetensors==0.6.2 sentencepiece==0.2.1 sacremoses==0.1.1 pillow
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
       - name: Vérifier le sens, les quantités, les noms et la négation
         env:
           BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
