@@ -377,8 +377,11 @@ class Edition:
                 # Persist only a safe status code or known, non-sensitive outcome.
                 # Never log the body of an arbitrary HTTP error response.
                 message = item.get('error', '')
-                if isinstance(message, str) and re.fullmatch(r'HTTP [0-9]{3}', message):
-                    self.obstacles.append('delivery_http_' + message[-3:])
+                match = (re.fullmatch(r'HTTP ([0-9]{3})(?::([a-z][a-z0-9_-]{0,60}))?', message)
+                         if isinstance(message, str) else None)
+                if match:
+                    self.obstacles.append('delivery_http_' + match[1] +
+                                          ('_' + match[2] if match[2] else ''))
                 elif message == 'Writer reported no entry for approved rank':
                     self.obstacles.append('delivery_manifest_rank_missing')
                 elif message == 'Writer did not confirm this delivery':
