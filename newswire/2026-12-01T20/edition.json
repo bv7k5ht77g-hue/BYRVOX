@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-01T20",
+  "articles": [
+    {
+      "eventKey": "etats-unis-depenses-construction-octobre-2026",
+      "title": "États-Unis : les dépenses de construction rebondissent en octobre",
+      "category": "Économie",
+      "summary": "Les dépenses ont progressé de 1,7 % en octobre. La rénovation de logements a contribué à ce rebond, alors que les dépenses consacrées aux maisons individuelles neuves ont diminué.",
+      "body": "Les travaux réalisés aux États-Unis en octobre représentent 2 215,7 milliards de dollars en rythme annuel corrigé des variations saisonnières, selon le Census Bureau. Ce montant indique ce que représenterait une année au rythme d’octobre. Les dépenses ont augmenté de 1,7 % sur un mois après une baisse révisée à 1,2 % en septembre.\n\nLes dépenses de construction résidentielle privée ont progressé de 3,1 %. Reuters relève que la rénovation a porté cette hausse, tandis que les dépenses pour la construction de maisons individuelles neuves reculaient de 1,2 %. Un chantier de maison comme celui de la photographie illustre donc un segment qui a suivi une trajectoire différente de l’ensemble du logement.",
+      "photo": {
+        "subject": "chantier de maison",
+        "context": "États-Unis",
+        "capturedOn": "2024-02-10",
+        "download": "media/maison.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_framing.jpg",
+        "credit": "Wikideas1",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Vue aérienne d’un chantier de maison à ossature bois aux États-Unis.",
+        "caption": "Archive du 10 février 2024. La charpente en bois d’une maison en construction aux États-Unis, vue du ciel. Photo de Wikideas1."
+      },
+      "sources": [
+        {
+          "name": "U.S. Census Bureau",
+          "url": "https://www.census.gov/construction/c30/pdf/release.pdf",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/us-construction-spending-rebounds-october-home-renovations-rise-2026-12-01/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "US construction spending rebounds in October",
+          "summary": "Spending rose 1.7% in October. Home renovations contributed to the rebound while spending on new single-family homes fell.",
+          "body": "Construction work performed in the United States in October reached a seasonally adjusted annual rate of $2,215.7 billion, according to the Census Bureau. That figure shows what a full year at October’s pace would amount to. Spending rose 1.7% from the previous month after a revised 1.2% drop in September.\n\nPrivate residential construction spending rose 3.1%. Reuters reported that renovations drove the increase, while spending on new single-family homes fell 1.2%. A house under construction like the one pictured illustrates a segment that moved in a different direction from housing overall.",
+          "photoAlt": "Aerial view of a wood-frame house under construction in the United States.",
+          "photoCaption": "Archive photo from February 10, 2024. Aerial view of the timber framing of a house under construction in the United States. Photo by Wikideas1."
+        },
+        "es": {
+          "title": "El gasto en construcción repunta en Estados Unidos en octubre",
+          "summary": "El gasto aumentó un 1,7 % en octubre. Las reformas de viviendas contribuyeron al repunte, mientras que el gasto en casas unifamiliares nuevas disminuyó.",
+          "body": "Las obras ejecutadas en Estados Unidos en octubre alcanzaron un ritmo anual desestacionalizado de 2,2157 billones de dólares, según la Oficina del Censo. El importe indica cuánto se gastaría en un año al ritmo de octubre. El gasto subió un 1,7 % respecto al mes anterior tras una caída revisada al 1,2 % en septiembre.\n\nEl gasto privado en construcción residencial creció un 3,1 %. Según Reuters, las reformas impulsaron ese aumento, mientras que el gasto en casas unifamiliares nuevas cayó un 1,2 %. Una casa en obras como la de la fotografía ilustra así un segmento cuya evolución difirió de la del conjunto de la vivienda.",
+          "photoAlt": "Vista aérea de una casa con estructura de madera en construcción en Estados Unidos.",
+          "photoCaption": "Archivo del 10 de febrero de 2024. Estructura de madera de una casa en construcción en Estados Unidos, vista desde el aire. Foto de Wikideas1."
+        },
+        "ar": {
+          "title": "انتعاش الإنفاق على البناء في الولايات المتحدة في أكتوبر",
+          "summary": "ارتفع الإنفاق بنسبة 1.7% في أكتوبر. وأسهم تجديد المساكن في الانتعاش بينما انخفض الإنفاق على بناء المنازل الجديدة المخصصة لأسرة واحدة.",
+          "body": "بحسب مكتب الإحصاء الأميركي، بلغت قيمة أعمال البناء المنفذة في الولايات المتحدة في أكتوبر 2215.7 مليار دولار بمعدل سنوي معدل موسمياً. ويمثل الرقم ما ستبلغه الأعمال خلال سنة إذا استمرت وتيرة أكتوبر. وزاد الإنفاق 1.7% عن الشهر السابق بعد انخفاض بلغت نسبته المعدلة 1.2% في سبتمبر.\n\nارتفع إنفاق القطاع الخاص على البناء السكني 3.1%. وأفادت رويترز بأن أعمال التجديد دفعت الزيادة، بينما انخفض الإنفاق على بناء المنازل الجديدة المخصصة لأسرة واحدة بنسبة 1.2%. ويمثل منزل قيد الإنشاء كالذي يظهر في الصورة شريحة اتخذت مساراً مختلفاً عن سوق البناء السكني ككل.",
+          "photoAlt": "منظر جوي لمنزل بهيكل خشبي قيد الإنشاء في الولايات المتحدة.",
+          "photoCaption": "صورة أرشيفية من 10 فبراير 2024 تظهر من الجو هيكل منزل خشبي قيد الإنشاء في الولايات المتحدة. تصوير Wikideas1."
+        },
+        "zh-CN": {
+          "title": "美国10月建筑支出回升",
+          "summary": "10月建筑支出增长1.7%。住宅翻修推动了这次回升，而新建独栋住宅的支出有所下降。",
+          "body": "美国人口普查局数据显示，10月美国已完成建筑工程的价值经季节调整后折合年率为2.2157万亿美元。这一数字表示，若全年都保持10月的施工节奏，工程总值将达到多少。10月建筑支出环比增长1.7%，9月的降幅则修正为1.2%。\n\n私人住宅建筑支出增长3.1%。据路透社报道，住宅翻修推动了这次增长，而新建独栋住宅支出下降1.2%。照片中的住宅工地正是这一细分领域的例子，其走势与整体住宅建筑支出不同。",
+          "photoAlt": "从空中俯瞰美国一座正在施工的木结构住宅。",
+          "photoCaption": "资料照片，摄于2024年2月10日。从空中可见美国一座在建住宅的木框架。摄影：Wikideas1。"
+        },
+        "ru": {
+          "title": "Расходы на строительство в США восстановились в октябре",
+          "summary": "В октябре расходы выросли на 1,7%. Ремонты жилья способствовали подъёму, тогда как затраты на новые односемейные дома снизились.",
+          "body": "По данным Бюро переписи населения США, стоимость строительных работ в октябре составила 2 215,7 млрд долларов в пересчёте на год с учётом сезонных колебаний. Показатель отражает объём работ за полный год при сохранении октябрьских темпов. Расходы выросли на 1,7% за месяц после сентябрьского снижения, которое по уточнённым данным составило 1,2%.\n\nРасходы частного сектора на жилищное строительство выросли на 3,1%. Как сообщает Reuters, рост обеспечили ремонты, а затраты на новые односемейные дома упали на 1,2%. Стройплощадка на фотографии иллюстрирует сегмент, динамика которого отличалась от общей тенденции в жилищном строительстве.",
+          "photoAlt": "Вид с воздуха на строящийся каркасный дом в США.",
+          "photoCaption": "Архивный снимок от 10 февраля 2024 года. Деревянный каркас строящегося дома в США, вид с воздуха. Фото Wikideas1."
+        },
+        "ko": {
+          "title": "미국 10월 건설 지출 반등…주택 개보수가 증가 견인",
+          "summary": "10월 미국 건설 지출이 1.7% 증가했다. 주택 개보수가 반등에 기여한 반면 신축 단독주택에 대한 지출은 줄었다.",
+          "body": "미국 인구조사국에 따르면 10월 미국에서 진행된 건설 공사의 가치는 계절 조정 연율로 2조 2157억 달러였다. 이는 10월의 공사 속도가 1년간 이어질 경우의 금액이다. 전월 대비 건설 지출은 1.7% 늘었다. 9월 감소율은 1.2%로 수정됐다.\n\n민간 주거용 건설 지출은 3.1% 증가했다. 로이터에 따르면 개보수가 증가를 이끈 반면 신축 단독주택에 대한 지출은 1.2% 감소했다. 사진 속 주택 공사 현장은 주거용 건설 전체와 다른 흐름을 보인 부문의 한 예다.",
+          "photoAlt": "미국에서 공사 중인 목조 주택의 항공 사진.",
+          "photoCaption": "2024년 2월 10일 촬영한 자료 사진. 미국에서 건설 중인 주택의 목조 골조를 공중에서 바라본 모습. 사진 Wikideas1."
+        }
+      }
+    },
+    {
+      "eventKey": "estonie-suspension-passages-routiers-russie-decembre-2026",
+      "title": "L’Estonie suspend les passages routiers à sa frontière avec la Russie",
+      "category": "Europe",
+      "summary": "Depuis le 1er décembre, les piétons et les véhicules ne peuvent plus franchir les postes routiers entre les deux pays. Tallinn réexaminera la mesure après six mois.",
+      "body": "À Narva, le poste-frontière qui donne accès au pont de l’Amitié a fermé lundi. Depuis le mardi 1er décembre, la suspension décidée par l’Estonie concerne tous ses points de passage routiers avec la Russie. D’après le gouvernement estonien et le média public ERR, elle vaut aussi bien pour les personnes à pied que pour les véhicules.\n\nLe gouvernement invoque la sécurité nationale et prévoit de réexaminer sa décision après six mois. Cette échéance ne fixe donc pas de date de réouverture. Des voyageurs qui empruntaient cette frontière pour voir leurs proches ont expliqué à Reuters que les détours rendraient leurs visites plus difficiles.",
+      "photo": {
+        "subject": "poste-frontière",
+        "context": "Narva",
+        "capturedOn": "2013-07-01",
+        "download": "media/narva.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Border_station_in_Narva.jpg",
+        "credit": "Bernt Rostad",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Le poste-frontière de Narva vu depuis la place Pierre en Estonie.",
+        "caption": "Archive du 1er juillet 2013. Le poste-frontière de Narva vu depuis la place Pierre, en Estonie. Photo de Bernt Rostad."
+      },
+      "sources": [
+        {
+          "name": "Gouvernement estonien",
+          "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border",
+          "publishedAt": "2026-11-20"
+        },
+        {
+          "name": "ERR",
+          "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Estonia suspends road crossings on its border with Russia",
+          "summary": "Since December 1, neither pedestrians nor vehicles can cross at the road checkpoints between the two countries. Tallinn will review the measure after six months.",
+          "body": "In Narva, the border checkpoint leading to the Friendship Bridge closed on Monday. As of Tuesday, December 1, Estonia’s suspension applies to all its road crossings with Russia. According to the Estonian government and public broadcaster ERR, the measure covers people on foot as well as vehicles.\n\nThe government cited national security and plans to review its decision after six months. That review sets no date for reopening. Travelers who used the border to see relatives told Reuters that the detours would make visits harder.",
+          "photoAlt": "The Narva border checkpoint seen from Peter’s Square in Estonia.",
+          "photoCaption": "Archive photo from July 1, 2013. The Narva border checkpoint seen from Peter’s Square in Estonia. Photo by Bernt Rostad."
+        },
+        "es": {
+          "title": "Estonia suspende los cruces por carretera en su frontera con Rusia",
+          "summary": "Desde el 1 de diciembre, ni peatones ni vehículos pueden pasar por los puestos fronterizos de carretera entre ambos países. Tallin revisará la medida al cabo de seis meses.",
+          "body": "En Narva, el puesto fronterizo que da acceso al puente de la Amistad cerró el lunes. Desde el martes 1 de diciembre, la suspensión decidida por Estonia abarca todos sus pasos por carretera con Rusia. Según el Gobierno estonio y el medio público ERR, se aplica tanto a los peatones como a los vehículos.\n\nEl Gobierno invoca la seguridad nacional y prevé revisar la decisión después de seis meses. Ese plazo no fija una fecha de reapertura. Viajeros que cruzaban la frontera para ver a sus familiares explicaron a Reuters que los rodeos dificultarían sus visitas.",
+          "photoAlt": "El puesto fronterizo de Narva visto desde la plaza de Pedro, en Estonia.",
+          "photoCaption": "Archivo del 1 de julio de 2013. El puesto fronterizo de Narva visto desde la plaza de Pedro, en Estonia. Foto de Bernt Rostad."
+        },
+        "ar": {
+          "title": "إستونيا تعلّق العبور من المنافذ البرية على حدودها مع روسيا",
+          "summary": "منذ الأول من ديسمبر، لم يعد بإمكان المشاة والمركبات اجتياز المعابر الحدودية على الطرق بين البلدين. وستراجع تالين الإجراء بعد ستة أشهر.",
+          "body": "في نارفا، أُغلق يوم الاثنين المعبر الحدودي المؤدي إلى جسر الصداقة. واعتباراً من الثلاثاء الأول من ديسمبر، شمل قرار التعليق الإستوني جميع المعابر على الطرق مع روسيا. وبحسب الحكومة الإستونية وهيئة البث العامة ERR، يشمل الإجراء المشاة والمركبات على حد سواء.\n\nوعزت الحكومة الإجراء إلى اعتبارات الأمن القومي، وتعتزم مراجعة قرارها بعد ستة أشهر. ولا تحدد هذه المهلة موعداً لإعادة الفتح. وقال مسافرون اعتادوا عبور الحدود لزيارة أقاربهم لرويترز إن اضطرارهم إلى سلوك طرق أطول سيصعّب الزيارات.",
+          "photoAlt": "معبر نارفا الحدودي كما يبدو من ساحة بطرس في إستونيا.",
+          "photoCaption": "صورة أرشيفية من 1 يوليو 2013 لمعبر نارفا الحدودي من ساحة بطرس في إستونيا. تصوير بيرنت روستاد."
+        },
+        "zh-CN": {
+          "title": "爱沙尼亚暂停与俄罗斯之间的公路口岸通行",
+          "summary": "自12月1日起，行人和车辆均不能通过两国之间的公路口岸。爱沙尼亚政府将在六个月后重新评估这一措施。",
+          "body": "在纳尔瓦，通往友谊桥的边境检查站已于周一关闭。从12月1日周二起，爱沙尼亚的暂停通行措施覆盖其与俄罗斯之间的所有公路口岸。爱沙尼亚政府和公共广播机构ERR表示，措施同时适用于行人和车辆。\n\n政府以国家安全为由采取这项措施，计划六个月后重新评估。这一期限并未确定口岸重开的日期。以往经此过境探亲的旅客告诉路透社，今后需要绕行，探亲将更加困难。",
+          "photoAlt": "从爱沙尼亚彼得广场望向纳尔瓦边境检查站。",
+          "photoCaption": "资料照片，摄于2013年7月1日。从爱沙尼亚彼得广场望向纳尔瓦边境检查站。摄影：Bernt Rostad。"
+        },
+        "ru": {
+          "title": "Эстония приостановила пересечение границы с Россией через автомобильные пункты пропуска",
+          "summary": "С 1 декабря через автомобильные пункты пропуска между двумя странами нельзя проехать или пройти пешком. Через шесть месяцев Таллин пересмотрит меру.",
+          "body": "В Нарве пункт пропуска, ведущий к мосту Дружбы, закрылся в понедельник. Со вторника, 1 декабря, решение Эстонии распространяется на все её автомобильные пункты пропуска на границе с Россией. По данным эстонского правительства и общественного вещателя ERR, оно касается и пешеходов, и транспорта.\n\nПравительство объяснило решение интересами национальной безопасности и намерено пересмотреть его через шесть месяцев. Конкретная дата открытия границы не установлена. Путешественники, пересекавшие границу для встреч с родственниками, рассказали Reuters, что объездные маршруты осложнят такие поездки.",
+          "photoAlt": "Вид на пограничный пункт в Нарве с Петровской площади в Эстонии.",
+          "photoCaption": "Архивное фото от 1 июля 2013 года. Вид на пограничный пункт в Нарве с Петровской площади в Эстонии. Фото Бернта Ростада."
+        },
+        "ko": {
+          "title": "에스토니아, 러시아와의 도로 국경 통행 중단",
+          "summary": "12월 1일부터 보행자와 차량 모두 양국 간 도로 검문소를 통과할 수 없게 됐다. 에스토니아 정부는 6개월 뒤 이 조치를 재검토한다.",
+          "body": "나르바에서는 우정의 다리로 이어지는 국경 검문소가 월요일에 문을 닫았다. 12월 1일 화요일부터 에스토니아의 통행 중단 조치는 러시아와 연결되는 모든 도로 검문소에 적용된다. 에스토니아 정부와 공영방송 ERR에 따르면 보행자와 차량이 모두 대상이다.\n\n정부는 국가 안보를 이유로 들었으며 6개월 뒤 결정을 재검토할 계획이다. 이는 재개방 날짜를 정한 것은 아니다. 가족을 만나기 위해 이 국경을 오가던 여행자들은 우회해야 하는 만큼 방문이 어려워질 것이라고 로이터에 말했다.",
+          "photoAlt": "에스토니아 페테르 광장에서 바라본 나르바 국경 검문소.",
+          "photoCaption": "2013년 7월 1일 촬영한 자료 사진. 에스토니아 페테르 광장에서 바라본 나르바 국경 검문소. 사진 베른트 로스타드."
+        }
+      }
+    }
+  ]
+}
