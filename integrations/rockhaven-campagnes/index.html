@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Campagnes AGUAVA et TAKTIBOOM</title>
+<style>
+:root { font: 16px/1.5 system-ui, sans-serif; color:#182625; background:#eef2ef; --line:#d7dfda; --muted:#4e6159; --green:#214c3e }
+* { box-sizing:border-box } body { margin:0 } button,input,select { font:inherit }
+header,main,footer { max-width:1280px; margin:auto; padding-inline:clamp(1rem,4vw,3rem) }
+header { padding-top:clamp(2rem,5vw,4rem); padding-bottom:1.45rem }
+header p,footer,.hint { color:var(--muted) } h1 { font-size:clamp(1.9rem,4.4vw,3.25rem); letter-spacing:-.047em; line-height:1.06; margin:.2rem 0 .55rem }
+h2 { font-size:1.2rem; letter-spacing:-.02em; margin:0 } p { margin:.4rem 0 }
+main { display:grid; grid-template-columns:minmax(315px,390px) minmax(0,1fr); gap:1.15rem; align-items:start }
+.panel { background:#fff; border:1px solid var(--line); border-radius:18px; padding:clamp(1rem,2vw,1.5rem) } .workspace { background:#f8faf8 }
+.fieldset,.field { display:grid; min-width:0 } .fieldset { gap:.85rem; margin-top:1rem } .field { gap:.28rem }
+.row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem } label { font-size:.9rem; font-weight:650 } .hint { font-size:.84rem }
+input:not([type=checkbox]),select { min-height:44px; min-width:0; width:100%; border:1px solid #adbcb3; border-radius:9px; padding:.53rem .72rem; background:#fff; color:inherit }
+select { appearance:none; padding-right:2rem; background:linear-gradient(45deg,transparent 50%,#376250 50%) calc(100% - 17px) 49%/5px 5px no-repeat,linear-gradient(135deg,#376250 50%,transparent 50%) calc(100% - 12px) 49%/5px 5px no-repeat,#fff }
+input[type=color] { padding:.3rem } input[type=checkbox] { accent-color:var(--green); width:1.1rem; height:1.1rem } input:disabled { opacity:.55 }
+.check { display:flex; align-items:center; gap:.5rem; min-height:44px }
+details { border-top:1px solid var(--line); padding-top:.85rem } summary { cursor:pointer; font-weight:650 } #prices { margin-top:.6rem }
+.preview-heading,.actions { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem } .preview-heading { justify-content:space-between }
+.chip { border:1px solid var(--line); border-radius:50px; padding:.22rem .65rem; font-size:.81rem; font-weight:650 }
+.stage { background:#e4ebe5; border-radius:13px; margin-block:1rem; padding:clamp(.55rem,2vw,1rem); display:grid; place-items:center }
+canvas { display:block; max-width:100%; width:100%; height:auto; border-radius:8px } canvas.square { max-width:450px }
+.actions button { min-height:44px; border:1px solid var(--green); border-radius:9px; padding:.54rem .85rem; font-weight:650; background:var(--green); color:white; cursor:pointer }
+.actions button+button { background:white; color:var(--green) } button:hover { filter:brightness(1.15) } a { color:var(--green); text-underline-offset:.22em }
+footer { padding-block:1.5rem 2rem; font-size:.9rem } :focus-visible { outline:3px solid #126b58; outline-offset:3px } [hidden] { display:none!important }
+@media(max-width:820px) { main { grid-template-columns:minmax(0,1fr) } }
+.live-link { margin-top:1.15rem } .live-link input { font-size:.86rem } .live-link a { width:fit-content }
+</style>
+</head>
+<body>
+<header>
+  <h1>Campagnes AGUAVA et TAKTIBOOM</h1>
+  <p>Préparez une annonce par marché et prévisualisez les couleurs des fêtes et des saisons.</p>
+</header>
+<main>
+  <form id="editor" class="panel">
+    <h2>Création publicitaire</h2>
+    <div class="fieldset">
+      <div class="field"><label for="brand">Annonceur</label><select id="brand"><option value="aguava">AGUAVA</option><option value="taktiboom">TAKTIBOOM</option></select></div>
+      <div class="field" id="product-field"><label for="product">Produit AGUAVA</label><select id="product"></select></div>
+      <div class="row">
+        <div class="field"><label for="market">Marché de l’aperçu</label><select id="market"></select></div>
+        <div class="field"><label for="format">Format</label><select id="format"><option value="wide">Horizontal</option><option value="square">Carré</option></select></div>
+        <div class="field"><label for="theme">Thème</label><select id="theme"><option value="auto">Calendrier automatique</option></select></div>
+        <div class="field"><label for="date">Date de l’aperçu</label><input id="date" type="date" min="2000-01-01" max="2199-12-31" required></div>
+        <label class="check"><input type="checkbox" id="custom"> Fond personnalisé</label>
+        <div class="field"><label for="background">Couleur du fond</label><input id="background" type="color" value="#284c45" disabled></div>
+      </div>
+      <details>
+        <summary>Prix approuvés par devise</summary>
+        <p id="price-help" class="hint">Une devise vide masque le prix pour le marché concerné.</p>
+        <div class="row" id="prices"></div>
+      </details>
+    </div>
+  </form>
+  <section class="panel workspace" aria-labelledby="preview-heading">
+    <div class="preview-heading"><h2 id="preview-heading">Aperçu de l’annonce</h2><span class="chip" id="preview-meta" role="status"></span></div>
+    <div class="stage"><canvas id="banner" width="1200" height="400" role="img" aria-label="Aperçu de l’annonce"></canvas></div>
+    <div class="actions">
+      <button type="button" id="download">Télécharger le PNG</button>
+      <button type="button" id="copy-image">Copier l’adresse de l’image</button>
+      <a id="destination" target="_blank" rel="noopener noreferrer">Ouvrir la destination</a>
+    </div>
+    <div class="field live-link"><label for="image-link">Adresse de l’image à coller dans Rockhaven One</label><input id="image-link" type="url" readonly spellcheck="false"><a id="online-preview" target="_blank" rel="noopener noreferrer">Ouvrir l’image publique</a></div><p id="status" class="hint" role="status">Le lien adapte la saison et la devise à la consultation. Les prix renseignés figurent dans l’adresse générée.</p>
+  </section>
+</main>
+<footer>Dans Rockhaven One, choisissez Campagne publicitaire puis collez l’adresse de l’image et le lien de destination dans l’emplacement choisi.</footer>
+<script id="campaign-core">(function () {
+  "use strict";
+
+  const themes = Object.freeze(Object.fromEntries([
+    ["classic", "Signature", "#102126", "#FFFFFF", "#73E6D1", "#193942"],
+    ["christmas", "Noël", "#142B24", "#FFF9E9", "#FFDC95", "#234435"],
+    ["new-year", "Nouvel An", "#191A36", "#FFF7E4", "#FFD781", "#323354"],
+    ["valentine", "Saint-Valentin", "#511C38", "#FFF4F8", "#FFBBD3", "#742F52"],
+    ["easter", "Pâques", "#E8E1FA", "#281549", "#5B299F", "#D8CDF4"],
+    ["spring", "Printemps", "#DFEEDD", "#1D4027", "#315D3B", "#CDDFC8"],
+    ["summer", "Été", "#FDE5B7", "#3B280B", "#914300", "#FACF8B"],
+    ["fall", "Automne", "#481F19", "#FFF4E2", "#FFD197", "#6B3225"],
+    ["winter", "Hiver", "#132D46", "#F4FAFF", "#ACE4FF", "#214462"],
+  ].map(([id, label, bg, text, accent, fill]) => [
+    id, Object.freeze({ id, label, bg, text, accent, fill }),
+  ])));
+
+  const markets = Object.freeze({
+    CA: "CAD", US: "USD", FR: "EUR", HT: "HTG", GB: "GBP", DO: "DOP",
+    DE: "EUR", ES: "EUR", IT: "EUR", BE: "EUR", NL: "EUR", IE: "EUR",
+    PT: "EUR", GP: "EUR", MQ: "EUR", CH: "CHF", BR: "BRL", MX: "MXN",
+    AU: "AUD", NZ: "NZD", JM: "JMD", CL: "CLP", CN: "CNY", JP: "JPY", KR: "KRW",
+  });
+  const currencies = new Set(Object.values(markets));
+  const millisecondsPerDay = 86_400_000;
+
+  function calendarDate(date, timeZone) {
+    if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) {
+      const parsed = new Date(date + "T00:00:00Z");
+      if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date) {
+        throw new RangeError("Date du calendrier invalide");
+      }
+      const [year, month, day] = date.split("-").map(Number);
+      return { year, month, day };
+    }
+    const timestamp = date instanceof Date ? date : new Date(date);
+    if (!Number.isFinite(timestamp.getTime())) {
+      throw new RangeError("Date du calendrier invalide");
+    }
+    const formatter = new Intl.DateTimeFormat("en-CA", {
+      day: "numeric", month: "numeric", year: "numeric", timeZone,
+    });
+    return Object.fromEntries(
+      formatter.formatToParts(timestamp)
+        .filter(({ type }) => type !== "literal")
+        .map(({ type, value }) => [type, Number(value)]),
+    );
+  }
+
+  function easterDate(year) {
+    // Gregorian computus (Meeus/Jones/Butcher).
+    const lunarCycle = year % 19;
+    const century = Math.floor(year / 100);
+    const yearInCentury = year % 100;
+    const leapCenturies = Math.floor(century / 4);
+    const solarCorrection = Math.floor((century + 8) / 25);
+    const lunarCorrection = Math.floor((century - solarCorrection + 1) / 3);
+    const epact = (19 * lunarCycle + century - leapCenturies - lunarCorrection + 15) % 30;
+    const weekdays = (32 + 2 * (century % 4) + 2 * Math.floor(yearInCentury / 4)
+      - epact - yearInCentury % 4) % 7;
+    const correction = Math.floor((lunarCycle + 11 * epact + 22 * weekdays) / 451);
+    const date = epact + weekdays - 7 * correction + 114;
+    return Date.UTC(year, Math.floor(date / 31) - 1, date % 31 + 1);
+  }
+
+  function automaticTheme({ year, month, day }) {
+    if (month === 12) return day <= 25 ? "christmas" : "new-year";
+    if (month === 1 && day <= 7) return "new-year";
+    if (month === 2 && day <= 14) return "valentine";
+
+    const dayNumber = Date.UTC(year, month - 1, day);
+    const easter = easterDate(year);
+    if (dayNumber >= easter - 14 * millisecondsPerDay && dayNumber <= easter) {
+      return "easter";
+    }
+
+    if (month < 3) return "winter";
+    if (month < 6) return "spring";
+    if (month < 9) return "summer";
+    return "fall";
+  }
+
+  function rgbValues(hex) {
+    return hex.slice(1).match(/.{2}/g).map((pair) => Number.parseInt(pair, 16));
+  }
+
+  function relativeLuminance(hex) {
+    const [red, green, blue] = rgbValues(hex).map((value) => {
+      const channel = value / 255;
+      return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * red + 0.7152 * green + 0.0722 * blue;
+  }
+
+  function blendHex(background, foreground, weight) {
+    const front = rgbValues(foreground);
+    const blend = rgbValues(background).map((value, index) =>
+      Math.round(value * (1 - weight) + front[index] * weight).toString(16).padStart(2, "0"),
+    );
+    return "#" + blend.join("").toUpperCase();
+  }
+
+  function resolveTheme(date = new Date(), mode = "auto", timeZone = "America/Toronto", customColor) {
+    const themeId = mode === "auto" ? automaticTheme(calendarDate(date, timeZone)) : mode;
+    const palette = Object.hasOwn(themes, themeId) ? themes[themeId] : themes.classic;
+    if (typeof customColor !== "string" || !/^#[\dA-Fa-f]{6}$/.test(customColor)) return palette;
+
+    const bg = customColor.toUpperCase();
+    const luminance = relativeLuminance(bg);
+    const blackContrast = (luminance + 0.05) / 0.05;
+    const whiteContrast = 1.05 / (luminance + 0.05);
+    const text = blackContrast >= whiteContrast ? "#000000" : "#FFFFFF";
+    return { ...palette, bg, text, accent: text, fill: blendHex(bg, text, 0.08) };
+  }
+
+  function currencyForMarket(market) {
+    const key = typeof market === "string" ? market.trim().toUpperCase() : "";
+    return Object.hasOwn(markets, key) ? markets[key] : null;
+  }
+
+  function marketFromLocale(locale) {
+    try {
+      // Explicit region subtags keep a language preference from guessing a market.
+      const region = new Intl.Locale(locale).region ?? null;
+      return currencyForMarket(region) ? region : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function formatPrice(amounts, currency, locale = "fr-CA") {
+    if (!currencies.has(currency) || !amounts || !Object.hasOwn(amounts, currency)) return null;
+    const value = amounts[currency];
+    if (typeof value !== "string" && typeof value !== "number") return null;
+    const normalized = String(value).trim().replace(",", ".");
+    if (!/^\d{1,9}(?:\.\d+)?$/.test(normalized)) return null;
+
+    try {
+      const formatter = new Intl.NumberFormat(locale, { style: "currency", currency });
+      const precision = formatter.resolvedOptions().maximumFractionDigits;
+      const fraction = normalized.split(".")[1] ?? "";
+      if (fraction.replace(/0+$/, "").length > precision) return null;
+      return formatter.format(Number(normalized));
+    } catch {
+      return null;
+    }
+  }
+
+  const api = Object.freeze({
+    themes, markets, resolveTheme, currencyForMarket, marketFromLocale, formatPrice,
+  });
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  else window.RockhavenCampaign = api;
+}());
+</script>
+<script id="banner-core">(function attachBanner(root) {
+  const fontFamily = 'system-ui, sans-serif';
+  const defaultPalette = {
+    background: '#153940',
+    foreground: '#ffffff',
+    accent: '#e5f58b',
+    accentForeground: '#152625',
+  };
+
+  function textValue(value) {
+    return String(value ?? '').trim().replace(/\s+/g, ' ');
+  }
+
+  function setFont(context, size, weight) {
+    context.font = `${weight} ${size}px ${fontFamily}`;
+  }
+
+  function truncate(context, value, width, forceEllipsis = false) {
+    if (!forceEllipsis && context.measureText(value).width <= width) return value;
+    const points = Array.from(value);
+    while (points.length && context.measureText(`${points.join('').trimEnd()}…`).width > width) {
+      points.pop();
+    }
+    return `${points.join('').trimEnd()}…`;
+  }
+
+  function makeLines(context, value, width, maxLines) {
+    const words = value.split(' ');
+    const lines = [];
+    let line = '';
+    for (const word of words) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && context.measureText(next).width > width) {
+        lines.push(truncate(context, line, width));
+        if (lines.length === maxLines) {
+          lines[lines.length - 1] = truncate(context, line, width, true);
+          return lines;
+        }
+        line = word;
+      } else {
+        line = next;
+      }
+    }
+    lines.push(truncate(context, line, width));
+    return lines;
+  }
+
+  function writeLines(context, value, x, y, width, lineHeight, maxLines) {
+    const lines = value ? makeLines(context, value, width, maxLines) : [];
+    for (const [index, line] of lines.entries()) context.fillText(line, x, y + index * lineHeight);
+    return y + lines.length * lineHeight;
+  }
+
+  function roundFill(context, x, y, width, height, radius) {
+    context.beginPath();
+    context.roundRect(x, y, width, height, radius);
+    context.fill();
+  }
+
+  function drawTexture(context, width, height, palette, square) {
+    context.save();
+    context.globalAlpha = 0.11;
+    context.fillStyle = palette.accent;
+    context.beginPath();
+    context.ellipse(width * 0.94, height * 0.20, width * 0.43, height * 0.82, -0.52, 0, Math.PI * 2);
+    context.fill();
+    context.globalAlpha = 0.13;
+    context.strokeStyle = palette.accent;
+    context.lineWidth = square ? 3 : 2;
+    context.beginPath();
+    context.ellipse(width * 0.96, height * 0.13, width * 0.49, height * 0.86, -0.52, 0, Math.PI * 2);
+    context.stroke();
+    context.restore();
+  }
+
+  function drawImage(context, image, panel, palette) {
+    context.save();
+    context.globalAlpha = 0.12;
+    context.fillStyle = palette.foreground;
+    roundFill(context, panel.x, panel.y, panel.width, panel.height, 24);
+    context.restore();
+
+    const inset = Math.min(panel.width, panel.height) * 0.05;
+    const scale = Math.min((panel.width - 2 * inset) / image.naturalWidth,
+      (panel.height - 2 * inset) / image.naturalHeight);
+    const width = image.naturalWidth * scale;
+    const height = image.naturalHeight * scale;
+    context.drawImage(image, panel.x + (panel.width - width) / 2,
+      panel.y + (panel.height - height) / 2, width, height);
+  }
+
+  function draw(canvas, options = {}) {
+    const context = canvas.getContext('2d');
+    if (!context || !canvas.width || !canvas.height) throw new Error('Le format de la bannière est indisponible.');
+
+    const square = canvas.width <= canvas.height * 1.3;
+    const width = square ? 1080 : 1200;
+    const height = square ? 1080 : 400;
+    const padding = square ? 64 : 42;
+    const palette = { ...defaultPalette, ...options.palette };
+    const brand = textValue(options.brand);
+    const title = textValue(options.title);
+    const subtitle = textValue(options.subtitle);
+    const price = textValue(options.priceLabel);
+    const cta = textValue(options.cta);
+    const badge = textValue(options.badge);
+    const image = options.image;
+    const hasImage = Boolean(image?.complete && image.naturalWidth > 0 && image.naturalHeight > 0);
+
+    context.save();
+    context.scale(canvas.width / width, canvas.height / height);
+    context.textAlign = 'left';
+    context.textBaseline = 'top';
+    context.fillStyle = palette.background;
+    context.fillRect(0, 0, width, height);
+    drawTexture(context, width, height, palette, square);
+
+    if (hasImage) {
+      const panel = square
+        ? { x: padding, y: 130, width: width - padding * 2, height: 340 }
+        : { x: 756, y: 93, width: 402, height: 265 };
+      drawImage(context, image, panel, palette);
+    }
+
+    const top = square ? 64 : 36;
+    context.fillStyle = palette.accent;
+    setFont(context, square ? 25 : 18, 750);
+    if (brand) context.fillText(truncate(context, brand, width * 0.43), padding, top);
+    if (badge) {
+      setFont(context, square ? 21 : 15, 650);
+      const badgeText = truncate(context, badge, width * 0.36);
+      const badgeWidth = context.measureText(badgeText).width + (square ? 38 : 28);
+      const badgeHeight = square ? 45 : 32;
+      const left = width - padding - badgeWidth;
+      context.fillStyle = palette.accent;
+      roundFill(context, left, top - 4, badgeWidth, badgeHeight, badgeHeight / 2);
+      context.fillStyle = palette.accentForeground;
+      context.fillText(badgeText, left + (square ? 19 : 14), top + (square ? 6 : 4));
+    }
+
+    const textWidth = square ? width - padding * 2 : (hasImage ? 657 : 905);
+    const titleSize = square ? 75 : 55;
+    const subtitleSize = square ? 33 : 24;
+    let y = square ? (hasImage ? 505 : 224) : 92;
+    context.fillStyle = palette.foreground;
+    setFont(context, titleSize, 780);
+    y = writeLines(context, title, padding, y, textWidth, square ? 83 : 59, square ? 3 : 2);
+    setFont(context, subtitleSize, 500);
+    writeLines(context, subtitle, padding, y + (square ? 18 : 12), textWidth,
+      square ? 42 : 30, 2);
+
+    const ctaTop = square ? 930 : 310;
+    const ctaHeight = square ? 72 : 49;
+    const ctaPadding = square ? 26 : 19;
+    let priceX = padding;
+    if (cta) {
+      setFont(context, square ? 25 : 19, 730);
+      const ctaText = truncate(context, cta, textWidth * (price ? 0.48 : 0.80) - ctaPadding * 2);
+      const ctaWidth = context.measureText(ctaText).width + ctaPadding * 2;
+      context.fillStyle = palette.accent;
+      roundFill(context, padding, ctaTop, ctaWidth, ctaHeight, ctaHeight / 2);
+      context.fillStyle = palette.accentForeground;
+      context.fillText(ctaText, padding + ctaPadding, ctaTop + (square ? 20 : 13));
+      priceX += ctaWidth + (square ? 30 : 22);
+    }
+    if (price) {
+      context.fillStyle = palette.foreground;
+      setFont(context, square ? 42 : 29, 740);
+      context.fillText(truncate(context, price, textWidth - priceX + padding), priceX, ctaTop + (square ? 12 : 8));
+    }
+    context.restore();
+    return canvas;
+  }
+
+  async function download(canvas, filename = 'rockhaven-banniere.png') {
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+    if (!blob) throw new Error('Le navigateur n’a pas pu exporter la bannière.');
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.download = /\.png$/i.test(filename) ? filename : `${filename}.png`;
+    link.href = url;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    return blob;
+  }
+
+  root.RockhavenBanner = { draw, download };
+})(globalThis);
+</script>
+<script id="campaign-assets" type="application/json">{"altiere-ph9-750":{"brand":"AGUAVA","title":"ALTIÈRE","copy":{"fr":"Eau plate pH 9+ · 750 mL","en":"Still water pH 9+ · 750 mL","es":"Agua sin gas pH 9+ · 750 mL"},"link":{"fr":"https://aguava.world/fr/produits/altiere-ph9-750","en":"https://aguava.world/en/produits/altiere-ph9-750"},"image":"/assets/altiere-ph9-750.png"},"tropivo-mango-355-ml-canettes":{"brand":"AGUAVA","title":"TROPIVO Mangue","copy":{"fr":"Boisson au jus de fruits · 355 mL","en":"Mango fruit juice drink · 355 mL","es":"Bebida de mango con jugo de frutas · 355 mL"},"link":{"fr":"https://aguava.world/fr/produits/tropivo-mango-355-ml-canettes","en":"https://aguava.world/en/produits/tropivo-mango-355-ml-canettes"},"image":"/assets/tropivo-mango-355-ml-canettes.png"},"vellazo-penne-rigate-900-g-accessible":{"brand":"AGUAVA","title":"VELLAZO Penne Rigate","copy":{"fr":"Pâtes alimentaires · 900 g","en":"Penne rigate pasta · 900 g","es":"Pasta penne rigate · 900 g"},"link":{"fr":"https://aguava.world/fr/produits/vellazo-penne-rigate-900-g-accessible","en":"https://aguava.world/en/produits/vellazo-penne-rigate-900-g-accessible"},"image":"/assets/vellazo-penne-rigate-900-g-accessible.png"},"taktiboom":{"brand":"TAKTIBOOM","title":"TAKTIBOOM","copy":{"fr":"Analyses et prévisions sportives","en":"Sports analysis and predictions","es":"Análisis y pronósticos deportivos"},"link":"https://taktiboom.com/","image":"/assets/taktiboom.png"}}</script>
+<script>"use strict";
+
+const desktopSize = [1200, 400];
+const squareSize = [1080, 1080];
+const audiences = {
+  CA: ["Canada", "fr-CA"], US: ["États-Unis", "en-US"],
+  FR: ["France · zone euro", "fr-FR"], HT: ["Haïti", "fr-HT"],
+  GB: ["Royaume-Uni", "en-GB"], DO: ["République dominicaine", "es-DO"],
+};
+const products = JSON.parse(document.getElementById("campaign-assets").textContent);
+const fields = Object.fromEntries(
+  ["brand", "product", "market", "format", "theme", "date", "custom", "background", "banner", "prices", "destination", "status"]
+    .map((id) => [id, document.getElementById(id)]),
+);
+const campaign = window.RockhavenCampaign;
+const defaultTimeZone = "America/Toronto";
+const savedAmounts = new Map();
+const images = Object.fromEntries(Object.entries(products).map(([id, item]) => {
+  const image = new Image();
+  image.src = item.image;
+  return [id, image];
+}));
+
+function creativeFor(config, product, market, date) {
+  const lang = (config.locales[market] ?? config.locales[config.market]).slice(0, 2);
+  const locale = config.locales[market] ?? config.locales[config.market];
+  const currency = window.RockhavenCampaign.currencyForMarket(market);
+  const theme = window.RockhavenCampaign.resolveTheme(date, config.theme, config.timeZone, config.background);
+  const copy = product.copy[lang] ?? product.copy.en;
+  const button = {
+    fr: ["Découvrir le produit", "Découvrir TAKTIBOOM", "PUBLICITÉ"],
+    en: ["Explore the product", "Explore TAKTIBOOM", "ADVERTISING"],
+    es: ["Conocer el producto", "Conocer TAKTIBOOM", "PUBLICIDAD"],
+  }[lang] ?? ["Explore the product", "Explore TAKTIBOOM", "ADVERTISING"];
+  const cta = product.brand === "TAKTIBOOM" ? button[1] : button[0];
+  const priceLabel = window.RockhavenCampaign.formatPrice(config.amounts, currency, locale);
+  return {
+    brand: product.brand, title: product.title, subtitle: copy, priceLabel, cta, badge: button[2],
+    palette: { background: theme.bg, foreground: theme.text, accent: theme.accent, accentForeground: theme.bg },
+    destination: typeof product.link === "string" ? product.link : (product.link[lang] ?? product.link.en),
+    theme: theme.label, currency,
+  };
+}
+
+function option(select, value, label) {
+  select.add(new Option(label, value));
+}
+
+function todayInToronto() {
+  const dateParts = new Intl.DateTimeFormat("en-CA", {
+    year: "numeric", month: "2-digit", day: "2-digit", timeZone: defaultTimeZone,
+  }).formatToParts(new Date());
+  return dateParts.filter((part) => part.type !== "literal").map((part) => part.value).join("-");
+}
+
+for (const [id, item] of Object.entries(products)) {
+  if (item.brand === "AGUAVA") option(fields.product, id, item.title + " · " + item.copy.fr);
+}
+for (const [market, [name]] of Object.entries(audiences)) {
+  option(fields.market, market, name + " · " + campaign.currencyForMarket(market));
+}
+for (const [id, theme] of Object.entries(campaign.themes)) option(fields.theme, id, theme.label);
+const currencies = new Set(Object.keys(audiences).map((market) => campaign.currencyForMarket(market)));
+for (const code of currencies) {
+  const row = document.createElement("div");
+  const label = document.createElement("label");
+  const input = document.createElement("input");
+  row.className = "field";
+  label.htmlFor = "price-" + code;
+  label.textContent = code;
+  input.id = label.htmlFor;
+  input.inputMode = "decimal";
+  input.maxLength = 14;
+  input.dataset.currency = code;
+  input.setAttribute("aria-describedby", "price-help");
+  row.append(label, input);
+  fields.prices.append(row);
+}
+
+const priceInputs = [...fields.prices.querySelectorAll("input")];
+const currentProduct = () => fields.brand.value === "taktiboom" ? "taktiboom" : fields.product.value;
+const readAmounts = () => Object.fromEntries(priceInputs.map((input) => [input.dataset.currency, input.value.trim()]));
+let editProduct = currentProduct();
+fields.date.value = todayInToronto();
+
+function addressConfiguration() {
+  const market = fields.market.value;
+  return {
+    market, theme: fields.theme.value, timeZone: defaultTimeZone,
+    background: fields.custom.checked ? fields.background.value : null,
+    amounts: readAmounts(), locales: Object.fromEntries(Object.entries(audiences).map(([key, value]) => [key, value[1]])),
+    size: fields.format.value === "square" ? squareSize : desktopSize,
+  };
+}
+
+function paint() {
+  const productId = currentProduct();
+  const config = addressConfiguration();
+  const date = fields.date.validity.valid && fields.date.value ? fields.date.value : new Date();
+  const view = creativeFor(config, products[productId], config.market, date);
+  fields.background.disabled = !fields.custom.checked;
+  document.getElementById("product-field").hidden = fields.brand.value === "taktiboom";
+  [fields.banner.width, fields.banner.height] = config.size;
+  fields.banner.classList.toggle("square", fields.format.value === "square");
+  window.RockhavenBanner.draw(fields.banner, { ...view, image: images[productId] });
+  fields.banner.setAttribute("aria-label", [view.brand, view.title, view.subtitle, view.priceLabel, view.cta].filter(Boolean).join(" · "));
+  document.getElementById("preview-meta").textContent = view.theme + " · " + view.currency;
+  fields.destination.href = view.destination;
+  const link = liveImageUrl(config, productId);
+  document.getElementById("image-link").value = link.href;
+  document.getElementById("online-preview").href = link.href;
+  for (const input of priceInputs) {
+    const currency = input.dataset.currency;
+    input.setAttribute("aria-invalid", String(Boolean(input.value.trim() && !campaign.formatPrice(config.amounts, currency))));
+  }
+}
+
+for (const image of Object.values(images)) image.addEventListener("load", paint);
+document.getElementById("editor").addEventListener("submit", (event) => event.preventDefault());
+document.getElementById("editor").addEventListener("input", () => {
+  const selectedProduct = currentProduct();
+  if (editProduct !== selectedProduct) {
+    savedAmounts.set(editProduct, readAmounts());
+    editProduct = selectedProduct;
+    const amounts = savedAmounts.get(editProduct) ?? {};
+    for (const input of priceInputs) input.value = amounts[input.dataset.currency] ?? "";
+  }
+  paint();
+});
+
+
+function liveImageUrl(config, productId) {
+  const url = new URL("/api/banner", window.location.origin);
+  url.searchParams.set("product", productId);
+  url.searchParams.set("defaultMarket", config.market);
+  if (fields.format.value !== "wide") url.searchParams.set("format", fields.format.value);
+  if (config.theme !== "auto") url.searchParams.set("theme", config.theme);
+  if (config.background) url.searchParams.set("color", config.background);
+  for (const [currency, value] of Object.entries(config.amounts)) {
+    if (campaign.formatPrice(config.amounts, currency)) {
+      url.searchParams.set("p_" + currency, value.replace(",", "."));
+    }
+  }
+  return url;
+}
+
+document.getElementById("download").addEventListener("click", async () => {
+  try {
+    await window.RockhavenBanner.download(fields.banner, currentProduct() + "-" + fields.market.value.toLowerCase() + ".png");
+    fields.status.textContent = "Bannière PNG prête.";
+  } catch {
+    fields.status.textContent = "Le téléchargement PNG a échoué dans ce navigateur.";
+  }
+});
+
+document.getElementById("copy-image").addEventListener("click", async () => {
+  const field = document.getElementById("image-link");
+  try {
+    await navigator.clipboard.writeText(field.value);
+    fields.status.textContent = "Adresse copiée.";
+  } catch {
+    field.focus();
+    field.select();
+    fields.status.textContent = "L’adresse est sélectionnée. Copiez-la dans Rockhaven One.";
+  }
+});
+
+paint();
+</script>
+</body>
+</html>
