@@ -1,0 +1,30 @@
+name: BUZZEUR portal check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/buzzeur.yml'
+      - 'scripts/buzzeur-portal-check.py'
+
+permissions: {}
+
+concurrency:
+  group: buzzeur-portal
+  cancel-in-progress: false
+
+jobs:
+  portal:
+    if: github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read private settings and verify the BUZZEUR receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/buzzeur-portal-check.py
