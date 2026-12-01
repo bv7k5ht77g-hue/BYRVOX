@@ -1,0 +1,233 @@
+{
+  "hour": "2026-12-01T17",
+  "articles": [
+    {
+      "eventKey": "texas-denton-projet-moratoire-centres-donnees",
+      "title": "Au Texas, Denton examine une pause de 90 jours sur les nouveaux centres de données",
+      "category": "États-Unis",
+      "photo": {
+        "subject": "Hôtel de ville de Denton",
+        "context": "Texas",
+        "capturedOn": "2015-09-12",
+        "download": "media/denton.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denton_September_2015_14_(City_Hall).jpg",
+        "credit": "Michael Barera / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façade de l’hôtel de ville de Denton, au Texas, derrière un arbre et un bassin.",
+        "caption": "Archive du 12 septembre 2015. L’hôtel de ville de Denton, au Texas, vu depuis le jardin. Photo de Michael Barera."
+      },
+      "sources": [
+        {
+          "name": "Ville de Denton, ordre du jour du conseil",
+          "url": "https://denton-tx.legistar.com/MeetingDetail.aspx?G=A1619B3C-1B45-4681-B45C-0B3DA512F5D1&GID=371&LEGID=5480",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Chron",
+          "url": "https://www.chron.com/news/article/denton-weighing-90-day-pause-new-data-center-22553988.php",
+          "publishedAt": "2026-11-28"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Denton, Texas, considers a 90-day pause on new data centers",
+          "summary": "The city council is due to consider temporarily suspending applications on December 1. The city wants to assess how much capacity its water, wastewater and power systems can provide.",
+          "body": "Council members in the north Texas city of Denton are set to take up a proposed moratorium on new data centers on second reading. The measure is on the December 1 agenda at Denton City Hall. It cites limits on public utilities and gaps in existing development rules.\n\nAccording to Chron, if the council adopts the measure, the city will suspend acceptance and approval of new applications in the areas it serves. The pause would end when new rules take effect or after 90 days, whichever comes first. Passage requires the support of three-quarters of the full council.",
+          "photoAlt": "The facade of Denton City Hall in Texas behind a tree and a pool.",
+          "photoCaption": "Archive photo, September 12, 2015. Denton City Hall in Texas, seen from the garden. Photo by Michael Barera."
+        },
+        "es": {
+          "title": "Denton, en Texas, estudia una pausa de 90 días para los nuevos centros de datos",
+          "summary": "El concejo municipal tiene previsto estudiar el 1 de diciembre la suspensión temporal de las solicitudes. La ciudad quiere evaluar la capacidad de sus redes de agua, saneamiento y electricidad.",
+          "body": "Los concejales de Denton, en el norte de Texas, tienen previsto votar en segunda lectura una propuesta de moratoria para los nuevos centros de datos. El texto figura en el orden del día del 1 de diciembre en el ayuntamiento de Denton. Señala los límites de los servicios públicos y las carencias de las normas urbanísticas vigentes.\n\nSegún Chron, si el concejo aprueba la medida, la ciudad suspenderá la recepción y aprobación de nuevas solicitudes en las zonas a las que presta servicio. La pausa terminaría al entrar en vigor las nuevas normas o al cabo de 90 días, lo que ocurra primero. La aprobación requiere el apoyo de tres cuartas partes de todos los concejales.",
+          "photoAlt": "Fachada del ayuntamiento de Denton, en Texas, detrás de un árbol y un estanque.",
+          "photoCaption": "Archivo del 12 de septiembre de 2015. El ayuntamiento de Denton, en Texas, visto desde el jardín. Fotografía de Michael Barera."
+        },
+        "ar": {
+          "title": "مدينة دنتون في تكساس تدرس تعليق طلبات إنشاء مراكز بيانات جديدة لمدة 90 يوماً",
+          "summary": "من المقرر أن يدرس المجلس البلدي في الأول من ديسمبر تعليق تلقي الطلبات مؤقتاً. وتريد المدينة تقييم قدرة شبكات المياه والصرف الصحي والكهرباء على تلبية الطلب.",
+          "body": "يستعد أعضاء مجلس دنتون في شمال تكساس للتصويت في قراءة ثانية على مشروع لتعليق طلبات إنشاء مراكز بيانات جديدة. وأُدرج المشروع على جدول أعمال اجتماع الأول من ديسمبر في مبنى بلدية دنتون. ويشير إلى محدودية قدرة المرافق العامة وثغرات في قواعد التطوير العمراني الحالية.\n\nوبحسب صحيفة كرون، إذا أقر المجلس المشروع فستعلق المدينة تلقي الطلبات الجديدة والموافقة عليها في المناطق التي تخدمها. وينتهي التعليق عند بدء العمل بالقواعد الجديدة أو بعد مرور 90 يوماً، أيهما أسبق. ويتطلب الإقرار تأييد ثلاثة أرباع أعضاء المجلس بكامل هيئته.",
+          "photoAlt": "واجهة مبنى بلدية دنتون في تكساس خلف شجرة وبركة مياه.",
+          "photoCaption": "صورة أرشيفية من 12 سبتمبر 2015 لمبنى بلدية دنتون في تكساس كما يبدو من الحديقة. تصوير مايكل باريرا."
+        },
+        "zh-CN": {
+          "title": "美国得克萨斯州登顿市拟暂停受理新建数据中心申请90天",
+          "summary": "市议会定于12月1日审议暂时停止受理申请的提案。市政府希望评估供水、污水处理和供电系统能够承受多大需求。",
+          "body": "得克萨斯州北部登顿市的议员将就一项暂缓新建数据中心申请的提案进行二读表决。该提案已列入12月1日在登顿市政厅召开的会议议程。提案指出，公共设施的容量有限，现行开发规定也有不足。\n\n据《Chron》报道，如果提案获通过，市政府将在其服务区域内暂停受理和批准新的申请。暂停措施将持续到新规生效或满90天，以较早者为准。提案须获全体市议员四分之三支持才能通过。",
+          "photoAlt": "得克萨斯州登顿市政厅外立面，前方有一棵树和一处水池。",
+          "photoCaption": "档案照片，摄于2015年9月12日。从花园望向得克萨斯州登顿市政厅。摄影：Michael Barera。"
+        },
+        "ru": {
+          "title": "Дентон в Техасе рассмотрит предложение о 90-дневной паузе для новых дата-центров",
+          "summary": "1 декабря городской совет рассмотрит временную приостановку приёма заявок. Город хочет оценить возможности систем водоснабжения, водоотведения и электроснабжения.",
+          "body": "Депутатам Дентона на севере Техаса предстоит во втором чтении проголосовать за или против моратория на новые дата-центры. Проект включён в повестку заседания 1 декабря в мэрии Дентона. В документе говорится об ограниченной мощности коммунальных сетей и пробелах в действующих правилах застройки.\n\nПо данным издания Chron, в случае одобрения проекта город приостановит приём и согласование новых заявок на обслуживаемых территориях. Пауза закончится при вступлении в силу новых правил или через 90 дней, в зависимости от того, что произойдёт раньше. Для принятия решения нужны голоса трёх четвертей полного состава совета.",
+          "photoAlt": "Фасад мэрии Дентона в Техасе за деревом и водоёмом.",
+          "photoCaption": "Архивный снимок от 12 сентября 2015 года. Вид из сада на мэрию Дентона в Техасе. Фото Майкла Бареры."
+        },
+        "ko": {
+          "title": "미국 텍사스주 덴턴시, 신규 데이터센터 신청 90일간 중단 검토",
+          "summary": "덴턴 시의회는 12월 1일 신청을 한시적으로 중단하는 방안을 심의할 예정이다. 시는 상수도와 하수 처리 시설, 전력망이 감당할 수 있는 수요를 파악하려 한다.",
+          "body": "텍사스주 북부 덴턴시의 시의원들이 신규 데이터센터 신청을 유예하는 조례안을 2차 심의에서 표결할 예정이다. 조례안은 12월 1일 덴턴 시청에서 열리는 회의 안건에 올랐다. 시는 공공 기반 시설의 용량 한계와 현행 개발 규정의 미비점을 이유로 들었다.\n\n크론에 따르면 조례안이 통과될 경우 시는 관할 서비스 지역에서 신규 신청의 접수와 승인을 중단한다. 유예는 새 규정이 발효되는 날과 90일이 되는 날 중 먼저 오는 날에 끝난다. 가결에는 전체 시의원 4분의 3의 찬성이 필요하다.",
+          "photoAlt": "나무와 연못 너머로 보이는 텍사스주 덴턴 시청 정면.",
+          "photoCaption": "2015년 9월 12일 자료 사진. 정원에서 바라본 텍사스주 덴턴 시청. 촬영 마이클 바레라."
+        }
+      },
+      "summary": "Le conseil municipal doit examiner le 1er décembre une suspension temporaire des demandes. La ville veut vérifier ce que ses réseaux d’eau, d’assainissement et d’électricité peuvent fournir.",
+      "body": "Les élus de Denton, au nord du Texas, doivent se prononcer en deuxième lecture sur un projet de moratoire visant les nouveaux centres de données. Le texte figure à l’ordre du jour du 1er décembre à l’hôtel de ville de Denton. Il invoque les limites des réseaux publics ainsi que les lacunes des règles d’aménagement actuelles.\n\nSelon Chron, si les élus adoptent le texte, la ville suspendra la réception et l’approbation des nouvelles demandes dans les secteurs desservis. La pause prendrait fin à l’entrée en vigueur des nouvelles règles ou au bout de 90 jours, selon la première échéance. Le vote requiert l’appui des trois quarts de l’ensemble du conseil.",
+      "verified": true
+    },
+    {
+      "eventKey": "afrique-du-sud-pib-rebond-finance-troisieme-trimestre-2026",
+      "title": "En Afrique du Sud, les services financiers portent le retour de la croissance",
+      "category": "Économie",
+      "photo": {
+        "subject": "Bourse de Johannesburg",
+        "context": "Sandton",
+        "capturedOn": "2025-05-05",
+        "download": "media/sandton.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ.png",
+        "credit": "DEMETERE / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Entrée de la Bourse de Johannesburg à Sandton, avec son enseigne JSE à Exchange Square.",
+        "caption": "Archive du 5 mai 2025. L’entrée de la Bourse de Johannesburg à Exchange Square, dans le quartier de Sandton. Photo de DEMETERE."
+      },
+      "sources": [
+        {
+          "name": "Statistics South Africa",
+          "url": "https://www.statssa.gov.za/publications/P0441/Press%20statement%20-%20Q3%202026.pdf",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "eNCA",
+          "url": "https://www.enca.com/business-top-stories/south-africas-economy-grows-04-third-quarter",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Financial services lead South Africa’s return to growth",
+          "summary": "Real GDP grew 0.4% in the third quarter after falling 0.1% in the previous quarter.",
+          "body": "South Africa’s economy returned to growth between July and September. Figures released by Statistics South Africa on December 1 show that real GDP rose 0.4% from the previous quarter after shrinking 0.1% between April and June.\n\nFinance, real estate and business services made the largest positive contribution. The Johannesburg Stock Exchange in Sandton illustrates this part of the economy. Trade, catering and accommodation also grew, eNCA reported. Mining and quarrying output, in contrast, fell 5.9%, notably because of declines in platinum group metals, iron ore and coal.",
+          "photoAlt": "Entrance to the Johannesburg Stock Exchange in Sandton, with its JSE sign at Exchange Square.",
+          "photoCaption": "Archive photo, May 5, 2025. The entrance to the Johannesburg Stock Exchange at Exchange Square in Sandton. Photo by DEMETERE."
+        },
+        "es": {
+          "title": "Los servicios financieros encabezan la recuperación del crecimiento en Sudáfrica",
+          "summary": "El PIB real creció un 0,4 % en el tercer trimestre tras caer un 0,1 % en el trimestre anterior.",
+          "body": "La economía sudafricana volvió a crecer entre julio y septiembre. Según los datos que publicó Statistics South Africa el 1 de diciembre, el PIB real aumentó un 0,4 % respecto al trimestre anterior, tras una caída del 0,1 % entre abril y junio.\n\nLas finanzas, las actividades inmobiliarias y los servicios a empresas fueron el grupo que más contribuyó al crecimiento. La Bolsa de Johannesburgo, en Sandton, ilustra esta parte de la economía. También crecieron el comercio, la restauración y el alojamiento, según eNCA. En cambio, la producción de minas y canteras cayó un 5,9 %, en particular por los descensos de los metales del grupo del platino, el mineral de hierro y el carbón.",
+          "photoAlt": "Entrada de la Bolsa de Johannesburgo en Sandton, con el letrero JSE en Exchange Square.",
+          "photoCaption": "Archivo del 5 de mayo de 2025. Entrada de la Bolsa de Johannesburgo en Exchange Square, en Sandton. Fotografía de DEMETERE."
+        },
+        "ar": {
+          "title": "الخدمات المالية تقود عودة اقتصاد جنوب أفريقيا إلى النمو",
+          "summary": "نما الناتج المحلي الإجمالي الحقيقي بنسبة 0.4% في الربع الثالث بعد انكماشه بنسبة 0.1% في الربع السابق.",
+          "body": "عاد اقتصاد جنوب أفريقيا إلى النمو بين يوليو وسبتمبر. وتُظهر الأرقام التي نشرتها هيئة الإحصاء في جنوب أفريقيا في الأول من ديسمبر أن الناتج المحلي الإجمالي الحقيقي ارتفع بنسبة 0.4% مقارنة بالربع السابق، بعدما تراجع بنسبة 0.1% بين أبريل ويونيو.\n\nوسجّلت مجموعة القطاعات المالية والعقارية وخدمات الأعمال أكبر مساهمة إيجابية. وتُعدّ بورصة جوهانسبرغ في ساندتون مثالاً على هذا الجانب من الاقتصاد. وأفادت قناة إي إن سي إيه بأن التجارة وخدمات الطعام والإقامة سجلت نمواً أيضاً. في المقابل، هبط إنتاج المناجم والمحاجر بنسبة 5.9%، ولا سيما بسبب تراجع إنتاج معادن مجموعة البلاتين وخام الحديد والفحم.",
+          "photoAlt": "مدخل بورصة جوهانسبرغ في ساندتون وتظهر لافتة JSE في ساحة إكستشينج سكوير.",
+          "photoCaption": "صورة أرشيفية من 5 مايو 2025 لمدخل بورصة جوهانسبرغ في ساحة إكستشينج سكوير في ساندتون. تصوير DEMETERE."
+        },
+        "zh-CN": {
+          "title": "金融服务业带动南非经济恢复增长",
+          "summary": "南非第三季度实际国内生产总值增长0.4%，前一季度下降0.1%。",
+          "body": "南非经济在7月至9月恢复增长。南非统计局12月1日发布的数据表明，实际国内生产总值环比增长0.4%，而4月至6月环比下降0.1%。\n\n金融、房地产和商业服务业合计对增长的正向贡献最大。位于桑顿的约翰内斯堡证券交易所是这一经济领域的一个例子。据南非电视台eNCA报道，贸易、餐饮和住宿业也有所增长。采矿和采石业产出则下降5.9%，其中铂族金属、铁矿石和煤炭产量减少是主要原因。",
+          "photoAlt": "桑顿交易广场上的约翰内斯堡证券交易所入口，可见JSE标志。",
+          "photoCaption": "档案照片，摄于2025年5月5日。桑顿交易广场上的约翰内斯堡证券交易所入口。摄影：DEMETERE。"
+        },
+        "ru": {
+          "title": "Финансовые услуги сыграли ведущую роль в возвращении ЮАР к росту",
+          "summary": "Реальный ВВП вырос в третьем квартале на 0,4% после снижения на 0,1% в предыдущем квартале.",
+          "body": "В июле — сентябре экономика ЮАР вернулась к росту. По данным Статистического управления ЮАР, опубликованным 1 декабря, реальный ВВП вырос на 0,4% к предыдущему кварталу после снижения на 0,1% в апреле — июне.\n\nНаибольший положительный вклад внесли финансы, операции с недвижимостью и деловые услуги. Один из примеров этой части экономики — Йоханнесбургская фондовая биржа в Сандтоне. По данным eNCA, выросли также торговля, общественное питание и гостиничный сектор. Объём добычи полезных ископаемых, включая разработку карьеров, упал на 5,9%, в частности из-за сокращения добычи металлов платиновой группы, железной руды и угля.",
+          "photoAlt": "Вход на Йоханнесбургскую фондовую биржу в Сандтоне с вывеской JSE на площади Эксчейндж-сквер.",
+          "photoCaption": "Архивный снимок от 5 мая 2025 года. Вход на Йоханнесбургскую фондовую биржу на площади Эксчейндж-сквер в Сандтоне. Фото DEMETERE."
+        },
+        "ko": {
+          "title": "남아프리카공화국, 금융 서비스에 힘입어 성장세 회복",
+          "summary": "3분기 실질 국내총생산은 전 분기 대비 0.4% 늘었다. 직전 분기에는 0.1% 줄었다.",
+          "body": "남아프리카공화국 경제가 7~9월 성장세로 돌아섰다. 남아공 통계청이 12월 1일 발표한 자료에 따르면 실질 국내총생산은 4~6월에 전 분기 대비 0.1% 감소한 뒤 3분기에 0.4% 증가했다.\n\n금융·부동산·기업 서비스 부문이 성장에 가장 크게 기여했다. 샌턴에 있는 요하네스버그 증권거래소는 이 부문을 보여 주는 한 사례다. 현지 방송 eNCA에 따르면 유통·음식·숙박업도 성장했다. 반면 광업 및 채석업 생산은 5.9% 줄었다. 백금족 금속과 철광석, 석탄의 생산 감소가 주요 원인이었다.",
+          "photoAlt": "샌턴 익스체인지 스퀘어의 요하네스버그 증권거래소 입구와 JSE 표지.",
+          "photoCaption": "2025년 5월 5일 자료 사진. 샌턴 익스체인지 스퀘어의 요하네스버그 증권거래소 입구. 촬영 DEMETERE."
+        }
+      },
+      "summary": "Le PIB réel a progressé de 0,4 % au troisième trimestre après un recul de 0,1 % au trimestre précédent.",
+      "body": "L’économie sud-africaine a renoué avec la croissance entre juillet et septembre. Selon les chiffres publiés le 1er décembre par Statistics South Africa, le PIB réel a gagné 0,4 % par rapport au trimestre précédent, après avoir reculé de 0,1 % entre avril et juin.\n\nLa finance, l’immobilier et les services aux entreprises ont fourni la plus forte contribution positive. La Bourse de Johannesburg, à Sandton, illustre ce pan de l’économie. Le commerce, la restauration et l’hébergement ont également progressé, relève eNCA. À l’inverse, la production des mines et des carrières a chuté de 5,9 %, notamment en raison du recul des métaux du groupe du platine, du minerai de fer et du charbon.",
+      "verified": true
+    },
+    {
+      "eventKey": "ontario-audit-metro-toronto-choix-traces-stations-2026",
+      "title": "En Ontario, un audit relève des lacunes dans le choix des stations du métro de Toronto",
+      "category": "Ontario",
+      "photo": {
+        "subject": "station Exhibition",
+        "context": "Ontario Line",
+        "capturedOn": "2026-10-26",
+        "download": "media/exhibition.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Line_Construction_at_Exhibition_Station%2C_October_26_2026_(06).jpg",
+        "credit": "Dillan Payne / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Chantier de l’Ontario Line à la station Exhibition de Toronto, vu depuis une passerelle.",
+        "caption": "Archive du 26 octobre 2026. Le chantier de l’Ontario Line à la station Exhibition, à Toronto, photographié depuis la passerelle. Photo de Dillan Payne."
+      },
+      "sources": [
+        {
+          "name": "Bureau de la vérificatrice générale de l’Ontario",
+          "url": "https://www.auditor.on.ca/en/content/annualreports/arreports/en26/pa_SRSS_en26.pdf",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "La Presse canadienne / CityNews Toronto",
+          "url": "https://toronto.citynews.ca/2026/12/01/ontario-auditor-general-releasing-annual-report-on-subway-routes-animal-welfare/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Ontario audit finds gaps in how Toronto subway stations were chosen",
+          "summary": "Ontario’s auditor general examined the Ontario Line and the Yonge North Subway Extension. The records do not always explain why a station was chosen.",
+          "body": "How can decision-makers tell whether a subway station is worth its cost? In her December 1 report, Ontario’s auditor general concluded that Metrolinx and the Ministry of Transportation rarely gave decision-makers estimates of the costs and benefits for each station. The audit covers the Ontario Line, which is planned to start at Exhibition station in Toronto, and the Yonge North Subway Extension.\n\nThe Canadian Press also noted gaps in the decision records. For some meetings of senior officials, the auditor could not establish who had given a direction or what analysis supported it. Her review looked at the rationale for decisions and the quality of the information supplied to decision-makers.",
+          "photoAlt": "Ontario Line construction at Exhibition station in Toronto, seen from a pedestrian bridge.",
+          "photoCaption": "Archive photo, October 26, 2026. The Ontario Line construction site at Exhibition station in Toronto, photographed from the pedestrian bridge. Photo by Dillan Payne."
+        },
+        "es": {
+          "title": "Una auditoría de Ontario identifica lagunas en la elección de estaciones del metro de Toronto",
+          "summary": "La auditora general de Ontario examinó la Ontario Line y la prolongación del metro Yonge hacia el norte. Los expedientes no siempre explican por qué se eligió una estación.",
+          "body": "¿Cómo saber si una estación de metro justifica su coste? En su informe del 1 de diciembre, la auditora general de Ontario concluye que Metrolinx y el Ministerio de Transporte rara vez presentaron a los responsables de las decisiones una estimación de los costes y beneficios de cada estación. La auditoría abarca la Ontario Line, que partiría de la estación Exhibition de Toronto, y la prolongación del metro Yonge hacia el norte.\n\nLa agencia The Canadian Press también señala lagunas en los expedientes. En el caso de algunas reuniones de altos cargos, la auditora no pudo determinar quién había dado una instrucción ni en qué análisis se basaba. El examen se centró en la justificación de las decisiones y en la calidad de la información facilitada a quienes las tomaban.",
+          "photoAlt": "Obras de la Ontario Line en la estación Exhibition de Toronto, vistas desde una pasarela.",
+          "photoCaption": "Archivo del 26 de octubre de 2026. Obras de la Ontario Line en la estación Exhibition de Toronto, fotografiadas desde la pasarela. Fotografía de Dillan Payne."
+        },
+        "ar": {
+          "title": "تدقيق في أونتاريو يكشف ثغرات في اختيار محطات مترو تورونتو",
+          "summary": "فحصت المراجِعة العامة لأونتاريو مشروع خط أونتاريو والامتداد الشمالي لمترو يونغ. ولا توضح السجلات دائماً سبب اختيار محطة بعينها.",
+          "body": "كيف يمكن معرفة ما إذا كانت منافع محطة مترو تبرر تكلفتها؟ خلصت المراجِعة العامة لأونتاريو في تقريرها الصادر في الأول من ديسمبر إلى أن هيئة مترولينكس ووزارة النقل نادراً ما قدمتا لصناع القرار تقديراً لتكاليف كل محطة ومنافعها. وشمل التدقيق خط أونتاريو المقرر أن يبدأ من محطة إكزيبيشن في تورونتو، ومشروع تمديد مترو يونغ شمالاً.\n\nوأشارت وكالة الصحافة الكندية أيضاً إلى ثغرات في توثيق القرارات. ففي حالة بعض اجتماعات كبار المسؤولين، لم تتمكن المراجِعة من تحديد من أصدر توجيهاً أو ما التحليل الذي استند إليه. وتركز الفحص على مبررات الخيارات وجودة المعلومات التي تلقاها صناع القرار.",
+          "photoAlt": "موقع إنشاء خط أونتاريو عند محطة إكزيبيشن في تورونتو كما يبدو من جسر للمشاة.",
+          "photoCaption": "صورة أرشيفية من 26 أكتوبر 2026 لموقع إنشاء خط أونتاريو عند محطة إكزيبيشن في تورونتو، التُقطت من جسر المشاة. تصوير ديلان باين."
+        },
+        "zh-CN": {
+          "title": "安大略省审计发现多伦多地铁部分车站的选址依据记录不全",
+          "summary": "安大略省审计长审查了安大略线和央街地铁北延线。项目档案并非总能解释某个车站为何入选。",
+          "body": "如何判断一座地铁站带来的效益是否值得投入？安大略省审计长在12月1日发布的报告中指出，大都会交通局和省交通厅很少向决策者提供每座车站的成本与效益估算。审计涵盖计划以多伦多会展站为起点的安大略线，以及央街地铁北延项目。\n\n加拿大通讯社也指出，决策记录存在缺漏。对于一些高层官员会议，审计长无法查明是谁作出了指示，以及指示依据何种分析。审查重点是各项选择的理由和决策者所获信息的质量。",
+          "photoAlt": "从人行天桥望向多伦多会展站的安大略线施工现场。",
+          "photoCaption": "档案照片，摄于2026年10月26日。从人行天桥拍摄的多伦多会展站安大略线工地。摄影：Dillan Payne。"
+        },
+        "ru": {
+          "title": "Аудит в Онтарио выявил пробелы в обосновании выбора станций метро Торонто",
+          "summary": "Генеральный аудитор Онтарио изучила проекты линии Ontario Line и продления линии Yonge на север. Документы не всегда объясняют, почему была выбрана та или иная станция.",
+          "body": "Как понять, оправдывает ли станция метро затраты на неё? В отчёте от 1 декабря генеральный аудитор Онтарио пришла к выводу, что Metrolinx и министерство транспорта редко предоставляли тем, кто принимал решения, оценку затрат и выгод по каждой станции. Проверка охватила линию Ontario Line, которая должна начинаться у станции Exhibition в Торонто, и проект продления линии Yonge на север.\n\nАгентство The Canadian Press также обратило внимание на пробелы в документации. По ряду совещаний высокопоставленных должностных лиц аудитору не удалось установить, кто дал указание и на основании какого анализа. Проверка касалась обоснованности выбора и качества информации, предоставленной для принятия решений.",
+          "photoAlt": "Стройплощадка линии Ontario Line у станции Exhibition в Торонто, вид с пешеходного моста.",
+          "photoCaption": "Архивный снимок от 26 октября 2026 года. Строительство линии Ontario Line у станции Exhibition в Торонто, вид с пешеходного моста. Фото Диллана Пейна."
+        },
+        "ko": {
+          "title": "온타리오주 감사 결과, 토론토 지하철역 선정 근거 일부 누락",
+          "summary": "온타리오주 감사원장이 온타리오선과 영 지하철 북부 연장 사업을 조사했다. 일부 역은 선정 이유를 기록만으로 확인하기 어려웠다.",
+          "body": "지하철역 한 곳의 편익이 건설 비용에 걸맞은지 어떻게 판단할 수 있을까? 온타리오주 감사원장은 12월 1일 보고서에서 메트로링스와 주 교통부가 의사결정권자에게 역별 비용과 편익 추정치를 제공한 사례가 드물었다고 밝혔다. 감사 대상은 토론토 엑시비션역에서 출발할 예정인 온타리오선과 영 지하철 북부 연장 사업이다.\n\n캐나디안 프레스도 의사결정 기록이 빠진 사례를 전했다. 일부 고위 관계자 회의에서는 누가 지시를 내렸는지, 어떤 분석에 근거했는지 감사원장이 확인할 수 없었다. 감사는 선택의 근거와 의사결정권자에게 제공한 정보의 질을 살폈다.",
+          "photoAlt": "토론토 엑시비션역의 온타리오선 공사 현장을 보행자 다리에서 바라본 모습.",
+          "photoCaption": "2026년 10월 26일 자료 사진. 토론토 엑시비션역의 온타리오선 공사 현장을 보행자 다리에서 촬영했다. 촬영 딜런 페인."
+        }
+      },
+      "summary": "La vérificatrice générale de l’Ontario a examiné l’Ontario Line et le prolongement nord du métro Yonge. Les dossiers ne permettent pas toujours de comprendre pourquoi une station a été retenue.",
+      "body": "Comment savoir si une station de métro justifie son coût? Dans son rapport du 1er décembre, la vérificatrice générale de l’Ontario conclut que Metrolinx et le ministère des Transports ont rarement fourni aux décideurs une estimation des coûts et des bénéfices pour chaque station. L’audit porte sur l’Ontario Line, qui doit partir de la station Exhibition à Toronto, et sur le prolongement nord du métro Yonge.\n\nLa Presse canadienne relève aussi des lacunes dans les dossiers de décision. Pour certaines réunions de hauts responsables, la vérificatrice n’a pu établir qui avait donné une directive ni sur quelle analyse elle reposait. Son examen portait sur la justification des choix et la qualité de l’information fournie aux décideurs.",
+      "verified": true
+    }
+  ]
+}
