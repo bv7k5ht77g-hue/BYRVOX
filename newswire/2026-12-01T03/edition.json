@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-01T03",
+  "articles": [
+    {
+      "eventKey": "californie-vandenberg-lancement-effectif-ussf-380",
+      "title": "En Californie, la mission USSF-380 décolle de Vandenberg après un report",
+      "category": "États-Unis",
+      "summary": "Aux États-Unis, une Falcon 9 a quitté la côte californienne dimanche soir. Vandenberg compte désormais 80 lancements soutenus depuis sa base cette année.",
+      "body": "Une Falcon 9 de SpaceX a décollé de Vandenberg, en Californie, dimanche 29 novembre à 20 h 22, heure locale. Il était déjà 04 h 22 lundi en temps universel. Le départ de la mission USSF-380 pour la force spatiale américaine, constaté par Space.com, intervient après l’annulation de la tentative du samedi.\n\nLe premier étage est ensuite revenu se poser sur une plateforme en mer dans le Pacifique, rapporte le Santa Barbara Times. Sur la côte, les équipes de Space Launch Delta 30 ont assuré le soutien au lancement depuis le complexe 4 Est. Selon leur décompte, il s’agit du 80e lancement pris en charge par la base de Vandenberg en 2026.",
+      "sources": [
+        {
+          "name": "Space Launch Delta 30 / DVIDS",
+          "url": "https://www.dvidshub.net/image/10123595/falcom-9-delivers-ussf-380-into-leo",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Santa Barbara Times",
+          "url": "https://santabarbaratimes.com/news/falcon-9-launches-ussf-380-vandenberg-sunday-night/",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "photo": {
+        "subject": "Falcon 9",
+        "context": "Vandenberg",
+        "capturedOn": "2026-11-29",
+        "download": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2611/10123595/1000w_q95.jpg",
+        "sourceUrl": "https://www.dvidshub.net/image/10123595/falcom-9-delivers-ussf-380-into-leo",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://www.dvidshub.net/about/copyright",
+        "credit": "Staff Sgt. Kevin Hernandez, U.S. Space Force / DVIDS",
+        "alt": "La flamme de la Falcon 9 éclaire la fumée derrière les arbres à Vandenberg.",
+        "caption": "La Falcon 9 illumine le complexe 4 Est de Vandenberg au lancement de la mission USSF-380, en Californie, le 29 novembre 2026."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "USSF-380 lifts off from Vandenberg in California after a delay",
+          "summary": "A Falcon 9 left the California coast on Sunday evening. The US base at Vandenberg has now supported 80 launches this year.",
+          "body": "A SpaceX Falcon 9 lifted off from Vandenberg, California, at 8:22 p.m. local time on Sunday, November 29. It was already 04:22 UTC on Monday. Space.com reported the launch of the USSF-380 mission for the US Space Force after Saturday’s attempt was called off.\n\nThe first stage then landed on a floating platform in the Pacific, the Santa Barbara Times reported. On shore, Space Launch Delta 30 crews supported the launch from Space Launch Complex 4 East. By the unit’s count, this was the 80th launch supported by Vandenberg in 2026.",
+          "photoAlt": "The Falcon 9’s flame lights up smoke behind trees at Vandenberg.",
+          "photoCaption": "The Falcon 9 lights up Space Launch Complex 4 East at Vandenberg, California, during the USSF-380 launch on November 29, 2026."
+        },
+        "es": {
+          "title": "La misión USSF-380 despega de Vandenberg, California, tras un aplazamiento",
+          "summary": "Un Falcon 9 partió de la costa de California el domingo por la noche. La base estadounidense de Vandenberg ya ha prestado apoyo a 80 lanzamientos este año.",
+          "body": "Un Falcon 9 de SpaceX despegó de Vandenberg, California, el domingo 29 de noviembre a las 20:22, hora local. Ya eran las 04:22 UTC del lunes. Space.com informó del despegue de la misión USSF-380 para la Fuerza Espacial de Estados Unidos tras la cancelación del intento del sábado.\n\nLa primera etapa aterrizó después en una plataforma flotante en el Pacífico, según el Santa Barbara Times. En tierra, los equipos de Space Launch Delta 30 prestaron apoyo al lanzamiento desde el complejo 4 Este. Según el recuento de la unidad, fue el lanzamiento número 80 al que la base de Vandenberg dio apoyo en 2026.",
+          "photoAlt": "La llama del Falcon 9 ilumina el humo detrás de los árboles en Vandenberg.",
+          "photoCaption": "El Falcon 9 ilumina el complejo 4 Este de Vandenberg, California, durante el lanzamiento de la misión USSF-380 el 29 de noviembre de 2026."
+        },
+        "ar": {
+          "title": "انطلاق مهمة USSF-380 من فاندنبرغ في كاليفورنيا بعد تأجيلها",
+          "summary": "غادر صاروخ فالكون 9 ساحل كاليفورنيا مساء الأحد، ليرتفع عدد عمليات الإطلاق التي دعمتها قاعدة فاندنبرغ الأميركية هذا العام إلى 80.",
+          "body": "انطلق صاروخ فالكون 9 التابع لشركة سبيس إكس من قاعدة فاندنبرغ في كاليفورنيا يوم الأحد 29 نوفمبر عند الساعة 20:22 بالتوقيت المحلي، الموافق للساعة 04:22 من صباح الاثنين بالتوقيت العالمي. وأفاد موقع Space.com بانطلاق مهمة USSF-380 لصالح قوة الفضاء الأميركية بعد إلغاء محاولة السبت.\n\nثم هبطت المرحلة الأولى على منصة عائمة في المحيط الهادئ، بحسب صحيفة سانتا باربرا تايمز. وعلى الساحل، دعمت فرق وحدة Space Launch Delta 30 عملية الإطلاق من المجمع 4 الشرقي. وبحسب إحصاء الوحدة، كانت هذه عملية الإطلاق الثمانين التي دعمتها قاعدة فاندنبرغ في عام 2026.",
+          "photoAlt": "لهب صاروخ فالكون 9 يضيء الدخان خلف الأشجار في فاندنبرغ.",
+          "photoCaption": "صاروخ فالكون 9 يضيء المجمع 4 الشرقي في فاندنبرغ بكاليفورنيا أثناء إطلاق مهمة USSF-380 في 29 نوفمبر 2026."
+        },
+        "zh-CN": {
+          "title": "推迟一天后，USSF-380任务从加州范登堡基地发射升空",
+          "summary": "周日晚间，一枚猎鹰9号火箭从美国加利福尼亚州海岸升空。这是范登堡基地今年提供支持的第80次发射。",
+          "body": "当地时间11月29日星期日20时22分，太空探索技术公司的一枚猎鹰9号火箭从加利福尼亚州范登堡基地升空。此时已是协调世界时星期一凌晨4时22分。据Space.com报道，原定星期六的发射尝试取消后，这枚火箭于星期日为美国太空军执行了USSF-380任务。\n\n据《圣巴巴拉时报》报道，火箭第一级随后降落在太平洋上的一座浮动平台上。在岸上，美国太空军第30太空发射联队为此次从4号发射场东区进行的发射提供了支持。根据该部队的统计，这是范登堡基地在2026年支持的第80次发射。",
+          "photoAlt": "在范登堡，猎鹰9号火箭的尾焰照亮了树林后方的烟雾。",
+          "photoCaption": "2026年11月29日，猎鹰9号火箭执行USSF-380发射任务时，尾焰照亮加州范登堡基地4号发射场东区。"
+        },
+        "ru": {
+          "title": "После переноса миссия USSF-380 стартовала с базы Ванденберг в Калифорнии",
+          "summary": "В воскресенье вечером с побережья Калифорнии стартовала ракета Falcon 9. Американская база Ванденберг обеспечила уже 80 запусков за этот год.",
+          "body": "Ракета Falcon 9 компании SpaceX стартовала с базы Ванденберг в Калифорнии в воскресенье, 29 ноября, в 20:22 по местному времени. По всемирному координированному времени это было уже 04:22 понедельника. Как сообщает Space.com, запуск миссии USSF-380 для Космических сил США состоялся после отмены субботней попытки.\n\nЗатем первая ступень приземлилась на плавучую платформу в Тихом океане, сообщает Santa Barbara Times. На берегу подразделение Space Launch Delta 30 обеспечивало запуск с восточной площадки комплекса № 4. По подсчётам подразделения, это был 80-й запуск, который база Ванденберг обеспечила в 2026 году.",
+          "photoAlt": "Пламя двигателей Falcon 9 освещает дым за деревьями на базе Ванденберг.",
+          "photoCaption": "Falcon 9 освещает восточную площадку комплекса № 4 базы Ванденберг в Калифорнии во время запуска миссии USSF-380 29 ноября 2026 года."
+        },
+        "ko": {
+          "title": "연기됐던 USSF-380 임무, 캘리포니아 밴덴버그에서 발사",
+          "summary": "일요일 저녁 미국 캘리포니아 해안에서 팰컨 9 로켓이 이륙했다. 밴덴버그 기지가 올해 지원한 발사는 이로써 80회가 됐다.",
+          "body": "스페이스X의 팰컨 9 로켓이 현지 시각 11월 29일 일요일 오후 8시 22분 캘리포니아주 밴덴버그 기지에서 이륙했다. 협정세계시로는 이미 월요일 오전 4시 22분이었다. 스페이스닷컴에 따르면 미 우주군의 USSF-380 임무는 토요일 발사 시도가 취소된 뒤 일요일에 시작됐다.\n\n샌타바버라 타임스에 따르면 로켓 1단은 이후 태평양의 해상 플랫폼에 착륙했다. 해안에서는 미 우주군 제30우주발사단이 제4발사단지 동쪽 발사대에서 진행된 발사를 지원했다. 발사단 집계에 따르면 밴덴버그 기지가 2026년에 지원한 80번째 발사였다.",
+          "photoAlt": "밴덴버그 기지에서 팰컨 9의 불꽃이 나무 뒤로 피어오르는 연기를 비춘다.",
+          "photoCaption": "2026년 11월 29일 캘리포니아주 밴덴버그에서 USSF-380 임무로 발사되는 팰컨 9의 불꽃이 제4발사단지 동쪽 발사대를 밝히고 있다."
+        }
+      }
+    }
+  ]
+}
