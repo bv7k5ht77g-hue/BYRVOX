@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-01T23",
+  "articles": [
+    {
+      "eventKey": "haiti-oim-retours-forces-bilan-decembre-2026",
+      "title": "Haïti a enregistré plus de 283 000 retours forcés depuis janvier, selon l’OIM",
+      "category": "Haïti",
+      "summary": "Selon l’Organisation internationale pour les migrations, 98 % de ces retours vers Haïti ont eu lieu depuis la République dominicaine. Dans le même temps, environ 1,5 million de personnes vivent en déplacement à l’intérieur du pays.",
+      "body": "Plus de 283 000 Haïtiens ont été renvoyés de force dans leur pays depuis le début de 2026, a indiqué Grégoire Goodstein, chef de mission de l’OIM en Haïti, le 1er décembre à Genève. Interrogé sur les pays de départ, il a précisé que 98 % de ces retours venaient de République dominicaine, une proportion également rapportée par l’agence EFE. Le marché de Dajabón, photographié du côté dominicain, illustre cette frontière commune.\n\nLe chiffre de 1,5 million avancé au même point de presse mesure une autre réalité. Il recense les personnes déplacées à l’intérieur d’Haïti, souvent contraintes de quitter leur quartier par la violence. Il s’agit du niveau le plus élevé observé par l’OIM dans le pays. Goodstein a appelé à soutenir les communautés où les familles souhaitent se réinstaller.",
+      "photo": {
+        "subject": "marché de Dajabón",
+        "context": "frontière",
+        "capturedOn": "2023-10-01",
+        "alt": "Bâtiment du marché de Dajabón, à la frontière entre la République dominicaine et Haïti.",
+        "caption": "Archive du 1er octobre 2023. Façade du marché de Dajabón, du côté dominicain de la frontière avec Haïti. Photo de Lomero88.",
+        "credit": "Lomero88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dajabon_Dominican_Republic_market_border.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dajabon_Dominican_Republic_market_border.jpg"
+      },
+      "sources": [
+        {
+          "name": "ONU, point de presse de l’OIM",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-01",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "EFE",
+          "url": "https://efe.com/mundo/2026-12-01/haitianos-devueltos-a-la-fuerza-republica-dominicana-2026-migracion/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "The Gleaner",
+          "url": "https://beta2.jamaica-gleaner.com/article/news/20261201/border-watch-un-warns-mounting-haiti-deportations-putting-pressure-resources",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Haiti has recorded more than 283,000 forced returns since January, IOM says",
+          "summary": "The International Organization for Migration says 98% of those returns were from the Dominican Republic. About 1.5 million people are also displaced within Haiti.",
+          "body": "More than 283,000 Haitians have been forcibly returned to their country since the start of 2026, Grégoire Goodstein, IOM’s chief of mission in Haiti, said in Geneva on December 1. Asked where they had been sent back from, he said 98% of the returns were from the Dominican Republic, a figure also reported by EFE. The photograph of Dajabón market on the Dominican side illustrates the shared border.\n\nThe 1.5 million figure given at the same briefing measures something different. It counts people displaced within Haiti, many of whom were forced from their neighborhoods by violence. It is the highest level IOM has recorded in the country. Goodstein called for support for the communities where families hope to resettle.",
+          "photoAlt": "The Dajabón market building at the border between the Dominican Republic and Haiti.",
+          "photoCaption": "Archive photo, October 1, 2023. The facade of Dajabón market on the Dominican side of the border with Haiti. Photo by Lomero88."
+        },
+        "es": {
+          "title": "Haití registra más de 283.000 retornos forzosos desde enero, según la OIM",
+          "summary": "La Organización Internacional para las Migraciones señaló que el 98 % de esos retornos se produjo desde la República Dominicana. Al mismo tiempo, cerca de 1,5 millones de personas viven desplazadas dentro de Haití.",
+          "body": "Más de 283.000 haitianos han sido devueltos por la fuerza a su país desde principios de 2026, explicó el 1 de diciembre en Ginebra Grégoire Goodstein, jefe de misión de la OIM en Haití. Al preguntársele por los países de procedencia, precisó que el 98 % de los retornos se produjo desde la República Dominicana, un dato recogido también por EFE. La fotografía del mercado de Dajabón, del lado dominicano, ilustra esa frontera compartida.\n\nLa cifra de 1,5 millones presentada en la misma rueda de prensa mide una realidad distinta. Corresponde a las personas desplazadas dentro de Haití, muchas de ellas obligadas por la violencia a abandonar sus barrios. Es el nivel más alto registrado por la OIM en el país. Goodstein pidió apoyo para las comunidades donde las familias esperan volver a establecerse.",
+          "photoAlt": "Edificio del mercado de Dajabón en la frontera entre la República Dominicana y Haití.",
+          "photoCaption": "Archivo del 1 de octubre de 2023. Fachada del mercado de Dajabón en el lado dominicano de la frontera con Haití. Foto de Lomero88."
+        },
+        "ar": {
+          "title": "منظمة الهجرة تسجل أكثر من 283 ألف عودة قسرية إلى هايتي منذ يناير",
+          "summary": "قالت المنظمة الدولية للهجرة إن 98% من حالات العودة هذه كانت من جمهورية الدومينيكان. وفي الوقت نفسه يعيش نحو 1.5 مليون شخص في حالة نزوح داخل هايتي.",
+          "body": "قال غريغوار غودستين، رئيس بعثة المنظمة في هايتي، في جنيف يوم 1 ديسمبر إن أكثر من 283 ألف هايتي أعيدوا قسراً إلى بلدهم منذ مطلع 2026. ورداً على سؤال عن البلدان التي أعادتهم، أوضح أن 98% من حالات العودة كانت من جمهورية الدومينيكان، وهي نسبة أوردتها أيضاً وكالة إيفي. وتُظهر صورة سوق داجابون الجانب الدومينيكاني من الحدود المشتركة.\n\nأما رقم المليون ونصف المليون الذي أعلن في المؤتمر الصحفي نفسه فيصف واقعاً آخر. فهو يحصي النازحين داخل هايتي، وكثير منهم اضطروا إلى مغادرة أحيائهم بسبب العنف. وهذا أعلى مستوى تسجله المنظمة في البلاد. ودعا غودستين إلى دعم المجتمعات التي تأمل الأسر أن تستقر فيها مجدداً.",
+          "photoAlt": "مبنى سوق داجابون على الحدود بين جمهورية الدومينيكان وهايتي.",
+          "photoCaption": "صورة أرشيفية من 1 أكتوبر 2023. واجهة سوق داجابون على الجانب الدومينيكاني من الحدود مع هايتي. تصوير Lomero88."
+        },
+        "zh-CN": {
+          "title": "国际移民组织：今年1月以来逾28.3万名海地人被强制送回国",
+          "summary": "国际移民组织表示，其中98%来自多米尼加共和国。与此同时，约有150万人在海地境内流离失所。",
+          "body": "国际移民组织海地代表团团长格雷瓜尔·古德斯坦12月1日在日内瓦说，自2026年初以来，超过28.3万名海地人被强制送回国。被问及他们从何处被送回时，他说98%来自多米尼加共和国。埃菲社也报道了这一比例。资料照片中的达哈翁市场位于两国边界的多米尼加一侧。\n\n同一场记者会上公布的150万是另一项统计，指的是在海地境内流离失所的人，其中许多人因暴力被迫离开自己的街区。这是该组织在海地记录到的最高水平。古德斯坦呼吁向那些家庭希望重新定居的社区提供支持。",
+          "photoAlt": "多米尼加共和国与海地边界上的达哈翁市场建筑。",
+          "photoCaption": "资料照片，摄于2023年10月1日。达哈翁市场外墙，位于海地边界的多米尼加一侧。摄影：Lomero88。"
+        },
+        "ru": {
+          "title": "МОМ сообщила о более чем 283 тысячах принудительных возвращений на Гаити с января",
+          "summary": "По данным Международной организации по миграции, 98% этих возвращений пришлось на Доминиканскую Республику. Около 1,5 млн человек остаются перемещёнными лицами внутри Гаити.",
+          "body": "С начала 2026 года более 283 тысяч гаитян были принудительно возвращены на родину, сообщил в Женеве 1 декабря глава миссии МОМ на Гаити Грегуар Гудстейн. Отвечая на вопрос, откуда их вернули, он уточнил, что 98% возвращений пришлось на Доминиканскую Республику. Эту долю также приводит агентство EFE. На архивном фото — рынок Дахабона на доминиканской стороне общей границы.\n\nПриведённая на том же брифинге цифра в 1,5 млн описывает другую ситуацию. Это люди, перемещённые внутри Гаити, многим из которых пришлось покинуть свои кварталы из-за насилия. Это самый высокий показатель за время наблюдений МОМ в стране. Гудстейн призвал поддержать общины, в которых семьи надеются обосноваться вновь.",
+          "photoAlt": "Здание рынка Дахабона на границе Доминиканской Республики и Гаити.",
+          "photoCaption": "Архивное фото от 1 октября 2023 года. Фасад рынка Дахабона на доминиканской стороне границы с Гаити. Фото Lomero88."
+        },
+        "ko": {
+          "title": "국제이주기구 “올해 1월 이후 아이티로 강제 귀환한 사람 28만 3천 명 넘어”",
+          "summary": "국제이주기구에 따르면 이 가운데 98%는 도미니카공화국에서 돌아왔다. 한편 아이티 안에서 거주지를 떠나 피란 중인 사람은 약 150만 명이다.",
+          "body": "국제이주기구 아이티 사무소장 그레구아르 구드스타인은 12월 1일 제네바에서 2026년 초부터 아이티인 28만 3천 명 이상이 자국으로 강제 송환됐다고 밝혔다. 어느 나라에서 송환됐느냐는 질문에 그는 98%가 도미니카공화국에서 왔다고 답했다. 스페인 EFE통신도 같은 비율을 전했다. 자료 사진 속 다하본 시장은 양국 국경의 도미니카공화국 쪽에 있다.\n\n같은 회견에서 발표된 150만 명은 다른 상황을 나타내는 수치다. 아이티 안에서 거처를 떠난 사람들을 가리키며 이들 중 상당수는 폭력을 피해 살던 동네를 떠났다. 국제이주기구가 아이티에서 기록한 역대 최고치다. 구드스타인은 가족들이 다시 정착하기를 바라는 지역사회에 대한 지원을 촉구했다.",
+          "photoAlt": "도미니카공화국과 아이티 국경의 다하본 시장 건물.",
+          "photoCaption": "2023년 10월 1일 자료 사진. 아이티와 맞닿은 국경의 도미니카공화국 쪽에서 바라본 다하본 시장 건물 정면. 촬영 Lomero88."
+        }
+      }
+    },
+    {
+      "eventKey": "etats-unis-senat-democrates-schumer-vote-majorite",
+      "title": "À Washington, les sénateurs démocrates reconduisent Chuck Schumer",
+      "category": "États-Unis",
+      "summary": "Les démocrates ont choisi le sénateur de New York pour diriger leur future majorité. Il a devancé Chris Van Hollen lors d’un vote à bulletin secret le 1er décembre.",
+      "body": "Réunis à Washington, les sénateurs démocrates ont choisi Chuck Schumer pour diriger leur groupe lors du prochain Congrès. Selon l’Associated Press et The Forward, le sénateur de New York a recueilli 38 voix, contre 12 pour Chris Van Hollen, sénateur du Maryland. Le scrutin s’est tenu à huis clos.\n\nLes démocrates ont remporté la majorité au Sénat en novembre. Leur vote de mardi désigne donc le futur chef de la majorité, qui prendra ses fonctions avec le prochain Congrès. Après le scrutin, les deux sénateurs se sont présentés ensemble devant la presse au Capitole. L’archive montre Schumer à Washington lors de l’accueil des nouveaux élus en novembre.",
+      "photo": {
+        "subject": "Chuck Schumer",
+        "context": "Washington",
+        "capturedOn": "2026-11-09",
+        "alt": "Chuck Schumer pose en groupe avec des sénateurs américains nouvellement élus à Washington.",
+        "caption": "Archive du 9 novembre 2026. Chuck Schumer avec des sénateurs nouvellement élus lors de leur accueil à Washington. Photo du Sénat des États-Unis.",
+        "credit": "U.S. Senate",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Congress",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Democratic_senators-elect_meet_with_Chuck_Schumer_in_November_2026.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Democratic_senators-elect_meet_with_Chuck_Schumer_in_November_2026.jpg"
+      },
+      "sources": [
+        {
+          "name": "Groupe démocrate du Sénat",
+          "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-senate-democratic-leadership-election",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "The Forward",
+          "url": "https://forward.com/news/865774/chuck-schumer-senate-democrats-majority-israel/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Senate Democrats reelect Chuck Schumer as their leader in Washington",
+          "summary": "Democrats chose the New York senator to lead their incoming majority. He defeated Chris Van Hollen in a secret ballot on December 1.",
+          "body": "Meeting in Washington, Democratic senators chose Chuck Schumer to lead their caucus in the next Congress. According to the Associated Press and The Forward, the New York senator received 38 votes to 12 for Maryland Senator Chris Van Hollen. The vote took place behind closed doors.\n\nDemocrats won a Senate majority in November. Tuesday’s vote therefore selected the incoming majority leader, who will take up the post when the next Congress begins. After the vote, both senators appeared together before reporters at the Capitol. The archive photo shows Schumer welcoming newly elected senators in Washington in November.",
+          "photoAlt": "Chuck Schumer poses with newly elected US senators in Washington.",
+          "photoCaption": "Archive photo, November 9, 2026. Chuck Schumer with senators-elect during their orientation in Washington. Photo by the US Senate."
+        },
+        "es": {
+          "title": "Los senadores demócratas reeligen a Chuck Schumer como líder en Washington",
+          "summary": "Los demócratas eligieron al senador por Nueva York para encabezar su futura mayoría. Derrotó a Chris Van Hollen en una votación secreta el 1 de diciembre.",
+          "body": "Reunidos en Washington, los senadores demócratas eligieron a Chuck Schumer para dirigir su bancada en el próximo Congreso. Según Associated Press y The Forward, el senador por Nueva York obtuvo 38 votos frente a los 12 del senador por Maryland Chris Van Hollen. La votación tuvo lugar a puerta cerrada.\n\nLos demócratas ganaron la mayoría en el Senado en noviembre. Por tanto, la elección del martes designa al futuro líder de la mayoría, que asumirá al comenzar el próximo Congreso. Tras la votación, ambos senadores comparecieron juntos ante la prensa en el Capitolio. La fotografía de archivo muestra a Schumer durante la bienvenida a los recién elegidos en Washington en noviembre.",
+          "photoAlt": "Chuck Schumer posa junto a un grupo de senadores estadounidenses recién elegidos en Washington.",
+          "photoCaption": "Archivo del 9 de noviembre de 2026. Chuck Schumer con senadores electos durante su jornada de orientación en Washington. Foto del Senado de Estados Unidos."
+        },
+        "ar": {
+          "title": "أعضاء مجلس الشيوخ الديمقراطيون يعيدون انتخاب تشاك شومر زعيماً لهم في واشنطن",
+          "summary": "اختار الديمقراطيون سيناتور نيويورك لقيادة أغلبيتهم المقبلة. وتغلب على كريس فان هولن في اقتراع سري في 1 ديسمبر.",
+          "body": "اختار أعضاء مجلس الشيوخ الديمقراطيون المجتمعون في واشنطن تشاك شومر لقيادة كتلتهم في الكونغرس المقبل. وبحسب وكالة أسوشيتد برس وصحيفة ذا فورورد، حصل سيناتور نيويورك على 38 صوتاً مقابل 12 لسيناتور ماريلاند كريس فان هولن. وجرى التصويت خلف أبواب مغلقة.\n\nفاز الديمقراطيون بأغلبية مجلس الشيوخ في نوفمبر. وبذلك حدد تصويت الثلاثاء زعيم الأغلبية المقبل، الذي سيتولى منصبه مع بدء أعمال الكونغرس الجديد. وبعد التصويت ظهر السيناتوران معاً أمام الصحفيين في مبنى الكابيتول. وتُظهر الصورة الأرشيفية شومر في واشنطن خلال استقبال الأعضاء المنتخبين الجدد في نوفمبر.",
+          "photoAlt": "تشاك شومر يقف في صورة جماعية مع أعضاء منتخبين حديثاً في مجلس الشيوخ الأميركي في واشنطن.",
+          "photoCaption": "صورة أرشيفية من 9 نوفمبر 2026. تشاك شومر مع أعضاء مجلس الشيوخ المنتخبين حديثاً خلال برنامجهم التعريفي في واشنطن. الصورة لمجلس الشيوخ الأميركي."
+        },
+        "zh-CN": {
+          "title": "美国参议院民主党人在华盛顿再次选举舒默为领袖",
+          "summary": "民主党人选出纽约州参议员查克·舒默领导即将形成的多数党团。12月1日，他在无记名投票中击败克里斯·范霍伦。",
+          "body": "在华盛顿举行的会议上，民主党参议员推选查克·舒默在下届国会领导本党党团。据美联社和《前进报》报道，这位纽约州参议员获得38票，马里兰州参议员克里斯·范霍伦获得12票。投票在闭门会议上进行。\n\n民主党在11月的选举中赢得参议院多数席位。因此，周二的投票决定的是下届多数党领袖人选，舒默将在新一届国会开幕后就任。投票后，两人一同在国会大厦会见记者。资料照片展示的是舒默11月在华盛顿迎接新当选参议员时的情景。",
+          "photoAlt": "查克·舒默在华盛顿与一批新当选的美国参议员合影。",
+          "photoCaption": "资料照片，摄于2026年11月9日。查克·舒默在华盛顿举行的新议员入职活动中与当选参议员合影。图片来源：美国参议院。"
+        },
+        "ru": {
+          "title": "Сенаторы-демократы переизбрали Чака Шумера своим лидером в Вашингтоне",
+          "summary": "Демократы выбрали сенатора от Нью-Йорка руководителем будущего большинства. 1 декабря он победил Криса Ван Холлена в ходе тайного голосования.",
+          "body": "Собравшись в Вашингтоне, сенаторы-демократы выбрали Чака Шумера руководителем своей фракции в Конгрессе следующего созыва. По данным Associated Press и The Forward, сенатор от Нью-Йорка получил 38 голосов, а его соперник, сенатор от Мэриленда Крис Ван Холлен, — 12. Голосование прошло за закрытыми дверями.\n\nВ ноябре демократы получили большинство в Сенате. Таким образом, во вторник они определили будущего лидера большинства, который займёт пост с началом работы нового Конгресса. После голосования оба сенатора вместе выступили перед журналистами в Капитолии. На архивном снимке Шумер в ноябре встречает новоизбранных сенаторов в Вашингтоне.",
+          "photoAlt": "Чак Шумер на групповой фотографии с новоизбранными сенаторами США в Вашингтоне.",
+          "photoCaption": "Архивное фото от 9 ноября 2026 года. Чак Шумер с новоизбранными сенаторами на ознакомительной встрече в Вашингтоне. Фото Сената США."
+        },
+        "ko": {
+          "title": "미 상원 민주당, 워싱턴 당내 투표에서 척 슈머 원내대표 재선출",
+          "summary": "민주당은 차기 다수당을 이끌 인물로 뉴욕주 상원의원을 선택했다. 슈머는 12월 1일 비밀투표에서 크리스 밴홀런을 이겼다.",
+          "body": "워싱턴에 모인 민주당 상원의원들은 차기 의회에서 의원단을 이끌 대표로 척 슈머를 선출했다. AP통신과 더 포워드에 따르면 뉴욕주 상원의원인 슈머는 38표, 메릴랜드주 상원의원인 크리스 밴홀런은 12표를 받았다. 투표는 비공개로 진행됐다.\n\n민주당은 11월 선거에서 상원 다수 의석을 차지했다. 따라서 화요일 투표는 차기 다수당 원내대표를 정하는 절차였다. 슈머는 새 의회가 개원하면 그 직책을 맡는다. 투표 뒤 두 의원은 의사당에서 함께 기자들 앞에 섰다. 자료 사진은 지난 11월 워싱턴에서 신임 상원의원 당선인들을 맞이하는 슈머의 모습이다.",
+          "photoAlt": "워싱턴에서 미국 상원의원 당선인들과 함께 단체 사진을 찍는 척 슈머.",
+          "photoCaption": "2026년 11월 9일 자료 사진. 워싱턴에서 열린 신임 의원 오리엔테이션에 참석한 척 슈머와 상원의원 당선인들. 사진 제공 미국 상원."
+        }
+      }
+    }
+  ]
+}
