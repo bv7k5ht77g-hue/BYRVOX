@@ -373,6 +373,20 @@ class Edition:
             self.obstacles.extend('delivery_' + p for p in dict.fromkeys(
                 e.get('phase') for e in delivery['errors']) if p in
                 {'manifest', 'configuration', 'delivery', 'preflight', 'verification', 'checkpoint'})
+            for item in delivery['errors']:
+                # Persist only a safe status code or known, non-sensitive outcome.
+                # Never log the body of an arbitrary HTTP error response.
+                message = item.get('error', '')
+                if isinstance(message, str) and re.fullmatch(r'HTTP [0-9]{3}', message):
+                    self.obstacles.append('delivery_http_' + message[-3:])
+                elif message == 'Writer reported no entry for approved rank':
+                    self.obstacles.append('delivery_manifest_rank_missing')
+                elif message == 'Writer did not confirm this delivery':
+                    self.obstacles.append('delivery_receipt_unconfirmed')
+                elif message == 'Invalid approved edition':
+                    self.obstacles.append('delivery_manifest_unreadable')
+                else:
+                    self.obstacles.append('delivery_unclassified_response')
             raise ApprovalError('delivery_or_verification_failed')
         if delivery.get('paused'):
             self.plans = []
