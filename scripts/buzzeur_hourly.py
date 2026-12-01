@@ -10,6 +10,11 @@ from urllib.request import Request, urlopen
 from buzzeur_portal_session import PortalError, PortalSession, REPO
 
 
+# Keep a commissioned clock event replayable against the current owner-approved main.
+EDITION_MODE = 'diagnostic'
+EDITORIAL_BLOCKER = None
+
+
 def scheduled_hour():
     event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
     if os.environ['GITHUB_EVENT_NAME'] == 'push':
@@ -42,21 +47,27 @@ def preflight(hour):
             for _ in range(3):
                 config = session.config()
                 version = config['settings']['version']
-                if config['due'] and config['settings']['value']['enabled']:
+                eligible = config['due'] and config['settings']['value']['enabled']
+                if eligible and not EDITORIAL_BLOCKER:
                     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
                         print('edition_needed=true', file=output)
                     print(json.dumps({'mode': 'eligibility', 'hour': hour, 'due': True, 'version': version}))
                     return
+                status = 'blocked' if eligible else 'skipped'
+                obstacles = [EDITORIAL_BLOCKER] if eligible else []
+                detail = ('Publication bloquée : ' + EDITORIAL_BLOCKER + '. Zéro sujet.' if eligible
+                          else 'Créneau inactif ou agent en pause. Zéro sujet.')
                 try:
-                    receipt = session.report(version, 'automation', 'skipped',
-                                             'Créneau inactif ou agent en pause. Zéro sujet.', [])
+                    receipt = session.report(version, 'automation', status, detail, [])
                 except PortalError as exc:
                     if exc.status == 409:
                         continue
                     raise
-                saved = save_report(hour, 'skipped', {'selected': 0}, [], [], [])
-                print(json.dumps({'mode':'edition', 'status':'skipped', 'hour':hour, 'due':config['due'],
-                                  'receipt':receipt, 'counts':saved['counts']}))
+                saved = save_report(hour, status, {'selected': 0}, [], obstacles, [])
+                print(json.dumps({'mode':'edition', 'status':status, 'hour':hour, 'due':config['due'],
+                                  'receipt':receipt, 'counts':saved['counts'], 'obstacles':obstacles}))
+                if status == 'blocked':
+                    raise SystemExit(1)
                 return
             raise PortalError('settings_version_unstable')
     except PortalError as exc:
@@ -74,7 +85,7 @@ def main():
         if any(touched.get(key) for key in ('added', 'removed', 'modified')):
             raise PortalError('clock_commit_must_be_empty')
     hour = scheduled_hour()
-    publication = bool(clock) and os.environ.get('BUZZEUR_EDITION_MODE') == 'publication'
+    publication = bool(clock) and EDITION_MODE == 'publication'
     docs = Path(__file__).resolve().parents[1] / 'docs'
     for name in ('AGENT_BUZZEUR.md', 'EDITION_HORAIRE_BUZZEUR.md'):
         if not (docs / name).read_text(encoding='utf-8').strip():
