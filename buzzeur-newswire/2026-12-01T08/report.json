@@ -1,0 +1,33 @@
+{
+  "format": "buzzeur-hourly-actions/v1",
+  "origin": "automation",
+  "hour": "2026-12-01T08",
+  "attempts": {
+    "46603297426/1": [
+      {
+        "status": "blocked",
+        "regions": [],
+        "obstacles": [
+          "editorial_swahili_fidelity_unverified"
+        ],
+        "results": [],
+        "observed": {
+          "selected": 0
+        },
+        "checkedAt": "2026-12-01T08:01:59.132977+00:00"
+      }
+    ]
+  },
+  "status": "blocked",
+  "counts": {
+    "newlyPublished": 0,
+    "verifiedPublic": 0,
+    "publishedReceipts": 0,
+    "duplicates": 0,
+    "recorded": 0,
+    "pausedCount": 0,
+    "noEntry": 0
+  },
+  "verifiedLinks": [],
+  "conflictingRanks": []
+}
