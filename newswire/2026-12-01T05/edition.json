@@ -1,0 +1,334 @@
+{
+  "hour": "2026-12-01T05",
+  "articles": [
+    {
+      "eventKey": "los-angeles-tempete-pluies-decembre-2026",
+      "category": "États-Unis",
+      "title": "À Los Angeles, environ 215 propriétés visées par un ordre d’évacuation avant les fortes pluies",
+      "summary": "En Californie, la Ville distingue les adresses les plus exposées aux coulées de boue des quartiers voisins placés en préalerte. Les pluies les plus dangereuses sont attendues mardi matin.",
+      "body": "À Los Angeles, la Ville a ordonné lundi 30 novembre l’évacuation d’environ 215 propriétés dans des secteurs touchés par les incendies de Palisades, Hurst et Sunset. L’ordre prend effet à 18 h, heure locale. À Pacific Palisades comme dans les autres secteurs concernés, il vise des adresses précises. Les pompiers indiquent que les habitants des quartiers voisins sous avertissement doivent se tenir prêts à partir.\n\nLes premières averses sont tombées lundi. Selon le service météorologique national américain, cité par Associated Press, le risque s’accentue mardi autour du lever du jour. Sur les pentes brûlées, l’eau peut entraîner de la boue et des pierres jusque sur les routes. Les pompiers demandent de limiter les déplacements pendant le passage le plus intense de la tempête.",
+      "photo": {
+        "subject": "Pacific Palisades",
+        "context": "Los Angeles",
+        "capturedOn": "2025-03-30",
+        "alt": "À Pacific Palisades, une pelle mécanique orange dégage des débris près d’une route.",
+        "caption": "Archive du 30 mars 2025. Une équipe déblaye le site de Will Rogers le long de la Pacific Coast Highway, à Pacific Palisades, après les incendies de Los Angeles.",
+        "credit": "Christopher Rosario / U.S. Army Corps of Engineers",
+        "sourceUrl": "https://www.dvidshub.net/image/8952027/debris-removal-begins-will-rogers-maintenance-facility-along-pacific-coast-highway",
+        "download": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2504/8952027/1000w_q95.jpg",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://www.dvidshub.net/about/copyright"
+      },
+      "sources": [
+        {
+          "name": "Ville de Los Angeles",
+          "url": "https://mayor.lacity.gov/news/winter-storm-update-evacuations-ordered-roughly-215-properties-and-near-recent-burn-scar-areas",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Los Angeles Fire Department",
+          "url": "https://lafd.org/news/evacuation-order-specific-addesses-palisadeshurstsunset-burn-scars",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/rain-southern-california-powerful-winter-storm-november-30/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/26eaeee8b38d9e61d6b90cce7aee36b5",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Los Angeles orders evacuations at about 215 properties ahead of heavy rain",
+          "summary": "The California city has identified addresses at greatest risk from debris flows and placed surrounding neighborhoods under an evacuation warning. The most dangerous rain is expected Tuesday morning.",
+          "body": "On Monday, November 30, Los Angeles ordered evacuations at about 215 properties in areas affected by the Palisades, Hurst and Sunset fires. The order takes effect at 6 p.m. local time. In Pacific Palisades and the other affected areas, it covers specific addresses. Fire officials say residents of nearby neighborhoods under a warning should be ready to leave.\n\nThe first showers fell Monday. The National Weather Service expects the risk to rise around daybreak Tuesday, according to the Associated Press. Water running down burned slopes can carry mud and rocks onto roads. The fire department is asking people to limit travel during the worst of the storm.",
+          "photoAlt": "An orange excavator clears debris beside a road in Pacific Palisades.",
+          "photoCaption": "Archive photo, March 30, 2025. A crew clears the Will Rogers site along the Pacific Coast Highway in Pacific Palisades after the Los Angeles fires."
+        },
+        "es": {
+          "title": "Los Ángeles ordena evacuar unas 215 propiedades ante la llegada de lluvias intensas",
+          "summary": "La ciudad californiana ha identificado los inmuebles más expuestos a los flujos de lodo y mantiene en prealerta a los barrios vecinos. Las lluvias más peligrosas se esperan para el martes por la mañana.",
+          "body": "El lunes 30 de noviembre, Los Ángeles ordenó evacuar unas 215 propiedades en zonas afectadas por los incendios de Palisades, Hurst y Sunset. La orden entra en vigor a las seis de la tarde, hora local. Tanto en Pacific Palisades como en las demás zonas afectadas, se aplica a direcciones concretas. Los bomberos piden a quienes viven en los barrios vecinos bajo aviso que estén preparados para salir.\n\nLos primeros chubascos cayeron el lunes. Según el Servicio Meteorológico Nacional de Estados Unidos, citado por Associated Press, el riesgo aumentará hacia el amanecer del martes. El agua que baja por las laderas quemadas puede arrastrar lodo y piedras hasta las carreteras. Los bomberos piden limitar los desplazamientos durante la fase más intensa de la tormenta.",
+          "photoAlt": "Una excavadora naranja retira escombros junto a una carretera en Pacific Palisades.",
+          "photoCaption": "Archivo del 30 de marzo de 2025. Una cuadrilla retira escombros en el recinto de Will Rogers, junto a la Pacific Coast Highway en Pacific Palisades, después de los incendios de Los Ángeles."
+        },
+        "ar": {
+          "title": "لوس أنجلوس تأمر بإخلاء نحو 215 عقاراً قبل هطول أمطار غزيرة",
+          "summary": "حددت المدينة الواقعة في كاليفورنيا العقارات الأكثر عرضة للسيول الطينية وأصدرت تحذيراً بالإخلاء للأحياء المجاورة. وتتوقع الأرصاد أن تبلغ خطورة الأمطار ذروتها صباح الثلاثاء.",
+          "body": "أمرت مدينة لوس أنجلوس يوم الاثنين 30 نوفمبر بإخلاء نحو 215 عقاراً في مناطق تضررت من حرائق باليسيدز وهيرست وصنسِت. ويسري الأمر عند السادسة مساءً بالتوقيت المحلي. ويشمل عناوين محددة في باسيفيك باليسيدز وسائر المناطق المعنية. ودعت إدارة الإطفاء سكان الأحياء المجاورة المشمولة بالتحذير إلى الاستعداد للمغادرة.\n\nهطلت الزخات الأولى يوم الاثنين. ونقلت وكالة أسوشيتد برس عن هيئة الأرصاد الجوية الوطنية الأميركية أن الخطر يزداد قرابة فجر الثلاثاء. ويمكن للمياه المنحدرة من السفوح المحترقة أن تجرف الطين والحجارة إلى الطرق. وطالبت إدارة الإطفاء السكان بالحد من التنقل خلال أشد فترات العاصفة.",
+          "photoAlt": "حفارة برتقالية تزيل الركام بجوار طريق في باسيفيك باليسيدز.",
+          "photoCaption": "صورة أرشيفية من 30 مارس 2025. فريق يزيل الركام من موقع ويل روجرز بمحاذاة طريق ساحل المحيط الهادئ في باسيفيك باليسيدز عقب حرائق لوس أنجلوس."
+        },
+        "zh-CN": {
+          "title": "强降雨将至，洛杉矶下令约215处房产内的居民撤离",
+          "summary": "加利福尼亚州洛杉矶市划出了最易受泥石流威胁的住址，并向周边社区发出撤离预警。预计降雨带来的危险在周二早晨最大。",
+          "body": "11月30日星期一，洛杉矶市下令，受帕利塞兹、赫斯特和日落山火影响的地区约有215处房产需要撤离。命令从当地时间下午6时起生效。在太平洋帕利塞兹及其他受影响地区，撤离令针对特定地址。消防部门提醒，周边接到预警的社区居民应做好离开的准备。\n\n首轮阵雨已于周一落下。据美联社报道，美国国家气象局预计危险将在周二黎明前后加剧。雨水可能沿着烧过的山坡将泥沙和石块冲上道路。消防部门呼吁民众在风暴最强时减少出行。",
+          "photoAlt": "太平洋帕利塞兹的一辆橙色挖掘机正在道路旁清理废墟。",
+          "photoCaption": "资料照片，摄于2025年3月30日。洛杉矶山火过后，工人在太平洋帕利塞兹的太平洋海岸公路旁清理威尔·罗杰斯场地。"
+        },
+        "ru": {
+          "title": "Лос-Анджелес распорядился эвакуировать жителей примерно 215 объектов перед ливнями",
+          "summary": "Власти калифорнийского города определили адреса, которым больше всего угрожают селевые потоки. Соседние кварталы предупредили о возможной эвакуации. Наиболее опасные дожди ожидаются утром во вторник.",
+          "body": "В понедельник, 30 ноября, власти Лос-Анджелеса распорядились провести эвакуацию примерно на 215 объектах в районах, пострадавших от пожаров Палисейдс, Херст и Сансет. Приказ вступает в силу в 18 часов по местному времени. В Пасифик-Палисейдс и других затронутых районах он касается конкретных адресов. Пожарные призвали жителей соседних кварталов, где объявлено предупреждение, быть готовыми к отъезду.\n\nПервые ливни прошли в понедельник. Как передаёт Associated Press со ссылкой на Национальную метеорологическую службу США, опасность возрастёт около рассвета во вторник. С выгоревших склонов вода может вынести на дороги грязь и камни. Пожарная служба просит ограничить поездки в самый сильный период непогоды.",
+          "photoAlt": "Оранжевый экскаватор разбирает завалы у дороги в Пасифик-Палисейдс.",
+          "photoCaption": "Архивный снимок от 30 марта 2025 года. После пожаров в Лос-Анджелесе бригада расчищает площадку Уилл-Роджерс у Тихоокеанского шоссе в Пасифик-Палисейдс."
+        },
+        "ko": {
+          "title": "로스앤젤레스, 폭우 앞두고 약 215곳에 대피 명령",
+          "summary": "미국 캘리포니아주 로스앤젤레스시는 토석류 위험이 가장 큰 주소지를 지정하고 인근 지역에는 대피 경보를 발령했다. 비로 인한 위험은 화요일 아침에 가장 클 전망이다.",
+          "body": "로스앤젤레스시는 11월 30일 월요일 팰리세이즈·허스트·선셋 산불 피해 지역의 부동산 약 215곳에 대피 명령을 내렸다. 명령은 현지 시각 오후 6시에 발효된다. 퍼시픽 팰리세이즈를 비롯한 해당 지역의 특정 주소지가 대상이다. 소방 당국은 인근 대피 경보 지역 주민들에게 떠날 준비를 해 달라고 당부했다.\n\n첫 소나기는 월요일에 내렸다. AP통신이 인용한 미국 국립기상청 예보에 따르면 화요일 동틀 무렵 위험이 커진다. 빗물이 산불 피해 비탈면을 타고 흐르면서 진흙과 돌을 도로로 쓸어 내릴 수 있다. 소방 당국은 폭풍이 가장 거센 동안 이동을 줄여 달라고 요청했다.",
+          "photoAlt": "퍼시픽 팰리세이즈에서 주황색 굴착기가 도로 옆 잔해를 치우고 있다.",
+          "photoCaption": "2025년 3월 30일 자료 사진. 로스앤젤레스 산불 이후 작업반이 퍼시픽 팰리세이즈의 퍼시픽 코스트 하이웨이 옆 윌 로저스 부지를 정리하고 있다."
+        }
+      }
+    },
+    {
+      "eventKey": "canada-pib-troisieme-trimestre-2026",
+      "category": "Économie",
+      "title": "Le PIB canadien progresse de 0,5 % au troisième trimestre",
+      "summary": "En Ontario et au Québec, les chantiers d’hôpitaux et d’universités ont contribué à la hausse des investissements publics. À l’échelle du pays, l’économie a toutefois reculé en septembre.",
+      "body": "Le produit intérieur brut réel du Canada a augmenté de 0,5 % de juillet à septembre par rapport au trimestre précédent, selon les comptes publiés le 30 novembre par Statistique Canada. Cela correspond à une croissance de 2,2 % en rythme annualisé. La progression sur trois mois masque une fin de trimestre plus faible. En septembre, la production a diminué de 0,3 % par rapport à août, rapporte Reuters.\n\nL’investissement public dans les bâtiments non résidentiels a crû de 7,9 %. Statistique Canada situe la majeure partie de l’augmentation des dépenses pour des établissements comme les hôpitaux et les universités en Ontario et au Québec. Les dépenses des ménages ont pour leur part augmenté de 0,5 %. À Ottawa, l’immeuble R.-H.-Coats, visible sur la photo d’archives, est l’un des bâtiments associés à Statistique Canada.",
+      "photo": {
+        "subject": "immeuble R.-H.-Coats",
+        "context": "Ottawa",
+        "capturedOn": "2022-04-03",
+        "alt": "Vue en hauteur de l’immeuble R.-H.-Coats, une tour aux fenêtres alignées à Ottawa.",
+        "caption": "Archive du 3 avril 2022. L’immeuble R.-H.-Coats de Statistique Canada à Ottawa, en Ontario.",
+        "credit": "Harleyd613 / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RH_Coats_Building.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d1/RH_Coats_Building.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        {
+          "name": "Statistique Canada",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/canadas-third-quarter-gdp-grows-22-led-by-government-business-spending-2026-11-30/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12171196/canada-gdp-september-q3/",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Canada’s GDP grows 0.5% in the third quarter",
+          "summary": "Hospital and university projects in Ontario and Quebec helped lift public investment. Across Canada, however, output fell in September.",
+          "body": "Canada’s real gross domestic product grew 0.5% from July to September compared with the previous quarter, according to accounts released by Statistics Canada on November 30. That corresponds to an annualized growth rate of 2.2%. The three-month gain masks a weaker finish to the quarter. Output in September fell 0.3% from August, Reuters reported.\n\nPublic investment in non-residential buildings rose 7.9%. Statistics Canada said most of the increase in spending on institutions such as hospitals and universities was in Ontario and Quebec. Household spending rose 0.5%. The R.H. Coats Building in Ottawa, pictured in the archive photograph, is one of the buildings associated with Statistics Canada.",
+          "photoAlt": "Elevated view of the R.H. Coats Building, a tower with rows of windows in Ottawa.",
+          "photoCaption": "Archive photo, April 3, 2022. Statistics Canada’s R.H. Coats Building in Ottawa, Ontario."
+        },
+        "es": {
+          "title": "El PIB de Canadá crece un 0,5 % en el tercer trimestre",
+          "summary": "En Ontario y Quebec, las obras en hospitales y universidades contribuyeron al aumento de la inversión pública. En el conjunto del país, sin embargo, la actividad cayó en septiembre.",
+          "body": "El producto interno bruto real de Canadá aumentó un 0,5 % entre julio y septiembre respecto del trimestre anterior, según las cuentas publicadas el 30 de noviembre por Statistics Canada. Esto equivale a un crecimiento anualizado del 2,2 %. El avance trimestral oculta un cierre más débil. En septiembre, la producción bajó un 0,3 % respecto de agosto, informó Reuters.\n\nLa inversión pública en edificios no residenciales creció un 7,9 %. Según Statistics Canada, Ontario y Quebec concentraron la mayor parte del aumento del gasto en edificios institucionales como hospitales y universidades. El gasto de los hogares subió un 0,5 %. En Ottawa, el edificio R.H. Coats, que aparece en la foto de archivo, es uno de los inmuebles vinculados a la oficina nacional de estadística.",
+          "photoAlt": "Vista elevada del edificio R.H. Coats, una torre con hileras de ventanas en Ottawa.",
+          "photoCaption": "Archivo del 3 de abril de 2022. El edificio R.H. Coats de Statistics Canada en Ottawa, Ontario."
+        },
+        "ar": {
+          "title": "اقتصاد كندا ينمو 0.5% في الربع الثالث",
+          "summary": "أسهمت مشاريع المستشفيات والجامعات في أونتاريو وكيبيك في زيادة الاستثمار العام. لكن الإنتاج تراجع على مستوى البلاد في سبتمبر.",
+          "body": "ارتفع الناتج المحلي الإجمالي الحقيقي لكندا 0.5% بين يوليو وسبتمبر مقارنة بالربع السابق، وفق حسابات نشرتها هيئة الإحصاء الكندية في 30 نوفمبر. ويعادل ذلك نمواً بمعدل سنوي قدره 2.2%. ويخفي الارتفاع الفصلي ضعفاً في نهاية الفترة، إذ أفادت رويترز بأن الإنتاج في سبتمبر انخفض 0.3% عن أغسطس.\n\nزاد الاستثمار العام في المباني غير السكنية 7.9%. وقالت هيئة الإحصاء إن معظم الزيادة في الإنفاق على مبانٍ مؤسسية مثل المستشفيات والجامعات تركز في أونتاريو وكيبيك. وارتفع إنفاق الأسر 0.5%. وفي أوتاوا، يُعد برج آر إتش كوتس، الظاهر في الصورة الأرشيفية، أحد المباني المرتبطة بهيئة الإحصاء الكندية.",
+          "photoAlt": "منظر من أعلى لبرج آر إتش كوتس في أوتاوا بصفوف نوافذه المنتظمة.",
+          "photoCaption": "صورة أرشيفية من 3 أبريل 2022 لمبنى آر إتش كوتس التابع لهيئة الإحصاء الكندية في أوتاوا بمقاطعة أونتاريو."
+        },
+        "zh-CN": {
+          "title": "加拿大第三季度实际国内生产总值环比增长0.5%",
+          "summary": "安大略省和魁北克省的医院及大学建设项目带动了公共投资增长。不过，9月全国经济产出有所下降。",
+          "body": "加拿大统计局11月30日公布的国民经济核算数据显示，7月至9月实际国内生产总值比上一季度增长0.5%，折合年率为2.2%。季度增长掩盖了季末走弱的情况。据路透社报道，9月产出比8月下降0.3%。\n\n政府对非住宅建筑的投资增长7.9%。加拿大统计局指出，医院和大学等机构建筑的支出增量主要集中在安大略省和魁北克省。家庭支出增长0.5%。资料照片所示的渥太华R.H.科茨大楼是与加拿大统计局有关的办公楼之一。",
+          "photoAlt": "从高处看渥太华的R.H.科茨大楼，塔楼外墙上窗户排列整齐。",
+          "photoCaption": "资料照片，摄于2022年4月3日。位于安大略省渥太华的加拿大统计局R.H.科茨大楼。"
+        },
+        "ru": {
+          "title": "ВВП Канады вырос на 0,5% в третьем квартале",
+          "summary": "Строительство больниц и университетских зданий в Онтарио и Квебеке способствовало росту государственных инвестиций. Однако в сентябре выпуск по стране снизился.",
+          "body": "Реальный валовой внутренний продукт Канады за июль — сентябрь вырос на 0,5% к предыдущему кварталу, следует из данных Статистического управления Канады от 30 ноября. В пересчёте на год это соответствует росту на 2,2%. За квартальным ростом скрывается ослабление экономики в конце периода. По данным Reuters, в сентябре выпуск снизился на 0,3% к августу.\n\nГосударственные инвестиции в нежилые здания выросли на 7,9%. По данным статуправления, основная часть прироста расходов на здания таких учреждений, как больницы и университеты, пришлась на Онтарио и Квебек. Расходы домохозяйств выросли на 0,5%. На архивном фото — башня имени Р. Х. Коутса в Оттаве, одно из зданий, связанных со Статистическим управлением Канады.",
+          "photoAlt": "Вид с высоты на башню имени Р. Х. Коутса в Оттаве с ровными рядами окон.",
+          "photoCaption": "Архивный снимок от 3 апреля 2022 года. Здание имени Р. Х. Коутса Статистического управления Канады в Оттаве, провинция Онтарио."
+        },
+        "ko": {
+          "title": "캐나다 3분기 실질 국내총생산, 전 분기보다 0.5% 증가",
+          "summary": "온타리오주와 퀘벡주의 병원·대학 건설이 공공투자 증가에 기여했다. 다만 9월에는 캐나다 전체 생산이 감소했다.",
+          "body": "캐나다 통계청이 11월 30일 발표한 국민계정에 따르면 7~9월 실질 국내총생산은 전 분기보다 0.5% 늘었다. 연율로 환산하면 2.2% 성장이다. 분기 전체로는 성장했지만 막판에는 둔화했다. 로이터통신에 따르면 9월 생산은 8월보다 0.3% 감소했다.\n\n비주거용 건물에 대한 공공투자는 7.9% 증가했다. 캐나다 통계청은 병원과 대학 등 기관 건물에 대한 지출 증가분의 대부분이 온타리오주와 퀘벡주에서 발생했다고 밝혔다. 가계지출은 0.5% 늘었다. 자료 사진에 보이는 오타와의 R.H. 코츠 빌딩은 캐나다 통계청과 관련된 건물 가운데 하나다.",
+          "photoAlt": "오타와의 R.H. 코츠 빌딩을 높은 곳에서 본 모습. 창문이 가지런히 늘어서 있다.",
+          "photoCaption": "2022년 4월 3일 자료 사진. 온타리오주 오타와에 있는 캐나다 통계청의 R.H. 코츠 빌딩."
+        }
+      }
+    },
+    {
+      "eventKey": "awarua-incendie-pluie-decembre-2026",
+      "category": "Environnement",
+      "title": "En Nouvelle-Zélande, la pluie freine l’incendie des zones humides d’Awarua",
+      "summary": "Près de Bluff, dans le Southland, les équipes s’attaquent aux foyers qui brûlent encore en profondeur après un incendie qui a parcouru près de 700 hectares.",
+      "body": "La pluie tombée dans la nuit de lundi à mardi a ralenti le feu dans les zones humides de la plaine d’Awarua, dans le Southland. Le 1er décembre, le responsable des opérations, Julian Tohiariki, a indiqué que cinq équipes se concentraient sur les foyers persistants. Selon Fire and Emergency New Zealand, l’extinction complète pourrait encore prendre plusieurs jours.\n\nLe feu s’est déclaré dimanche près de Bluff. Lundi, les journalistes de 1News ont montré les dégâts et rapporté que les équipes avaient arrêté sa progression à quelque 690 hectares. Le changement de temps facilite désormais le travail au sol. Le service d’incendie indique qu’une enquête est en cours sur l’origine du feu.",
+      "photo": {
+        "subject": "plaine d’Awarua",
+        "context": "Southland",
+        "capturedOn": "2008-11-08",
+        "alt": "Vue depuis l’espace de la plaine d’Awarua et de la côte du Southland, autour de Bluff et de Tiwai Point.",
+        "caption": "Archive du 8 novembre 2008. La plaine d’Awarua, Bluff et Tiwai Point, dans le Southland, photographiés depuis la Station spatiale internationale.",
+        "credit": "ISS / ESA / NASA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Awarua_nasa.JPG",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/de/Awarua_nasa.JPG",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      "sources": [
+        {
+          "name": "Fire and Emergency New Zealand",
+          "url": "https://www.fireandemergency.nz/incidents-and-news/news-and-media/awarua-wetlands-fire-update-6/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Radio New Zealand",
+          "url": "https://www.rnz.co.nz/news/emergencies_local/2918484/rain-helping-but-it-could-take-days-to-extinguish-awarua-wetlands-blaze-fenz",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "1News",
+          "url": "https://www.1news.co.nz/2026/11/30/awarua-wetlands-blaze-held-at-690ha-as-firefighters-halt-spread/",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Rain slows the Awarua Wetlands fire in New Zealand",
+          "summary": "Near Bluff in Southland, crews are tackling deep-seated hotspots after a fire swept through nearly 700 hectares.",
+          "body": "Rain overnight from Monday to Tuesday slowed the fire in the wetlands on the Awarua Plain in Southland. On December 1, incident controller Julian Tohiariki said five crews were focusing on persistent hotspots. Fire and Emergency New Zealand said it could still take several days to put the fire out completely.\n\nThe fire started near Bluff on Sunday. On Monday, 1News reporters showed the damage and reported that crews had halted its spread at about 690 hectares. The change in weather is now helping crews on the ground. The fire service says it is investigating the cause.",
+          "photoAlt": "View from space of the Awarua Plain and the Southland coast around Bluff and Tiwai Point.",
+          "photoCaption": "Archive photo, November 8, 2008. The Awarua Plain, Bluff and Tiwai Point in Southland, photographed from the International Space Station."
+        },
+        "es": {
+          "title": "La lluvia frena el incendio de los humedales de Awarua en Nueva Zelanda",
+          "summary": "Cerca de Bluff, en Southland, las brigadas combaten focos que aún arden en profundidad después de que el fuego recorriera casi 700 hectáreas.",
+          "body": "La lluvia caída en la noche del lunes al martes frenó el fuego en los humedales de la llanura de Awarua, en Southland. El 1 de diciembre, el responsable del operativo, Julian Tohiariki, indicó que cinco brigadas se concentraban en los focos persistentes. Según el servicio de bomberos y emergencias de Nueva Zelanda, aún podrían hacer falta varios días para extinguir el incendio por completo.\n\nEl fuego comenzó el domingo cerca de Bluff. El lunes, periodistas de 1News mostraron los daños e informaron de que las brigadas habían detenido su avance tras quemarse unas 690 hectáreas. El cambio de tiempo facilita ahora el trabajo en tierra. Los bomberos investigan el origen del incendio.",
+          "photoAlt": "Vista desde el espacio de la llanura de Awarua y la costa de Southland alrededor de Bluff y Tiwai Point.",
+          "photoCaption": "Archivo del 8 de noviembre de 2008. La llanura de Awarua, Bluff y Tiwai Point, en Southland, fotografiados desde la Estación Espacial Internacional."
+        },
+        "ar": {
+          "title": "الأمطار تبطئ حريق أراضي أواروا الرطبة في نيوزيلندا",
+          "summary": "قرب بلدة بلاف في ساوثلاند، تكافح الفرق بؤراً لا تزال مشتعلة في العمق بعد أن اجتاح الحريق نحو 700 هكتار.",
+          "body": "أبطأت أمطار ليل الاثنين إلى الثلاثاء الحريق في الأراضي الرطبة بسهل أواروا في ساوثلاند. وفي 1 ديسمبر قال قائد العمليات جوليان توهياريكي إن خمس فرق تركز جهودها على البؤر التي ما زالت مشتعلة. وبحسب خدمة الإطفاء والطوارئ النيوزيلندية قد يستغرق إخماد الحريق بالكامل عدة أيام أخرى.\n\nاندلع الحريق يوم الأحد قرب بلاف. ويوم الاثنين عرض صحفيو قناة 1News مشاهد للأضرار وأفادوا بأن الفرق أوقفت امتداد النيران بعد وصول المساحة المحترقة إلى نحو 690 هكتاراً. ويسهّل تغير الطقس الآن عمل الفرق على الأرض. وتقول خدمة الإطفاء إنها تحقق في سبب الحريق.",
+          "photoAlt": "منظر من الفضاء لسهل أواروا وساحل ساوثلاند حول بلاف وتيواي بوينت.",
+          "photoCaption": "صورة أرشيفية من 8 نوفمبر 2008. سهل أواروا وبلاف وتيواي بوينت في ساوثلاند كما بدت من محطة الفضاء الدولية."
+        },
+        "zh-CN": {
+          "title": "新西兰阿瓦鲁阿湿地火势因降雨减弱",
+          "summary": "在南地大区布拉夫附近，这场火灾已波及近700公顷，消防队员正在扑灭深处仍在燃烧的火点。",
+          "body": "周一夜间至周二的降雨减缓了南地大区阿瓦鲁阿平原湿地的火势。12月1日，现场指挥官朱利安·托希亚里基说，五支消防队正在集中扑灭持续燃烧的火点。新西兰消防与应急部门表示，彻底扑灭火灾可能还需要几天。\n\n大火周日在布拉夫附近燃起。周一，1News记者展示了受灾现场，并报道说，消防队遏止了火势蔓延，过火面积约690公顷。天气变化目前有利于地面灭火。消防部门表示正在调查起火原因。",
+          "photoAlt": "从太空俯瞰阿瓦鲁阿平原，以及布拉夫和蒂瓦伊角一带的南地海岸。",
+          "photoCaption": "资料照片，摄于2008年11月8日。从国际空间站拍摄的新西兰南地大区阿瓦鲁阿平原、布拉夫和蒂瓦伊角。"
+        },
+        "ru": {
+          "title": "В Новой Зеландии дождь замедлил пожар в водно-болотных угодьях Аваруа",
+          "summary": "У города Блафф в Саутленде бригады тушат глубинные очаги пожара, который охватил почти 700 гектаров.",
+          "body": "Дождь в ночь с понедельника на вторник замедлил распространение огня в водно-болотных угодьях равнины Аваруа в Саутленде. Первого декабря руководитель операции Джулиан Тохиарики сообщил, что пять бригад сосредоточились на сохраняющихся очагах. По оценке пожарно-спасательной службы Новой Зеландии, на полную ликвидацию пожара может уйти ещё несколько дней.\n\nПожар начался в воскресенье недалеко от Блаффа. В понедельник журналисты 1News показали последствия и сообщили, что бригады остановили распространение огня на площади около 690 гектаров. Перемена погоды теперь помогает наземным бригадам. Пожарная служба выясняет причину возгорания.",
+          "photoAlt": "Вид из космоса на равнину Аваруа и побережье Саутленда в районе Блаффа и мыса Тиваи.",
+          "photoCaption": "Архивный снимок от 8 ноября 2008 года. Равнина Аваруа, Блафф и мыс Тиваи в Саутленде с борта Международной космической станции."
+        },
+        "ko": {
+          "title": "뉴질랜드 아와루아 습지 화재, 밤사이 내린 비로 기세 꺾여",
+          "summary": "사우스랜드 블러프 인근에서 불이 700헥타르 가까이 번진 뒤 소방대가 깊숙이 남아 있는 불씨를 제거하고 있다.",
+          "body": "월요일 밤부터 화요일 사이 내린 비로 사우스랜드 아와루아 평원 습지의 불길이 누그러졌다. 현장 지휘관 줄리언 토히아리키는 12월 1일 소방대 5개 팀이 계속 타고 있는 지점을 집중 진화하고 있다고 밝혔다. 뉴질랜드 소방당국은 완전히 진화하기까지 며칠이 더 걸릴 수 있다고 설명했다.\n\n불은 일요일 블러프 인근에서 시작됐다. 월요일 1News 취재진은 피해 현장을 보여 주며 약 690헥타르가 탄 뒤 소방대가 확산을 막았다고 보도했다. 날씨가 바뀌면서 지상 진화 작업이 한결 수월해졌다. 소방당국은 화재 원인을 조사하고 있다.",
+          "photoAlt": "우주에서 본 아와루아 평원과 블러프·티와이 포인트 주변 사우스랜드 해안.",
+          "photoCaption": "2008년 11월 8일 자료 사진. 국제우주정거장에서 촬영한 사우스랜드의 아와루아 평원, 블러프와 티와이 포인트."
+        }
+      }
+    },
+    {
+      "eventKey": "delaware-parcs-permis-2027",
+      "category": "États-Unis",
+      "title": "Au Delaware, les laissez-passer 2027 des parcs d’État sont mis en vente le 1er décembre",
+      "summary": "À Dover comme en ligne, le tarif annuel ordinaire est de 50 dollars américains pour les résidents du Delaware et de 100 dollars pour les visiteurs de l’extérieur.",
+      "body": "Le Delaware met en vente mardi 1er décembre ses laissez-passer pour la saison 2027. Selon le département des Ressources naturelles de l’État, un seul laissez-passer annuel donne accès aux 17 parcs pendant la saison payante, du 1er mars au 30 novembre. Les acheteurs peuvent se le procurer en ligne, au bureau du département à Dover ou dans la plupart des bureaux des parcs.\n\nPour les pêcheurs qui veulent accéder en véhicule aux plages désignées, notamment au parc de Cape Henlopen, il existe un permis de pêche depuis le rivage. WBOC indique qu’il tient aussi lieu de laissez-passer pour les parcs. Pour un an, son tarif ordinaire est de 90 dollars pour un résident du Delaware et de 180 dollars pour un non-résident.",
+      "photo": {
+        "subject": "Cape Henlopen",
+        "context": "Delaware",
+        "capturedOn": "2022-07-30",
+        "alt": "Des visiteurs se tiennent au bord de l’eau sur la plage du parc de Cape Henlopen, au Delaware.",
+        "caption": "Archive du 30 juillet 2022. La plage du parc de Cape Henlopen, dans le comté de Sussex au Delaware, vue vers le nord.",
+        "credit": "Dough4872 / Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Henlopen_State_Park_beach_looking_north_July_2022.jpeg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cape_Henlopen_State_Park_beach_looking_north_July_2022.jpeg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        {
+          "name": "Delaware Department of Natural Resources and Environmental Control",
+          "url": "https://news.delaware.gov/2026/11/24/delaware-state-parks-launches-2027-sale-of-annual-and-surf-fishing-passes/",
+          "publishedAt": "2026-11-24"
+        },
+        {
+          "name": "WBOC",
+          "url": "https://www.wboc.com/news/delaware-state-parks-2027-annual-passes-surf-fishing-permits-go-on-sale-dec-1/article_d46bb4a4-6273-4e20-b4e0-05b7941c6b80.html",
+          "publishedAt": "2026-11-24"
+        },
+        {
+          "name": "Daily Dover",
+          "url": "https://dailydovernews.com/de/dover/news/2026-11-30/state-park-passes",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Delaware to start selling 2027 state park passes on December 1",
+          "summary": "In Dover and online, a standard annual pass costs US$50 for Delaware residents and US$100 for out-of-state visitors.",
+          "body": "Delaware will start selling passes for the 2027 season on Tuesday, December 1. According to the state’s Department of Natural Resources and Environmental Control, one annual pass covers all 17 parks during the fee season, from March 1 through November 30. Buyers can get one online, at the department’s Dover office or at most state park offices.\n\nAnglers who want to take a vehicle onto designated beaches, including those at Cape Henlopen State Park, can purchase a surf fishing permit. WBOC reports that it also serves as a park pass. The standard one-year permit costs $90 for Delaware residents and $180 for nonresidents.",
+          "photoAlt": "Visitors stand at the water’s edge on the beach at Cape Henlopen State Park, Delaware.",
+          "photoCaption": "Archive photo, July 30, 2022. Looking north along the beach at Cape Henlopen State Park in Sussex County, Delaware."
+        },
+        "es": {
+          "title": "Delaware pone a la venta el 1 de diciembre los pases de 2027 para sus parques estatales",
+          "summary": "Tanto en Dover como en línea, el pase anual ordinario cuesta 50 dólares estadounidenses para los residentes de Delaware y 100 para los visitantes de fuera del estado.",
+          "body": "Delaware pondrá a la venta el martes 1 de diciembre los pases para la temporada de 2027. Según el departamento estatal de Recursos Naturales y Control Ambiental, un solo pase anual permite entrar en los 17 parques durante la temporada de pago, del 1 de marzo al 30 de noviembre. Se puede comprar en línea, en la oficina del departamento en Dover o en la mayoría de las oficinas de los parques.\n\nLos pescadores que quieran entrar con un vehículo en las playas habilitadas, entre ellas las del parque estatal de Cape Henlopen, pueden adquirir un permiso de pesca desde la orilla. Según WBOC, también sirve como pase para los parques. La tarifa anual ordinaria es de 90 dólares para los residentes de Delaware y de 180 para los no residentes.",
+          "photoAlt": "Visitantes junto al agua en la playa del parque estatal de Cape Henlopen, en Delaware.",
+          "photoCaption": "Archivo del 30 de julio de 2022. Vista hacia el norte de la playa del parque estatal de Cape Henlopen, en el condado de Sussex, Delaware."
+        },
+        "ar": {
+          "title": "ديلاوير تطرح بطاقات دخول متنزهات الولاية لعام 2027 في الأول من ديسمبر",
+          "summary": "في دوفر وعبر الإنترنت، يبلغ سعر البطاقة السنوية العادية 50 دولاراً أميركياً لسكان ديلاوير و100 دولار للزوار من خارج الولاية.",
+          "body": "تبدأ ديلاوير الثلاثاء 1 ديسمبر بيع بطاقات الدخول لموسم 2027. وبحسب إدارة الموارد الطبيعية والرقابة البيئية في الولاية، تتيح بطاقة سنوية واحدة دخول المتنزهات السبعة عشر خلال موسم تحصيل الرسوم، من 1 مارس إلى 30 نوفمبر. ويمكن شراؤها عبر الإنترنت أو من مكتب الإدارة في دوفر أو من مكاتب معظم المتنزهات.\n\nأما من يرغبون في دخول الشواطئ المخصصة بسياراتهم للصيد، ومنها شواطئ متنزه كيب هنلوبن، فيمكنهم شراء تصريح للصيد من الشاطئ. وأفادت قناة WBOC بأن التصريح يُستخدم أيضاً كبطاقة دخول للمتنزهات. ويبلغ سعر التصريح السنوي العادي 90 دولاراً لسكان ديلاوير و180 دولاراً لغير المقيمين.",
+          "photoAlt": "زوار يقفون على حافة الماء عند شاطئ متنزه كيب هنلوبن في ديلاوير.",
+          "photoCaption": "صورة أرشيفية من 30 يوليو 2022. منظر باتجاه الشمال لشاطئ متنزه كيب هنلوبن في مقاطعة ساسكس بولاية ديلاوير."
+        },
+        "zh-CN": {
+          "title": "美国特拉华州12月1日发售2027年州立公园通行证",
+          "summary": "无论在多佛还是在网上购买，普通年票对特拉华州居民的售价为50美元，对外州游客为100美元。",
+          "body": "特拉华州将于12月1日星期二开售2027年通行证。州自然资源与环境管理部门表示，在3月1日至11月30日的收费季，一张年票即可进入全部17座州立公园。游客可以在网上、该部门位于多佛的办事处或大多数州立公园的办公室购买。\n\n垂钓者如想驾车进入指定海滩，包括亨洛彭角州立公园的指定区域，可购买海滩岸钓许可证。据当地电视台WBOC报道，这张许可证也可作为公园通行证。普通一年期许可证对州内居民的收费为90美元，对非居民为180美元。",
+          "photoAlt": "游客站在特拉华州亨洛彭角州立公园的海滩水边。",
+          "photoCaption": "资料照片，摄于2022年7月30日。从美国特拉华州萨塞克斯县亨洛彭角州立公园海滩向北望去。"
+        },
+        "ru": {
+          "title": "В Делавэре 1 декабря начнут продавать абонементы в парки штата на 2027 год",
+          "summary": "При покупке в Довере или онлайн обычный годовой абонемент стоит 50 долларов США для жителей Делавэра и 100 долларов для гостей из других штатов.",
+          "body": "Во вторник, 1 декабря, в Делавэре начинается продажа абонементов на сезон 2027 года. По данным департамента природных ресурсов и экологического контроля штата, один годовой абонемент даёт доступ во все 17 парков в платный сезон, с 1 марта по 30 ноября. Его можно купить онлайн, в офисе департамента в Довере или в администрациях большинства парков.\n\nРыболовы, которые хотят въезжать на автомобиле на специально отведённые пляжи, в том числе в парке Кейп-Хенлопен, могут приобрести разрешение на береговую рыбалку. По информации WBOC, оно также служит пропуском в парки. Обычное разрешение на год стоит 90 долларов для жителей Делавэра и 180 долларов для остальных.",
+          "photoAlt": "Посетители у кромки воды на пляже парка Кейп-Хенлопен в Делавэре.",
+          "photoCaption": "Архивный снимок от 30 июля 2022 года. Вид на север вдоль пляжа парка Кейп-Хенлопен в округе Сассекс, штат Делавэр."
+        },
+        "ko": {
+          "title": "미국 델라웨어주, 12월 1일부터 2027년 주립공원 이용권 판매",
+          "summary": "도버 현장과 온라인에서 판매하는 일반 연간 이용권은 델라웨어주 주민에게 50달러, 다른 지역 방문객에게 100달러다.",
+          "body": "델라웨어주는 12월 1일 화요일부터 2027년 시즌 이용권을 판매한다. 주 천연자원환경관리국에 따르면 연간 이용권 한 장으로 3월 1일부터 11월 30일까지의 유료 운영 기간에 주립공원 17곳을 모두 이용할 수 있다. 온라인이나 도버에 있는 관리국 사무소, 또는 대부분의 주립공원 사무소에서 구입할 수 있다.\n\n케이프 헨로펜 주립공원을 비롯한 지정 해변에 차를 몰고 들어가 낚시하려면 해변 낚시 허가증을 살 수 있다. 지역 방송 WBOC에 따르면 이 허가증은 주립공원 이용권 역할도 한다. 일반 1년 허가증은 델라웨어 주민에게 90달러, 비거주자에게 180달러다.",
+          "photoAlt": "델라웨어주 케이프 헨로펜 주립공원 해변의 물가에 방문객들이 서 있다.",
+          "photoCaption": "2022년 7월 30일 자료 사진. 델라웨어주 서식스 카운티의 케이프 헨로펜 주립공원 해변에서 북쪽을 바라본 모습."
+        }
+      }
+    }
+  ]
+}
