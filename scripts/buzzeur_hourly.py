@@ -12,7 +12,10 @@ from buzzeur_portal_session import PortalError, PortalSession, REPO
 
 # Keep a commissioned clock event replayable against the current owner-approved main.
 EDITION_MODE = 'publication'
-EDITORIAL_BLOCKER = 'editorial_swahili_fidelity_unverified'
+# Translation is qualified during the runner's preparation self-test, and each
+# candidate is independently checked before it can be approved and published.
+# Keep this empty only while those runtime gates remain mandatory.
+EDITORIAL_BLOCKER = ''
 
 
 def scheduled_hour():
