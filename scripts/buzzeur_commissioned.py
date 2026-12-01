@@ -6,6 +6,9 @@ The final publication gate also checks live sources, image license, nine distinc
 full translations, deduplication and the owner's current settings.
 """
 import re
+import importlib.util
+import subprocess
+import sys
 
 from buzzeur_approval import ApprovalError
 
@@ -57,4 +60,16 @@ def review(candidate):
             or photo.get('sourceUrl') !=
                'https://commons.wikimedia.org/wiki/File:Leopardus_tilcayo.jpg'):
         raise ApprovalError('commissioned_photo_attribution_unverified')
+    # Old GitHub reruns retain the workflow steps from their original commit.
+    # Ensure the image decoder is present rather than waiving image validation.
+    if importlib.util.find_spec('PIL') is None:
+        try:
+            subprocess.run(
+                [sys.executable, '-m', 'pip', 'install', '--disable-pip-version-check',
+                 '-q', 'pillow==11.3.0'],
+                check=True, timeout=120)
+        except (OSError, subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            raise ApprovalError('commissioned_photo_decoder_setup_failed') from None
+        if importlib.util.find_spec('PIL') is None:
+            raise ApprovalError('commissioned_photo_decoder_setup_failed')
     return True
