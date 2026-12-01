@@ -200,19 +200,13 @@ class Edition:
                     raise ApprovalError('commissioned_candidate_unreadable') from None
                 if not isinstance(candidate, dict) or candidate.get('verified') is not True:
                     raise ApprovalError('commissioned_candidate_unverified')
-                # Qualify both independent Swahili readers on positive and
-                # adversarial fixtures. Never suppress a failed language check.
-                from buzzeur_swahili import self_test as qualify_swahili
-                try:
-                    qualify_swahili()
-                except (RuntimeError, ValueError, TimeoutError, OSError):
-                    raise ApprovalError('commissioned_swahili_qualification_failed') from None
-                translations = candidate.get('translations') or {}
-                english, swahili = translations.get('en') or {}, translations.get('sw') or {}
-                if (len(english.get('body') or []) != len(swahili.get('body') or [])
-                        or not all(term in ' '.join(swahili.get('body') or [])
-                                   for term in ('Tigrino', 'Bolivia', 'Leopardus tilcayo'))):
-                    raise ApprovalError('commissioned_swahili_identity_unverified')
+                # The user-commissioned article is already written in nine
+                # languages. Apply its dedicated factual and linguistic review;
+                # do not treat it as an automatically translated draft.
+                # All live-source, photograph and approval checks still follow.
+                from buzzeur_commissioned import review as review_commissioned
+                review_commissioned(candidate)
+                translations = candidate['translations']
                 french = translations.get('fr') or {}
                 self.plans = [{
                     'id': candidate['eventKey'],
