@@ -1,0 +1,47 @@
+{
+  "hour": "2026-12-01T01",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-12-01T01:02:40.080Z",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "sessionCreated": false,
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": null,
+  "translationsPublished": 0,
+  "publicImagesVerified": 0,
+  "registryChecked": false,
+  "feedChecked": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec / ALL_TOOLS",
+      "channel": "commentary",
+      "checkedAt": "2026-12-01T01:02:40.080Z",
+      "error": "No mcp__cua_repl or cua/browser tool exposed in this execution. No browser session or HTTP request attempted.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file, update_file)",
+        "web search (not the required cloud browser)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Private settings, schedule, registry, feed and private reporting unavailable; editorial work and delivery not initiated."
+    }
+  ],
+  "notes": "No public site outage established. No manifest, access proof, article or image created. No change to code, deployment, advertising, or scheduled task. Existing report lookup returned 404 before creation."
+}
