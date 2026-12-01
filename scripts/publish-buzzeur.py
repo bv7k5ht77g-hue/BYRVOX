@@ -58,7 +58,19 @@ def fetch(url, accept, *, body=None, limit, prefix=False, before_attempt=None):
                 return response.geturl(), response.headers.get_content_type(), sample
         except urllib.error.HTTPError as exc:
             if exc.code != 503 or attempt == 2:
-                raise RequestFailure(f'HTTP {exc.code}', exc.code) from None
+                # The CMS can return a concise machine-readable validation code.
+                # Never put arbitrary response text into a public report or logs.
+                detail = ''
+                if exc.code in (400, 409, 422):
+                    try:
+                        payload = json.loads(exc.read(4096))
+                        if isinstance(payload, dict):
+                            value = payload.get('code') or payload.get('error')
+                            if isinstance(value, str) and re.fullmatch(r'[a-z][a-z0-9_-]{0,60}', value):
+                                detail = ':' + value
+                    except (ValueError, OSError, TypeError):
+                        pass
+                raise RequestFailure(f'HTTP {exc.code}{detail}', exc.code) from None
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             if attempt == 2:
                 reason = getattr(exc, 'reason', exc)
