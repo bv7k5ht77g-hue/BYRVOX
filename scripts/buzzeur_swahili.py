@@ -1,237 +1,96 @@
-"""Offline BUZZEUR English–Swahili translation and back-translation checks.
-
-Weights: Tencent, Hy-MT3-1.8B, Apache 2.0, official Q8_0 GGUF,
-https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF. The locally hosted, dated
-upstream translation model is used under its Apache license.
-Only 'prepare' downloads files. No article or private setting is sent anywhere.
-"""
+"""Cross-check BUZZEUR translations locally with Hy-MT3 and MADLAD-400."""
 import argparse
-import atexit
-import http.client
-import json
-import secrets
-import socket
-import subprocess
-import tarfile
 from collections import Counter
-from functools import lru_cache
-import hashlib
-import math
-import os
-from pathlib import Path
 import re
-import tempfile
 import time
-import urllib.request
+import unicodedata
+
+import buzzeur_mt_hy as hy
+import buzzeur_mt_madlad as mad
 
 
 class TranslationError(RuntimeError):
     pass
 
 
-REVISION = '02969629feae5b30a9c084179517a5de188f8862'
-MODEL_NAME = 'Hy-MT3-1.8B-Q8_0.gguf'
-MODEL_BASE = 'https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/' + REVISION + '/'
-RUNTIME = 'https://github.com/ggml-org/llama.cpp/releases/download/b12887/llama-b12887-bin-ubuntu-x64.tar.gz'
-FILES = {
-    MODEL_NAME: (MODEL_BASE + MODEL_NAME, 1_908_528_448, '03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8'),
-    'llama.tar.gz': (RUNTIME, 23_611_552, 'f4c45856f2afe0505333cd04893526c506ba76b90a98a32ce56319cfb517b620'),
-}
-FIELDS = ('title', 'excerpt', 'body', 'alt', 'imageCredit')
-PROTECTED = re.compile(r'(https?://[^\s<>]+|©\s*[0-9]{4}|(?<!\w)CC(?:0| BY(?:-SA)?)(?: [0-9]\.[0-9])?(?!\w))')
-TOKEN = re.compile(r"[^\W\d_]+(?:[-’'][^\W\d_]+)*", re.UNICODE)
-NUMBERS = re.compile(r'\d+(?:[.,:/-]\d+)*')
-NEGATIVE = re.compile(r"\b(no|not|never|neither|without|cannot|can't|didn't|isn't|wasn't|won't|hasn't|haven't|weren't)\b", re.I)
-STOP = set('a an the to this that of in with into on at for by and from was were is are be been had has have as it its they their he she his her or but s'.split())
-# Common relative-time words and month names may change in a valid back translation.
-TIME_WORDS = set('Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August September October November December'.split())
+FIELDS = hy.FIELDS
+TOKEN = hy.TOKEN
+PROTECTED = hy.PROTECTED
+ENGINES = (('Hy-MT3', hy), ('MADLAD', mad))
+NUMBER_WORDS = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split()
 
 
-def check_time(deadline):
-    if time.monotonic() >= deadline:
-        raise TranslationError('sw_translation_deadline')
+def words(text):
+    return [w.casefold().replace('’', "'") for w in TOKEN.findall(text)]
 
 
-def model_dir():
-    root = Path(os.environ.get('BUZZEUR_MT_DIR', Path.home() / '.cache' / 'buzzeur-mt'))
-    return root / 'hy-mt3-1.8b' / REVISION
+def name_key(word):
+    return word[:-1] if len(word) > 4 and word.endswith('s') and not word.endswith('ss') else word
 
 
-def checksum(path):
-    digest = hashlib.sha256()
-    with path.open('rb') as stream:
-        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
-            digest.update(chunk)
-    return digest.hexdigest()
+def compare(source, sw, back):
+    # Preserve the existing quantity, explicit entity, polarity and lexical gates.
+    hy.validate(source, sw, back)
+    original, returned = words(source), words(back)
+    if not original or not returned:
+        raise TranslationError('sw_no_content')
+    # Preserve the first item of an explicitly introduced subject noun phrase in
+    # the independent English reading. This catches a substituted actor even if
+    # the verb, object and numbers survived. False negatives withhold the item.
+    if original[0] in ('a', 'an', 'the', *NUMBER_WORDS) and len(original) > 1:
+        anchor = name_key(original[1])
+        if anchor not in {name_key(w) for w in returned}:
+            raise TranslationError('sw_subject_unconfirmed')
+    for token in ('before', 'after', 'without'):
+        if (token in original) != (token in returned):
+            raise TranslationError('sw_relation_unconfirmed')
+    if Counter(w for w in original if w in NUMBER_WORDS) != Counter(w for w in returned if w in NUMBER_WORDS):
+        raise TranslationError('sw_written_number_unconfirmed')
+    a, b = hy.lexical(source), hy.lexical(back)
+    return 2 * len(a & b) / max(1, len(a) + len(b))
 
 
-def prepare(deadline):
-    dest = model_dir()
-    dest.mkdir(parents=True, exist_ok=True)
-    for name, (url, bound, expected) in FILES.items():
-        check_time(deadline)
-        path = dest / name
-        if path.is_file() and path.stat().st_size == bound and checksum(path) == expected:
-            continue
-        with tempfile.NamedTemporaryFile(dir=dest, delete=False) as out:
-            temp = Path(out.name)
-        try:
-            digest = hashlib.sha256()
-            total = 0
-            with urllib.request.urlopen(url, timeout=45) as response, temp.open('wb') as out:
-                while True:
-                    check_time(deadline)
-                    chunk = response.read(4 * 1024 * 1024)
-                    if not chunk:
-                        break
-                    total += len(chunk)
-                    if total > bound:
-                        raise TranslationError('sw_model_download_size')
-                    digest.update(chunk)
-                    out.write(chunk)
-            if total != bound or digest.hexdigest() != expected:
-                raise TranslationError('sw_model_download_integrity')
-            temp.replace(path)
-        finally:
-            temp.unlink(missing_ok=True)
-
-
-@lru_cache(maxsize=1)
-def model():
-    cache = model_dir()
-    for name, (_, size, digest) in FILES.items():
-        file = cache / name
-        if not file.is_file() or file.stat().st_size != size or checksum(file) != digest:
-            raise TranslationError('sw_local_model_integrity')
-    temp = tempfile.TemporaryDirectory(prefix='buzzeur-translation-')
-    proc = None
+def generate(engine, batch, direction, deadline):
     try:
-        with tarfile.open(cache / 'llama.tar.gz') as archive:
-            archive.extractall(temp.name, filter='data')
-        servers = list(Path(temp.name).rglob('llama-server'))
-        if len(servers) != 1:
-            raise TranslationError('sw_local_server_missing')
-        server = servers[0]
-        with socket.socket() as sock:
-            sock.bind(('127.0.0.1', 0))
-            port = sock.getsockname()[1]
-        key = secrets.token_urlsafe(32)
-        proc = subprocess.Popen([str(server), '--model', str(cache / MODEL_NAME), '--host', '127.0.0.1',
-                                 '--port', str(port), '--alias', 'BUZZEUR-MT', '--offline', '--parallel', '1',
-                                 '--threads', '4', '--ctx-size', '4096', '--n-gpu-layers', '0', '--no-webui',
-                                 '--no-warmup', '--jinja', '--log-disable'],
-                                env={'PATH': os.environ['PATH'], 'HOME': temp.name, 'LD_LIBRARY_PATH': str(server.parent),
-                                     'LLAMA_API_KEY': key},
-                                cwd=temp.name, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        deadline = time.monotonic() + 90
-        while time.monotonic() < deadline:
-            if proc.poll() is not None:
-                raise TranslationError('sw_local_server_start_failed')
-            try:
-                if server_request(port, key, '/health', None, 2).get('status') == 'ok':
-                    break
-            except (OSError, http.client.HTTPException, TranslationError):
-                pass
-            time.sleep(.3)
-        else:
-            raise TranslationError('sw_local_server_timeout')
-    except Exception:
-        if proc and proc.poll() is None:
-            proc.kill()
-            proc.wait(timeout=5)
-        temp.cleanup()
-        raise
-    def close():
-        if proc.poll() is None:
-            proc.terminate()
-            try:
-                proc.wait(timeout=8)
-            except subprocess.TimeoutExpired:
-                proc.kill()
-                proc.wait()
-        temp.cleanup()
-    atexit.register(close)
-    return port, key
+        return engine.generation(batch, direction, deadline)
+    except (hy.TranslationError, mad.TranslationError):
+        raise TranslationError('sw_engine_unavailable_or_deadline') from None
 
 
-def server_request(port, key, path, payload, timeout):
-    client = http.client.HTTPConnection('127.0.0.1', port, timeout=timeout)
-    try:
-        raw = json.dumps(payload, ensure_ascii=False).encode() if payload is not None else None
-        client.request('POST' if raw else 'GET', path, raw, headers={'Content-Type':'application/json',
-                       'Authorization':'Bearer ' + key})
-        response = client.getresponse()
-        if response.status != 200:
-            raise TranslationError('sw_local_inference_http_' + str(response.status))
-        return json.loads(response.read(2_000_000))
-    finally:
-        client.close()
-
-
-@lru_cache(maxsize=1500)
-def lexical(text):
-    words = [w.casefold().replace('’', "'") for w in TOKEN.findall(text)]
-    words = [w for w in words if w not in STOP]
-    return {re.sub(r'(?:ing|ed|s)$', '', w) if len(w) > 5 else w for w in words}
-
-
-def entity_check(source, target, back):
-    # Resolve names in either direction. This tolerates standard localized names
-    # when the reverse model restores the original spelling.
-    targets = ' ' + title_format(target + ' ' + back) + ' '
-    for match in TOKEN.finditer(source):
-        word = match.group()
-        acronym = len(word) >= 2 and word.isupper()
-        medial_name = match.start() > 0 and word[0].isupper() and not source[:match.start()].rstrip().endswith(('.', '!', '?', ':'))
-        if ((acronym or medial_name) and word not in TIME_WORDS
-                and not re.search(r'\b' + re.escape(title_format(word)) + r'\b', targets)):
-            raise TranslationError('sw_entity_mismatch')
-
-
-def title_format(text):
-    return text.casefold().replace('’', "'")
-
-
-def validate(source, sw, back):
-    if not sw.strip() or not back.strip():
-        raise TranslationError('sw_empty_translation')
-    source_numbers = Counter(NUMBERS.findall(source))
-    if source_numbers != Counter(NUMBERS.findall(sw)) or source_numbers != Counter(NUMBERS.findall(back)):
-        raise TranslationError('sw_quantity_mismatch')
-    entity_check(source, sw, back)
-    if bool(NEGATIVE.search(source)) != bool(NEGATIVE.search(back)):
-        raise TranslationError('sw_polarity_mismatch')
-    expected, actual = lexical(source), lexical(back)
-    if expected and (not actual or len(expected & actual) / min(len(expected), len(actual)) < .48
-                     or len(expected & actual) / len(expected) < .32):
-        raise TranslationError('sw_back_translation_mismatch')
-    if len(TOKEN.findall(source)) >= 4 and title_format(source) == title_format(sw):
-        raise TranslationError('sw_untranslated_segment')
-
-
-def generation(texts, direction, deadline):
-    check_time(deadline)
-    port, key = model()
-    language = {'en-sw': 'Swahili (Kiswahili)', 'sw-en': 'English'}[direction]
-    results = []
-    for text in texts:
-        check_time(deadline)
-        prompt = (f'Translate the following text into {language}. Output only the translation. '
-                  'Preserve the facts, the meaning of the verbs, all proper names, numerals and negations.\n\n' + text)
-        payload = {'model': 'BUZZEUR-MT', 'messages': [{'role': 'user', 'content': prompt}],
-                   'seed': 413, 'temperature': 0.2, 'top_p': 0.6, 'top_k': 20, 'repeat_penalty': 1.05,
-                   'max_tokens': min(1024, max(72, len(text) + 32)), 'stream': False}
-        try:
-            response = server_request(port, key, '/v1/chat/completions', payload,
-                                      max(.1, min(100, deadline - time.monotonic())))
-            choice = response['choices'][0]
-            answer = choice['message']['content'].strip()
-            if choice['finish_reason'] != 'stop' or not answer or len(answer) > 4 * len(text) + 160:
-                raise TranslationError('sw_generation_incomplete')
-        except (OSError, ValueError, KeyError, IndexError, http.client.HTTPException):
-            raise TranslationError('sw_generation_failed') from None
-        results.append(answer)
-    return results
+def checked_segments(sources, deadline, *, fixture=False):
+    selected = []
+    for start in range(0, len(sources), 4):
+        batch = sources[start:start + 4]
+        options = [generate(engine, batch, 'en-sw', deadline) for _, engine in ENGINES]
+        # Each candidate always gets an independent return from the other model.
+        # Identical targets share their reads within this batch.
+        distinct = list(dict.fromkeys(sw for group in options for sw in group))
+        readings = [dict(zip(distinct, generate(engine, distinct, 'sw-en', deadline), strict=True))
+                    for _, engine in ENGINES]
+        for pos, source in enumerate(batch):
+            choices = []
+            diagnostic = []
+            for generator_index, (label, _) in enumerate(ENGINES):
+                sw = options[generator_index][pos]
+                peer = 1 - generator_index
+                backs = [readings[n][sw] for n in (peer, generator_index)]
+                scores = []
+                for back in backs:
+                    try:
+                        scores.append(compare(source, sw, back))
+                    except (hy.TranslationError, TranslationError):
+                        scores.append(None)
+                if fixture:
+                    diagnostic.append((label, sw, *backs, tuple(v is not None for v in scores)))
+                if scores[0] is not None:
+                    confirmed = [v for v in scores if v is not None]
+                    choices.append((len(confirmed), min(confirmed), sum(confirmed), sw))
+            if fixture:
+                print('Synthetic candidates:', repr(source), repr(diagnostic), flush=True)
+            if not choices:
+                raise TranslationError('sw_no_independently_verified_translation')
+            selected.append(max(choices, key=lambda c: c[:3])[-1])
+    return selected
 
 
 def translate_fields(fields, deadline):
@@ -259,10 +118,7 @@ def translate_fields(fields, deadline):
                 layout.append(' ')
         layouts.append(layout)
     if units:
-        translated = generation(units, 'en-sw', deadline)
-        back_translated = generation(translated, 'sw-en', deadline)
-        for src, target, back in zip(units, translated, back_translated, strict=True):
-            validate(src, target, back)
+        translated = checked_segments(units, deadline)
     else:
         translated = []
     return [''.join(translated[p].strip() if isinstance(p, int) else p for p in layout).strip()
@@ -280,33 +136,58 @@ def translate_article(english, *, deadline):
     return dict(title=values[0], excerpt=values[1], body=values[2:-2], alt=values[-2], imageCredit=values[-1])
 
 
+FIXTURES = (
+    ('The library displayed 17 maps.', (r'maktaba', r'\bramani\b', r'onyesh|onesh', r'\b17\b')),
+    ('Amina visited Nairobi in 2024.', (r'\bamina\b', r'\bnairobi\b', r'\b2024\b', r'tembele')),
+    ('The museum did not sell the photographs.', (r'makumbusho', r'\bpicha\b', r'\b(?:ha|si)\w*', r'uza')),
+    ('The singer postponed the concert because the venue flooded.',
+     (r'mwimbaji|mwanamuziki', r'ahirish|sogez', r'tamasha|konser', r'sababu|kwani|kutokana', r'furik|jaa maji')),
+    ('The exhibition opens on 12 March in Nairobi and admission is free.',
+     (r'maonyesh|maonesh', r'fungul|funguk|anz', r'\b12\b', r'machi', r'nairobi', r'bure|bila malipo')),
+    ('Two volunteers photographed a turtle before returning it to the sea.',
+     (r'wawili|\b2\b', r'jitole', r'picha', r'kasa', r'kabla', r'rudish|rejesh', r'bahari')),
+)
+
+
 def self_test():
-    inputs = ['The library displayed 17 maps.', 'Amina visited Nairobi in 2024.',
-              'The museum did not sell the photographs.']
-    deadline = time.monotonic() + 210
-    sw = generation(inputs, 'en-sw', deadline)
-    back = generation(sw, 'sw-en', deadline)
-    for src, target, en in zip(inputs, sw, back, strict=True):
-        print('Synthetic check:', repr(src), repr(target), repr(en), flush=True)
-    for src, target, en in zip(inputs, sw, back, strict=True):
-        validate(src, target, en)
-    # These lexical families are part of the synthetic diagnostic only. An
-    # unchanged number, generic back-translation, or transliteration cannot pass it.
-    if not all(re.search(term, sw[0], re.I) for term in ('maktaba', r'\bramani\b', 'onyesh|onesh')):
-        raise TranslationError('sw_synthetic_maps_meaning')
-    if any(w not in sw[1].casefold() for w in ('amina', 'nairobi', '2024')):
-        raise TranslationError('sw_synthetic_named_entities')
-    if not re.search(r'\bpicha\b', sw[2], re.I) or not re.search(r'\b(?:ha|si)\w*', sw[2], re.I):
-        raise TranslationError('sw_synthetic_negation')
-    print('Swahili semantic checks passed for maps, display, quantity, names and negation.')
+    deadline = time.monotonic() + 260
+    failures = []
+    for source, anchors in FIXTURES:
+        try:
+            sw = checked_segments([source], deadline, fixture=True)[0]
+            normalized = unicodedata.normalize('NFKC', sw).casefold()
+            if not all(re.search(term, normalized) for term in anchors):
+                raise TranslationError('sw_synthetic_meaning_or_entity_lost')
+            print('Verified synthetic sentence:', repr(source), repr(sw), flush=True)
+        except TranslationError as exc:
+            failures.append(str(exc))
+            print('Withheld synthetic sentence:', repr(source), str(exc), flush=True)
+    # These incorrect targets are only negative tests. They never enter the
+    # translator or its scoring rules as examples, prompts or substitutions.
+    wrong = [(0, 'Kitabu hiki kina sura 17.'), (2, 'Muuzi hakuuza picha.')]
+    for number, sw in wrong:
+        source = FIXTURES[number][0]
+        for name, engine in ENGINES:
+            back = generate(engine, [sw], 'sw-en', deadline)[0]
+            try:
+                compare(source, sw, back)
+            except (hy.TranslationError, TranslationError):
+                continue
+            failures.append('sw_bad_candidate_accepted')
+            print('Negative test unexpectedly passed:', name, repr(source), repr(sw), repr(back), flush=True)
+    if failures:
+        raise TranslationError('sw_qualification_failed: ' + ', '.join(failures))
+    print('Six independent-translation fixtures passed; both substitutions rejected by both readers.')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('mode', choices=('prepare', 'self-test'))
-    args = parser.parse_args()
-    if args.mode == 'prepare':
-        prepare(time.monotonic() + 420)
-        print('Pinned Hy-MT3 local translation model is ready.')
+    mode = parser.parse_args().mode
+    if mode == 'prepare':
+        deadline = time.monotonic() + 540
+        for _, engine in ENGINES:
+            engine.prepare(deadline)
+        print('Pinned local translation models verified.')
     else:
         self_test()
