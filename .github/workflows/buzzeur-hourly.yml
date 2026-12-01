@@ -101,7 +101,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/buzzeur-py"
           "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.28.1 tokenizers==0.13.3 sentencepiece==0.2.1 sacremoses==0.1.1 safetensors pillow
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.28.1 huggingface-hub==0.34.4 tokenizers==0.13.3 safetensors==0.6.2 sentencepiece==0.2.1 sacremoses==0.1.1 pillow
       - name: Vérifier le sens, les quantités, les noms et la négation
         env:
           BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt

@@ -98,6 +98,7 @@ def model(direction):
     os.environ['HF_HUB_OFFLINE'] = '1'
     os.environ['HF_HUB_DISABLE_TELEMETRY'] = '1'
     os.environ['TRANSFORMERS_OFFLINE'] = '1'
+    os.environ['TORCH_FORCE_WEIGHTS_ONLY_LOAD'] = '1'
     try:
         import torch
         from transformers import MarianMTModel, MarianTokenizer
@@ -107,9 +108,9 @@ def model(direction):
             raise TranslationError('sw_model_integrity')
         torch.set_num_threads(max(1, min(4, os.cpu_count() or 1)))
         tokenizer = MarianTokenizer.from_pretrained(path, local_files_only=True)
-        translator = MarianMTModel.from_pretrained(path, local_files_only=True,
-                                                   use_safetensors=weight.endswith('.safetensors'),
-                                                   weights_only=True).float().eval()
+        # Each directory holds precisely one pinned weight format. PyTorch's
+        # restricted loader is forced for the upstream reverse-model checkpoint.
+        translator = MarianMTModel.from_pretrained(path, local_files_only=True).float().eval()
         return torch, tokenizer, translator
     except (ImportError, OSError, ValueError, RuntimeError):
         raise TranslationError('sw_local_model_unavailable') from None
