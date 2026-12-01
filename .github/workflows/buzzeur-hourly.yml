@@ -44,13 +44,13 @@ jobs:
         if: steps.gate.outputs.edition_needed == 'true'
         with:
           path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-m2m-1p2b-ct2-d99c594e-v1
+          key: buzzeur-hymt3-018-q8-02969629-b12887-v1
       - name: Préparer la traduction et la validation des photos
         if: steps.gate.outputs.edition_needed == 'true'
         env:
           BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
         run: |
-          python -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
+          python -m pip install -q pillow
           python scripts/buzzeur_swahili.py prepare
       - name: Rédiger et livrer les rangs autorisés
         id: edition
@@ -132,14 +132,14 @@ jobs:
       - uses: actions/cache@v5
         with:
           path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-m2m-1p2b-ct2-d99c594e-v1
+          key: buzzeur-hymt3-018-q8-02969629-b12887-v1
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - name: Installer les outils de traduction hors ligne
         run: |
           python3 -m venv "$RUNNER_TEMP/buzzeur-py"
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q pillow
       - name: Vérifier le sens, les quantités, les noms et la négation
         env:
           BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt

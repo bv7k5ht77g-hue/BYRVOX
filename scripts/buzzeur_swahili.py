@@ -1,15 +1,21 @@
 """Offline BUZZEUR English–Swahili translation and back-translation checks.
 
-Weights: Facebook AI M2M-100 1.2B, MIT license, CTranslate2 int8 conversion
-by Vorago Studios, https://huggingface.co/VoragoStudios/gct-m2m100-1.2b-ct2.
-We use the unmodified conversion of https://huggingface.co/facebook/m2m100_1.2B.
+Weights: Tencent, Hy-MT3-1.8B, Apache 2.0, official Q8_0 GGUF,
+https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF. The locally hosted, dated
+upstream translation model is used under its Apache license.
 Only 'prepare' downloads files. No article or private setting is sent anywhere.
 """
 import argparse
+import atexit
+import http.client
+import json
+import secrets
+import socket
+import subprocess
+import tarfile
 from collections import Counter
 from functools import lru_cache
 import hashlib
-import json
 import math
 import os
 from pathlib import Path
@@ -23,13 +29,13 @@ class TranslationError(RuntimeError):
     pass
 
 
-REVISION = 'd99c594e2558b39d3fafa6f0e5375fa982dbcc3a'
-REPOSITORY = 'VoragoStudios/gct-m2m100-1.2b-ct2'
+REVISION = '02969629feae5b30a9c084179517a5de188f8862'
+MODEL_NAME = 'Hy-MT3-1.8B-Q8_0.gguf'
+MODEL_BASE = 'https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/' + REVISION + '/'
+RUNTIME = 'https://github.com/ggml-org/llama.cpp/releases/download/b12887/llama-b12887-bin-ubuntu-x64.tar.gz'
 FILES = {
-    'config.json': (1_000, None),
-    'model.bin': (1_249_655_188, '61a68b96c0e4a10a09a1944f9e6627a8854dccf53a0127817808bb976ce94b4f'),
-    'shared_vocabulary.json': (3_300_000, None),
-    'sentencepiece.bpe.model': (2_423_393, 'd8f7c76ed2a5e0822be39f0a4f95a55eb19c78f4593ce609e2edbc2aea4d380a'),
+    MODEL_NAME: (MODEL_BASE + MODEL_NAME, 1_908_528_448, '03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8'),
+    'llama.tar.gz': (RUNTIME, 23_611_552, 'f4c45856f2afe0505333cd04893526c506ba76b90a98a32ce56319cfb517b620'),
 }
 FIELDS = ('title', 'excerpt', 'body', 'alt', 'imageCredit')
 PROTECTED = re.compile(r'(https?://[^\s<>]+|©\s*[0-9]{4}|(?<!\w)CC(?:0| BY(?:-SA)?)(?: [0-9]\.[0-9])?(?!\w))')
@@ -48,7 +54,7 @@ def check_time(deadline):
 
 def model_dir():
     root = Path(os.environ.get('BUZZEUR_MT_DIR', Path.home() / '.cache' / 'buzzeur-mt'))
-    return root / 'm2m100-1.2b' / REVISION
+    return root / 'hy-mt3-1.8b' / REVISION
 
 
 def checksum(path):
@@ -62,23 +68,11 @@ def checksum(path):
 def prepare(deadline):
     dest = model_dir()
     dest.mkdir(parents=True, exist_ok=True)
-    # Git metadata is scoped to the pinned conversion revision.
-    tree_url = f'https://huggingface.co/api/models/{REPOSITORY}/tree/{REVISION}'
-    with urllib.request.urlopen(tree_url, timeout=30) as response:
-        tree = json.loads(response.read(65536))
-    index = {entry['path']: entry for entry in tree if entry.get('type') == 'file'}
-    for name, (bound, expected) in FILES.items():
+    for name, (url, bound, expected) in FILES.items():
         check_time(deadline)
         path = dest / name
-        metadata = index[name]
-        size = metadata['size']
-        if not 0 < size <= bound or (expected and size != bound):
-            raise TranslationError('sw_model_metadata_size')
-        if path.is_file() and path.stat().st_size == size:
-            if ((expected and checksum(path) == expected) or
-                    (not expected and hashlib.sha1(f'blob {size}\0'.encode() + path.read_bytes()).hexdigest() == metadata['oid'])):
-                continue
-        url = f'https://huggingface.co/{REPOSITORY}/resolve/{REVISION}/{name}'
+        if path.is_file() and path.stat().st_size == bound and checksum(path) == expected:
+            continue
         with tempfile.NamedTemporaryFile(dir=dest, delete=False) as out:
             temp = Path(out.name)
         try:
@@ -95,8 +89,7 @@ def prepare(deadline):
                         raise TranslationError('sw_model_download_size')
                     digest.update(chunk)
                     out.write(chunk)
-            if (total != size or (expected and digest.hexdigest() != expected) or
-                    (not expected and hashlib.sha1(f'blob {size}\0'.encode() + temp.read_bytes()).hexdigest() != metadata['oid'])):
+            if total != bound or digest.hexdigest() != expected:
                 raise TranslationError('sw_model_download_integrity')
             temp.replace(path)
         finally:
@@ -105,20 +98,74 @@ def prepare(deadline):
 
 @lru_cache(maxsize=1)
 def model():
+    cache = model_dir()
+    for name, (_, size, digest) in FILES.items():
+        file = cache / name
+        if not file.is_file() or file.stat().st_size != size or checksum(file) != digest:
+            raise TranslationError('sw_local_model_integrity')
+    temp = tempfile.TemporaryDirectory(prefix='buzzeur-translation-')
+    proc = None
     try:
-        import ctranslate2
-        import sentencepiece
-        path = model_dir()
-        for name, (size, digest) in FILES.items():
-            local = path / name
-            if not 0 < local.stat().st_size <= size or (digest and checksum(local) != digest):
-                raise TranslationError('sw_model_integrity')
-        tokenizer = sentencepiece.SentencePieceProcessor(model_file=str(path / 'sentencepiece.bpe.model'))
-        translator = ctranslate2.Translator(str(path), device='cpu', compute_type='int8',
-                                            inter_threads=1, intra_threads=min(4, os.cpu_count() or 1))
-        return tokenizer, translator
-    except (ImportError, OSError, ValueError, RuntimeError):
-        raise TranslationError('sw_local_model_unavailable') from None
+        with tarfile.open(cache / 'llama.tar.gz') as archive:
+            archive.extractall(temp.name, filter='data')
+        servers = list(Path(temp.name).rglob('llama-server'))
+        if len(servers) != 1:
+            raise TranslationError('sw_local_server_missing')
+        server = servers[0]
+        with socket.socket() as sock:
+            sock.bind(('127.0.0.1', 0))
+            port = sock.getsockname()[1]
+        key = secrets.token_urlsafe(32)
+        proc = subprocess.Popen([str(server), '--model', str(cache / MODEL_NAME), '--host', '127.0.0.1',
+                                 '--port', str(port), '--alias', 'BUZZEUR-MT', '--offline', '--parallel', '1',
+                                 '--threads', '4', '--ctx-size', '4096', '--n-gpu-layers', '0', '--no-webui',
+                                 '--no-warmup', '--jinja', '--log-disable'],
+                                env={'PATH': os.environ['PATH'], 'HOME': temp.name, 'LD_LIBRARY_PATH': str(server.parent),
+                                     'LLAMA_API_KEY': key},
+                                cwd=temp.name, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        deadline = time.monotonic() + 90
+        while time.monotonic() < deadline:
+            if proc.poll() is not None:
+                raise TranslationError('sw_local_server_start_failed')
+            try:
+                if server_request(port, key, '/health', None, 2).get('status') == 'ok':
+                    break
+            except (OSError, http.client.HTTPException, TranslationError):
+                pass
+            time.sleep(.3)
+        else:
+            raise TranslationError('sw_local_server_timeout')
+    except Exception:
+        if proc and proc.poll() is None:
+            proc.kill()
+            proc.wait(timeout=5)
+        temp.cleanup()
+        raise
+    def close():
+        if proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=8)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+        temp.cleanup()
+    atexit.register(close)
+    return port, key
+
+
+def server_request(port, key, path, payload, timeout):
+    client = http.client.HTTPConnection('127.0.0.1', port, timeout=timeout)
+    try:
+        raw = json.dumps(payload, ensure_ascii=False).encode() if payload is not None else None
+        client.request('POST' if raw else 'GET', path, raw, headers={'Content-Type':'application/json',
+                       'Authorization':'Bearer ' + key})
+        response = client.getresponse()
+        if response.status != 200:
+            raise TranslationError('sw_local_inference_http_' + str(response.status))
+        return json.loads(response.read(2_000_000))
+    finally:
+        client.close()
 
 
 @lru_cache(maxsize=1500)
@@ -162,90 +209,29 @@ def validate(source, sw, back):
         raise TranslationError('sw_untranslated_segment')
 
 
-def generation(texts, direction, deadline, alternatives=1):
+def generation(texts, direction, deadline):
     check_time(deadline)
-    tokenizer, translator = model()
-    lang_in, lang_out = direction.split('-')
-    src, tgt = f'__{lang_in}__', f'__{lang_out}__'
+    port, key = model()
+    language = {'en-sw': 'Swahili (Kiswahili)', 'sw-en': 'English'}[direction]
     results = []
-    for index in range(0, len(texts), 4):
+    for text in texts:
         check_time(deadline)
-        batch = texts[index:index + 4]
-        tokens = [[src, *tokenizer.encode(text, out_type=str), '</s>'] for text in batch]
-        width = max(map(len, tokens))
-        if width > 375:
-            raise TranslationError('sw_segment_too_long')
-        cap = min(460, max(30, math.ceil(2.5 * width) + 12))
-        jobs = translator.translate_batch(tokens, target_prefix=[[tgt] for _ in batch],
-                                          beam_size=max(5, alternatives), num_hypotheses=alternatives,
-                                          max_decoding_length=cap, max_input_length=0, asynchronous=True)
-        for job in jobs:
-            while not job.done():
-                check_time(deadline)
-                time.sleep(.15)
-            check_time(deadline)
-            options = [tokenizer.decode([p for p in words if p not in ('<pad>', '</s>')])
-                       for words in job.result().hypotheses if len(words) < cap and '<unk>' not in words]
-            if not options:
+        prompt = (f'Translate the following text into {language}. Output only the translation. '
+                  'Preserve the facts, the meaning of the verbs, all proper names, numerals and negations.\n\n' + text)
+        payload = {'model': 'BUZZEUR-MT', 'messages': [{'role': 'user', 'content': prompt}],
+                   'seed': 413, 'temperature': 0.2, 'top_p': 0.6, 'top_k': 20, 'repeat_penalty': 1.05,
+                   'max_tokens': min(1024, max(72, len(text) + 32)), 'stream': False}
+        try:
+            response = server_request(port, key, '/v1/chat/completions', payload,
+                                      max(.1, min(100, deadline - time.monotonic())))
+            choice = response['choices'][0]
+            answer = choice['message']['content'].strip()
+            if choice['finish_reason'] != 'stop' or not answer or len(answer) > 4 * len(text) + 160:
                 raise TranslationError('sw_generation_incomplete')
-            results.append(options if alternatives > 1 else options[0])
+        except (OSError, ValueError, KeyError, IndexError, http.client.HTTPException):
+            raise TranslationError('sw_generation_failed') from None
+        results.append(answer)
     return results
-
-
-def semantic_overlap(source, back):
-    expected, actual = lexical(source), lexical(back)
-    if not expected and not actual:
-        return 1.0
-    return 2 * len(expected & actual) / max(1, len(expected) + len(actual))
-
-
-def select_translation(units, deadline, *, diagnostic=False):
-    """Rank local hypotheses by the retained English meaning, including a French pivot if needed."""
-    result = []
-    for start in range(0, len(units), 4):
-        source_batch = units[start:start + 4]
-        choices = [[] for _ in source_batch]
-        direct = generation(source_batch, 'en-sw', deadline, alternatives=5)
-
-        def compare(options, positions):
-            candidates = [(position, target) for position, group in zip(positions, options, strict=True)
-                          for target in dict.fromkeys(group) if target.strip()]
-            backs = generation([sw for _, sw in candidates], 'sw-en', deadline)
-            for (position, sw), back in zip(candidates, backs, strict=True):
-                source = source_batch[position]
-                try:
-                    validate(source, sw, back)
-                except TranslationError:
-                    continue
-                score = semantic_overlap(source, back)
-                choices[position].append((score, sw, back))
-
-        compare(direct, range(len(source_batch)))
-        needs_pivot = [pos for pos, valid in enumerate(choices) if not valid or max(c[0] for c in valid) < .78]
-        if needs_pivot:
-            sources = [source_batch[pos] for pos in needs_pivot]
-            french = generation(sources, 'en-fr', deadline)
-            english_check = generation(french, 'fr-en', deadline)
-            retained, positions = [], []
-            for pos, source, intermediate, returned in zip(needs_pivot, sources, french, english_check, strict=True):
-                try:
-                    validate(source, intermediate, returned)
-                except TranslationError:
-                    continue
-                retained.append(intermediate)
-                positions.append(pos)
-            if retained:
-                compare(generation(retained, 'fr-sw', deadline, alternatives=5), positions)
-        for pos, valid in enumerate(choices):
-            if not valid:
-                if diagnostic:
-                    print('Rejected synthetic translations:', repr(source_batch[pos]), repr(direct[pos]), flush=True)
-                raise TranslationError('sw_no_faithful_hypothesis')
-            score, target, back = max(valid, key=lambda entry: entry[0])
-            if diagnostic:
-                print('Synthetic check:', repr(source_batch[pos]), repr(target), repr(back), flush=True)
-            result.append(target)
-    return result
 
 
 def translate_fields(fields, deadline):
@@ -273,7 +259,10 @@ def translate_fields(fields, deadline):
                 layout.append(' ')
         layouts.append(layout)
     if units:
-        translated = select_translation(units, deadline)
+        translated = generation(units, 'en-sw', deadline)
+        back_translated = generation(translated, 'sw-en', deadline)
+        for src, target, back in zip(units, translated, back_translated, strict=True):
+            validate(src, target, back)
     else:
         translated = []
     return [''.join(translated[p].strip() if isinstance(p, int) else p for p in layout).strip()
@@ -295,7 +284,12 @@ def self_test():
     inputs = ['The library displayed 17 maps.', 'Amina visited Nairobi in 2024.',
               'The museum did not sell the photographs.']
     deadline = time.monotonic() + 210
-    sw = select_translation(inputs, deadline, diagnostic=True)
+    sw = generation(inputs, 'en-sw', deadline)
+    back = generation(sw, 'sw-en', deadline)
+    for src, target, en in zip(inputs, sw, back, strict=True):
+        print('Synthetic check:', repr(src), repr(target), repr(en), flush=True)
+    for src, target, en in zip(inputs, sw, back, strict=True):
+        validate(src, target, en)
     # These lexical families are part of the synthetic diagnostic only. An
     # unchanged number, generic back-translation, or transliteration cannot pass it.
     if not all(re.search(term, sw[0], re.I) for term in ('maktaba', r'\bramani\b', 'onyesh|onesh')):
@@ -313,6 +307,6 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.mode == 'prepare':
         prepare(time.monotonic() + 420)
-        print('Pinned M2M-100 local translation model is ready.')
+        print('Pinned Hy-MT3 local translation model is ready.')
     else:
         self_test()
