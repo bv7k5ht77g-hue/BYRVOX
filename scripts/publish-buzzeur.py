@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Deliver an already approved GitHub edition to the BUZZEUR CMS.
-
-No credentials, arbitrary article text or interactive session are sent to the
-public writer. The Worker independently reads the fixed authorised repository.
-"""
+"""Deliver approved BUZZEUR ranks and verify the localized articles and images."""
 import argparse
 import json
 import re
@@ -11,203 +7,296 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 
 ORIGIN = 'https://byrvox.noventra.ca'
+PUBLIC = 'https://buzzeur.byrvox.today'
+ORIGINS = (ORIGIN, 'https://byrvox.today', 'https://byrvox.h2y4xnnm6g.chatgpt.site')
 REPOSITORY = 'https://raw.githubusercontent.com/bv7k5ht77g-hue/BYRVOX/main/buzzeur-newswire/'
-LANGUAGES = ['fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw']
+LANGUAGES = ('fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw')
+ARTICLE_ID = re.compile(r'[a-z0-9-]{3,130}')
+HOUR = re.compile(r'\d{4}-\d{2}-\d{2}T\d{2}(?:-initial-[12]|-lancement)?')
 
 
-def request_json(url, body=None):
-    encoded = None if body is None else json.dumps(body).encode()
-    headers = {'Accept': 'application/json', 'User-Agent': 'BUZZEUR-Publisher/1.0'}
+class RequestFailure(RuntimeError):
+    def __init__(self, message, status=None):
+        super().__init__(message)
+        self.status = status
+
+
+class FixedOriginRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        src = urllib.parse.urlsplit(req.full_url)
+        dest = urllib.parse.urlsplit(newurl)
+        if req.get_method() != 'GET' or dest.scheme != 'https' or src.netloc != dest.netloc:
+            raise RequestFailure('Unexpected redirect from the requested resource', code)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch(url, accept, *, body=None, limit, prefix=False):
+    headers = {'User-Agent': 'BUZZEUR-Publisher/2.0', 'Accept': accept}
     if body is not None:
         headers['Content-Type'] = 'application/json'
+    data = None if body is None else json.dumps(body).encode()
+    request = urllib.request.Request(url, data=data, headers=headers)
+    opener = urllib.request.build_opener(FixedOriginRedirect())
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, data=encoded, headers=headers)
-            with urllib.request.urlopen(req, timeout=35) as response:
-                return json.loads(response.read(4_000_001))
-        except urllib.error.HTTPError as error:
-            detail = error.read(2000).decode('utf-8', 'replace')
-            if error.code != 503 or attempt == 2:
-                raise RuntimeError(f'HTTP {error.code}: {detail}') from error
-        except (urllib.error.URLError, TimeoutError) as error:
+            with opener.open(request, timeout=35) as response:
+                sample = response.read(limit if prefix else limit + 1)
+                if not 200 <= response.status < 300 or len(sample) > limit:
+                    raise RequestFailure('Unexpected response status or size', response.status)
+                return response.geturl(), response.headers.get_content_type(), sample
+        except urllib.error.HTTPError as exc:
+            if exc.code != 503 or attempt == 2:
+                raise RequestFailure(f'HTTP {exc.code}', exc.code) from None
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             if attempt == 2:
-                raise RuntimeError(f'Request interrupted: {error}') from error
+                reason = getattr(exc, 'reason', exc)
+                raise RequestFailure(f'Network request failed ({type(reason).__name__})') from None
         time.sleep(3 * (attempt + 1))
 
 
+def request_json(url, body=None):
+    _, content_type, payload = fetch(url, 'application/json', body=body, limit=4_000_000)
+    if content_type not in ('application/json', 'text/plain', 'application/octet-stream'):
+        raise RequestFailure('Expected a JSON response')
+    try:
+        result = json.loads(payload)
+    except (UnicodeError, ValueError):
+        raise RequestFailure('Invalid JSON response') from None
+    if not isinstance(result, (dict, list)):
+        raise RequestFailure('Unexpected JSON response schema')
+    return result
+
+
 def public_url(article_id, language='fr'):
-    return 'https://buzzeur.byrvox.today/article/?' + urllib.parse.urlencode(
-        {'id': article_id, 'lang': language})
+    return PUBLIC + '/article/?' + urllib.parse.urlencode({'id': article_id, 'lang': language})
 
 
-def verify_language(language, article_ids):
-    """Read the latest 200 once; older duplicate deliveries use an ID lookup."""
-    query = urllib.parse.urlencode({'lang': language, 'limit': 200})
-    feed = request_json(ORIGIN + '/api/buzzeur/feed?' + query)
-    if not isinstance(feed, dict) or not isinstance(feed.get('articles'), list):
-        raise RuntimeError(f'Invalid public feed in {language}')
-    by_id = {}
-    for article in feed['articles']:
-        if isinstance(article, dict) and isinstance(article.get('id'), str):
-            by_id.setdefault(article['id'], []).append(article)
-    entries, errors, targeted = {}, {}, []
-    for article_id in article_ids:
-        try:
-            matches = by_id.get(article_id, [])
-            if not matches:
-                targeted.append(article_id)
-                query = urllib.parse.urlencode({'lang': language, 'id': article_id})
-                older = request_json(ORIGIN + '/api/buzzeur/feed?' + query)
-                matches = older.get('articles', []) if isinstance(older, dict) else []
-            if (not isinstance(matches, list) or len(matches) != 1
-                    or not isinstance(matches[0], dict)
-                    or matches[0].get('id') != article_id):
-                raise RuntimeError(f'Article not publicly available in {language}: {article_id}')
-            article = matches[0]
-            body = article.get('body')
-            if (not isinstance(body, list) or len(body) < 3
-                    or any(not isinstance(paragraph, str) or not paragraph.strip() for paragraph in body)
-                    or not article.get('sources') or not article.get('imageCredit')
-                    or not article.get('title') or not isinstance(article.get('image'), str)):
-                raise RuntimeError(f'Incomplete readback in {language}: {article_id}')
-            entries[article_id] = article
-        except Exception as error:
-            errors[article_id] = str(error)
-    return entries, errors, targeted
+def https_source(source):
+    if not isinstance(source, dict) or not isinstance(source.get('url'), str):
+        return False
+    url = urllib.parse.urlsplit(source['url'])
+    return url.scheme == 'https' and bool(url.hostname) and url.username is None and url.password is None
+
+
+class PublicPageTitles(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.titles = []
+        self.tag = None
+        self.fragments = []
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if tag == 'meta' and (values.get('property') or values.get('name')) in ('og:title', 'twitter:title'):
+            self.titles.append(values.get('content') or '')
+        if tag in ('title', 'h1'):
+            self.tag = tag
+            self.fragments = []
+
+    def handle_data(self, data):
+        if self.tag:
+            self.fragments.append(data)
+
+    def handle_endtag(self, tag):
+        if self.tag == tag:
+            self.titles.append(''.join(self.fragments))
+            self.tag = None
+
+
+def title_text(value):
+    return ' '.join(value.casefold().split())
+
+
+def verify_language(language, article_id, origin, newly_inserted):
+    query = urllib.parse.urlencode({'lang': language, 'id': article_id})
+    feed = request_json(origin + '/api/buzzeur/feed?' + query)
+    articles = feed.get('articles') if isinstance(feed, dict) else None
+    if not isinstance(articles, list) or len(articles) != 1 or not isinstance(articles[0], dict):
+        raise RequestFailure(f'Article unavailable in the public {language} feed')
+    article = articles[0]
+    if article.get('id') != article_id:
+        raise RequestFailure(f'Unexpected article in the public {language} feed')
+    body, sources = article.get('body'), article.get('sources')
+    # The feed historically exposes a projection of the stored translation.
+    # Caption and excerpt completeness are also checked in the approved manifest.
+    minimum = 4 if newly_inserted else 3
+    if (not isinstance(body, list) or len(body) < minimum or not all(isinstance(p, str) and p.strip() for p in body)
+            or not isinstance(sources, list) or not sources or not all(https_source(s) for s in sources)
+            or not all(isinstance(article.get(k), str) and article[k].strip() for k in ('title', 'image', 'imageCredit'))):
+        raise RequestFailure(f'Incomplete article content, sources or photograph credit in {language}')
+
+    # Article pages are served on the public site. The localized feed and media
+    # are served by the CMS and do not require the public site to expose an API.
+    link = public_url(article_id, language)
+    final_url, content_type, sample = fetch(link, 'text/html', limit=400_000, prefix=True)
+    target = urllib.parse.urlsplit(final_url)
+    if (target.netloc != urllib.parse.urlsplit(PUBLIC).netloc or target.path.rstrip('/') != '/article'
+            or urllib.parse.parse_qs(target.query) != {'id': [article_id], 'lang': [language]}
+            or content_type != 'text/html' or b'<html' not in sample.lower()):
+        raise RequestFailure(f'Public article link unavailable in {language}')
+    parser = PublicPageTitles()
+    parser.feed(sample.decode('utf-8', errors='replace'))
+    if not any(title_text(article['title']) in title_text(t) for t in parser.titles):
+        raise RequestFailure(f'Public page does not confirm the localized article title in {language}')
+    return article
 
 
 def verify_image(image):
-    if not image.startswith(ORIGIN + '/api/buzzeur/media/'):
-        raise RuntimeError('Unexpected media origin')
-    with urllib.request.urlopen(urllib.request.Request(image, headers={'User-Agent': 'BUZZEUR-Publisher/1.0'}), timeout=25) as response:
-        if response.status != 200 or not response.headers.get('Content-Type', '').startswith('image/') or not response.read(32):
-            raise RuntimeError('The public photograph is unavailable')
+    parsed = urllib.parse.urlsplit(image)
+    if (parsed.scheme + '://' + parsed.netloc not in (*ORIGINS, PUBLIC)
+            or not parsed.path.startswith('/api/buzzeur/media/')):
+        raise RequestFailure('Unexpected public BUZZEUR photograph')
+    _, content_type, sample = fetch(image, 'image/*', limit=64, prefix=True)
+    valid = (sample.startswith(b'\xff\xd8\xff') or sample.startswith(b'\x89PNG\r\n\x1a\n')
+             or sample[:4] == b'RIFF' and sample[8:12] == b'WEBP')
+    if not content_type.startswith('image/') or not valid:
+        raise RequestFailure('Public photograph content could not be verified')
 
 
-def verify_deliveries(deliveries):
-    """Verify all confirmed deliveries, with at most four concurrent reads."""
-    article_ids = list(dict.fromkeys(item['id'] for item in deliveries))
-    entries, language_errors, targeted = {}, {}, {}
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(verify_language, language, article_ids): language
-                   for language in LANGUAGES}
-        for future in as_completed(futures):
-            language = futures[future]
-            try:
-                entries[language], language_errors[language], targeted[language] = future.result()
-            except Exception as error:
-                entries[language] = {}
-                language_errors[language] = {article_id: str(error) for article_id in article_ids}
-                targeted[language] = []
-
-    # Different ranks may refer to the same article or photograph. Check every
-    # distinct public image only once, including images seen in other languages.
-    images = {article['image'] for by_id in entries.values() for article in by_id.values()}
-    image_errors = {}
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(verify_image, image): image for image in images}
-        for future in as_completed(futures):
-            image = futures[future]
-            try:
-                future.result()
-                image_errors[image] = None
-            except Exception as error:
-                image_errors[image] = str(error)
-
+def verify_deliveries(deliveries, origin=ORIGIN):
+    if not deliveries:
+        return []
     errors = []
-    for delivery in deliveries:
-        article_id = delivery['id']
-        checks, problems, available = {}, [], []
-        for language in LANGUAGES:
-            article = entries[language].get(article_id)
-            check = {'verified': article is not None, 'url': public_url(article_id, language),
-                     'readback': 'id' if article_id in targeted[language] else 'feed'}
-            if article is not None:
-                available.append(article)
-            else:
-                problem = language_errors[language].get(article_id, 'Missing public readback')
-                check['error'] = problem
-                problems.append({'language': language, 'error': problem})
-            checks[language] = check
-        article_images = {article['image'] for article in available}
-        if available:
-            delivery['title'] = available[0]['title']
-            delivery['image'] = available[0]['image']
-            if len(article_images) != 1:
-                problems.append({'error': 'Public photograph differs between languages'})
-            for image in sorted(article_images):
-                if image_errors[image] is not None:
-                    problems.append({'image': image, 'error': image_errors[image]})
-        else:
-            problems.append({'error': 'No public article available to verify its photograph'})
-        delivery.update(languages=len(available), languageChecks=checks,
-                        imageVerified=bool(article_images) and len(article_images) == 1
-                        and all(image_errors[image] is None for image in article_images),
-                        verified=not problems, verificationErrors=problems)
-        if problems:
-            errors.append({'rank': delivery['rank'], 'id': article_id,
-                           'phase': 'verification',
-                           'error': '; '.join(
-                               (problem['language'] + ': ' if 'language' in problem else '')
-                               + problem['error'] for problem in problems),
-                           'details': problems})
-        print(json.dumps({'rank': delivery['rank'], 'status': delivery['status'],
-                          'id': article_id, 'phase': 'verification',
-                          'verifiedLanguages': len(available), 'verified': delivery['verified'],
-                          'imageVerified': delivery['imageVerified'], 'errors': problems},
-                         ensure_ascii=False), flush=True)
+    registry = request_json(origin + '/api/buzzeur/newswire')
+    if not isinstance(registry, (dict, list)) or not registry:
+        raise RequestFailure('Public BUZZEUR registry unavailable')
+    groups = {}
+    for item in deliveries:
+        groups.setdefault(item['id'], []).append(item)
+    for article_id, ranks in groups.items():
+        checks, bodies, images, problems = {}, set(), set(), []
+        newly_inserted = any(rank['status'] == 'published' for rank in ranks)
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            futures = {lang: pool.submit(verify_language, lang, article_id, origin, newly_inserted)
+                       for lang in LANGUAGES}
+            for language, future in futures.items():
+                check = {'url': public_url(article_id, language), 'readback': 'id', 'verified': False}
+                checks[language] = check
+                try:
+                    article = future.result()
+                    fingerprint = tuple(p.strip().casefold() for p in article['body'])
+                    if fingerprint in bodies:
+                        raise RequestFailure(f'Repeated translation in {language}')
+                    bodies.add(fingerprint)
+                    image = urllib.parse.urljoin(origin + '/', article['image'])
+                    images.add(image)
+                    if language == 'fr':
+                        for rank in ranks:
+                            rank.update(title=article['title'], image=image)
+                    check['verified'] = True
+                except Exception as exc:
+                    if getattr(exc, 'status', None) in (401, 403):
+                        for pending in futures.values():
+                            pending.cancel()
+                        raise
+                    check['error'] = str(exc)
+                    problems.append({'language': language, 'error': str(exc)})
+        image_verified = False
+        try:
+            if len(images) != 1:
+                raise RequestFailure('Public photograph is missing or differs between languages')
+            verify_image(next(iter(images)))
+            image_verified = True
+        except Exception as exc:
+            if getattr(exc, 'status', None) in (401, 403):
+                raise
+            problems.append({'error': str(exc)})
+        for rank in ranks:
+            rank.update(languages=sum(v['verified'] for v in checks.values()), languageChecks=checks,
+                        imageVerified=image_verified, verified=not problems, verificationErrors=problems)
+            if problems and rank['status'] == 'published':
+                errors.append({'rank': rank['rank'], 'phase': 'verification', 'error': 'Public verification incomplete',
+                               'details': problems})
     return errors
+
+
+def run_edition(hour, *, origin=ORIGIN, before_rank=None):
+    """Return partial receipts on failure. Call before_rank(rank) before every delivery."""
+    if not isinstance(hour, str) or not HOUR.fullmatch(hour) or origin not in ORIGINS:
+        raise ValueError('Invalid BUZZEUR edition identifier or origin')
+    report = {'hour': hour, 'startedAt': datetime.now(timezone.utc).isoformat(), 'results': [],
+              'errors': [], 'paused': False, 'pausedCount': 0, 'noEntry': 0}
+    rank = None
+    phase = 'configuration'
+    denied = False
+    try:
+        # A session-backed caller revalidates the private settings before each rank.
+        # Standalone CLI users retain the public pause check.
+        enabled = True
+        if before_rank is None:
+            config = request_json(origin + '/api/buzzeur/config')
+            enabled = config.get('agent', {}).get('enabled')
+            if not isinstance(enabled, bool):
+                raise RequestFailure('Invalid public agent configuration')
+        if not enabled:
+            report['paused'] = True
+        else:
+            phase = 'manifest'
+            manifest = request_json(REPOSITORY + hour + '/edition.json')
+            articles = manifest.get('articles')
+            if manifest.get('hour') != hour or not isinstance(articles, list) or not 1 <= len(articles) <= 15:
+                raise RequestFailure('Invalid approved edition')
+            for rank in range(len(articles), 0, -1):
+                phase = 'preflight'
+                if before_rank is not None:
+                    before_rank(rank)
+                phase = 'delivery'
+                receipt = request_json(origin + '/api/buzzeur/newswire', {'hour': hour, 'rank': rank})
+                status = receipt.get('status')
+                article_id = receipt.get('articleId') or receipt.get('id')
+                if status == 'paused':
+                    report.update(paused=True, pausedAtRank=rank, pausedCount=1)
+                    break
+                if status == 'no_entry':
+                    report['noEntry'] += 1
+                    report['results'].append({'rank': rank, 'status': status, 'verified': False})
+                    raise RequestFailure('Writer reported no entry for approved rank')
+                if status not in ('published', 'duplicate', 'recorded') or not isinstance(article_id, str) or not ARTICLE_ID.fullmatch(article_id):
+                    raise RequestFailure('Writer did not confirm this delivery')
+                report['results'].append({'rank': rank, 'status': status, 'id': article_id,
+                                          'url': public_url(article_id), 'verified': False})
+                if status == 'published' and articles[rank - 1].get('eventKey') != article_id:
+                    report['results'][-1]['unexpectedId'] = True
+                    raise RequestFailure('Published identifier does not match the approved rank')
+    except Exception as exc:
+        denied = getattr(exc, 'status', None) in (401, 403)
+        message = 'Private settings check interrupted delivery' if phase == 'preflight' else str(exc)
+        report['errors'].append({'rank': rank, 'phase': phase, 'error': message})
+    delivered = [r for r in report['results'] if r.get('id')]
+    if delivered and not denied:
+        try:
+            report['errors'].extend(verify_deliveries([r for r in delivered if not r.get('unexpectedId')], origin))
+        except Exception as exc:
+            denied = getattr(exc, 'status', None) in (401, 403)
+            report['errors'].append({'phase': 'verification', 'error': str(exc)})
+    report.update(
+        completedAt=datetime.now(timezone.utc).isoformat(), accessDenied=denied,
+        newlyPublished=sum(r['status'] == 'published' and r['verified'] for r in delivered),
+        publishedReceipts=sum(r['status'] == 'published' for r in delivered),
+        previousWithoutPublicReadback=sum(r['status'] in ('duplicate', 'recorded') and not r['verified']
+                                          for r in delivered),
+        recorded=sum(r['status'] == 'recorded' for r in delivered),
+        duplicates=sum(r['status'] == 'duplicate' for r in delivered),
+        verifiedPublic=sum(bool(r['verified']) for r in delivered))
+    return report
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('hour')
     parser.add_argument('--report')
+    parser.add_argument('--origin', choices=ORIGINS, default=ORIGIN)
     args = parser.parse_args()
-    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}(?:-initial-[12]|-lancement)?', args.hour):
-        raise SystemExit('Invalid UTC edition identifier')
-    report = {'hour': args.hour, 'startedAt': datetime.now(timezone.utc).isoformat(), 'results': [], 'errors': []}
-    config = request_json(ORIGIN + '/api/buzzeur/config')
-    if config.get('agent', {}).get('enabled') is not True:
-        report['paused'] = True
-    else:
-        manifest = request_json(REPOSITORY + args.hour + '/edition.json')
-        if manifest.get('hour') != args.hour or not 1 <= len(manifest.get('articles', [])) <= 15:
-            raise SystemExit('The approved manifest is missing or invalid')
-        for rank in range(len(manifest['articles']), 0, -1):
-            try:
-                result = request_json(ORIGIN + '/api/buzzeur/newswire', {'hour': args.hour, 'rank': rank})
-                status = result.get('status')
-                if status == 'paused':
-                    report['paused'] = True
-                    report['pausedAtRank'] = rank
-                    print(json.dumps({'rank': rank, 'status': status, 'phase': 'delivery'}), flush=True)
-                    break
-                if status not in ['published', 'duplicate', 'recorded'] or not isinstance(result.get('id'), str) or not result['id']:
-                    raise RuntimeError('Writer did not confirm a delivery: ' + json.dumps(result))
-                report['results'].append({'rank': rank, 'status': status, 'id': result['id'],
-                                          'url': public_url(result['id']), 'verified': False})
-                print(json.dumps({'rank': rank, 'status': status, 'id': result['id'],
-                                  'phase': 'delivery', 'verification': 'pending'},
-                                 ensure_ascii=False), flush=True)
-            except Exception as error:
-                report['errors'].append({'rank': rank, 'phase': 'delivery', 'error': str(error)})
-                print(json.dumps({'rank': rank, 'phase': 'delivery', 'error': str(error)}, ensure_ascii=False), flush=True)
-        if report['results']:
-            report['errors'].extend(verify_deliveries(report['results']))
-    report['completedAt'] = datetime.now(timezone.utc).isoformat()
-    report['newlyPublished'] = sum(item['status'] == 'published' for item in report['results'])
-    report['recorded'] = sum(item['status'] == 'recorded' for item in report['results'])
-    report['duplicates'] = sum(item['status'] == 'duplicate' for item in report['results'])
-    report['verifiedPublic'] = sum(item['verified'] for item in report['results'])
+    report = run_edition(args.hour, origin=args.origin)
     if args.report:
-        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-    print(json.dumps({key: value for key, value in report.items() if key not in ['results']}, ensure_ascii=False))
+        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps({k: v for k, v in report.items() if k != 'results'}, ensure_ascii=False))
     if report['errors']:
         raise SystemExit(1)
 

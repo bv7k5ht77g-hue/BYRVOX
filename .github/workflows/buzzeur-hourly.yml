@@ -80,3 +80,37 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/buzzeur_hourly.py
+      - name: Vérifier les modules BUZZEUR hors publication
+        if: github.event_name == 'push'
+        run: |
+          python3 -m compileall -q scripts/buzzeur_*.py scripts/publish-buzzeur.py
+          PYTHONPATH=scripts python3 -c 'import buzzeur_approval, buzzeur_editorial, buzzeur_run_report'
+      - name: Préparer les outils de rédaction du runner
+        if: github.event_name == 'push'
+        run: npm install --silent --no-audit --no-fund --prefix "$RUNNER_TEMP/buzzeur-tools" @github/copilot@1.0.117 @github/copilot-sdk
+      - name: Vérifier les capacités de rédaction sans générer de contenu
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/buzzeur-tools"
+          node --input-type=module <<'JS'
+          import { CopilotClient } from '@github/copilot-sdk';
+          const client = new CopilotClient({cliPath: process.cwd() + '/node_modules/.bin/copilot',
+            githubToken: process.env.GITHUB_TOKEN, logLevel: 'error'});
+          try {
+            await client.start();
+            const models = await client.listModels();
+            if (!models.length) throw new Error('empty model list');
+            console.log('Editorial model catalogue accessible. No inference requested.');
+          } catch (e) {
+            const description = String(e);
+            const kind = description.match(/\b(?:401|403|404|429)\b/)?.[0] ||
+              (/not authorized|forbidden|access denied|permission|entitlement/i.test(description) ? 'access_denied' :
+               /model/i.test(description) ? 'model_catalogue_unavailable' : 'cli_connection_failed');
+            console.log('BUZZEUR editorial capability: ' + kind);
+            process.exitCode = 1;
+          } finally {
+            await client.stop().catch(() => {});
+          }
+          JS
