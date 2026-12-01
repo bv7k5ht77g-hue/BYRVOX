@@ -1,14 +1,15 @@
 """Offline BUZZEUR English–Swahili translation and back-translation checks.
 
-Weights: Google MADLAD-400-3B-MT, Apache License 2.0, CTranslate2 int8
-conversion by Zoowr, https://huggingface.co/Zoowr/madlad400-3b-mt-ct2-int8.
-We use the unmodified converted weights and include the original license.
+Weights: Facebook AI M2M-100 1.2B, MIT license, CTranslate2 int8 conversion
+by Vorago Studios, https://huggingface.co/VoragoStudios/gct-m2m100-1.2b-ct2.
+We use the unmodified conversion of https://huggingface.co/facebook/m2m100_1.2B.
 Only 'prepare' downloads files. No article or private setting is sent anywhere.
 """
 import argparse
 from collections import Counter
 from functools import lru_cache
 import hashlib
+import json
 import math
 import os
 from pathlib import Path
@@ -22,14 +23,13 @@ class TranslationError(RuntimeError):
     pass
 
 
-REVISION = 'dc87a252892a42d835675f68543d574709d1d8f1'
-REPOSITORY = 'Zoowr/madlad400-3b-mt-ct2-int8'
+REVISION = 'd99c594e2558b39d3fafa6f0e5375fa982dbcc3a'
+REPOSITORY = 'VoragoStudios/gct-m2m100-1.2b-ct2'
 FILES = {
-    'config.json': (234, '5b74d87fd940afd7074813842dd5ca399fe288381e5a35d73fdef957cb6083b9'),
-    'model.bin': (2_950_208_324, '2725586867e4ed59b2d16ecdfb58ed80086c9d60084572e64afd8765d62cac3f'),
-    'shared_vocabulary.json': (5_733_100, '96a87e56790161e612568fd3a9917c3eb05100632dbda0eb0f202dfc1890d91d'),
-    'spiece.model': (4_427_844, 'ef11ac9a22c7503492f56d48dce53be20e339b63605983e9f27d2cd0e0f3922c'),
-    'LICENSE': (11_358, 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'),
+    'config.json': (1_000, None),
+    'model.bin': (1_249_655_188, '61a68b96c0e4a10a09a1944f9e6627a8854dccf53a0127817808bb976ce94b4f'),
+    'shared_vocabulary.json': (3_300_000, None),
+    'sentencepiece.bpe.model': (2_423_393, 'd8f7c76ed2a5e0822be39f0a4f95a55eb19c78f4593ce609e2edbc2aea4d380a'),
 }
 FIELDS = ('title', 'excerpt', 'body', 'alt', 'imageCredit')
 PROTECTED = re.compile(r'(https?://[^\s<>]+|©\s*[0-9]{4}|(?<!\w)CC(?:0| BY(?:-SA)?)(?: [0-9]\.[0-9])?(?!\w))')
@@ -48,7 +48,7 @@ def check_time(deadline):
 
 def model_dir():
     root = Path(os.environ.get('BUZZEUR_MT_DIR', Path.home() / '.cache' / 'buzzeur-mt'))
-    return root / 'madlad400-3b' / REVISION
+    return root / 'm2m100-1.2b' / REVISION
 
 
 def checksum(path):
@@ -62,11 +62,22 @@ def checksum(path):
 def prepare(deadline):
     dest = model_dir()
     dest.mkdir(parents=True, exist_ok=True)
+    # Git metadata is scoped to the pinned conversion revision.
+    tree_url = f'https://huggingface.co/api/models/{REPOSITORY}/tree/{REVISION}'
+    with urllib.request.urlopen(tree_url, timeout=30) as response:
+        tree = json.loads(response.read(65536))
+    index = {entry['path']: entry for entry in tree if entry.get('type') == 'file'}
     for name, (bound, expected) in FILES.items():
         check_time(deadline)
         path = dest / name
-        if path.is_file() and path.stat().st_size == bound and checksum(path) == expected:
-            continue
+        metadata = index[name]
+        size = metadata['size']
+        if not 0 < size <= bound or (expected and size != bound):
+            raise TranslationError('sw_model_metadata_size')
+        if path.is_file() and path.stat().st_size == size:
+            if ((expected and checksum(path) == expected) or
+                    (not expected and hashlib.sha1(f'blob {size}\0'.encode() + path.read_bytes()).hexdigest() == metadata['oid'])):
+                continue
         url = f'https://huggingface.co/{REPOSITORY}/resolve/{REVISION}/{name}'
         with tempfile.NamedTemporaryFile(dir=dest, delete=False) as out:
             temp = Path(out.name)
@@ -84,7 +95,8 @@ def prepare(deadline):
                         raise TranslationError('sw_model_download_size')
                     digest.update(chunk)
                     out.write(chunk)
-            if total != bound or digest.hexdigest() != expected:
+            if (total != size or (expected and digest.hexdigest() != expected) or
+                    (not expected and hashlib.sha1(f'blob {size}\0'.encode() + temp.read_bytes()).hexdigest() != metadata['oid'])):
                 raise TranslationError('sw_model_download_integrity')
             temp.replace(path)
         finally:
@@ -99,9 +111,9 @@ def model():
         path = model_dir()
         for name, (size, digest) in FILES.items():
             local = path / name
-            if local.stat().st_size != size or checksum(local) != digest:
+            if not 0 < local.stat().st_size <= size or (digest and checksum(local) != digest):
                 raise TranslationError('sw_model_integrity')
-        tokenizer = sentencepiece.SentencePieceProcessor(model_file=str(path / 'spiece.model'))
+        tokenizer = sentencepiece.SentencePieceProcessor(model_file=str(path / 'sentencepiece.bpe.model'))
         translator = ctranslate2.Translator(str(path), device='cpu', compute_type='int8',
                                             inter_threads=1, intra_threads=min(4, os.cpu_count() or 1))
         return tokenizer, translator
@@ -153,17 +165,19 @@ def validate(source, sw, back):
 def generation(texts, direction, deadline, alternatives=1):
     check_time(deadline)
     tokenizer, translator = model()
-    tag = {'en-sw': '<2sw>', 'fr-sw': '<2sw>', 'sw-en': '<2en>', 'en-fr': '<2fr>', 'fr-en': '<2en>'}[direction]
+    lang_in, lang_out = direction.split('-')
+    src, tgt = f'__{lang_in}__', f'__{lang_out}__'
     results = []
     for index in range(0, len(texts), 4):
         check_time(deadline)
         batch = texts[index:index + 4]
-        tokens = [tokenizer.encode(tag + ' ' + text, out_type=str) + ['</s>'] for text in batch]
+        tokens = [[src, *tokenizer.encode(text, out_type=str), '</s>'] for text in batch]
         width = max(map(len, tokens))
         if width > 375:
             raise TranslationError('sw_segment_too_long')
         cap = min(460, max(30, math.ceil(2.5 * width) + 12))
-        jobs = translator.translate_batch(tokens, beam_size=max(5, alternatives), num_hypotheses=alternatives,
+        jobs = translator.translate_batch(tokens, target_prefix=[[tgt] for _ in batch],
+                                          beam_size=max(5, alternatives), num_hypotheses=alternatives,
                                           max_decoding_length=cap, max_input_length=0, asynchronous=True)
         for job in jobs:
             while not job.done():
@@ -299,6 +313,6 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.mode == 'prepare':
         prepare(time.monotonic() + 420)
-        print('Pinned MADLAD-400 local translation model is ready.')
+        print('Pinned M2M-100 local translation model is ready.')
     else:
         self_test()

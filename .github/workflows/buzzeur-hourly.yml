@@ -44,7 +44,7 @@ jobs:
         if: steps.gate.outputs.edition_needed == 'true'
         with:
           path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-madlad-3b-ct2-dc87a252-v1
+          key: buzzeur-m2m-1p2b-ct2-d99c594e-v1
       - name: Préparer la traduction et la validation des photos
         if: steps.gate.outputs.edition_needed == 'true'
         env:
@@ -132,7 +132,7 @@ jobs:
       - uses: actions/cache@v5
         with:
           path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-madlad-3b-ct2-dc87a252-v1
+          key: buzzeur-m2m-1p2b-ct2-d99c594e-v1
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
