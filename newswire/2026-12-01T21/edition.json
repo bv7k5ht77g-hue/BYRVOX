@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-01T21",
+  "articles": [
+    {
+      "eventKey": "los-angeles-quatre-ecoles-cours-deplaces-intemperies",
+      "title": "À Los Angeles, les intempéries déplacent les cours de quatre écoles primaires",
+      "category": "États-Unis",
+      "summary": "Le district scolaire de Los Angeles, en Californie, a maintenu les cours le 1er décembre et désigné des campus d’accueil pour les élèves de Topanga, Marquez, Canyon et Vinedale.",
+      "body": "À Los Angeles, les élèves de Canyon Elementary avaient pour site d’accueil University High School le mardi 1er décembre. Face aux fortes pluies prévues en Californie du Sud, le district scolaire avait choisi de maintenir les cours tout en les déplaçant temporairement pour quatre écoles primaires.\n\nDans son communiqué, le district a aussi désigné Woodland Hills Academy pour Topanga Elementary, Revere Middle School pour Marquez Elementary et Glenwood Elementary pour Vinedale Elementary. Le Los Angeles Tribune a publié les quatre affectations. Le district a expliqué que les conditions pouvaient varier d’un quartier à l’autre et que tout ajustement supplémentaire serait évalué école par école.",
+      "photo": {
+        "subject": "University High School",
+        "context": "Los Angeles",
+        "capturedOn": "2024-12-26",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Uni_High_-_University_High_School_-_LAUSD_-_Texas_Ave_Los_Angeles_-_2024.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uni_High_-_University_High_School_-_LAUSD_-_Texas_Ave_Los_Angeles_-_2024.jpg",
+        "credit": "Jengod",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façade de University High School derrière une pelouse et des arbres à Los Angeles.",
+        "caption": "Archive du 26 décembre 2024. University High School, vue depuis Texas Avenue à Los Angeles. Photo de Jengod."
+      },
+      "sources": [
+        {
+          "name": "Los Angeles Unified School District",
+          "url": "https://www.lausd.org/apps/news/article/2260298",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "The Los Angeles Tribune",
+          "url": "https://thelosangelestribune.com/2026/12/01/l-a-unified-moves-four-schools-for-tuesdays-storm-heres-where-students-should-go/",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Storm shifts classes at four Los Angeles elementary schools",
+          "summary": "The Los Angeles school district in California kept classes in session on December 1 and designated host campuses for students from Topanga, Marquez, Canyon and Vinedale.",
+          "body": "In Los Angeles, University High School was the designated campus for Canyon Elementary students on Tuesday, December 1. With heavy rain forecast for Southern California, the district had decided to keep classes running while temporarily moving instruction for four elementary schools.\n\nIn its statement, the district also assigned Topanga Elementary to Woodland Hills Academy, Marquez Elementary to Revere Middle School and Vinedale Elementary to Glenwood Elementary. The Los Angeles Tribune published all four assignments. The district said conditions could vary by neighborhood and that it would assess any further changes school by school.",
+          "photoAlt": "University High School behind a lawn and trees in Los Angeles.",
+          "photoCaption": "Archive photo, December 26, 2024. University High School seen from Texas Avenue in Los Angeles. Photo by Jengod."
+        },
+        "es": {
+          "title": "El temporal obliga a trasladar las clases de cuatro primarias de Los Ángeles",
+          "summary": "El distrito escolar de Los Ángeles, en California, mantuvo las clases el 1 de diciembre y designó centros de acogida para el alumnado de Topanga, Marquez, Canyon y Vinedale.",
+          "body": "En Los Ángeles, University High School fue el centro asignado al alumnado de Canyon Elementary el martes 1 de diciembre. Ante la previsión de fuertes lluvias en el sur de California, el distrito decidió mantener las clases y trasladar temporalmente las de cuatro escuelas primarias.\n\nEn su comunicado, el distrito asignó asimismo Woodland Hills Academy a Topanga Elementary, Revere Middle School a Marquez Elementary y Glenwood Elementary a Vinedale Elementary. El diario Los Angeles Tribune publicó los cuatro destinos. El distrito explicó que las condiciones podían variar entre barrios y que evaluaría cualquier otro ajuste centro por centro.",
+          "photoAlt": "Fachada de University High School tras un césped y árboles en Los Ángeles.",
+          "photoCaption": "Archivo del 26 de diciembre de 2024. University High School vista desde Texas Avenue, en Los Ángeles. Foto de Jengod."
+        },
+        "ar": {
+          "title": "الطقس العاصف ينقل دروس أربع مدارس ابتدائية في لوس أنجلوس",
+          "summary": "أبقت المنطقة التعليمية في لوس أنجلوس بولاية كاليفورنيا الدراسة مستمرة في الأول من ديسمبر وحددت مدارس بديلة لتلاميذ توبانغا وماركيز وكانيون وفاينديل.",
+          "body": "في لوس أنجلوس، خُصصت مدرسة يونيفرسيتي الثانوية لاستقبال تلاميذ ابتدائية كانيون يوم الثلاثاء الأول من ديسمبر. ومع توقع هطول أمطار غزيرة في جنوب كاليفورنيا، قررت المنطقة التعليمية مواصلة التدريس ونقل صفوف أربع مدارس ابتدائية مؤقتاً.\n\nوحددت المنطقة في بيانها أكاديمية وودلاند هيلز لتلاميذ توبانغا، ومدرسة ريفير المتوسطة لتلاميذ ماركيز، وابتدائية غلينوود لتلاميذ فاينديل. ونشرت صحيفة لوس أنجلوس تريبيون قائمة المدارس الأربع المستضيفة. وقالت المنطقة إن الظروف قد تختلف من حي إلى آخر وإنها ستدرس أي تعديل إضافي لكل مدرسة على حدة.",
+          "photoAlt": "واجهة مدرسة يونيفرسيتي الثانوية خلف المسطح العشبي والأشجار في لوس أنجلوس.",
+          "photoCaption": "صورة أرشيفية من 26 ديسمبر 2024 لمدرسة يونيفرسيتي الثانوية كما تبدو من شارع تكساس في لوس أنجلوس. تصوير Jengod."
+        },
+        "zh-CN": {
+          "title": "强降雨预报促使洛杉矶四所小学临时更换上课地点",
+          "summary": "加利福尼亚州洛杉矶联合学区12月1日维持教学，并为托潘加、马尔克斯、卡尼恩和瓦恩代尔四所小学的学生指定了临时上课地点。",
+          "body": "12月1日星期二，洛杉矶卡尼恩小学的指定接收学校为大学高中（University High School）。鉴于南加州预计出现强降雨，学区决定继续上课，同时临时转移四所小学的教学地点。\n\n学区在公告中还安排托潘加小学到伍德兰希尔斯学院上课，马尔克斯小学到里维尔中学，瓦恩代尔小学到格伦伍德小学。《洛杉矶论坛报》公布了全部四项安排。学区表示，各社区天气状况可能不同，是否进一步调整将逐校评估。",
+          "photoAlt": "洛杉矶大学高中的教学楼，前方是草坪和树木。",
+          "photoCaption": "资料照片，摄于2024年12月26日。从洛杉矶得克萨斯大道望向大学高中。摄影：Jengod。"
+        },
+        "ru": {
+          "title": "Из-за непогоды четыре начальные школы Лос-Анджелеса перенесли занятия",
+          "summary": "Школьный округ Лос-Анджелеса в штате Калифорния сохранил занятия 1 декабря и назначил временные площадки для учеников школ Topanga, Marquez, Canyon и Vinedale.",
+          "body": "Во вторник, 1 декабря, для учеников начальной школы Canyon в Лос-Анджелесе назначили площадку в University High School. В ожидании сильных дождей на юге Калифорнии округ решил продолжить занятия, временно перенеся уроки четырёх начальных школ в другие здания.\n\nСогласно сообщению округа, учеников Topanga направили в Woodland Hills Academy, Marquez — в Revere Middle School, а Vinedale — в Glenwood Elementary. Газета Los Angeles Tribune опубликовала все четыре назначения. В округе пояснили, что условия могут различаться по районам и дальнейшие изменения будут оценивать отдельно для каждой школы.",
+          "photoAlt": "Фасад University High School за газоном и деревьями в Лос-Анджелесе.",
+          "photoCaption": "Архивный снимок от 26 декабря 2024 года. University High School со стороны Тексас-авеню в Лос-Анджелесе. Фото Jengod."
+        },
+        "ko": {
+          "title": "로스앤젤레스, 폭우 예보에 초등학교 4곳 수업 장소 변경",
+          "summary": "미국 캘리포니아주 로스앤젤레스 교육구는 12월 1일 수업을 유지하면서 토팽가·마르케스·캐니언·바인데일 초등학교 학생들을 위한 임시 수업 장소를 지정했다.",
+          "body": "12월 1일 화요일 로스앤젤레스 캐니언 초등학교 학생들의 임시 수업 장소는 유니버시티 고등학교였다. 남부 캘리포니아에 폭우가 예보되자 교육구는 수업을 계속하되 초등학교 네 곳의 수업 장소를 한시적으로 옮기기로 했다.\n\n교육구는 공지에서 토팽가 초등학교에는 우들랜드힐스 아카데미, 마르케스 초등학교에는 리비어 중학교, 바인데일 초등학교에는 글렌우드 초등학교를 지정했다. 로스앤젤레스 트리뷴은 네 곳의 배정 내용을 게재했다. 교육구는 동네마다 기상 여건이 다를 수 있어 추가 조정은 학교별로 검토하겠다고 밝혔다.",
+          "photoAlt": "로스앤젤레스의 잔디밭과 나무 뒤로 보이는 유니버시티 고등학교 건물.",
+          "photoCaption": "2024년 12월 26일 촬영한 자료 사진. 로스앤젤레스 텍사스 애비뉴에서 바라본 유니버시티 고등학교. 사진 Jengod."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "coree-du-sud-exportations-record-novembre-2026",
+      "title": "Les exportations sud-coréennes doublent en novembre, portées par les puces",
+      "category": "Économie",
+      "summary": "En novembre, les ventes à l’étranger ont atteint 121,64 milliards de dollars américains. Les semi-conducteurs représentent à eux seuls plus de la moitié de ce total.",
+      "body": "La Corée du Sud a exporté pour 121,64 milliards de dollars américains de marchandises en novembre, un record mensuel selon les données publiées le 1er décembre par le ministère du Commerce, de l’Industrie et des Ressources. La valeur des exportations a augmenté de 100,2 % par rapport à novembre 2025. Ce total porte sur tout le pays, dont le port de Busan illustre les échanges maritimes.\n\nLes semi-conducteurs ont rapporté 62,98 milliards de dollars. Reuters relève une forte demande de mémoires à large bande passante et de composants pour centres de données. Les importations ont atteint 73,03 milliards de dollars, laissant à la Corée du Sud un excédent commercial de 48,61 milliards sur le mois.",
+      "photo": {
+        "subject": "port de Busan",
+        "context": "Corée du Sud",
+        "capturedOn": "2018-09-27",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Busan_Port_in_2018.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Port_in_2018.jpg",
+        "credit": "Christophe95",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Grues du port de Busan vues depuis la mer en Corée du Sud.",
+        "caption": "Archive du 27 septembre 2018. Vue du port de Busan en Corée du Sud depuis un bateau en provenance de Hakata. Photo de Christophe95."
+      },
+      "sources": [
+        {
+          "name": "Ministère sud-coréen du Commerce, de l’Industrie et des Ressources",
+          "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119266/view",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261201002852320",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "South Korean exports double in November as chip sales surge",
+          "summary": "November exports reached US$121.64 billion. Semiconductors alone accounted for more than half the total.",
+          "body": "South Korea exported US$121.64 billion worth of goods in November, a monthly record according to figures released on December 1 by the Ministry of Trade, Industry and Resources. Export value rose 100.2% from November 2025. The figure covers the entire country, whose maritime trade is illustrated by the port of Busan.\n\nSemiconductor exports earned US$62.98 billion. Reuters reported strong demand for high-bandwidth memory and data center components. Imports totaled US$73.03 billion, leaving South Korea with a trade surplus of US$48.61 billion for the month.",
+          "photoAlt": "Cranes at the port of Busan, South Korea, seen from the sea.",
+          "photoCaption": "Archive photo, September 27, 2018. The port of Busan in South Korea seen from a boat arriving from Hakata. Photo by Christophe95."
+        },
+        "es": {
+          "title": "Las exportaciones de Corea del Sur se duplican en noviembre impulsadas por los chips",
+          "summary": "Las ventas al exterior alcanzaron los 121.640 millones de dólares estadounidenses en noviembre. Los semiconductores aportaron por sí solos más de la mitad del total.",
+          "body": "Corea del Sur exportó mercancías por 121.640 millones de dólares en noviembre, un récord mensual según las cifras publicadas el 1 de diciembre por el Ministerio de Comercio, Industria y Recursos. El valor exportado creció un 100,2 % frente a noviembre de 2025. El total abarca todo el país, cuyo comercio marítimo ilustra el puerto de Busan.\n\nLas exportaciones de semiconductores generaron 62.980 millones de dólares. Reuters destacó la fuerte demanda de memorias de gran ancho de banda y componentes para centros de datos. Las importaciones sumaron 73.030 millones de dólares, con un superávit comercial de 48.610 millones para Corea del Sur en el mes.",
+          "photoAlt": "Grúas del puerto de Busan, en Corea del Sur, vistas desde el mar.",
+          "photoCaption": "Archivo del 27 de septiembre de 2018. Puerto de Busan, en Corea del Sur, desde un barco procedente de Hakata. Foto de Christophe95."
+        },
+        "ar": {
+          "title": "صادرات كوريا الجنوبية تتضاعف في نوفمبر بدفع من الرقائق",
+          "summary": "بلغت المبيعات إلى الخارج 121.64 مليار دولار أميركي في نوفمبر. وشكلت أشباه الموصلات وحدها أكثر من نصف المجموع.",
+          "body": "صدرت كوريا الجنوبية سلعاً بقيمة 121.64 مليار دولار أميركي في نوفمبر، وهو رقم قياسي شهري وفق بيانات نشرتها وزارة التجارة والصناعة والموارد في الأول من ديسمبر. وارتفعت قيمة الصادرات 100.2% مقارنة بنوفمبر 2025. ويشمل الرقم البلاد بأكملها، ويُظهر ميناء بوسان جانباً من تجارتها البحرية.\n\nوبلغت قيمة صادرات أشباه الموصلات 62.98 مليار دولار. وأشارت رويترز إلى قوة الطلب على الذاكرة عالية النطاق الترددي ومكونات مراكز البيانات. وبلغت الواردات 73.03 مليار دولار، لتحقق كوريا الجنوبية فائضاً تجارياً قدره 48.61 مليار دولار خلال الشهر.",
+          "photoAlt": "رافعات ميناء بوسان في كوريا الجنوبية كما تبدو من البحر.",
+          "photoCaption": "صورة أرشيفية من 27 سبتمبر 2018 لميناء بوسان في كوريا الجنوبية من على متن سفينة قادمة من هاكاتا. تصوير Christophe95."
+        },
+        "zh-CN": {
+          "title": "芯片销售推动韩国11月出口额翻番",
+          "summary": "11月韩国出口额达到1216.4亿美元，仅半导体就占总额的一半以上。",
+          "body": "韩国产业通商部门12月1日公布的数据显示，韩国11月货物出口额达1216.4亿美元，创单月新高。出口额比2025年11月增长100.2%。这一数字涵盖全国，图中的釜山港展示了韩国海运贸易的一个侧面。\n\n半导体出口额达629.8亿美元。路透社报道，高带宽内存和数据中心部件需求强劲。进口额为730.3亿美元，韩国当月实现贸易顺差486.1亿美元。",
+          "photoAlt": "从海上望向韩国釜山港的起重机。",
+          "photoCaption": "资料照片，摄于2018年9月27日。从一艘由博多驶来的船上望向韩国釜山港。摄影：Christophe95。"
+        },
+        "ru": {
+          "title": "Экспорт Южной Кореи в ноябре удвоился благодаря продажам микросхем",
+          "summary": "В ноябре стоимость экспорта достигла 121,64 млрд долларов США. Более половины этой суммы пришлось на полупроводники.",
+          "body": "В ноябре Южная Корея экспортировала товаров на 121,64 млрд долларов США. Согласно данным министерства торговли, промышленности и ресурсов, опубликованным 1 декабря, это месячный рекорд. Стоимость экспорта выросла на 100,2% по сравнению с ноябрём 2025 года. Показатель относится ко всей стране, а порт Пусан на фотографии иллюстрирует её морскую торговлю.\n\nЭкспорт полупроводников принёс 62,98 млрд долларов. Reuters отмечает высокий спрос на память с высокой пропускной способностью и компоненты для центров обработки данных. Импорт составил 73,03 млрд долларов, а положительное сальдо торговли Южной Кореи за месяц — 48,61 млрд.",
+          "photoAlt": "Вид с моря на краны в порту Пусан в Южной Корее.",
+          "photoCaption": "Архивный снимок от 27 сентября 2018 года. Южнокорейский порт Пусан с борта судна, прибывающего из Хакаты. Фото Christophe95."
+        },
+        "ko": {
+          "title": "한국 11월 수출 두 배로 증가…반도체가 견인",
+          "summary": "11월 수출액은 1,216억 4천만 달러에 달했다. 반도체만으로 전체 수출액의 절반을 넘었다.",
+          "body": "산업통상부가 12월 1일 발표한 자료에 따르면 한국의 11월 상품 수출액은 1,216억 4천만 달러로 월간 최고치를 기록했다. 수출액은 2025년 11월보다 100.2% 증가했다. 이는 전국 집계이며 사진 속 부산항은 한국 해상 무역의 한 단면을 보여준다.\n\n반도체 수출액은 629억 8천만 달러였다. 로이터는 고대역폭 메모리와 데이터센터용 부품 수요가 강했다고 전했다. 한국의 수입액은 730억 3천만 달러로, 이달 무역수지는 486억 1천만 달러 흑자를 기록했다.",
+          "photoAlt": "바다에서 바라본 한국 부산항의 크레인들.",
+          "photoCaption": "2018년 9월 27일 촬영한 자료 사진. 하카타에서 오는 배에서 바라본 한국 부산항. 사진 Christophe95."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
