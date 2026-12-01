@@ -1,0 +1,52 @@
+{
+  "hour": "2026-12-01T04",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-12-01T04:05:13.756Z",
+  "zonesConsulted": [],
+  "zonesRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "duplicates": [],
+  "counts": {
+    "written": 0,
+    "published": 0,
+    "translationsPublished": 0,
+    "recorded": 0,
+    "duplicate": 0,
+    "no_entry": 0,
+    "paused": 0
+  },
+  "protocols": [
+    {
+      "path": "docs/AGENT_BUZZEUR.md",
+      "sha": "3e915e2e2eaefba2291ffdd2335f49aa06429745"
+    },
+    {
+      "path": "docs/EDITION_HORAIRE_BUZZEUR.md",
+      "sha": "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+    }
+  ],
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec — inventaire ALL_TOOLS",
+      "channel": "commentary",
+      "checkedAt": "2026-12-01T04:05:13.756Z",
+      "error": "mcp__cua_repl / API cua non exposés. Seuls mcp__Browser__list_tabs et mcp__Browser__get_tab_context (lecture seule) sont disponibles pour le navigateur. Connecteur GitHub fetch_file/create_file/update_file exposé ; lecture des deux protocoles réussie. Aucun test de navigation ni requête HTTP vers le site effectué."
+    }
+  ],
+  "privateSession": {
+    "created": false,
+    "settingsRead": false,
+    "reportSent": false,
+    "receiptVerified": false
+  },
+  "registryRead": false,
+  "feedRead": false,
+  "manifestWritten": false,
+  "deliveryAttempted": false,
+  "notes": "Arrêt avant sélection et rédaction : consignes privées, plafond et due inconnus. Aucune panne du site ni réponse HTTP constatée. Aucun secret, contournement, changement de code, déploiement, publicité ou tâche."
+}
