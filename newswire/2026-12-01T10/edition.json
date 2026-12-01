@@ -1,0 +1,177 @@
+{
+  "hour": "2026-12-01T10",
+  "articles": [
+    {
+      "eventKey": "massachusetts-permis-identite-braintree-2026-11-30",
+      "title": "Au Massachusetts, les permis actuels restent valables après la présentation du nouveau modèle",
+      "category": "États-Unis",
+      "summary": "À Braintree, la gouverneure a présenté les nouvelles cartes que le Massachusetts délivrera à partir du 4 décembre. Les résidents peuvent garder leur permis ou leur carte d’identité jusqu’à son expiration.",
+      "body": "Au Massachusetts, le changement de modèle ne nécessite aucun déplacement pour les titulaires d’une carte encore valide. À partir du vendredi 4 décembre, les personnes qui demandent un premier permis ou une première carte d’identité de l’État, un renouvellement ou un remplacement recevront le nouveau modèle, selon le gouvernement de l’État.\n\nMaura Healey, gouverneure du Massachusetts, a présenté les cartes le 30 novembre au centre du registre des véhicules de Braintree. Autour d’une rose des vents, un pont couvert évoque les Berkshires et des canneberges représentent la rive sud. La gouverneure a expliqué vouloir faire une place aux régions au-delà de Boston. Selon le secrétariat aux Transports, le changement vise aussi à rendre les cartes plus difficiles à contrefaire.",
+      "sources": [
+        {
+          "name": "Gouvernement du Massachusetts",
+          "url": "https://www.mass.gov/news/governor-healey-unveils-new-massachusetts-drivers-license-and-state-id-design",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "State House News Service, via WBUR",
+          "url": "https://www.wbur.org/news/2026/11/30/massachusetts-new-drivers-license",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Boston.com",
+          "url": "https://www.boston.com/news/politics/2026/11/30/mass-unveils-a-new-design-for-drivers-licenses-and-state-ids/",
+          "publishedAt": "2026-11-30T16:56:00-05:00"
+        }
+      ],
+      "photo": {
+        "subject": "Maura Healey",
+        "context": "gouverneure du Massachusetts",
+        "capturedOn": "2026-09-13",
+        "alt": "La gouverneure du Massachusetts Maura Healey prend la parole au pupitre à Westfield.",
+        "caption": "Archive du 13 septembre 2026. Maura Healey, gouverneure du Massachusetts, prend la parole lors d’une cérémonie à la base de la Garde nationale aérienne de Barnes, à Westfield.",
+        "credit": "Airman 1st Class Elijah Harris / U.S. Air National Guard, via DVIDS",
+        "license": "Domaine public aux États-Unis",
+        "licenseUrl": "https://www.dvidshub.net/about/copyright",
+        "sourceUrl": "https://www.dvidshub.net/image/9932765/104th-fighter-wing-marks-historic-transition-fifth-generation-fighter",
+        "download": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2609/9932765/1000w_q95.jpg",
+        "blueskyPost": "https://bsky.app/profile/did:plc:mqb5ws55tdeoft6mntljzblc/post/3n3kxeaep3k2z",
+        "blueskyCaption": {
+          "fr": "Le 30 novembre 2026, à Braintree, Maura Healey présente le nouveau permis du Massachusetts à côté d’un spécimen agrandi. Photos du bureau de la gouverneure.",
+          "en": "On November 30, 2026, in Braintree, Maura Healey presents the new Massachusetts driver’s license beside an enlarged sample. Photos from the Governor’s Office.",
+          "es": "El 30 de noviembre de 2026, en Braintree, Maura Healey presenta el nuevo permiso de conducir de Massachusetts junto a un modelo ampliado. Fotografías de la oficina de la gobernadora.",
+          "ar": "في 30 نوفمبر 2026 في برينتري، تعرض مورا هيلي رخصة القيادة الجديدة لماساتشوستس بجانب نموذج مكبّر. الصور من مكتب الحاكمة.",
+          "zh-CN": "2026年11月30日，莫拉·希利在布伦特里站在放大的样证旁，展示马萨诸塞州新版驾照。照片由州长办公室提供。",
+          "ru": "30 ноября 2026 года в Брейнтри Мора Хили представляет новые водительские права Массачусетса рядом с увеличенным образцом. Фотографии предоставлены канцелярией губернатора.",
+          "ko": "2026년 11월 30일 브레인트리에서 모라 힐리가 확대 견본 옆에서 매사추세츠주의 새 운전면허증을 소개하고 있다. 사진 제공은 주지사실."
+        }
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Massachusetts drivers can keep their current licenses as the state introduces a new design",
+          "summary": "In Braintree, the governor unveiled the cards Massachusetts will begin issuing on December 4. Residents can keep their current license or state ID until it expires.",
+          "body": "Massachusetts residents with a valid card do not need to make a trip to exchange it. Starting Friday, December 4, people applying for their first driver’s license or state ID, renewing a card or requesting a replacement will receive the new design, according to the state government.\n\nMassachusetts Governor Maura Healey presented the cards on November 30 at the Registry of Motor Vehicles service center in Braintree. Around a compass rose, a covered bridge represents the Berkshires and cranberries stand for the South Shore. Healey said she wanted the design to reflect regions beyond Boston. State transportation officials say the redesign also aims to make the cards harder to counterfeit.",
+          "photoAlt": "Massachusetts Governor Maura Healey speaks at a lectern in Westfield.",
+          "photoCaption": "Archive photo, September 13, 2026. Massachusetts Governor Maura Healey speaks at a ceremony at Barnes Air National Guard Base in Westfield."
+        },
+        "es": {
+          "title": "Los permisos actuales de Massachusetts siguen vigentes tras la presentación del nuevo diseño",
+          "summary": "En Braintree, la gobernadora presentó las tarjetas que Massachusetts empezará a emitir el 4 de diciembre. Los residentes pueden conservar su permiso o su tarjeta de identidad hasta que caduque.",
+          "body": "Quienes tengan una tarjeta vigente en Massachusetts no necesitan desplazarse para cambiarla. Según el gobierno estatal, a partir del viernes 4 de diciembre recibirán el nuevo diseño quienes soliciten por primera vez un permiso de conducir o una tarjeta de identidad estatal, así como quienes renueven o repongan esos documentos.\n\nLa gobernadora de Massachusetts, Maura Healey, presentó las tarjetas el 30 de noviembre en el centro del Registro de Vehículos de Motor de Braintree. Alrededor de una rosa de los vientos, un puente cubierto representa a los Berkshires y unos arándanos rojos, a la costa sur. Healey explicó que quería dar cabida a las regiones más allá de Boston. Según las autoridades estatales de transporte, otro objetivo es dificultar la falsificación de las tarjetas.",
+          "photoAlt": "La gobernadora de Massachusetts, Maura Healey, habla desde un atril en Westfield.",
+          "photoCaption": "Foto de archivo del 13 de septiembre de 2026. La gobernadora de Massachusetts, Maura Healey, habla durante una ceremonia en la base Barnes de la Guardia Nacional Aérea, en Westfield."
+        },
+        "ar": {
+          "title": "رخص القيادة الحالية في ماساتشوستس تبقى سارية بعد الكشف عن التصميم الجديد",
+          "summary": "عرضت حاكمة ماساتشوستس في برينتري البطاقات التي ستبدأ الولاية إصدارها في 4 ديسمبر. ويمكن للسكان الاحتفاظ برخص القيادة أو بطاقات الهوية الحالية حتى انتهاء صلاحيتها.",
+          "body": "لا يحتاج سكان ماساتشوستس الذين يحملون بطاقة سارية إلى زيارة مكاتب التسجيل لاستبدالها. ووفقاً لحكومة الولاية، سيحصل من يتقدمون بطلب رخصة قيادة أو بطاقة هوية صادرة عن الولاية للمرة الأولى، أو يطلبون التجديد أو استخراج بدل، على التصميم الجديد اعتباراً من الجمعة 4 ديسمبر.\n\nعرضت مورا هيلي، حاكمة ماساتشوستس، البطاقات في 30 نوفمبر في مركز خدمات سجل المركبات في برينتري. وتحيط بوردة البوصلة رموز منها جسر مغطى يمثل منطقة بيركشيرز وثمار التوت البري التي ترمز إلى الساحل الجنوبي. وقالت هيلي إنها أرادت أن يعكس التصميم مناطق الولاية خارج بوسطن أيضاً. وتقول سلطات النقل إن التصميم يهدف كذلك إلى جعل تزوير البطاقات أكثر صعوبة.",
+          "photoAlt": "حاكمة ماساتشوستس مورا هيلي تتحدث من على منصة في ويستفيلد.",
+          "photoCaption": "صورة أرشيفية من 13 سبتمبر 2026. حاكمة ماساتشوستس مورا هيلي تتحدث خلال مراسم في قاعدة بارنز للحرس الوطني الجوي في ويستفيلد."
+        },
+        "zh-CN": {
+          "title": "马萨诸塞州公布新版驾照，现有证件可用至到期",
+          "summary": "州长在布伦特里展示了马萨诸塞州将于12月4日开始签发的新版证件。居民可继续使用现有驾照或州身份证，直至证件到期。",
+          "body": "马萨诸塞州居民如果持有仍在有效期内的证件，无须专程前往办事处更换。州政府表示，自12月4日星期五起，首次申领驾照或州身份证，以及办理续期或补领手续的申请人，都将拿到新版证件。\n\n11月30日，马萨诸塞州州长莫拉·希利在布伦特里的机动车登记处服务中心展示了新版证件。围绕罗盘图案分布着代表不同地区的标志：廊桥象征伯克希尔地区，蔓越莓代表南岸。希利表示，她希望设计也能体现波士顿以外地区的特色。州交通部门表示，改版还旨在提高伪造证件的难度。",
+          "photoAlt": "马萨诸塞州州长莫拉·希利在韦斯特菲尔德的讲台上发言。",
+          "photoCaption": "资料照片，摄于2026年9月13日。马萨诸塞州州长莫拉·希利在韦斯特菲尔德的巴恩斯空军国民警卫队基地出席仪式并发言。"
+        },
+        "ru": {
+          "title": "В Массачусетсе представили новые водительские права. Действующие можно сохранить до конца срока",
+          "summary": "В Брейнтри губернатор показала карточки, которые штат начнёт выдавать 4 декабря. Водительские права и удостоверения личности прежнего образца действуют до указанной на них даты.",
+          "body": "Жителям Массачусетса, чьи документы ещё действительны, не нужно ехать в отделение для обмена. По данным властей штата, с пятницы, 4 декабря, карточки нового образца будут выдавать при первом оформлении водительских прав или удостоверения личности штата, а также при продлении срока действия или выдаче дубликата.\n\nГубернатор Массачусетса Мора Хили представила карточки 30 ноября в отделении реестра автотранспорта в Брейнтри. Вокруг розы ветров расположены символы разных районов: крытый мост обозначает Беркшир, а клюква — Южное побережье. Хили объяснила, что хотела отразить в оформлении и жизнь регионов за пределами Бостона. По словам руководства транспортного ведомства штата, новый дизайн также призван затруднить подделку документов.",
+          "photoAlt": "Губернатор Массачусетса Мора Хили выступает за трибуной в Уэстфилде.",
+          "photoCaption": "Архивный снимок от 13 сентября 2026 года. Губернатор Массачусетса Мора Хили выступает на церемонии на авиабазе Национальной гвардии «Барнс» в Уэстфилде."
+        },
+        "ko": {
+          "title": "매사추세츠주 새 운전면허증 공개…기존 면허증은 만료일까지 유효",
+          "summary": "매사추세츠 주지사가 브레인트리에서 12월 4일부터 발급할 새 신분증을 공개했다. 주민들은 기존 운전면허증이나 주 신분증을 만료일까지 사용할 수 있다.",
+          "body": "매사추세츠주에서 유효한 신분증을 가진 주민은 교환을 위해 발급 기관을 방문할 필요가 없다. 주 정부에 따르면 12월 4일 금요일부터 운전면허증이나 주 신분증을 처음 신청하거나 갱신 또는 재발급을 신청하는 사람은 새 디자인의 카드를 받는다.\n\n모라 힐리 매사추세츠 주지사는 11월 30일 브레인트리 차량등록국 서비스센터에서 새 카드를 공개했다. 나침반 방위표 주변에는 버크셔 지역을 나타내는 지붕 있는 다리와 사우스쇼어를 상징하는 크랜베리 등이 그려졌다. 힐리 주지사는 보스턴 밖의 여러 지역도 디자인에 담고 싶었다고 설명했다. 주 교통 당국은 카드 위조를 더 어렵게 하는 것도 개편의 목적이라고 밝혔다.",
+          "photoAlt": "모라 힐리 매사추세츠 주지사가 웨스트필드에서 연단에 서서 발언하고 있다.",
+          "photoCaption": "2026년 9월 13일 자료 사진. 모라 힐리 매사추세츠 주지사가 웨스트필드의 반스 공군 주방위군 기지에서 열린 행사에서 발언하고 있다."
+        }
+      }
+    },
+    {
+      "eventKey": "italie-istat-revision-pib-troisieme-trimestre-2026",
+      "title": "En Italie, la croissance du troisième trimestre est révisée à 0,1 %",
+      "category": "Économie",
+      "summary": "Entre juillet et septembre, le produit intérieur brut italien a progressé de 0,1 % par rapport au trimestre précédent. L’Istat avait d’abord estimé que l’activité était restée stable.",
+      "body": "Les comptes publiés le 1er décembre par l’Istat, l’institut national de statistique à Rome, font apparaître une légère progression de l’économie italienne au troisième trimestre. Par rapport à la même période de 2025, le produit intérieur brut a augmenté de 0,9 %. La première estimation, publiée le 30 octobre, situait cette hausse à 0,8 %.\n\nLes données plus complètes recueillies depuis la fin octobre ont aussi relevé l’acquis de croissance pour 2026. Comme l’explique Reuters, si la production du quatrième trimestre reste au niveau du troisième, le PIB de l’année dépassera de 0,9 % celui de 2025. Le résultat annuel dépend donc encore des trois derniers mois.",
+      "sources": [
+        {
+          "name": "Istat – comptes trimestriels",
+          "url": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+          "publishedAt": "2026-12-01T09:18:00Z"
+        },
+        {
+          "name": "Istat – estimation préliminaire",
+          "url": "https://www.istat.it/comunicato-stampa/stima-preliminare-del-pil-iii-trimestre-2026/",
+          "publishedAt": "2026-10-30"
+        }
+      ],
+      "photo": {
+        "subject": "Istat",
+        "context": "Rome",
+        "capturedOn": "2021-08-30",
+        "alt": "À Rome, le nom italien de l’Istat est inscrit dans la pierre au-dessus de l’entrée, sous les drapeaux italien et européen.",
+        "caption": "Archive du 30 août 2021. L’entrée de l’Istat, via Cesare Balbo, à Rome.",
+        "credit": "Chabe01 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A2timent_ISTAT_Via_Cesare_Balbo_-_Rome_%28IT62%29_-_2021-08-30_-_2.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/eb/B%C3%A2timent_ISTAT_Via_Cesare_Balbo_-_Rome_%28IT62%29_-_2021-08-30_-_2.jpg"
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Italy revises third-quarter economic growth up to 0.1%",
+          "summary": "Italy’s gross domestic product rose 0.1% between July and September compared with the previous quarter. Istat had initially estimated that output was flat.",
+          "body": "Figures released on December 1 by Istat, the national statistics institute in Rome, show that Italy’s economy grew slightly in the third quarter. Gross domestic product was 0.9% higher than in the same period of 2025. The first estimate, released on October 30, had put the year-on-year increase at 0.8%.\n\nMore complete data collected since late October also raised the growth carry-over for 2026. As Reuters explains, if output in the fourth quarter holds at its third-quarter level, GDP for the year will be 0.9% higher than in 2025. The full-year result still depends on those final three months.",
+          "photoAlt": "The Italian name of Istat is carved above its entrance in Rome, beneath the Italian and EU flags.",
+          "photoCaption": "Archive photo, August 30, 2021. The entrance to Istat on Via Cesare Balbo in Rome."
+        },
+        "es": {
+          "title": "Italia revisa al alza el crecimiento del tercer trimestre hasta el 0,1 %",
+          "summary": "El producto interior bruto italiano creció un 0,1 % entre julio y septiembre respecto al trimestre anterior. En su primera estimación, el Istat había calculado que la actividad se mantuvo estable.",
+          "body": "Las cuentas publicadas el 1 de diciembre por el Istat, el instituto nacional de estadística con sede en Roma, muestran que la economía italiana creció ligeramente en el tercer trimestre. El producto interior bruto superó en un 0,9 % el del mismo período de 2025. La primera estimación, publicada el 30 de octubre, situaba ese aumento interanual en el 0,8 %.\n\nLos datos más completos recogidos desde finales de octubre también elevaron el crecimiento acumulado para 2026. Como explica Reuters, si la producción del cuarto trimestre se mantiene al nivel del tercero, el PIB del año superará en un 0,9 % al de 2025. El resultado anual depende todavía de esos tres últimos meses.",
+          "photoAlt": "El nombre italiano del Istat está grabado en piedra sobre la entrada en Roma, bajo las banderas de Italia y la Unión Europea.",
+          "photoCaption": "Foto de archivo del 30 de agosto de 2021. Entrada del Istat en la via Cesare Balbo, en Roma."
+        },
+        "ar": {
+          "title": "إيطاليا ترفع تقدير نمو اقتصادها في الربع الثالث إلى 0.1%",
+          "summary": "ارتفع الناتج المحلي الإجمالي الإيطالي بين يوليو وسبتمبر بنسبة 0.1% مقارنة بالربع السابق. وكان معهد الإحصاء الإيطالي قد قدّر في البداية أن النشاط الاقتصادي ظل مستقراً.",
+          "body": "أظهرت الحسابات التي نشرها المعهد الوطني للإحصاء «إيستات» في روما يوم 1 ديسمبر أن الاقتصاد الإيطالي حقق نمواً طفيفاً في الربع الثالث. وارتفع الناتج المحلي الإجمالي بنسبة 0.9% مقارنة بالفترة نفسها من عام 2025. وكان التقدير الأول الصادر في 30 أكتوبر يضع النمو على أساس سنوي عند 0.8%.\n\nورفعت البيانات الأكثر اكتمالاً التي جُمعت منذ نهاية أكتوبر أيضاً مقدار النمو المرحّل لعام 2026. وتوضح رويترز أنه إذا ظل إنتاج الربع الرابع عند مستوى الربع الثالث، فسيكون الناتج المحلي الإجمالي للعام بأكمله أعلى بنسبة 0.9% من مستواه في 2025. ومن ثم تظل الحصيلة السنوية مرتبطة بأداء الأشهر الثلاثة الأخيرة.",
+          "photoAlt": "الاسم الإيطالي لمعهد إيستات محفور في الحجر فوق مدخله في روما تحت علمي إيطاليا والاتحاد الأوروبي.",
+          "photoCaption": "صورة أرشيفية من 30 أغسطس 2021. مدخل معهد إيستات في شارع تشيزاري بالبو في روما."
+        },
+        "zh-CN": {
+          "title": "意大利将第三季度经济环比增幅上修至0.1%",
+          "summary": "意大利7月至9月的国内生产总值比上一季度增长0.1%。意大利国家统计局此前初步估计，经济总量与上季度持平。",
+          "body": "位于罗马的意大利国家统计局（Istat）12月1日公布的数据显示，意大利经济第三季度小幅增长。与2025年同期相比，国内生产总值增长0.9%。10月30日发布的初步估计为同比增长0.8%。\n\n10月底以来收集的更完整数据，也上调了2026年的全年增长结转值。路透社解释说，如果第四季度产出维持在第三季度的水平，全年国内生产总值将比2025年高出0.9%。最终的全年增长率仍取决于最后三个月的经济表现。",
+          "photoAlt": "罗马的意大利国家统计局入口上方，意大利国旗和欧盟旗下方的石墙上刻着该局的意大利语名称。",
+          "photoCaption": "资料照片，摄于2021年8月30日。意大利国家统计局位于罗马切萨雷·巴尔博街的入口。"
+        },
+        "ru": {
+          "title": "Италия повысила оценку роста экономики в третьем квартале до 0,1%",
+          "summary": "С июля по сентябрь ВВП Италии вырос на 0,1% по сравнению с предыдущим кварталом. По первоначальной оценке статистического института Istat, объём производства не изменился.",
+          "body": "По данным, которые 1 декабря опубликовал в Риме национальный статистический институт Istat, экономика Италии в третьем квартале немного выросла. По сравнению с тем же периодом 2025 года валовой внутренний продукт увеличился на 0,9%. В первой оценке от 30 октября рост в годовом выражении составлял 0,8%.\n\nБолее полные данные, собранные с конца октября, повысили и оценку роста, который уже обеспечен динамикой первых трёх кварталов 2026 года при условии, что в четвёртом квартале объём производства не изменится. Как поясняет Reuters, если выпуск останется на уровне третьего квартала, ВВП за год окажется на 0,9% выше показателя 2025 года. Окончательный результат зависит от последних трёх месяцев.",
+          "photoAlt": "Над входом в здание Istat в Риме под флагами Италии и Евросоюза высечено итальянское название института.",
+          "photoCaption": "Архивный снимок от 30 августа 2021 года. Вход в здание Istat на улице Чезаре Бальбо в Риме."
+        },
+        "ko": {
+          "title": "이탈리아, 3분기 경제성장률 전 분기 대비 0.1%로 상향",
+          "summary": "이탈리아의 7~9월 국내총생산은 전 분기보다 0.1% 늘었다. 이탈리아 통계청은 앞선 잠정치에서 경제 규모가 전 분기와 같았다고 추산했다.",
+          "body": "로마에 있는 이탈리아 통계청(Istat)이 12월 1일 발표한 국민계정에 따르면 이탈리아 경제는 3분기에 소폭 성장했다. 국내총생산은 2025년 같은 기간보다 0.9% 늘었다. 10월 30일 발표된 잠정치에서 전년 동기 대비 증가율은 0.8%였다.\n\n10월 말 이후 더 완전한 자료가 확보되면서 2026년 연간 성장률의 이월 효과도 높아졌다. 로이터통신은 4분기 생산이 3분기 수준을 유지하면 연간 국내총생산이 2025년보다 0.9% 많아진다고 설명했다. 최종 연간 성장률은 마지막 석 달의 생산 실적에 달려 있다.",
+          "photoAlt": "로마에 있는 이탈리아 통계청 입구의 이탈리아 국기와 유럽연합기 아래 돌벽에 통계청 이름이 이탈리아어로 새겨져 있다.",
+          "photoCaption": "2021년 8월 30일 자료 사진. 로마 체사레 발보 거리의 이탈리아 통계청 입구."
+        }
+      }
+    }
+  ]
+}
