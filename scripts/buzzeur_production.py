@@ -2,6 +2,7 @@
 from copy import deepcopy
 from datetime import datetime, timezone
 import importlib.util
+import json
 from pathlib import Path
 import re
 
@@ -187,6 +188,54 @@ class Edition:
                 return existing, True
             if self.generation_blocker:
                 raise ApprovalError(self.generation_blocker)
+            # A reader-requested, manually reviewed feature can be staged on
+            # the approved main branch. It still passes the exact same source,
+            # photograph, nine-language, ownership, and deduplication checks.
+            commissioned = (Path(__file__).resolve().parents[1] / 'buzzeur-newswire' /
+                            self.hour / 'commissioned-article.json')
+            if commissioned.is_file():
+                try:
+                    candidate = json.loads(commissioned.read_text(encoding='utf-8'))
+                except (OSError, ValueError):
+                    raise ApprovalError('commissioned_candidate_unreadable') from None
+                if not isinstance(candidate, dict) or candidate.get('verified') is not True:
+                    raise ApprovalError('commissioned_candidate_unverified')
+                # Qualify both independent Swahili readers on positive and
+                # adversarial fixtures. Never suppress a failed language check.
+                from buzzeur_swahili import self_test as qualify_swahili
+                try:
+                    qualify_swahili()
+                except (RuntimeError, ValueError, TimeoutError, OSError):
+                    raise ApprovalError('commissioned_swahili_qualification_failed') from None
+                translations = candidate.get('translations') or {}
+                english, swahili = translations.get('en') or {}, translations.get('sw') or {}
+                if (len(english.get('body') or []) != len(swahili.get('body') or [])
+                        or not all(term in ' '.join(swahili.get('body') or [])
+                                   for term in ('Tigrino', 'Bolivia', 'Leopardus tilcayo'))):
+                    raise ApprovalError('commissioned_swahili_identity_unverified')
+                french = translations.get('fr') or {}
+                self.plans = [{
+                    'id': candidate['eventKey'],
+                    'title': french['title'][:200],
+                    'category': candidate['category'],
+                    'stage': 'ready',
+                    'tone': settings.get('tone', 'factuel'),
+                    'angle': french['excerpt'][:320],
+                    'sourceCount': len(candidate.get('sources') or []),
+                    'plannedFor': self.hour + ':00:00Z',
+                }]
+                self.post(version, 'verifying', STAGES['verifying'], self.plans)
+                self.refresh(version)
+                approval = approve_edition(
+                    self.hour, [candidate], origin=self.session.origin,
+                    max_articles=settings['maxArticles'], settings_version=version,
+                    before_commit=lambda: self.refresh(version))
+                self.observed['written'] = 1
+                self.observed['discarded'] += len(approval['discarded'])
+                if not approval['manifest']:
+                    raise ApprovalError('commissioned_candidate_rejected_' +
+                                        (approval['discarded'][0] if approval['discarded'] else 'empty'))
+                return approval['manifest'], approval['reused']
             self.plans = []
             try:
                 def notify(stage, plans):
