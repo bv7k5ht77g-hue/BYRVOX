@@ -172,6 +172,19 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(read_history(HOUR, [self.article(n) for n in range(1, 4)], self.session.origin),
                          {1: {'published'}, 3: {'recorded'}})
 
+    def test_registry_wire_identifier_requires_exact_hour_rank_article_and_state(self):
+        wire = {'id': 'wire:' + HOUR + ':2', 'status': 'published', 'articleId': 'test-title-2'}
+        self.mock('read_api', return_value={'recent': [wire,
+            {**wire, 'id': HOUR + ':1', 'articleId': 'test-title-1'},
+            {**wire, 'id': 'wire:' + HOUR + ':01', 'articleId': 'test-title-1'},
+            {**wire, 'id': 'wire:' + HOUR + ':1', 'articleId': 'test-title-2'},
+            {**wire, 'id': 'wire:' + HOUR + ':1', 'articleId': 'test-title-1', 'rank': 2},
+            {**wire, 'id': 'wire:' + HOUR + ':3', 'articleId': 'test-title-3', 'status': 'ready'},
+            {**wire, 'id': 'wire:' + HOUR + ':1', 'hour': '2026-11-28T09', 'articleId': 'test-title-1'}]})
+        self.mock('read_report', return_value=(None, None))
+        self.assertEqual(read_history(HOUR, [self.article(n) for n in range(1, 4)], self.session.origin),
+                         {2: {'published'}})
+
     def test_each_post_retry_rechecks_settings_and_can_skip(self):
         publisher = load_real_publisher()
         transient = urllib.error.HTTPError('https://example.invalid', 503, 'busy', {}, io.BytesIO())

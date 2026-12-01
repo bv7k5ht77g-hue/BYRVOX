@@ -97,11 +97,25 @@ def historical_receipts(hour, articles, origin):
     def include(row, from_registry=False):
         if not isinstance(row, dict):
             return
-        if from_registry and (row.get('hour') or row.get('editionHour') or row.get('edition_hour')) != hour:
-            return
         rank = row.get('rank')
         state = row.get('status')
         article_id = row.get('articleId') or row.get('article_id') or row.get('id')
+        if from_registry:
+            edition = row.get('hour') or row.get('editionHour') or row.get('edition_hour')
+            wire_id = row.get('id')
+            if isinstance(wire_id, str) and wire_id.startswith('wire:'):
+                # The historical CMS receipt uses wire:<UTC hour>:<decimal rank>,
+                # with the actual article identity in a separate field.
+                match = re.fullmatch(r'wire:' + re.escape(hour) + r':([1-9]|1[0-5])', wire_id)
+                if not match or (edition is not None and edition != hour):
+                    return
+                wire_rank = int(match[1])
+                if rank is not None and (type(rank) is not int or rank != wire_rank):
+                    return
+                rank = wire_rank
+                article_id = row.get('articleId') or row.get('article_id')
+            elif edition != hour:
+                return
         if (type(rank) is not int or not 1 <= rank <= len(articles)
                 or state not in {'published', 'recorded', 'duplicate'}
                 or article_id != articles[rank - 1].get('eventKey') or row.get('unexpectedId')):
