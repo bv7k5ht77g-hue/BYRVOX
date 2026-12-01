@@ -1,6 +1,12 @@
 name: BUZZEUR hourly edition
 on:
   workflow_dispatch:
+    inputs:
+      check:
+        description: Contrôle sans publication
+        type: choice
+        options: [portal, draft]
+        default: portal
   schedule:
     - cron: '0 * * * *'
   push:
@@ -8,6 +14,7 @@ on:
     paths:
       - '.github/workflows/buzzeur.yml'
       - 'scripts/buzzeur-portal-check.py'
+      - 'scripts/buzzeur_drafts.py'
 
 permissions: {}
 
@@ -19,7 +26,7 @@ jobs:
   portal:
     if: github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
@@ -29,4 +36,7 @@ jobs:
       - name: Read BUZZEUR settings, process the scheduled edition, and verify the receipt
         env:
           GH_TOKEN: ${{ github.token }}
+          BUZZEUR_CHECK: ${{ inputs.check }}
+          BUZZEUR_OPENAI_API_KEY: ${{ secrets.BUZZEUR_OPENAI_API_KEY }}
+          BUZZEUR_DRAFTS_ENABLED: ${{ vars.BUZZEUR_DRAFTS_ENABLED }}
         run: python3 scripts/buzzeur-portal-check.py

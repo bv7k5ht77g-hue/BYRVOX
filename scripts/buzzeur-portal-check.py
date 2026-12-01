@@ -9,6 +9,8 @@ import tempfile
 from pathlib import Path
 import urllib.request
 
+from buzzeur_drafts import generate
+
 
 REPO = 'bv7k5ht77g-hue/BYRVOX'
 
@@ -60,6 +62,19 @@ def scheduled_delivery(client, hour, config):
         record(client, hour, version, 'automation', 'skipped', 'Livraison en pause ou hors créneau.')
         return
     if not path.exists():
+        if os.environ.get('BUZZEUR_DRAFTS_ENABLED') == 'true':
+            record(client, hour, version, 'automation', 'researching', 'Recherche de sources pour un brouillon BUZZEUR.')
+            try:
+                draft = generate(settings)
+            except Exception:
+                record(client, hour, version, 'automation', 'blocked', 'Recherche ou rédaction interrompue. Voir le journal GitHub Actions.')
+                raise
+            if draft:
+                detail = f"Brouillon à réviser : {draft['title'][:150]}. Référence dans le projet OpenAI : {draft['reference']}."
+                record(client, hour, version, 'automation', 'completed', detail)
+            else:
+                record(client, hour, version, 'automation', 'skipped', 'Aucun sujet récent suffisamment étayé.')
+            return
         record(client, hour, version, 'automation', 'skipped', 'Aucune édition BUZZEUR approuvée pour cette heure.')
         return
     manifest = json.loads(path.read_text(encoding='utf-8'))
@@ -107,6 +122,11 @@ def main():
             print(f"Settings version {version}, due={config['due']}", flush=True)
             if os.environ['GITHUB_EVENT_NAME'] == 'schedule':
                 scheduled_delivery(client, hour, config)
+            elif os.environ['GITHUB_EVENT_NAME'] == 'workflow_dispatch' and os.environ.get('BUZZEUR_CHECK') == 'draft':
+                if generate(settings['value'], test=True) is None:
+                    raise RuntimeError('No suitable story: drafting test inconclusive')
+                detail = f"Test de rédaction Actions {os.environ['GITHUB_RUN_ID']}. Recherche et brouillon multilingue vérifiés. Zéro article publié."
+                record(client, hour, version, 'manual-check', 'completed', detail)
             else:
                 detail = f"Contrôle GitHub Actions {os.environ['GITHUB_RUN_ID']}/{os.environ['GITHUB_RUN_ATTEMPT']}. Consignes lues. Zéro article."
                 record(client, hour, version, 'manual-check', 'completed', detail)
