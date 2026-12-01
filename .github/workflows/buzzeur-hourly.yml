@@ -1,0 +1,75 @@
+name: BUZZEUR · Édition horaire
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+      timezone: America/Toronto
+    - cron: '0 1 * * *'
+      timezone: America/Toronto
+    - cron: '0 2 * * *'
+      timezone: America/Toronto
+    - cron: '0 3 * * *'
+      timezone: America/Toronto
+    - cron: '0 4 * * *'
+      timezone: America/Toronto
+    - cron: '0 5 * * *'
+      timezone: America/Toronto
+    - cron: '0 6 * * *'
+      timezone: America/Toronto
+    - cron: '0 7 * * *'
+      timezone: America/Toronto
+    - cron: '0 8 * * *'
+      timezone: America/Toronto
+    - cron: '0 9 * * *'
+      timezone: America/Toronto
+    - cron: '0 10 * * *'
+      timezone: America/Toronto
+    - cron: '0 11 * * *'
+      timezone: America/Toronto
+    - cron: '0 12 * * *'
+      timezone: America/Toronto
+    - cron: '0 13 * * *'
+      timezone: America/Toronto
+    - cron: '0 14 * * *'
+      timezone: America/Toronto
+    - cron: '0 15 * * *'
+      timezone: America/Toronto
+    - cron: '0 16 * * *'
+      timezone: America/Toronto
+    - cron: '0 17 * * *'
+      timezone: America/Toronto
+    - cron: '0 18 * * *'
+      timezone: America/Toronto
+    - cron: '0 19 * * *'
+      timezone: America/Toronto
+    - cron: '0 20 * * *'
+      timezone: America/Toronto
+    - cron: '0 21 * * *'
+      timezone: America/Toronto
+    - cron: '0 22 * * *'
+      timezone: America/Toronto
+    - cron: '0 23 * * *'
+      timezone: America/Toronto
+
+permissions:
+  contents: write
+  actions: read
+  copilot-requests: write
+
+concurrency:
+  group: buzzeur-hourly-portal
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    if: github.repository == 'bv7k5ht77g-hue/BYRVOX' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Contrôler la liaison privée BUZZEUR
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/buzzeur_hourly.py
