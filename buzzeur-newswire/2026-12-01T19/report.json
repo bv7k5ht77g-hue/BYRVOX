@@ -76,6 +76,32 @@
         },
         "checkedAt": "2026-12-01T19:49:25.983360+00:00"
       }
+    ],
+    "46720771995/4": [
+      {
+        "status": "blocked",
+        "regions": [],
+        "obstacles": [
+          "delivery_delivery",
+          "delivery_http_422",
+          "delivery_or_verification_failed"
+        ],
+        "results": [],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 0,
+          "recorded": 0,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 1,
+          "discarded": 0,
+          "written": 0,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-01T20:05:03.783688+00:00"
+      }
     ]
   },
   "status": "blocked",
