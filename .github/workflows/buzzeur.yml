@@ -1,6 +1,8 @@
-name: BUZZEUR portal check
+name: BUZZEUR hourly edition
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
   push:
     branches: [main]
     paths:
@@ -24,7 +26,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Read private settings and verify the BUZZEUR receipt
+      - name: Read BUZZEUR settings, process the scheduled edition, and verify the receipt
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/buzzeur-portal-check.py
