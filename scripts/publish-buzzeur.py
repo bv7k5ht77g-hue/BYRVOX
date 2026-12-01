@@ -63,11 +63,23 @@ def fetch(url, accept, *, body=None, limit, prefix=False, before_attempt=None):
                 detail = ''
                 if exc.code in (400, 409, 422):
                     try:
-                        payload = json.loads(exc.read(4096))
+                        raw = exc.read(4096)
+                        payload = json.loads(raw)
                         if isinstance(payload, dict):
-                            value = payload.get('code') or payload.get('error')
-                            if isinstance(value, str) and re.fullmatch(r'[a-z][a-z0-9_-]{0,60}', value):
-                                detail = ':' + value
+                            value = payload.get('code') or payload.get('error') or payload.get('message')
+                            if isinstance(value, str):
+                                canonical = value.strip().lower()
+                                if re.fullmatch(r'[a-z][a-z0-9_-]{0,60}', canonical):
+                                    detail = ':' + canonical
+                                elif exc.code == 422:
+                                    # Public diagnostics only: mask URLs, secrets and long identifiers.
+                                    redacted = re.sub(r'https?://\\S+', '[url]', value)
+                                    redacted = re.sub(r'[A-Za-z0-9_=-]{20,}', '[redacted]', redacted)
+                                    safe = re.sub(r'[^A-Za-z0-9 _.,:;()/-]', ' ', redacted)
+                                    print('BUZZEUR CMS 422 validation:', safe[:160], flush=True)
+                            if exc.code == 422:
+                                keys = [key for key in payload if re.fullmatch(r'[a-z][a-zA-Z0-9_-]{0,35}', key)]
+                                print('BUZZEUR CMS 422 fields:', ','.join(keys[:15]), flush=True)
                     except (ValueError, OSError, TypeError):
                         pass
                 raise RequestFailure(f'HTTP {exc.code}{detail}', exc.code) from None
