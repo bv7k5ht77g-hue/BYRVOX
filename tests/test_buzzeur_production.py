@@ -296,5 +296,79 @@ class ActiveLanguageTests(unittest.TestCase):
         self.assertIn('pillow', workflow)
         self.assertIn('scripts/buzzeur_hourly.py', workflow)
 
+class NetflixCommissionedTests(unittest.TestCase):
+    def candidate(self):
+        # Synthetic strings test the validation contract; they are not articles.
+        from buzzeur_commissioned import NETFLIX_KEY, NETFLIX_IMAGE, NETFLIX_TERMS
+        translations = {}
+        for lang, (appeal, replica, not_original) in NETFLIX_TERMS.items():
+            if lang in ('zh', 'ko'):
+                unit = '万' if lang == 'zh' else '만'
+                quantities = ' '.join(f'{n}{unit}' for n in (42, 32, 10))
+            elif lang in ('ru', 'ar'):
+                unit = 'тысяч' if lang == 'ru' else 'ألف'
+                quantities = ' '.join(f'{n} {unit}' for n in (420, 320, 100))
+            else:
+                quantities = '420 000 320 000 100 000'
+            translations[lang] = {
+                'title': f'Test {lang}',
+                'excerpt': 'Synthetic validation fixture',
+                'alt': replica,
+                'imageCredit': f'{replica}; {not_original}; APK; CC BY 4.0',
+                'body': [
+                    f'{lang}: 2019 Netflix Services Italy, Eagle Pictures and Panorama Films.',
+                    f'{lang}: 2026 {quantities}. ' + 'Synthetic validation fixture. ' * 3,
+                    f'{lang}: {appeal}. ' + 'Synthetic validation fixture. ' * 3,
+                    f'{lang}: ' + 'Synthetic validation fixture. ' * 3,
+                ],
+            }
+        return {'eventKey': NETFLIX_KEY, 'category': 'cine-series', 'verified': True,
+                'eventDate': '2026-10-08', 'translations': translations,
+                'photo': {'sourceUrl': NETFLIX_IMAGE, 'credit': 'APK',
+                          'license': 'CC BY 4.0',
+                          'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/'}}
+
+    def test_netflix_specific_dispatch_accepts_all_eight_locales(self):
+        from buzzeur_commissioned import review
+        self.assertTrue(review(self.candidate()))
+
+    def test_netflix_rejects_missing_or_retired_locale(self):
+        from buzzeur_commissioned import review
+        from buzzeur_approval import ApprovalError
+        for mode in ('missing', 'retired'):
+            with self.subTest(mode=mode):
+                candidate = self.candidate()
+                if mode == 'missing':
+                    candidate['translations'].pop('ar')
+                else:
+                    candidate['translations']['sw'] = deepcopy(candidate['translations']['en'])
+                with self.assertRaisesRegex(ApprovalError, 'commissioned_eight_languages_required'):
+                    review(candidate)
+
+    def test_netflix_rejects_wrong_amounts_and_incomplete_translation(self):
+        from buzzeur_commissioned import review
+        from buzzeur_approval import ApprovalError
+        candidate = self.candidate()
+        candidate['translations']['zh']['body'][1] = candidate['translations']['zh']['body'][1].replace('42万', '43万')
+        with self.assertRaisesRegex(ApprovalError, 'commissioned_translation_facts_unconfirmed'):
+            review(candidate)
+        candidate = self.candidate()
+        candidate['translations']['fr']['body'].pop()
+        with self.assertRaisesRegex(ApprovalError, 'commissioned_translation_incomplete'):
+            review(candidate)
+
+    def test_netflix_rejects_misleading_caption_and_photo_license(self):
+        from buzzeur_commissioned import review
+        from buzzeur_approval import ApprovalError
+        candidate = self.candidate()
+        candidate['translations']['en']['imageCredit'] = 'Original in Florence. APK; CC BY 4.0'
+        with self.assertRaisesRegex(ApprovalError, 'commissioned_photo_attribution_unverified'):
+            review(candidate)
+        candidate = self.candidate()
+        candidate['photo']['license'] = 'Unknown'
+        with self.assertRaisesRegex(ApprovalError, 'commissioned_photo_attribution_unverified'):
+            review(candidate)
+
+
 if __name__ == '__main__':
     unittest.main()
