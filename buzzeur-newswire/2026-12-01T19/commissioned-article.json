@@ -1,0 +1,150 @@
+{
+  "eventKey": "michael-caine-alfie-batman-mort-93-ans-2026",
+  "category": "cine-series",
+  "tags": [
+    "cinéma",
+    "Michael Caine",
+    "Oscars",
+    "Batman"
+  ],
+  "eventDate": "2026-12-01",
+  "readMinutes": 2,
+  "verified": true,
+  "sources": [
+    {
+      "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "Michael Caine, Legendary Oscar-Winning Actor, Dead at 93",
+      "publisher": "Rolling Stone",
+      "url": "https://ca.rollingstone.com/tv-movies/michael-caine-dead-obituary/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/a6759cbcaa4a480988b97eb02ac94abd",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "The 59th Academy Awards",
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "url": "https://www.oscars.org/oscars/ceremonies/1987",
+      "publishedAt": "1987-03-30"
+    },
+    {
+      "title": "The 72nd Academy Awards",
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "url": "https://www.oscars.org/oscars/ceremonies/2000",
+      "publishedAt": "2000-03-26"
+    }
+  ],
+  "photo": {
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Michael_Caine_Cannes_2015.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Caine_Cannes_2015.jpg",
+    "credit": "Georges Biard",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "translations": {
+    "fr": {
+      "title": "D’Alfie à Batman : Michael Caine, l’acteur qui a marqué plusieurs générations, est mort à 93 ans",
+      "excerpt": "Deux Oscars, des personnages devenus cultes et une carrière qui a traversé les époques : retour sur le parcours de Michael Caine après l’annonce de sa mort.",
+      "body": [
+        "Pour les uns, il reste le visage d’Alfie ; pour d’autres, il est Alfred, le majordome de Batman. Michael Caine est mort le 1er décembre 2026 à l’âge de 93 ans. Son entourage a annoncé qu’il s’était éteint chez lui, auprès de sa famille. CBS News et Rolling Stone ont rapporté la nouvelle.",
+        "Son succès ne s’est pas construit sur un seul personnage. Zulu en 1964, Alfie en 1966 et The Italian Job en 1969 jalonnent ses débuts les plus marquants. Avec sa voix reconnaissable et son humour, le comédien londonien a su donner du relief à des héros aussi bien qu’à des personnages imparfaits.",
+        "Le palmarès de l’Académie du cinéma américain rappelle deux sommets : un Oscar du meilleur acteur dans un second rôle en 1987 pour Hannah and Her Sisters, puis un autre en 2000 pour The Cider House Rules. Ces récompenses distinguent deux facettes de son talent, loin de l’image du seul acteur de films d’action.",
+        "Les spectateurs des années 2000 l’ont redécouvert dans la trilogie Batman de Christopher Nolan, où Alfred Pennyworth apporte une dimension intime à l’univers des super-héros. En 2015, Caine était aussi à Cannes pour Youth. Il a annoncé sa retraite après The Great Escaper en 2023. Ses films restent autant d’occasions, pour chaque génération, de découvrir un autre visage de Michael Caine."
+      ],
+      "alt": "Michael Caine en veste bleue et lunettes de soleil au festival de Cannes.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. Photo d’archive : festival de Cannes, mai 2015."
+    },
+    "en": {
+      "title": "From Alfie to Batman: Michael Caine, an actor who defined generations, dies at 93",
+      "excerpt": "Two Oscars, iconic characters and a career that spanned eras: a look back at Michael Caine’s work following news of his death.",
+      "body": [
+        "For some, he remains the face of Alfie; for others, he is Alfred, Batman’s butler. Michael Caine died on December 1, 2026, aged 93. Those close to him announced that he had died at home with his family. CBS News and Rolling Stone reported the news.",
+        "His success was not built on one character alone. Zulu in 1964, Alfie in 1966 and The Italian Job in 1969 were landmarks of his early career. With his recognizable voice and humor, the London actor brought depth to heroes and flawed characters alike.",
+        "The American film Academy’s record recalls two career peaks: a supporting actor Oscar in 1987 for Hannah and Her Sisters, followed by another in 2000 for The Cider House Rules. These awards recognized different sides of his talent, well beyond his reputation as an action-film performer.",
+        "Audiences in the 2000s rediscovered him in Christopher Nolan’s Batman trilogy, where Alfred Pennyworth brought an intimate dimension to the superhero world. In 2015, Caine was also in Cannes for Youth. He announced his retirement after The Great Escaper in 2023. His films offer each generation an opportunity to discover another side of Michael Caine."
+      ],
+      "alt": "Michael Caine in a blue jacket and sunglasses at the Cannes film festival.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. Archive photo: Cannes film festival, May 2015."
+    },
+    "es": {
+      "title": "De Alfie a Batman: muere a los 93 años Michael Caine, actor que marcó a varias generaciones",
+      "excerpt": "Dos Óscar, personajes icónicos y una trayectoria que atravesó distintas épocas: repasamos la carrera de Michael Caine tras el anuncio de su muerte.",
+      "body": [
+        "Para algunos sigue siendo el rostro de Alfie; para otros es Alfred, el mayordomo de Batman. Michael Caine murió el 1 de diciembre de 2026 a los 93 años. Sus allegados anunciaron que falleció en su casa, junto a su familia. CBS News y Rolling Stone difundieron la noticia.",
+        "Su éxito no se construyó sobre un único personaje. Zulu en 1964, Alfie en 1966 y The Italian Job en 1969 marcaron sus primeros años de mayor éxito. Con su voz reconocible y su humor, el actor londinense dio profundidad tanto a héroes como a personajes imperfectos.",
+        "El palmarés de la Academia de cine estadounidense recuerda dos grandes momentos: un Óscar al mejor actor de reparto en 1987 por Hannah and Her Sisters y otro en 2000 por The Cider House Rules. Los premios distinguieron facetas distintas de su talento, más allá de su imagen como actor de películas de acción.",
+        "El público de los años 2000 lo redescubrió en la trilogía de Batman de Christopher Nolan, donde Alfred Pennyworth aportó una dimensión íntima al universo de los superhéroes. En 2015, Caine también estuvo en Cannes por Youth. Anunció su retirada después de The Great Escaper en 2023. Sus películas permiten a cada generación descubrir otra faceta de Michael Caine."
+      ],
+      "alt": "Michael Caine con chaqueta azul y gafas de sol en el festival de Cannes.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. Foto de archivo: festival de Cannes, mayo de 2015."
+    },
+    "it": {
+      "title": "Da Alfie a Batman: è morto a 93 anni Michael Caine, attore che ha segnato diverse generazioni",
+      "excerpt": "Due Oscar, personaggi iconici e una carriera attraverso diverse epoche: ripercorriamo il lavoro di Michael Caine dopo la notizia della sua morte.",
+      "body": [
+        "Per alcuni resta il volto di Alfie; per altri è Alfred, il maggiordomo di Batman. Michael Caine è morto il 1º dicembre 2026 a 93 anni. I suoi familiari hanno annunciato che si è spento a casa, circondato dalla famiglia. CBS News e Rolling Stone hanno riportato la notizia.",
+        "Il suo successo non si è basato su un solo personaggio. Zulu nel 1964, Alfie nel 1966 e The Italian Job nel 1969 segnano i momenti più importanti della sua prima carriera. Con la sua voce riconoscibile e il suo umorismo, l'attore londinese ha dato spessore tanto agli eroi quanto ai personaggi imperfetti.",
+        "L'albo d'oro dell'Academy americana ricorda due grandi traguardi: l'Oscar come miglior attore non protagonista nel 1987 per Hannah and Her Sisters e un altro nel 2000 per The Cider House Rules. I premi riconoscono due aspetti del suo talento, ben oltre l'immagine dell'attore di film d'azione.",
+        "Il pubblico degli anni Duemila lo ha riscoperto nella trilogia di Batman di Christopher Nolan, in cui Alfred Pennyworth porta una dimensione intima nel mondo dei supereroi. Nel 2015 Caine era anche a Cannes per Youth. Ha annunciato il ritiro dopo The Great Escaper nel 2023. I suoi film permettono a ogni generazione di scoprire un altro volto di Michael Caine."
+      ],
+      "alt": "Michael Caine con giacca blu e occhiali da sole al festival di Cannes.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. Foto d'archivio: festival di Cannes, maggio 2015."
+    },
+    "zh": {
+      "title": "从《阿尔菲》到《蝙蝠侠》：影响几代观众的演员迈克尔·凯恩去世，享年93岁",
+      "excerpt": "两座奥斯卡奖、多个经典角色以及跨越时代的演艺生涯：在迈克尔·凯恩去世的消息传出后，回顾他的银幕历程。",
+      "body": [
+        "有人记得他是《阿尔菲》的主角，也有人熟悉他饰演的蝙蝠侠管家阿尔弗雷德。迈克尔·凯恩于2026年12月1日去世，享年93岁。亲友表示，他在家人的陪伴下于家中离世。CBS News和Rolling Stone报道了这一消息。",
+        "他的成功并非只依靠一个角色。1964年的Zulu、1966年的Alfie以及1969年的The Italian Job是其早期生涯的重要作品。这位来自伦敦的演员凭借辨识度极高的声音和幽默感，让英雄人物与不完美的角色同样鲜活。",
+        "美国电影艺术与科学学院的获奖记录显示了他的两个事业高峰：1987年凭借Hannah and Her Sisters获得奥斯卡最佳男配角奖，2000年又凭借The Cider House Rules获得同一奖项。这两次获奖体现了他超越动作片演员形象的多面才华。",
+        "21世纪初的观众通过克里斯托弗·诺兰执导的Batman三部曲重新认识了他，阿尔弗雷德·潘尼沃斯为超级英雄世界增添了温情。2015年凯恩也因Youth来到戛纳。他于2023年出演The Great Escaper后宣布退休。不同世代的观众仍能从他的电影中发现迈克尔·凯恩的另一面。"
+      ],
+      "alt": "迈克尔·凯恩身穿蓝色外套、佩戴太阳镜出席戛纳电影节。",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. 资料照片：戛纳电影节，2015年5月。"
+    },
+    "ko": {
+      "title": "알피에서 배트맨까지: 여러 세대를 사로잡은 배우 마이클 케인, 93세로 별세",
+      "excerpt": "두 차례 오스카 수상, 상징적인 배역, 시대를 아우른 경력. 별세 소식과 함께 마이클 케인의 영화 인생을 돌아본다.",
+      "body": [
+        "어떤 이들에게 그는 Alfie의 주인공이고, 다른 이들에게는 배트맨의 집사 알프레드다. 마이클 케인이 2026년 12월 1일 93세로 별세했다. 유족 측은 그가 가족과 함께 자택에서 세상을 떠났다고 밝혔다. CBS News와 Rolling Stone이 이 소식을 보도했다.",
+        "그의 성공은 한 배역에만 의존하지 않았다. 1964년 Zulu, 1966년 Alfie, 1969년 The Italian Job은 초기 경력의 대표적인 작품이다. 런던 출신 배우인 그는 특유의 목소리와 유머로 영웅과 결점 있는 인물 모두에 깊이를 더했다.",
+        "미국 영화예술과학아카데미의 수상 기록에는 두 번의 전성기가 남아 있다. 1987년 Hannah and Her Sisters로 오스카 남우조연상을 받았고, 2000년 The Cider House Rules로 같은 상을 받았다. 두 상은 액션 영화 배우라는 이미지 너머의 다채로운 재능을 보여준다.",
+        "2000년대 관객은 크리스토퍼 놀런의 Batman 3부작에서 그를 다시 만났다. 알프레드 페니워스는 슈퍼히어로 세계에 인간적인 온기를 더했다. 케인은 2015년 Youth로 칸에도 참석했다. 2023년 The Great Escaper 이후 은퇴를 발표했다. 그의 영화는 각 세대가 마이클 케인의 또 다른 모습을 발견하게 해준다."
+      ],
+      "alt": "칸 영화제에서 파란색 재킷과 선글라스를 착용한 마이클 케인.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. 자료 사진: 2015년 5월 칸 영화제."
+    },
+    "ru": {
+      "title": "От Алфи до Бэтмена: Майкл Кейн, актёр нескольких поколений, умер в 93 года",
+      "excerpt": "Два «Оскара», культовые персонажи и карьера, охватившая разные эпохи: вспоминаем работы Майкла Кейна после известия о его смерти.",
+      "body": [
+        "Для одних он навсегда остался лицом Алфи, для других — Альфредом, дворецким Бэтмена. Майкл Кейн умер 1 декабря 2026 года в возрасте 93 лет. Его близкие сообщили, что он скончался дома в окружении семьи. Об этом рассказали CBS News и Rolling Stone.",
+        "Его успех не был связан с одним персонажем. Zulu 1964 года, Alfie 1966 года и The Italian Job 1969 года стали вехами его ранней карьеры. Благодаря узнаваемому голосу и юмору лондонский актёр придавал глубину как героям, так и несовершенным персонажам.",
+        "В истории наград Американской киноакадемии отмечены две вершины: «Оскар» за лучшую мужскую роль второго плана в 1987 году за Hannah and Her Sisters и ещё один в 2000 году за The Cider House Rules. Эти награды раскрывают разные стороны его таланта, выходящие далеко за пределы образа актёра боевиков.",
+        "Зрители 2000-х заново открыли его в трилогии Batman Кристофера Нолана, где Альфред Пенниуорт придал миру супергероев личное измерение. В 2015 году Кейн также приехал в Канны с фильмом Youth. Он объявил об уходе на пенсию после The Great Escaper в 2023 году. Его фильмы позволяют каждому поколению открыть новую грань Майкла Кейна."
+      ],
+      "alt": "Майкл Кейн в синем пиджаке и солнцезащитных очках на Каннском кинофестивале.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. Архивное фото: Каннский кинофестиваль, май 2015 года."
+    },
+    "ar": {
+      "title": "من ألفي إلى باتمان: رحيل مايكل كين، الممثل الذي أثر في أجيال، عن 93 عاماً",
+      "excerpt": "جائزتا أوسكار وشخصيات أيقونية ومسيرة عبرت العصور: نستعيد أعمال مايكل كين بعد إعلان وفاته.",
+      "body": [
+        "يتذكره البعض بوصفه بطل فيلم Alfie، فيما يعرفه آخرون باسم ألفريد، خادم باتمان. توفي مايكل كين في 1 ديسمبر 2026 عن عمر ناهز 93 عاماً. وأعلن المقربون منه أنه توفي في منزله وسط عائلته. ونقلت CBS News وRolling Stone الخبر.",
+        "لم يبن نجاحه على شخصية واحدة. شكّلت أفلام Zulu عام 1964 وAlfie عام 1966 وThe Italian Job عام 1969 محطات بارزة في بداياته. وبصوته المميز وروح الدعابة، استطاع الممثل اللندني أن يمنح عمقاً للأبطال وللشخصيات غير المثالية على حد سواء.",
+        "يسجل تاريخ جوائز الأكاديمية الأمريكية للسينما محطتين بارزتين: أوسكار أفضل ممثل مساعد عام 1987 عن Hannah and Her Sisters وجائزة أخرى عام 2000 عن The Cider House Rules. وتعكس الجائزتان جانبين من موهبته يتجاوزان صورته كممثل لأفلام الحركة.",
+        "أعاد جمهور الألفية الجديدة اكتشافه في ثلاثية Batman للمخرج كريستوفر نولان، حيث أضفى ألفريد بينيورث بعداً إنسانياً على عالم الأبطال الخارقين. وفي 2015 حضر كين مهرجان كان أيضاً من أجل Youth. وأعلن اعتزاله بعد The Great Escaper عام 2023. ولا تزال أفلامه تتيح لكل جيل اكتشاف جانب آخر من مايكل كين."
+      ],
+      "alt": "مايكل كين يرتدي سترة زرقاء ونظارات شمسية في مهرجان كان السينمائي.",
+      "imageCredit": "Georges Biard / Wikimedia Commons — CC BY-SA 3.0. صورة أرشيفية: مهرجان كان، مايو 2015."
+    }
+  }
+}
