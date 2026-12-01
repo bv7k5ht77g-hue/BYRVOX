@@ -52,6 +52,11 @@ jobs:
         run: |
           python -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
           python scripts/buzzeur_swahili.py prepare
+      - name: Qualifier le traducteur swahili avant toute nouvelle édition
+        if: steps.gate.outputs.drafting_needed == 'true'
+        env:
+          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
+        run: python scripts/buzzeur_swahili.py self-test
       - name: Rédiger et livrer les rangs autorisés
         id: edition
         if: steps.gate.outputs.edition_needed == 'true'
