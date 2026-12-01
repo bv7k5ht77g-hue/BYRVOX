@@ -35,6 +35,9 @@ jobs:
           python-version: '3.11'
           cache: pip
           cache-dependency-path: scripts/buzzeur_swahili.py
+      - name: Installer le décodeur et validateur de photographies
+        if: steps.gate.outputs.edition_needed == 'true'
+        run: python -m pip install -q pillow
       - uses: actions/cache@v5
         if: steps.gate.outputs.edition_needed == 'true'
         with:
