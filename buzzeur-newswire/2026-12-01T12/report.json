@@ -1,0 +1,43 @@
+{
+  "format": "buzzeur-hourly-actions/v1",
+  "origin": "automation",
+  "hour": "2026-12-01T12",
+  "attempts": {
+    "46641856920/1": [
+      {
+        "status": "blocked",
+        "regions": [],
+        "obstacles": [
+          "editorial_runtime_setup_failed"
+        ],
+        "results": [],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 0,
+          "recorded": 0,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 0,
+          "discarded": 0,
+          "written": 0,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-01T12:02:40.295486+00:00"
+      }
+    ]
+  },
+  "status": "blocked",
+  "counts": {
+    "newlyPublished": 0,
+    "verifiedPublic": 0,
+    "publishedReceipts": 0,
+    "duplicates": 0,
+    "recorded": 0,
+    "pausedCount": 0,
+    "noEntry": 0
+  },
+  "verifiedLinks": [],
+  "conflictingRanks": []
+}
