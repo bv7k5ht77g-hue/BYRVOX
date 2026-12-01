@@ -1,0 +1,51 @@
+{
+  "hour": "2026-12-01T02",
+  "origin": "automation",
+  "status": "blocked",
+  "checkedAt": "2026-12-01T02:02:53Z",
+  "protocolsRead": [
+    "docs/AGENT_BUZZEUR.md",
+    "docs/EDITION_HORAIRE_BUZZEUR.md"
+  ],
+  "protocolBlobShas": [
+    "3e915e2e2eaefba2291ffdd2335f49aa06429745",
+    "ac7b23022f73c79f5e5afa4878b95fbae929b037"
+  ],
+  "settingsVersion": null,
+  "due": null,
+  "privateSettingsRead": false,
+  "privateReportSent": false,
+  "privateReceiptVerified": false,
+  "sessionCreated": false,
+  "regionsConsulted": [],
+  "regionsRepresented": [],
+  "selected": [],
+  "discarded": [],
+  "sources": [],
+  "published": [],
+  "publishedCount": 0,
+  "recorded": [],
+  "duplicates": [],
+  "noEntry": [],
+  "paused": null,
+  "translationsPublished": 0,
+  "publicImagesVerified": 0,
+  "registryChecked": false,
+  "feedChecked": false,
+  "obstacles": [
+    {
+      "code": "browser_capability_unavailable",
+      "tool": "functions.exec / ALL_TOOLS",
+      "channel": "commentary",
+      "checkedAt": "2026-12-01T02:02:53Z",
+      "error": "Discovery returned an empty list for tool names matching cua or browser. No mcp__cua_repl/cua tool exposed; no browser or HTTP request attempted.",
+      "availableCapabilities": [
+        "GitHub connector (fetch_file, create_file, update_file)",
+        "web search (not a cloud browser)",
+        "Vercel connector (not used)"
+      ],
+      "impact": "Private settings, due, registry, feed and private reporting unavailable; editorial work and delivery not initiated."
+    }
+  ],
+  "notes": "Timestamp uses the supplied UTC run time. No public site outage established. No manifest, access proof, article or image created. No change to code, deployment, advertising, or scheduled task. Current report lookup returned GitHub 404 before creation."
+}
