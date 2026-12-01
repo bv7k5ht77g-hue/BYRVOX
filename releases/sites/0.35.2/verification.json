@@ -1,0 +1,89 @@
+{
+  "schema": "rockhavenone.sites-verification.v1",
+  "release": "0.35.2",
+  "source_commit": "6e9a7151df501f4672c4f3266efefef07fbae065",
+  "source_tree": "518c638be85ec2fdc90f4f6989dc4c484b094bf0",
+  "checks": {
+    "production_build": "passed",
+    "typescript_no_emit": "passed",
+    "portal_tests": {
+      "passed": 9,
+      "failed": 0,
+      "suites": [
+        "tests/portal-routing.test.mjs",
+        "tests/taktiboom-proxy.test.mjs"
+      ]
+    },
+    "related_taktiboom_runtime_tests": {
+      "passed": 73,
+      "failed": 0
+    },
+    "git_patch_replay": {
+      "passed": true,
+      "expected_tree": "518c638be85ec2fdc90f4f6989dc4c484b094bf0",
+      "actual_tree": "518c638be85ec2fdc90f4f6989dc4c484b094bf0",
+      "method": "isolated temporary Git index; read-tree base, git apply --cached --binary, write-tree"
+    },
+    "browser_production": {
+      "tested_version": "0.35.1",
+      "authenticated_owner": true,
+      "read_views": [
+        "overview",
+        "models",
+        "calibration",
+        "users",
+        "ads",
+        "providers",
+        "operations",
+        "audit"
+      ],
+      "observations": {
+        "overview_and_models": "HTTP 200; TAKTIBOOM 5.61.0; 8 active entries including Sigma orchestration, 7 sport pause controls; F1 not connected",
+        "calibration": "Actual owner-triggered cycle completed; report available; numerical weights preserved; policy 2.0.0 and 200/100 thresholds visible",
+        "users": "Directory and user detail read successfully; no production account status altered during verification",
+        "advertising": "Nine slots and catalogue loaded; no production campaigns altered during verification",
+        "provider_tests": {
+          "openai": "connected",
+          "openmeteo": "rate_limited response surfaced honestly"
+        },
+        "maintenance": {
+          "status": "completed",
+          "job_id": "8bcb4ebf-4e9b-4aa3-984d-3497a898acd6",
+          "finished_local": "2026-11-30 02:38 America/Toronto",
+          "stale_sources": 1,
+          "stale_source_name": "Premier League",
+          "pending_incidents": 1
+        },
+        "audit": "Six expected action/result events observed",
+        "navigation": "ADN and TAKTIBOOM switch worked; existing ADN 60-article listing retained",
+        "layout": {
+          "themes": [
+            "light",
+            "dark"
+          ],
+          "viewport_width": 1348,
+          "document_scroll_width": 1348,
+          "select_end_padding_px": 44
+        }
+      },
+      "release_0_35_2_changes": "Only immediate pending indicators, French model descriptions, contextual maintenance completion wording and release metadata/documentation; final production UI checked separately below."
+    },
+    "workers_redirect_compatibility": {
+      "passed": true,
+      "method": "Local Miniflare reproduction confirmed redirect:error unsupported; manual redirect accepted; redirect responses explicitly rejected before any following request."
+    },
+    "final_release_browser": {
+      "version": "0.35.2",
+      "observed_utc": "2026-11-30 07:41–07:42 UTC",
+      "authenticated_owner_overview": "HTTP 200; portal 0.35.2 and TAKTIBOOM 5.61.0; 16 evaluated predictions displayed",
+      "pending_indicator": "The message « Vérification de la connexion fournisseur… » appeared immediately after an OpenAI connection test, then disappeared on completion.",
+      "provider_result": "OpenAI Connected; test time 02:41 America/Toronto",
+      "final_destination": "https://rockhavenone.noventra.ca/admin?site=taktiboom&section=dashboard",
+      "screenshot_review": "Final dashboard visually checked by release operator."
+    }
+  },
+  "limits": [
+    "Published Sites source and historical GitHub root have distinct histories. This archive does not replace the GitHub root.",
+    "Calibration gates remain in place; publishing the portal does not certify or promote numerical model coefficients."
+  ]
+}
