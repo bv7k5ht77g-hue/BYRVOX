@@ -40,7 +40,7 @@ def normalized(value):
 
 
 REGION_NAMES = {normalized(name): name for name in REGIONS}
-LANGUAGES = {'fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw'}
+from buzzeur_languages import LANGUAGES
 
 
 def public_regions(values):
@@ -96,8 +96,12 @@ def clean_rows(items, historic=False):
             # Older publishers verified the feed but only constructed the article's URL.
             # Import their CMS receipt only. A new complete readback can verify it later.
             checks = item.get('languageChecks')
-            detail_ok = isinstance(checks, dict) and set(checks) == LANGUAGES and all(
-                isinstance(check, dict) and check.get('verified') is True for check in checks.values())
+            # Accept legacy receipts with an extra retired language, but still
+            # require a verified public readback for every active language.
+            detail_ok = (isinstance(checks, dict) and LANGUAGES.issubset(checks)
+                         and set(checks).issubset(LANGUAGES | {'sw'}) and all(
+                             isinstance(checks[lang], dict) and checks[lang].get('verified') is True
+                             for lang in LANGUAGES))
             row['verified'] = (not historic and item.get('verified') is True
                                and item.get('imageVerified') is True and detail_ok)
         rows.append(row)

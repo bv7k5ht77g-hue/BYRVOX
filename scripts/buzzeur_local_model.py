@@ -186,10 +186,11 @@ def probe(cache):
         if [str(reply.get(k,'')).strip().lower() for k in ('left','right')] != names:
             raise LocalModelError('visual_prequalification_failed')
         visual_metrics = llm.metrics.copy()
-        expected = {'fr','en','es','it','zh','ko','ru','ar','sw'}
+        from buzzeur_languages import LANGUAGES
+        expected = LANGUAGES
         reply = llm.ask('Translate the synthetic test sentence "A library displayed 17 maps." into French, English, '
-                        'Spanish, Italian, Simplified Chinese, Korean, Russian, Arabic and Swahili. Use the ASCII '
-                        'numeral 17 in every translation. Return a JSON object with keys fr,en,es,it,zh,ko,ru,ar,sw, '
+                        'Spanish, Italian, Simplified Chinese, Korean, Russian and Arabic. Use the ASCII '
+                        'numeral 17 in every translation. Return a JSON object with keys fr,en,es,it,zh,ko,ru,ar, '
                         'each containing a single translated string.', max_tokens=530)
         if (set(reply) != expected or any(not isinstance(v,str) or '17' not in v for v in reply.values())
                 or len(set(reply.values())) != len(expected)):

@@ -33,39 +33,19 @@ jobs:
         if: steps.gate.outputs.edition_needed == 'true'
         with:
           python-version: '3.11'
-          cache: pip
-          cache-dependency-path: scripts/buzzeur_swahili.py
       - name: Installer le décodeur et validateur de photographies
         if: steps.gate.outputs.edition_needed == 'true'
-        run: python -m pip install -q pillow
+        run: python -m pip install -q pillow==11.3.0
       - uses: actions/cache@v5
         if: steps.gate.outputs.edition_needed == 'true'
         with:
           path: ${{ runner.temp }}/buzzeur-gguf
           key: buzzeur-llama-b12887-qwen3vl4b-1cd86af-v1
-      - uses: actions/cache@v5
-        if: steps.gate.outputs.drafting_needed == 'true'
-        with:
-          path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-cross-mt-02969629-dc87a252-v1
-      - name: Préparer la traduction et la validation des photos
-        if: steps.gate.outputs.drafting_needed == 'true'
-        env:
-          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
-        run: |
-          python -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
-          python scripts/buzzeur_swahili.py prepare
-      - name: Qualifier le traducteur swahili avant toute nouvelle édition
-        if: steps.gate.outputs.drafting_needed == 'true'
-        env:
-          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
-        run: python scripts/buzzeur_swahili.py self-test
       - name: Rédiger et livrer les rangs autorisés
         id: edition
         if: steps.gate.outputs.edition_needed == 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
           BUZZEUR_PHASE: edition
         run: python scripts/buzzeur_hourly.py
       - name: Enregistrer un échec de préparation du runner
@@ -127,40 +107,3 @@ jobs:
       - run: python3 tests/test_buzzeur_production.py
       - name: Compiler les modules de l'édition
         run: python3 -m compileall -q scripts/buzzeur_*.py scripts/publish-buzzeur.py
-  swahili-test:
-    if: startsWith(github.event.head_commit.message, 'BUZZEUR test swahili')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 14
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: actions/cache@v5
-        with:
-          path: ${{ runner.temp }}/buzzeur-mt
-          key: buzzeur-cross-mt-02969629-dc87a252-v1
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.11'
-      - name: Installer les outils de traduction hors ligne
-        run: |
-          python3 -m venv "$RUNNER_TEMP/buzzeur-py"
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q ctranslate2==4.8.5 sentencepiece==0.2.1 pillow
-      - name: Vérifier le sens, les quantités, les noms et la négation
-        env:
-          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
-        run: |
-          "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py prepare
-          "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py self-test
-      - name: Contrôler le format des reçus publics
-        if: always()
-        env:
-          PYTHONPATH: scripts
-        run: |
-          python3 - <<'PY'
-          from buzzeur_approval import read_api
-          recent = read_api("https://byrvox.today","/api/buzzeur/newswire")["recent"]
-          print("Public registry receipt fields:", sorted(recent[0]) if recent else [])
-          PY

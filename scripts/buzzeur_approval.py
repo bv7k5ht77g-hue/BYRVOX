@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 REPO = 'bv7k5ht77g-hue/BYRVOX'
 GITHUB = f'https://api.github.com/repos/{REPO}/'
 ORIGINS = {'https://byrvox.today', 'https://byrvox.noventra.ca', 'https://byrvox.h2y4xnnm6g.chatgpt.site'}
-LANGUAGES = {'fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw'}
+from buzzeur_languages import LANGUAGES
 CATEGORIES = set('buzz stars insolite pop-culture petits-bonheurs videos internet-memes mode-looks musique cine-series tele-realite animaux love-relations'.split())
 SIZE = 8 * 1024 * 1024
 TIMEZONE = ZoneInfo('America/Toronto')
@@ -353,7 +353,7 @@ def approve_article(candidate, hour):
     article['tags'] = [prose(tag, 80) for tag in tags]
     translations = candidate.get('translations')
     if not isinstance(translations, dict) or set(translations) != LANGUAGES:
-        raise ApprovalError('nine_languages_required')
+        raise ApprovalError('eight_languages_required')
     seen_bodies = set()
     for lang, translation in translations.items():
         record = {field: prose(translation[field]) for field in ('title', 'excerpt', 'alt', 'imageCredit')}

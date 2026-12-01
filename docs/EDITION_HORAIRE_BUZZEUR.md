@@ -76,7 +76,7 @@ Couvrir le Super Bowl sous ses angles événement, spectacle de la mi-temps, art
 
 Conserver les faits vérifiés précédemment : « Una Locura » appartient à ENOC (2020) et réunit Ozuna, J Balvin et Chencho Corleone. L’édition BAYO du 22 novembre 2026 s’est tenue à Little Haiti, dans la ville de Miami ; ne pas la déplacer dans la municipalité de North Miami.
 
-Les articles déjà publiés gardent leur identifiant et leur date. Corriger un fait existant à partir de nouvelles preuves par le portail et son historique ; l’agent ne remplace pas une correction manuelle et ne republie pas un ancien sujet comme s’il était nouveau. Les neuf traductions intégrales, les sources, les photos réelles réutilisables et leurs légendes restent obligatoires pour tous ces formats.
+Les articles déjà publiés gardent leur identifiant et leur date. Corriger un fait existant à partir de nouvelles preuves par le portail et son historique ; l’agent ne remplace pas une correction manuelle et ne republie pas un ancien sujet comme s’il était nouveau. Les huit traductions intégrales, les sources, les photos réelles réutilisables et leurs légendes restent obligatoires pour tous ces formats.
 
 ## Vérifier et écrire
 
@@ -84,13 +84,15 @@ Les articles déjà publiés gardent leur identifiant et leur date. Corriger un 
 - Écarter les rumeurs privées, accusations non étayées, canulars présentés comme des faits, humiliations et détails personnels sans intérêt public. Pour les stars, privilégier événements publics, œuvres, annonces confirmées et anecdotes documentées.
 - Pour les extraterrestres, la Zone 51 et les UAP, distinguer observation, identification, hypothèse, témoignage, légende et fiction. « Non identifié » ne signifie pas « extraterrestre ». Ne pas transformer une étude chimique, un effet de perspective ou une déclaration invérifiable en preuve de vie alien. Les sources gouvernementales ou locales, notamment en Corée du Nord et en Russie, doivent être contextualisées et recoupées lorsque les faits sont contestés.
 - Rédiger un titre précis et vivant, un résumé et au moins quatre paragraphes originaux en français, généralement 180 à 300 mots. Les citations éventuelles restent brèves, exactes et attribuées. Les liens vers les sources accompagnent l’article ; ne pas reproduire un article de presse.
-- Traduire intégralement en **anglais, espagnol, italien, chinois simplifié, coréen, russe, arabe et swahili**. Les neuf versions conservent les mêmes faits, dates, réserves, sources et identifiants. Traduire aussi les textes alternatifs et légendes. Ne pas afficher de français sous une étiquette de langue différente et ne pas publier une traduction tronquée pour finir le quota.
+- Traduire intégralement en **anglais, espagnol, italien, chinois simplifié, coréen, russe et arabe**. Les huit versions conservent les mêmes faits, dates, réserves, sources et identifiants. Traduire aussi les textes alternatifs et légendes. Ne pas afficher de français sous une étiquette de langue différente et ne pas publier une traduction tronquée pour finir le quota.
+
+Le swahili (`sw`) est retiré du contrat éditorial à compter du 1er décembre 2026. Les anciens manifestes et reçus restent immuables ; les nouvelles éditions ne contiennent que les huit langues actives. Le CMS de production et le sélecteur public de BUZZEUR doivent appliquer le même contrat avant de confirmer le retour des publications.
 
 ## Photographies et droits
 
 Chercher d’abord une photographie réelle du fait précis. À défaut, choisir une photo pertinente du sujet dans le même contexte et privilégier la prise de vue la plus récente lorsque la date compte. Vérifier l’image à taille lisible et sa page d’origine. Ne pas prendre la date de republication pour la date de prise de vue.
 
-Consigner auteur, source, licence, lien de licence et contexte réel. Les archives et images d’illustration doivent être clairement décrites dans les neuf langues. Une girafe adulte d’un autre zoo ne devient pas la girafonne de l’article ; la photo d’un musée n’est pas celle du fossile. Ne pas générer ou retoucher une fausse photo d’actualité. Une image trouvée sur le Web n’est pas automatiquement réutilisable. Si aucun visuel adéquat n’est publiable, remplacer le sujet ou réduire l’édition.
+Consigner auteur, source, licence, lien de licence et contexte réel. Les archives et images d’illustration doivent être clairement décrites dans les huit langues. Une girafe adulte d’un autre zoo ne devient pas la girafonne de l’article ; la photo d’un musée n’est pas celle du fossile. Ne pas générer ou retoucher une fausse photo d’actualité. Une image trouvée sur le Web n’est pas automatiquement réutilisable. Si aucun visuel adéquat n’est publiable, remplacer le sujet ou réduire l’édition.
 
 Déposer les fichiers JPEG, PNG ou WebP de huit Mio maximum sous `buzzeur-newswire/<hour>/media/`. Privilégier une largeur adaptée à la lecture Web. Les fichiers sont ensuite copiés dans le stockage BUZZEUR, avec une adresse indépendante du dépôt GitHub. Aucun code publicitaire, traceur ou script externe ne doit être inclus dans un article.
 
@@ -113,7 +115,7 @@ Déposer les fichiers JPEG, PNG ou WebP de huit Mio maximum sous `buzzeur-newswi
     "photo": {"download": "media/image.jpg", "sourceUrl": "https://...", "credit": "Auteur et contexte", "license": "Licence", "licenseUrl": "https://..."},
     "translations": {
       "fr": {"title": "Titre", "excerpt": "Résumé", "body": ["Paragraphe 1", "Paragraphe 2", "Paragraphe 3", "Paragraphe 4"], "alt": "Description réelle de l’image", "imageCredit": "Auteur, contexte et date de la photo"},
-      "en": {}, "es": {}, "it": {}, "zh": {}, "ko": {}, "ru": {}, "ar": {}, "sw": {}
+      "en": {}, "es": {}, "it": {}, "zh": {}, "ko": {}, "ru": {}, "ar": {}
     }
   }]
 }
@@ -132,9 +134,9 @@ Le livreur hébergé utilise `scripts/publish-buzzeur.py`. La page https://byrvo
 Après avoir écrit l’édition et vérifié son contenu sur `main` :
 
 1. Envoyer `POST https://byrvox.noventra.ca/api/buzzeur/newswire` avec `Content-Type: application/json` et `{"hour":"YYYY-MM-DDTHH","rank":N}` pour chaque rang, du dernier au premier. Le serveur lit exclusivement les fichiers du dépôt approuvé ; ce point d’entrée n’accepte aucun texte arbitraire ni secret de session.
-2. Le serveur contrôle de nouveau l’état activé/en pause et valide sources, neuf langues, photo et taille. Il conserve les articles et images dans les tables et le stockage dédiés BUZZEUR. `published` signifie une nouvelle insertion, `duplicate` ou `recorded` une reprise déjà traitée, `no_entry` un rang absent et `paused` un arrêt demandé par l’éditeur. Vérifier la réponse JSON ; un simple succès HTTP ne prouve pas une nouvelle publication.
+2. Le serveur contrôle de nouveau l’état activé/en pause et valide sources, huit langues, photo et taille. Il conserve les articles et images dans les tables et le stockage dédiés BUZZEUR. `published` signifie une nouvelle insertion, `duplicate` ou `recorded` une reprise déjà traitée, `no_entry` un rang absent et `paused` un arrêt demandé par l’éditeur. Vérifier la réponse JSON ; un simple succès HTTP ne prouve pas une nouvelle publication.
 3. En cas d’interruption réseau ou d’erreur temporaire 503, réessayer le même rang sans changer son contenu. Une erreur 400/422 demande une correction de données, pas une boucle de tentatives. Les manifestes peuvent être mis en cache jusqu’à une minute. Un conflit GitHub demande de relire la branche. Ne contourner aucune limite ni aucun contrôle d’accès.
-4. Relire le registre puis les neuf versions de chaque article dans le flux public, par exemple `/api/buzzeur/feed?lang=fr&id=<eventKey>`. Vérifier les sources et la photographie, et ouvrir le lien public `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Compter un rang comme nouvellement publié après son reçu `published` et la réussite de toutes ces relectures. Consigner séparément `duplicate`, `recorded`, `paused`, `no_entry` et les vérifications incomplètes. Les 25 articles historiques conservent aussi leur ancien chemin.
+4. Relire le registre puis les huit versions de chaque article dans le flux public, par exemple `/api/buzzeur/feed?lang=fr&id=<eventKey>`. Vérifier les sources et la photographie, et ouvrir le lien public `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Compter un rang comme nouvellement publié après son reçu `published` et la réussite de toutes ces relectures. Consigner séparément `duplicate`, `recorded`, `paused`, `no_entry` et les vérifications incomplètes. Les 25 articles historiques conservent aussi leur ancien chemin.
 5. Consigner dans `buzzeur-newswire/<hour>/report.json` l’heure, les zones consultées, les sujets retenus et écartés, les sources, les publications réellement obtenues, les doublons et obstacles. Si aucun sujet n’est suffisamment prêt, écrire un rapport sans inventer de manifeste vide. Le portail conserve également le journal des opérations réellement effectuées.
 
 Le processus ne requiert aucun accès interactif au portail éditeur : l’écriture approuvée sur GitHub autorise les données, et le serveur assure leur livraison. En cas de connexion GitHub manquante ou d’accès refusé, conserver les brouillons et signaler l’action nécessaire au lieu de prétendre avoir publié.

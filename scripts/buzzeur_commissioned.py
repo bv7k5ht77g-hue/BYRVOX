@@ -1,8 +1,8 @@
 """Fact and completeness checks for the specifically commissioned Tigrino feature.
 
 This is a separate editorial path for an already-written article, not a fallback
-translation engine. Automatic articles still require independent MT qualification.
-The final publication gate also checks live sources, image license, nine distinct
+translation engine. Automatic articles still require a separate translation review.
+The final publication gate also checks live sources, image license, eight distinct
 full translations, deduplication and the owner's current settings.
 """
 import re
@@ -13,7 +13,7 @@ import sys
 from buzzeur_approval import ApprovalError
 
 KEY = 'tigrino-tilcayo-chaton-felin-bolivie-2026'
-LANGUAGES = ('fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw')
+from buzzeur_languages import LANGUAGE_CODES as LANGUAGES
 MEANING = {
     'fr': ('sauvage', 'protég'),
     'en': ('wild', 'protect'),
@@ -23,7 +23,6 @@ MEANING = {
     'ko': ('야생', '보호'),
     'ru': ('дик', 'защищ'),
     'ar': ('بري', 'الحماية'),
-    'sw': ('mwitu', 'kulind'),
 }
 
 def review(candidate):
@@ -35,7 +34,7 @@ def review(candidate):
         raise ApprovalError('commissioned_identity_unverified')
     translations = candidate.get('translations')
     if not isinstance(translations, dict) or set(translations) != set(LANGUAGES):
-        raise ApprovalError('commissioned_nine_languages_required')
+        raise ApprovalError('commissioned_eight_languages_required')
     distinct = set()
     for lang in LANGUAGES:
         item = translations.get(lang)

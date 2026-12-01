@@ -8,7 +8,7 @@ L’agent externe se réveille chaque heure, fuseau America/Toronto. Les jours, 
 
 La configuration BUZZEUR existante est conservée : activation et région ne sont pas réinitialisées. Les anciens et nouveaux réglages utilisent la même version ; une sauvegarde concurrente renvoie 409. L’ancien accès public ne fournit que l’activation, la cible historique et la région courte. Le ton, la longueur, les thèmes, les notes, le calendrier et les sujets en préparation passent par la liaison privée.
 
-Les quatre tons sont factuel, pédagogique, analytique et synthétique ; les trois longueurs sont court, standard et approfondi. Les préférences éditoriales ne suppriment jamais la vérification des faits, les droits des images, les neuf traductions, le dédoublonnage ou les exclusions publicitaires manuelles. Les contrôles NASA/PULSE et Studio AI restent des opérations manuelles distinctes.
+Les quatre tons sont factuel, pédagogique, analytique et synthétique ; les trois longueurs sont court, standard et approfondi. Les préférences éditoriales ne suppriment jamais la vérification des faits, les droits des images, les huit traductions, le dédoublonnage ou les exclusions publicitaires manuelles. Les contrôles NASA/PULSE et Studio AI restent des opérations manuelles distinctes.
 
 ## Exécution horaire hébergée
 
@@ -54,7 +54,7 @@ Chaque compte rendu reprend la version des consignes lues. En cas de 409, relire
 
 Le client de livraison `scripts/publish-buzzeur.py` utilise `/api/buzzeur/newswire` après l’approbation sur `main` des articles et de leurs images, la relecture de la version du portail et l’arrivée de l’heure planifiée. La page https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N offre aussi la livraison manuelle du même manifeste. N correspond au nombre réel d’articles, dans le plafond du portail.
 
-Relire le registre et le flux public par HTTP. Compter une nouvelle publication après le reçu `published` du rang et la relecture réussie des neuf versions, de la photographie et du lien public de l’article. Compter séparément `recorded`, `duplicate`, `paused` et les rangs absents. Si une vérification échoue, consigner le rang et garder la même heure pour la reprise.
+Relire le registre et le flux public par HTTP. Compter une nouvelle publication après le reçu `published` du rang et la relecture réussie des huit versions, de la photographie et du lien public de l’article. Compter séparément `recorded`, `duplicate`, `paused` et les rangs absents. Si une vérification échoue, consigner le rang et garder la même heure pour la reprise.
 
 Transmettre `completed`, `blocked` ou `skipped` selon le résultat, vérifier le reçu puis fermer la session. Même une édition sans article est signalée. Conserver le bilan public `report.json` selon le protocole, sans titres privés encore en préparation.
 

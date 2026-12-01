@@ -223,7 +223,7 @@ class ProductionTests(unittest.TestCase):
                 self.assertEqual(self.observations[-1][1], 'publishing')
                 self.assertEqual(self.observations[-1][3][0]['rank'], rank)
                 row.update(verified=True, imageVerified=True, languageChecks={lang: {'verified': True}
-                           for lang in ('fr','en','es','it','ar','ko','ru','zh','sw')})
+                           for lang in ('fr','en','es','it','ar','ko','ru','zh')})
                 rows.append(row)
             return {'results': rows, 'errors': [], 'recorded': 2, 'newlyPublished': 0}
         self.deliver.return_value = SimpleNamespace(run_edition=resume)
@@ -249,7 +249,7 @@ class CommissioningGuardTests(unittest.TestCase):
                 session.due = due
                 session.value['enabled'] = enabled
                 scope.enter_context(patch.object(hourly, 'PortalSession', return_value=nullcontext(session)))
-                scope.enter_context(patch.object(hourly, 'EDITORIAL_BLOCKER', 'editorial_swahili_fidelity_unverified'))
+                scope.enter_context(patch.object(hourly, 'EDITORIAL_BLOCKER', 'editorial_translation_fidelity_unverified'))
                 stored = scope.enter_context(patch('buzzeur_run_report.save_report', return_value={'counts':{}}))
                 scope.enter_context(redirect_stdout(StringIO()))
                 if expected == 'blocked':
@@ -260,6 +260,41 @@ class CommissioningGuardTests(unittest.TestCase):
                     hourly.preflight(HOUR)
                 self.assertEqual(session.reports, [('automation', expected, [])])
                 self.assertEqual(stored.call_args.args[1:3], (expected, {'selected':0}))
+
+class ActiveLanguageTests(unittest.TestCase):
+    def test_all_active_components_share_eight_language_contract(self):
+        from buzzeur_languages import LANGUAGES
+        from buzzeur_approval import LANGUAGES as approval
+        from buzzeur_commissioned import LANGUAGES as commissioned, MEANING
+        from buzzeur_editorial import TARGETS
+        from buzzeur_run_report import LANGUAGES as reporting
+        expected = {'fr','en','es','it','zh','ko','ru','ar'}
+        self.assertEqual(LANGUAGES, expected)
+        self.assertEqual(approval, expected)
+        self.assertEqual(set(commissioned), expected)
+        self.assertEqual(set(MEANING), expected)
+        self.assertEqual(set(TARGETS) | {'fr'}, expected)
+        self.assertEqual(reporting, expected)
+        self.assertEqual(set(load_real_publisher().LANGUAGES), expected)
+
+    def test_readback_requires_all_active_languages_and_accepts_legacy_receipts(self):
+        from buzzeur_languages import LANGUAGES
+        row = {'rank': 1, 'id': 'verified-article', 'status': 'published',
+               'verified': True, 'imageVerified': True,
+               'languageChecks': {lang: {'verified': True} for lang in LANGUAGES}}
+        self.assertTrue(clean_rows([row])[0]['verified'])
+        row['languageChecks']['sw'] = {'verified': True}
+        self.assertTrue(clean_rows([row])[0]['verified'])
+        row['languageChecks'].pop('ar')
+        self.assertFalse(clean_rows([row])[0]['verified'])
+
+    def test_workflow_has_no_retired_translation_gate(self):
+        workflow = (Path(__file__).resolve().parents[1] /
+                    '.github/workflows/buzzeur-hourly.yml').read_text()
+        for retired in ('buzzeur_swahili.py', 'swahili-test:', 'BUZZEUR_MT_DIR', 'buzzeur-mt'):
+            self.assertNotIn(retired, workflow)
+        self.assertIn('pillow', workflow)
+        self.assertIn('scripts/buzzeur_hourly.py', workflow)
 
 if __name__ == '__main__':
     unittest.main()

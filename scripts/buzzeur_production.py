@@ -190,7 +190,7 @@ class Edition:
                 raise ApprovalError(self.generation_blocker)
             # A reader-requested, manually reviewed feature can be staged on
             # the approved main branch. It still passes the exact same source,
-            # photograph, nine-language, ownership, and deduplication checks.
+            # photograph, eight-language, ownership, and deduplication checks.
             commissioned = (Path(__file__).resolve().parents[1] / 'buzzeur-newswire' /
                             self.hour / 'commissioned-article.json')
             if commissioned.is_file():
@@ -200,11 +200,15 @@ class Edition:
                     raise ApprovalError('commissioned_candidate_unreadable') from None
                 if not isinstance(candidate, dict) or candidate.get('verified') is not True:
                     raise ApprovalError('commissioned_candidate_unverified')
-                # The user-commissioned article is already written in nine
+                # The user-commissioned article is already written in eight or nine
                 # languages. Apply its dedicated factual and linguistic review;
                 # do not treat it as an automatically translated draft.
                 # All live-source, photograph and approval checks still follow.
                 from buzzeur_commissioned import review as review_commissioned
+                # A historical staged draft may contain the retired locale.
+                # Remove it only from the in-memory candidate, never from a prior manifest.
+                if isinstance(candidate.get('translations'), dict):
+                    candidate['translations'].pop('sw', None)
                 review_commissioned(candidate)
                 translations = candidate['translations']
                 french = translations.get('fr') or {}

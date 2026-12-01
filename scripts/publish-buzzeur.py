@@ -16,7 +16,7 @@ ORIGIN = 'https://byrvox.noventra.ca'
 PUBLIC = 'https://buzzeur.byrvox.today'
 ORIGINS = (ORIGIN, 'https://byrvox.today', 'https://byrvox.h2y4xnnm6g.chatgpt.site')
 REPOSITORY = 'https://raw.githubusercontent.com/bv7k5ht77g-hue/BYRVOX/main/buzzeur-newswire/'
-LANGUAGES = ('fr', 'en', 'es', 'it', 'zh', 'ko', 'ru', 'ar', 'sw')
+from buzzeur_languages import LANGUAGE_CODES as LANGUAGES
 ARTICLE_ID = re.compile(r'[a-z0-9-]{3,130}')
 HOUR = re.compile(r'\d{4}-\d{2}-\d{2}T\d{2}(?:-initial-[12]|-lancement)?')
 
