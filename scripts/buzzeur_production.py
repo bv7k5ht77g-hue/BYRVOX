@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 from buzzeur_approval import (ApprovalError, approve_edition, edition_time, existing_edition,
-                              load_recent, recent_public)
+                              load_recent, read_api, registry_rows)
 from buzzeur_editorial import EditorialError, prepare_edition
 from buzzeur_portal_session import PortalError
 from buzzeur_run_report import read_report, save_report
@@ -90,26 +90,38 @@ def content_preferences(value):
     return {k: v for k, v in value.items() if k not in {'enabled', 'maxArticles', 'schedule'}}
 
 
-def historical_ranks(hour, articles, origin):
-    # Account for earlier deliveries even if the publisher was interrupted before saving a ledger.
-    ids = {row['eventKey']: rank for rank, row in enumerate(articles, 1)}
-    ranks = {ids[row['eventKey']] for row in recent_public(origin) if row.get('eventKey') in ids}
+def historical_receipts(hour, articles, origin):
+    """Return explicit CMS and ledger receipts belonging to these immutable ranks."""
+    evidence = {}
+
+    def include(row, from_registry=False):
+        if not isinstance(row, dict):
+            return
+        if from_registry and (row.get('hour') or row.get('editionHour') or row.get('edition_hour')) != hour:
+            return
+        rank = row.get('rank')
+        state = row.get('status')
+        article_id = row.get('articleId') or row.get('article_id') or row.get('id')
+        if (type(rank) is not int or not 1 <= rank <= len(articles)
+                or state not in {'published', 'recorded', 'duplicate'}
+                or article_id != articles[rank - 1].get('eventKey') or row.get('unexpectedId')):
+            return
+        evidence.setdefault(rank, set()).add(state)
+
+    registry = read_api(origin, '/api/buzzeur/newswire')
+    for row in registry_rows(registry):
+        include(row, from_registry=True)
     for filename in ('report.json', 'automation-report.json'):
         _, doc = read_report(f'buzzeur-newswire/{hour}/{filename}')
         if not isinstance(doc, dict) or doc.get('hour') != hour:
             continue
         batches = [doc.get('results', []), doc.get('priorReceipts', [])]
         for observations in (doc.get('attempts') or {}).values():
-            batches.extend(row.get('results', []) for row in observations if isinstance(row, dict))
+            batches.extend(e.get('results', []) for e in observations if isinstance(e, dict))
         for batch in batches:
             for row in batch or []:
-                if not isinstance(row, dict) or row.get('status') not in {'published', 'recorded', 'duplicate'}:
-                    continue
-                rank = row.get('rank')
-                if type(rank) is int and 1 <= rank <= len(articles):
-                    ranks.add(rank)
-    return ranks
-
+                include(row)
+    return evidence
 
 class Edition:
     def __init__(self, hour, session):
@@ -212,12 +224,18 @@ class Edition:
                                    'plannedFor': self.hour + ':00:00Z'})
         accepted = {}
         submitted, skipped = set(), set()
-        historical_loaded = False
+        known_receipts = None
         announced_version = None
         stop = None
 
+        def history():
+            nonlocal known_receipts
+            if known_receipts is None:
+                known_receipts = historical_receipts(self.hour, articles, self.session.origin)
+            return known_receipts
+
         def allow(rank):
-            nonlocal stop, historical_loaded, announced_version
+            nonlocal stop, announced_version
             try:
                 for _ in range(3):
                     owner = self.refresh()
@@ -226,9 +244,8 @@ class Edition:
                     if rank > cap:
                         skipped.add(rank)
                         return False
-                    if reused and cap < len(articles) and not historical_loaded:
-                        submitted.update(historical_ranks(self.hour, articles, self.session.origin))
-                        historical_loaded = True
+                    if reused and cap < len(articles):
+                        submitted.update(history())
                     if rank not in submitted and len(submitted) >= cap:
                         skipped.add(rank)
                         return False
@@ -257,7 +274,12 @@ class Edition:
                 stop = exc
                 raise
 
-        delivery = load_publisher().run_edition(self.hour, origin=self.session.origin, before_rank=allow)
+        def checkpoint(receipt):
+            # Persist the POST response before any other network read or later rank.
+            save_report(self.hour, 'publishing', {}, [], [], [receipt])
+
+        delivery = load_publisher().run_edition(self.hour, origin=self.session.origin,
+                                               before_rank=allow, on_receipt=checkpoint)
         self.results = delivery['results']
         self.observed.update({k: v for k, v in delivery.items()
                               if k in (*COUNTERS, 'pausedAtRank') and type(v) is int})
@@ -267,12 +289,30 @@ class Edition:
         if delivery.get('accessDenied'):
             self.no_portal = True
             self.obstacles.append('delivery_access_denied')
+        # A lost response may have been followed by a 'recorded' receipt. A public
+        # article's presence alone cannot establish the original insertion status.
+        if stop is None and not delivery.get('accessDenied') and not self.no_portal:
+            replays = [row for row in self.results if row.get('status') == 'recorded']
+            if replays:
+                known_receipts = None  # Re-read after the POST, including newly persisted checkpoints.
+                prior = history()
+                for replay in replays:
+                    rank = replay['rank']
+                    if replay.get('id') != articles[rank - 1].get('eventKey'):
+                        self.obstacles.append('receipt_original_status_unconfirmed')
+                        continue
+                    states = prior.get(rank, set())
+                    if 'published' in states:
+                        self.results.append({'rank': rank, 'id': replay['id'], 'status': 'published',
+                                             'verified': False})
+                    elif 'duplicate' not in states:
+                        self.obstacles.append('receipt_original_status_unconfirmed')
         if stop is not None:
             raise stop
         if delivery.get('errors'):
             self.obstacles.extend('delivery_' + p for p in dict.fromkeys(
                 e.get('phase') for e in delivery['errors']) if p in
-                {'manifest', 'configuration', 'delivery', 'preflight', 'verification'})
+                {'manifest', 'configuration', 'delivery', 'preflight', 'verification', 'checkpoint'})
             raise ApprovalError('delivery_or_verification_failed')
         if delivery.get('paused'):
             self.plans = []
@@ -293,11 +333,16 @@ class Edition:
             self.obstacles.append(reason(exc))
             if getattr(exc, 'status', None) in (401, 403):
                 self.no_portal = True
+        # The terminal signal and the public ledger must refer to the same
+        # set of verified insertions, including earlier attempts at this hour.
+        saved = store_result(self.hour, status, self.observed, self.regions, self.obstacles, self.results)
+        if saved['counts'] is None:
+            return saved
         receipt = None
         if self.config is not None and not self.no_portal:
             for attempt in range(3):
                 version = self.config['settings']['version']
-                count = self.observed
+                count = saved['counts']
                 detail = (f"Passage {status}. Nouvelles publications vérifiées : {count['newlyPublished']}. "
                           f"Reçus recorded : {count['recorded']}, duplicate : {count['duplicates']}, "
                           f"paused : {count['pausedCount']}.")
@@ -318,7 +363,10 @@ class Edition:
                     self.obstacles.append(reason(exc))
                 status = 'blocked'
                 break
-        return store_result(self.hour, status, self.observed, self.regions, self.obstacles, self.results, receipt)
+        if status != saved['status'] or set(self.obstacles) != set(saved['obstacles']):
+            saved = store_result(self.hour, status, self.observed, self.regions, self.obstacles, self.results)
+        saved['receipt'] = receipt
+        return saved
 
 
 def run(hour, session):

@@ -27,6 +27,10 @@ class RequestFailure(RuntimeError):
         self.status = status
 
 
+class RankExcluded(Exception):
+    """A private settings check excluded the rank before a POST attempt."""
+
+
 class FixedOriginRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         src = urllib.parse.urlsplit(req.full_url)
@@ -36,7 +40,7 @@ class FixedOriginRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch(url, accept, *, body=None, limit, prefix=False):
+def fetch(url, accept, *, body=None, limit, prefix=False, before_attempt=None):
     headers = {'User-Agent': 'BUZZEUR-Publisher/2.0', 'Accept': accept}
     if body is not None:
         headers['Content-Type'] = 'application/json'
@@ -44,6 +48,8 @@ def fetch(url, accept, *, body=None, limit, prefix=False):
     request = urllib.request.Request(url, data=data, headers=headers)
     opener = urllib.request.build_opener(FixedOriginRedirect())
     for attempt in range(3):
+        if before_attempt is not None and before_attempt() is False:
+            raise RankExcluded()
         try:
             with opener.open(request, timeout=35) as response:
                 sample = response.read(limit if prefix else limit + 1)
@@ -60,8 +66,9 @@ def fetch(url, accept, *, body=None, limit, prefix=False):
         time.sleep(3 * (attempt + 1))
 
 
-def request_json(url, body=None):
-    _, content_type, payload = fetch(url, 'application/json', body=body, limit=4_000_000)
+def request_json(url, body=None, *, before_attempt=None):
+    _, content_type, payload = fetch(url, 'application/json', body=body, limit=4_000_000,
+                                    before_attempt=before_attempt)
     if content_type not in ('application/json', 'text/plain', 'application/octet-stream'):
         raise RequestFailure('Expected a JSON response')
     try:
@@ -216,7 +223,7 @@ def verify_deliveries(deliveries, origin=ORIGIN):
     return errors
 
 
-def run_edition(hour, *, origin=ORIGIN, before_rank=None):
+def run_edition(hour, *, origin=ORIGIN, before_rank=None, on_receipt=None):
     """Return partial receipts on failure. Call before_rank(rank) before every delivery."""
     if not isinstance(hour, str) or not HOUR.fullmatch(hour) or origin not in ORIGINS:
         raise ValueError('Invalid BUZZEUR edition identifier or origin')
@@ -243,19 +250,30 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None):
             if manifest.get('hour') != hour or not isinstance(articles, list) or not 1 <= len(articles) <= 15:
                 raise RequestFailure('Invalid approved edition')
             for rank in range(len(articles), 0, -1):
-                phase = 'preflight'
-                if before_rank is not None and before_rank(rank) is False:
+                def preflight():
+                    nonlocal phase
+                    phase = 'preflight'
+                    allowed = before_rank is None or before_rank(rank) is not False
+                    phase = 'delivery'
+                    return allowed
+
+                try:
+                    receipt = request_json(origin + '/api/buzzeur/newswire', {'hour': hour, 'rank': rank},
+                                           before_attempt=preflight)
+                except RankExcluded:
                     continue
-                phase = 'delivery'
-                receipt = request_json(origin + '/api/buzzeur/newswire', {'hour': hour, 'rank': rank})
                 status = receipt.get('status')
                 article_id = receipt.get('articleId') or receipt.get('id')
                 if status == 'paused':
                     report.update(paused=True, pausedAtRank=rank, pausedCount=1)
+                    if on_receipt is not None:
+                        on_receipt({'rank': rank, 'status': 'paused'})
                     break
                 if status == 'no_entry':
                     report['noEntry'] += 1
                     report['results'].append({'rank': rank, 'status': status, 'verified': False})
+                    if on_receipt is not None:
+                        on_receipt(report['results'][-1])
                     raise RequestFailure('Writer reported no entry for approved rank')
                 if status not in ('published', 'duplicate', 'recorded') or not isinstance(article_id, str) or not ARTICLE_ID.fullmatch(article_id):
                     raise RequestFailure('Writer did not confirm this delivery')
@@ -264,6 +282,9 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None):
                 if status == 'published' and articles[rank - 1].get('eventKey') != article_id:
                     report['results'][-1]['unexpectedId'] = True
                     raise RequestFailure('Published identifier does not match the approved rank')
+                if on_receipt is not None:
+                    phase = 'checkpoint'
+                    on_receipt(report['results'][-1])
     except Exception as exc:
         denied = getattr(exc, 'status', None) in (401, 403)
         message = 'Private settings check interrupted delivery' if phase == 'preflight' else str(exc)

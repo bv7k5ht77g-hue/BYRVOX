@@ -1,5 +1,7 @@
 """Offline regression tests for BUZZEUR's hourly authorization, retries and rank caps."""
 from contextlib import ExitStack
+import io
+import urllib.error
 from copy import deepcopy
 from pathlib import Path
 import sys
@@ -10,6 +12,11 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import buzzeur_production as production
 from buzzeur_portal_session import PortalError
+from buzzeur_run_report import cumulative, clean_rows
+
+
+read_history = production.historical_receipts
+load_real_publisher = production.load_publisher
 
 
 HOUR = '2026-11-28T08'
@@ -37,6 +44,7 @@ class ProductionTests(unittest.TestCase):
     def setUp(self):
         self.stack = self.enterContext(ExitStack())
         self.session = Session()
+        self.details = []
         self.manifest = None
         self.sent = []
         self.observations = []
@@ -51,7 +59,7 @@ class ProductionTests(unittest.TestCase):
         self.research = self.mock('prepare_edition', side_effect=AssertionError('unexpected research'))
         self.approve = self.mock('approve_edition', side_effect=AssertionError('unexpected approval'))
         self.review = self.mock('review_rank', side_effect=AssertionError('unexpected rank review'))
-        self.history = self.mock('historical_ranks', return_value=set())
+        self.history = self.mock('historical_receipts', return_value={})
         self.deliver = self.mock('load_publisher', return_value=SimpleNamespace(run_edition=self.fake_publisher))
         self.after_rank = lambda rank: None
 
@@ -62,7 +70,7 @@ class ProductionTests(unittest.TestCase):
         return {'eventKey': f'test-title-{rank}', 'category': 'buzz', 'sources': [],
                 'translations': {'fr': {'title': f'Titre {rank}', 'excerpt': 'Une description.'}}}
 
-    def fake_publisher(self, hour, origin, before_rank):
+    def fake_publisher(self, hour, origin, before_rank, on_receipt):
         out = {'results': [], 'errors': [], 'accessDenied': False}
         for rank in range(len(self.manifest['articles']), 0, -1):
             try:
@@ -71,6 +79,7 @@ class ProductionTests(unittest.TestCase):
                 self.sent.append(rank)
                 article_id = self.manifest['articles'][rank-1]['eventKey']
                 out['results'].append({'rank': rank, 'status': 'recorded', 'id': article_id})
+                on_receipt(out['results'][-1])
                 self.after_rank(rank)
             except Exception as exc:
                 out['accessDenied'] = getattr(exc, 'status', None) in (401,403)
@@ -120,7 +129,7 @@ class ProductionTests(unittest.TestCase):
     def test_isolated_resumption_rechecks_preferences_and_counts_prior_ranks_in_new_cap(self):
         self.manifest = {'hour':HOUR, 'settingsVersion':1, 'articles':[self.article(n) for n in range(1,4)]}
         self.session.version, self.session.value['maxArticles'] = 2, 2
-        self.history.return_value = {3}
+        self.history.return_value = {3: {'recorded'}}
         self.review.side_effect = lambda article, settings: article['eventKey'] == 'test-title-1'
         out = production.run(HOUR, self.session)
         self.assertEqual((out['status'], self.sent), ('completed', [1]))
@@ -151,6 +160,66 @@ class ProductionTests(unittest.TestCase):
         out = production.record_blocked(HOUR, PortalError('portal_initialization_failed'))
         self.assertEqual((out['status'], out['receipt'], out['reportPath']), ('blocked', None, 'report.json'))
         self.assertEqual(out['observed']['selected'], 0)
+
+
+    def test_lost_response_reconciles_only_explicit_matching_receipts(self):
+        row = {'hour': HOUR, 'rank': 1, 'articleId': 'test-title-1', 'status': 'published'}
+        self.mock('read_api', return_value={'recent': [row, {**row, 'rank': 2},
+            {**row, 'hour': HOUR + '1'}, {**row, 'rank': 3, 'articleId': 'test-title-3', 'status': 'recorded'},
+            {'id': 'test-title-2', 'status': 'published'}]})
+        self.mock('read_report', return_value=(None, {'hour': HOUR, 'results': [
+            {'rank': 2, 'id': 'test-title-1', 'status': 'published'}]}))
+        self.assertEqual(read_history(HOUR, [self.article(n) for n in range(1, 4)], self.session.origin),
+                         {1: {'published'}, 3: {'recorded'}})
+
+    def test_each_post_retry_rechecks_settings_and_can_skip(self):
+        publisher = load_real_publisher()
+        transient = urllib.error.HTTPError('https://example.invalid', 503, 'busy', {}, io.BytesIO())
+        from unittest.mock import Mock
+        opener = Mock()
+        opener.open.side_effect = transient
+        guard = Mock(side_effect=[True, False])
+        with patch.object(publisher.urllib.request, 'build_opener', return_value=opener), patch.object(publisher.time, 'sleep'):
+            with self.assertRaises(publisher.RankExcluded):
+                publisher.request_json('https://example.invalid', {'rank': 1}, before_attempt=guard)
+        self.assertEqual(guard.call_count, 2)
+        self.assertEqual(opener.open.call_count, 1)
+
+    def test_checkpoint_precedes_next_rank_and_cumulative_terminal_signal(self):
+        self.manifest = {'hour': HOUR, 'settingsVersion': 1, 'articles': [self.article(1), self.article(2)]}
+        self.history.return_value = {1: {'published'}, 2: {'recorded'}}
+        old_report = self.session.report
+        def capture(version, origin, stage, detail, plans):
+            if stage == 'completed':
+                self.details.append(detail)
+            return old_report(version, origin, stage, detail, plans)
+        self.session.report = capture
+        attempts = {'100/1': []}
+        def persist(hour, status, counters, regions, obstacles, results):
+            rows = clean_rows(results)
+            attempts['100/1'].append({'results': rows, 'status': status})
+            self.observations.append((hour, status, dict(counters), list(rows)))
+            return {'path': 'report.json', 'commit': 'test', 'counts': cumulative(attempts, [])[0]}
+        production.save_report.side_effect = persist
+        def resume(hour, *, origin, before_rank, on_receipt):
+            rows = []
+            for rank in [2, 1]:
+                self.assertTrue(before_rank(rank))
+                row = {'rank': rank, 'id': self.article(rank)['eventKey'], 'status': 'recorded', 'verified': False}
+                on_receipt(row)
+                self.assertEqual(self.observations[-1][1], 'publishing')
+                self.assertEqual(self.observations[-1][3][0]['rank'], rank)
+                row.update(verified=True, imageVerified=True, languageChecks={lang: {'verified': True}
+                           for lang in ('fr','en','es','it','ar','ko','ru','zh','sw')})
+                rows.append(row)
+            return {'results': rows, 'errors': [], 'recorded': 2, 'newlyPublished': 0}
+        self.deliver.return_value = SimpleNamespace(run_edition=resume)
+        out = production.run(HOUR, self.session)
+        self.assertEqual(out['counts']['newlyPublished'], 1)
+        self.assertEqual(out['observed']['newlyPublished'], 0)
+        self.assertIn('Nouvelles publications vérifiées : 1.', self.details[-1])
+        self.assertIn('receipt_original_status_unconfirmed', out['obstacles'])
+        self.assertEqual(len(self.observations), 3)
 
 
 if __name__ == '__main__':

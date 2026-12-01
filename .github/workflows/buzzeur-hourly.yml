@@ -86,8 +86,6 @@ jobs:
     timeout-minutes: 14
     permissions:
       contents: read
-    env:
-      BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
     steps:
       - uses: actions/checkout@v6
         with:
@@ -96,12 +94,17 @@ jobs:
         with:
           path: ${{ runner.temp }}/buzzeur-mt
           key: buzzeur-hplt-2cdd1693-f8567553-v1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
       - name: Installer les outils de traduction hors ligne
         run: |
           python3 -m venv "$RUNNER_TEMP/buzzeur-py"
           "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
-          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.56.2 sentencepiece==0.2.1 sacremoses==0.1.1 pillow
+          "$RUNNER_TEMP/buzzeur-py/bin/python" -m pip install -q transformers==4.28.1 tokenizers==0.13.3 sentencepiece==0.2.1 sacremoses==0.1.1 safetensors pillow
       - name: Vérifier le sens, les quantités, les noms et la négation
+        env:
+          BUZZEUR_MT_DIR: ${{ runner.temp }}/buzzeur-mt
         run: |
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py prepare
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py self-test
