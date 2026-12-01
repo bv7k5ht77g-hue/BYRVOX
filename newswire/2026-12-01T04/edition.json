@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-01T04",
+  "articles": [
+    {
+      "eventKey": "martinique-prix-plafonds-carburants-decembre-2026",
+      "title": "En Martinique, le plafond du sans-plomb baisse de 36 centimes le litre",
+      "category": "Martinique",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Martinique cuts its unleaded petrol price cap by 36 cents a litre",
+          "summary": "Since midnight, unleaded petrol has been capped at €1.79 a litre and diesel at €2.07. A 12.5 kg gas cylinder costs 36 cents more.",
+          "body": "The prefecture of Martinique in Fort-de-France set new maximum prices effective December 1. Drivers see the larger cut on unleaded petrol, down from €2.15 to €1.79 a litre. The cap on road diesel falls from €2.24 to €2.07.\n\nFor 40 litres sold at the ceiling price, that is €14.40 less for petrol and €6.80 less for diesel than in November. Bottled gas moves in the opposite direction. The prefecture’s schedule, also published by RCI and France-Antilles, raises the ceiling for a 12.5 kg cylinder from €29.48 to €29.84.",
+          "photoAlt": "The white facade of the Martinique prefecture and a palm tree in its courtyard in Fort-de-France.",
+          "photoCaption": "Archive, February 13, 2025. The Martinique prefecture seen from its courtyard entrance in Fort-de-France."
+        },
+        "es": {
+          "title": "Martinica rebaja en 36 céntimos por litro el precio máximo de la gasolina sin plomo",
+          "summary": "Desde medianoche, el litro de gasolina sin plomo tiene un tope de 1,79 € y el de diésel, de 2,07 €. La bombona de gas de 12,5 kg sube 36 céntimos.",
+          "body": "La prefectura de Martinica, en Fort-de-France, fijó nuevos precios máximos a partir del 1 de diciembre. Para los conductores, la mayor rebaja corresponde a la gasolina sin plomo, que pasa de 2,15 € a 1,79 € por litro. El tope del diésel de carretera baja de 2,24 € a 2,07 €.\n\nPara 40 litros al precio máximo, la diferencia respecto a noviembre es de 14,40 € menos por la gasolina y de 6,80 € menos por el diésel. El gas envasado sigue la tendencia contraria. Según la tarifa de la prefectura, publicada también por RCI y France-Antilles, el precio máximo de la bombona de 12,5 kg sube de 29,48 € a 29,84 €.",
+          "photoAlt": "Fachada blanca de la prefectura de Martinica y una palmera en el patio, en Fort-de-France.",
+          "photoCaption": "Archivo del 13 de febrero de 2025. La prefectura de Martinica vista desde la entrada del patio en Fort-de-France."
+        },
+        "ar": {
+          "title": "مارتينيك تخفّض سقف سعر البنزين الخالي من الرصاص 36 سنتاً للتر",
+          "summary": "منذ منتصف الليل، بلغ سقف سعر لتر البنزين الخالي من الرصاص 1.79 يورو والديزل 2.07 يورو. وارتفع سعر أسطوانة الغاز بوزن 12.5 كيلوغرام بمقدار 36 سنتاً.",
+          "body": "حددت محافظة مارتينيك في فور دو فرانس أسعاراً قصوى جديدة تسري من 1 ديسمبر. ويستفيد السائقون من خفض أكبر للبنزين الخالي من الرصاص، إذ تراجع سعر اللتر من 2.15 إلى 1.79 يورو. وانخفض سقف سعر لتر ديزل المركبات من 2.24 إلى 2.07 يورو.\n\nوعند شراء 40 لتراً بالسعر الأقصى، يقل المبلغ عن نوفمبر بواقع 14.40 يورو للبنزين و6.80 يورو للديزل. أما الغاز المعبأ فسلك الاتجاه المعاكس. وبحسب جدول المحافظة الذي نشرته أيضاً إذاعة RCI وصحيفة France-Antilles، ارتفع سقف سعر الأسطوانة بوزن 12.5 كيلوغرام من 29.48 إلى 29.84 يورو.",
+          "photoAlt": "الواجهة البيضاء لمبنى محافظة مارتينيك ونخلة في ساحته في فور دو فرانس.",
+          "photoCaption": "أرشيف 13 فبراير 2025. مبنى محافظة مارتينيك كما يظهر من مدخل ساحته في فور دو فرانس."
+        },
+        "zh-CN": {
+          "title": "马提尼克将无铅汽油每升最高价下调0.36欧元",
+          "summary": "从午夜起，无铅汽油每升最高价为1.79欧元，车用柴油为2.07欧元。每瓶12.5公斤装燃气涨价0.36欧元。",
+          "body": "位于法兰西堡的马提尼克省政府公布了12月1日起生效的新限价。对驾车者来说，无铅汽油降幅更大，每升最高价从2.15欧元降至1.79欧元。车用柴油每升最高价从2.24欧元降至2.07欧元。\n\n按最高价购买40升燃油，与11月相比，无铅汽油少花14.40欧元，柴油少花6.80欧元。瓶装燃气价格走势相反。根据省政府公布、RCI电台和《法属安的列斯报》也刊载的价目表，每瓶12.5公斤装燃气的最高价由29.48欧元升至29.84欧元。",
+          "photoAlt": "法兰西堡的马提尼克省政府白色楼面和庭院中的棕榈树。",
+          "photoCaption": "资料照片，摄于2025年2月13日。从法兰西堡的庭院入口望向马提尼克省政府大楼。"
+        },
+        "ru": {
+          "title": "На Мартинике предельная цена неэтилированного бензина снизилась на 36 центов за литр",
+          "summary": "С полуночи литр неэтилированного бензина стоит не более 1,79 евро, дизеля — 2,07 евро. Газовый баллон на 12,5 кг подорожал на 36 центов.",
+          "body": "Префектура Мартиники в Фор-де-Франсе установила новые предельные цены с 1 декабря. Для автомобилистов сильнее всего подешевел неэтилированный бензин: вместо 2,15 евро за литр верхний предел теперь составляет 1,79 евро. Предельная цена автомобильного дизеля снизилась с 2,24 до 2,07 евро за литр.\n\nПри покупке 40 литров по предельной цене бензин обойдётся на 14,40 евро дешевле, чем в ноябре, а дизель — на 6,80 евро. Баллонный газ, напротив, подорожал. Согласно тарифам префектуры, которые также опубликовали RCI и France-Antilles, максимальная цена баллона на 12,5 кг выросла с 29,48 до 29,84 евро.",
+          "photoAlt": "Белый фасад префектуры Мартиники и пальма во дворе в Фор-де-Франсе.",
+          "photoCaption": "Архивный снимок, 13 февраля 2025 года. Вид на префектуру Мартиники со входа во двор в Фор-де-Франсе."
+        },
+        "ko": {
+          "title": "마르티니크, 무연휘발유 최고가격 리터당 0.36유로 인하",
+          "summary": "자정부터 무연휘발유 최고가격은 리터당 1.79유로, 경유는 2.07유로다. 12.5kg 가스통 가격은 0.36유로 올랐다.",
+          "body": "포르드프랑스에 있는 마르티니크 행정청은 12월 1일부터 적용하는 새 최고가격을 정했다. 운전자들이 쓰는 연료 가운데 무연휘발유의 인하 폭이 더 크다. 무연휘발유 상한은 리터당 2.15유로에서 1.79유로로, 차량용 경유 상한은 2.24유로에서 2.07유로로 낮아졌다.\n\n최고가격으로 40리터를 구매할 경우 11월보다 휘발유는 14.40유로, 경유는 6.80유로 적게 든다. 반면 용기 가스 가격은 올랐다. RCI와 프랑스앙티유도 보도한 행정청의 가격표에 따르면 12.5kg 가스통의 최고가격은 29.48유로에서 29.84유로로 올랐다.",
+          "photoAlt": "포르드프랑스에 있는 마르티니크 행정청의 흰색 정면과 마당의 야자수.",
+          "photoCaption": "2025년 2월 13일 자료 사진. 포르드프랑스의 마당 입구에서 바라본 마르티니크 행정청."
+        }
+      },
+      "summary": "Depuis minuit, le litre de sans-plomb est plafonné à 1,79 € et celui de gazole à 2,07 €. La bouteille de gaz de 12,5 kg augmente de 36 centimes.",
+      "body": "La préfecture de la Martinique, à Fort-de-France, a fixé de nouveaux prix maximums à compter du 1er décembre. Pour les automobilistes, la baisse est plus marquée sur le sans-plomb, qui passe de 2,15 € à 1,79 € le litre. Le plafond du gazole routier recule de 2,24 € à 2,07 €.\n\nPour 40 litres facturés au plafond, l’écart avec novembre représente 14,40 € de moins pour le sans-plomb et 6,80 € de moins pour le gazole. La bouteille de gaz suit le mouvement inverse. D’après le barème préfectoral, également publié par RCI et France-Antilles, son prix maximum passe de 29,48 € à 29,84 € pour 12,5 kg.",
+      "sources": [
+        {
+          "name": "Préfecture de la Martinique",
+          "url": "https://www.martinique.gouv.fr/actualites/carburant/revision-des-prix-maximum-des-produits-petroliers-compter-du-1er-decembre-2026-zero-heure-maintien",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "RCI Martinique",
+          "url": "https://rci.fm/martinique/infos/Informations-pratiques/Carburant-une-baisse-de-36-centimes-le-litre-sur-le-sans-plomb-annonce",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "France-Antilles",
+          "url": "https://www.martinique.franceantilles.fr/actualite/economie/ce-1er-decembre-les-prix-reculent-a-la-pompe-mais-le-gaz-augmente-1101441.php",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "photo": {
+        "subject": "préfecture de la Martinique",
+        "context": "Fort-de-France",
+        "capturedOn": "2025-02-13",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fecture_de_la_Martinique_02_2025.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pr%C3%A9fecture_de_la_Martinique_02_2025.jpg",
+        "credit": "Concord / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façade blanche de la préfecture de la Martinique et palmier dans la cour, à Fort-de-France.",
+        "caption": "Archive du 13 février 2025. La préfecture de la Martinique vue depuis l’entrée de sa cour à Fort-de-France."
+      }
+    },
+    {
+      "eventKey": "fort-worth-panther-island-canaux-parc-premiere-pelletee",
+      "title": "Au Texas, Fort Worth lance une nouvelle phase de Panther Island avec des canaux et un parc",
+      "category": "États-Unis",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Fort Worth breaks ground on canals and a park in the next phase of Panther Island",
+          "summary": "In Fort Worth, Texas, Mayor Mattie Parker took part in a ceremonial groundbreaking for the next phase of Panther Island. Plans include a park of about 1.2 hectares.",
+          "body": "Fort Worth Mayor Mattie Parker marked the start of a new phase of Panther Island in Texas on Monday, November 30. The ceremony focused on canals and a three-acre park, about 1.2 hectares, according to CBS Texas and the Fort Worth Business Journal.\n\nMatt Oliver, a spokesman for the Tarrant Regional Water District, told CBS Texas that this section of the canals and the park could be finished in summer 2028. That estimate covers one phase of construction. The wider Panther Island development is tied to changes to the course of the Trinity River to better protect the city from flooding.",
+          "photoAlt": "Fort Worth Mayor Mattie Parker wears a pink jacket in front of leafy plants.",
+          "photoCaption": "Archive, 2022. Fort Worth Mayor Mattie Parker in a city government video."
+        },
+        "es": {
+          "title": "Fort Worth inicia una nueva fase de Panther Island con canales y un parque",
+          "summary": "En Fort Worth, Estados Unidos, la alcaldesa Mattie Parker participó en el acto de inicio de una nueva fase de Panther Island. El plan incluye un parque de unas 1,2 hectáreas.",
+          "body": "La alcaldesa de Fort Worth, Mattie Parker, marcó el lunes 30 de noviembre el inicio de una nueva fase de Panther Island, en Texas. La ceremonia se centró en la construcción de canales y de un parque de tres acres, unas 1,2 hectáreas, según CBS Texas y el Fort Worth Business Journal.\n\nMatt Oliver, portavoz del Tarrant Regional Water District, dijo a CBS Texas que este tramo de los canales y el parque podrían estar listos en el verano de 2028. El cálculo corresponde a una fase de las obras. El plan general de Panther Island está ligado a la modificación del curso del río Trinity para proteger mejor a la ciudad de las inundaciones.",
+          "photoAlt": "Mattie Parker, alcaldesa de Fort Worth, con una chaqueta rosa delante de unas plantas.",
+          "photoCaption": "Archivo de 2022. Mattie Parker, alcaldesa de Fort Worth, en un vídeo del ayuntamiento."
+        },
+        "ar": {
+          "title": "فورت وورث تبدأ مرحلة جديدة من مشروع بانثر آيلاند تشمل قنوات مائية وحديقة",
+          "summary": "شاركت رئيسة بلدية فورت وورث الأميركية ماتي باركر في مراسم بدء مرحلة جديدة من مشروع بانثر آيلاند تتضمن حديقة مساحتها نحو 1.2 هكتار.",
+          "body": "دشّنت ماتي باركر، رئيسة بلدية فورت وورث في تكساس، يوم الاثنين 30 نوفمبر مرحلة جديدة من مشروع بانثر آيلاند. وركزت المراسم على إنشاء قنوات مائية وحديقة بمساحة ثلاثة أفدنة أميركية، أي نحو 1.2 هكتار، وفق تغطية شبكة CBS Texas وصحيفة Fort Worth Business Journal.\n\nوقال مات أوليفر، المتحدث باسم هيئة مياه تارانت الإقليمية، لشبكة CBS Texas إن هذا الجزء من القنوات والحديقة قد يكتمل في صيف 2028. ويخص هذا التقدير مرحلة واحدة من الأعمال. ويرتبط مشروع بانثر آيلاند الأوسع بتعديل مجرى نهر ترينيتي لتعزيز حماية المدينة من الفيضانات.",
+          "photoAlt": "ماتي باركر رئيسة بلدية فورت وورث ترتدي سترة وردية وتظهر نباتات خضراء خلفها.",
+          "photoCaption": "أرشيف عام 2022. ماتي باركر رئيسة بلدية فورت وورث في مقطع مصور للبلدية."
+        },
+        "zh-CN": {
+          "title": "得州沃思堡启动豹岛项目新阶段，将建运河和公园",
+          "summary": "在美国沃思堡市，市长马蒂·帕克为豹岛项目的新一阶段举行象征性破土仪式。规划包括一座约1.2公顷的公园。",
+          "body": "11月30日星期一，得克萨斯州沃思堡市长马蒂·帕克为豹岛项目的新一阶段举行破土仪式。据CBS得州频道和《沃思堡商业杂志》报道，这一阶段包括修建运河和一座占地三英亩、约合1.2公顷的公园。\n\n塔兰特区域水务局发言人马特·奥利弗对CBS得州频道表示，这一段运河和公园有望在2028年夏季完工。该时间表仅涉及其中一期工程。更大范围的豹岛开发计划与特里尼蒂河改道工程相关，后者旨在加强城市防洪能力。",
+          "photoAlt": "沃思堡市长马蒂·帕克身穿粉色外套，身后是绿植。",
+          "photoCaption": "2022年资料画面。沃思堡市长马蒂·帕克出现在市政府的视频中。"
+        },
+        "ru": {
+          "title": "В техасском Форт-Уэрте начался новый этап проекта Panther Island с каналами и парком",
+          "summary": "Мэр американского Форт-Уэрта Мэтти Паркер приняла участие в церемонии начала нового этапа проекта Panther Island. В планах — парк площадью около 1,2 гектара.",
+          "body": "В понедельник, 30 ноября, мэр Форт-Уэрта Мэтти Паркер дала символический старт новому этапу проекта Panther Island в Техасе. Как сообщают CBS Texas и Fort Worth Business Journal, церемония была посвящена строительству каналов и парка площадью три акра, или около 1,2 гектара.\n\nПредставитель регионального управления водных ресурсов Тарранта Мэтт Оливер сообщил CBS Texas, что этот участок каналов и парк могут быть готовы летом 2028 года. Прогноз касается лишь одного этапа работ. Более широкий проект Panther Island связан с изменением русла реки Тринити для усиления защиты города от наводнений.",
+          "photoAlt": "Мэр Форт-Уэрта Мэтти Паркер в розовом жакете на фоне растений.",
+          "photoCaption": "Архив, 2022 год. Мэр Форт-Уэрта Мэтти Паркер в видеозаписи городской администрации."
+        },
+        "ko": {
+          "title": "텍사스 포트워스, 운하와 공원 조성하는 팬서아일랜드 새 단계 착수",
+          "summary": "미국 포트워스에서 매티 파커 시장이 팬서아일랜드 사업의 새 단계 착공식에서 첫 삽을 떴다. 약 1.2헥타르 규모의 공원이 들어설 예정이다.",
+          "body": "텍사스주 포트워스의 매티 파커 시장이 11월 30일 월요일 팬서아일랜드 사업의 새 단계 착수를 알렸다. CBS 텍사스와 포트워스 비즈니스 저널에 따르면 이날 행사는 운하와 3에이커, 약 1.2헥타르 규모의 공원 조성을 위한 착공식이었다.\n\n태런트 지역 수자원 당국의 맷 올리버 대변인은 CBS 텍사스에 이번 운하 구간과 공원이 2028년 여름 완공될 수 있다고 말했다. 이는 이번 단계에 한정한 전망이다. 팬서아일랜드 전체 개발 계획은 홍수로부터 도시를 더 잘 보호하기 위한 트리니티강 물길 정비 사업과 연계돼 있다.",
+          "photoAlt": "포트워스 시장 매티 파커가 식물을 배경으로 분홍색 재킷을 입고 있다.",
+          "photoCaption": "2022년 자료 화면. 포트워스 시청 영상에 등장한 매티 파커 시장."
+        }
+      },
+      "summary": "À Fort Worth, aux États-Unis, la maire Mattie Parker a donné le premier coup de pelle symbolique pour une nouvelle tranche de Panther Island. Un parc d’environ 1,2 hectare est prévu.",
+      "body": "La maire de Fort Worth, Mattie Parker, a marqué lundi 30 novembre le lancement d’une nouvelle phase de Panther Island, au Texas. La cérémonie portait sur l’aménagement de canaux et d’un parc de trois acres, soit environ 1,2 hectare, selon les reportages de CBS Texas et du Fort Worth Business Journal.\n\nInterrogé par CBS Texas, Matt Oliver, porte-parole du Tarrant Regional Water District, estime que cette partie des canaux et le parc pourraient être achevés à l’été 2028. Cette estimation porte sur une tranche du chantier. Le programme plus vaste de Panther Island est lié au réaménagement du cours de la Trinity River pour mieux protéger la ville des crues.",
+      "sources": [
+        {
+          "name": "CBS Texas",
+          "url": "https://www.cbsnews.com/texas/news/panther-island-groundbreaking-11-30-2026/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Fort Worth Business Journal",
+          "url": "https://www.bizjournals.com/fortworth/news/2026/11/30/panther-island-canal-park-groundbreaking.html",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "name": "Texas Department of Licensing and Regulation",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026018652",
+          "publishedAt": "2026-04-27"
+        }
+      ],
+      "photo": {
+        "subject": "Mattie Parker",
+        "context": "Fort Worth",
+        "capturedOn": "2022",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mattie_Parker.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mattie_Parker.jpg",
+        "credit": "Fort Worth City Hall / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "alt": "Mattie Parker, maire de Fort Worth, en veste rose devant des plantes.",
+        "caption": "Archive de 2022. Mattie Parker, maire de Fort Worth, dans une vidéo de la municipalité."
+      }
+    }
+  ]
+}
