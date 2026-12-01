@@ -234,6 +234,8 @@ def self_test():
     sw = generation(inputs, 'en-sw', deadline)
     back = generation(sw, 'sw-en', deadline)
     for src, target, en in zip(inputs, sw, back, strict=True):
+        print('Synthetic check:', repr(src), repr(target), repr(en), flush=True)
+    for src, target, en in zip(inputs, sw, back, strict=True):
         validate(src, target, en)
     # These lexical families are part of the synthetic diagnostic only. An
     # unchanged number, generic back-translation, or transliteration cannot pass it.

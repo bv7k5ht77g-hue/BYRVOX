@@ -109,6 +109,7 @@ jobs:
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py prepare
           "$RUNNER_TEMP/buzzeur-py/bin/python" scripts/buzzeur_swahili.py self-test
       - name: Contrôler le format des reçus publics
+        if: always()
         env:
           PYTHONPATH: scripts
         run: |
