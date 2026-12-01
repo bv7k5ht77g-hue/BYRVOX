@@ -52,11 +52,13 @@ def preflight(hour):
                 config = session.config()
                 version = config['settings']['version']
                 eligible = config['due'] and config['settings']['value']['enabled']
-                approved = eligible and EDITORIAL_BLOCKER and existing_edition(hour) is not None
+                approved = eligible and existing_edition(hour) is not None
+                commissioned = eligible and (Path(__file__).resolve().parents[1] /
+                    'buzzeur-newswire' / hour / 'commissioned-article.json').is_file()
                 if eligible and (not EDITORIAL_BLOCKER or approved):
                     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
                         print('edition_needed=true', file=output)
-                        print('drafting_needed=' + ('false' if approved else 'true'), file=output)
+                        print('drafting_needed=' + ('false' if (approved or commissioned) else 'true'), file=output)
                     print(json.dumps({'mode': 'eligibility', 'hour': hour, 'due': True, 'version': version}))
                     return
                 status = 'blocked' if eligible else 'skipped'
