@@ -1,0 +1,52 @@
+{
+  "format": "buzzeur-hourly-actions/v1",
+  "origin": "automation",
+  "hour": "2026-12-02T03",
+  "attempts": {
+    "46799077530/1": [
+      {
+        "status": "completed",
+        "regions": [
+          "Belize",
+          "Brésil",
+          "Floride",
+          "Guadeloupe",
+          "Quebec",
+          "Royaume-Uni",
+          "Slovaquie",
+          "États-Unis"
+        ],
+        "obstacles": [
+          "no_approved_candidates"
+        ],
+        "results": [],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 0,
+          "recorded": 0,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 0,
+          "discarded": 0,
+          "written": 0,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-02T03:06:12.558688+00:00"
+      }
+    ]
+  },
+  "status": "completed",
+  "counts": {
+    "newlyPublished": 0,
+    "verifiedPublic": 0,
+    "publishedReceipts": 0,
+    "duplicates": 0,
+    "recorded": 0,
+    "pausedCount": 0,
+    "noEntry": 0
+  },
+  "verifiedLinks": [],
+  "conflictingRanks": []
+}
