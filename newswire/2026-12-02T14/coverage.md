@@ -1,0 +1,41 @@
+# Édition du 2 décembre 2026 à 14 h UTC (9 h à Toronto)
+
+Quatre articles livrés. Chaque rang a un reçu individuel au registre et figure sur la une et dans le RSS. Contrôle des 28 pages linguistiques en ligne effectué sur le titre, le résumé, les paragraphes, le texte alternatif, la légende, le crédit et la licence. Les quatre photos servies par le site ont été ouvertes et décodées.
+
+| Rang | Article | Pays principal | Reçu UTC |
+| --- | --- | --- | --- |
+| 1 | [Aux États-Unis, ADP estime à 76 000 les créations nettes d’emplois privés en novembre](https://byrvox.today/article/emploi-prive-etats-unis-adp-novembre-2026) | États-Unis, indicateur national | 14:24:27 |
+| 2 | [À New York, Macy’s relève sa prévision de ventes comparables pour 2026](https://byrvox.today/article/macys-new-york-previsions-ventes-troisieme-trimestre-2026) | États-Unis, New York | 14:24:26 |
+| 3 | [Au Canada, BMO relève son dividende après une hausse de son bénéfice trimestriel](https://byrvox.today/article/bmo-benefice-dividende-quatrieme-trimestre-2026) | Canada, annonce à Toronto (Ontario) | 14:24:25 |
+| 4 | [En Nouvelle-Zélande, les autorisations de logements reculent en octobre mais progressent sur un an](https://byrvox.today/article/nouvelle-zelande-permis-logements-octobre-2026) | Nouvelle-Zélande | 14:24:24 |
+
+Répartition de cette édition courte : États-Unis 2, Canada 1, autres pays 1. New York compte un article et les autres États américains zéro. L’indicateur ADP couvre le pays entier. Roseland (New Jersey) est le lieu de l’annonce. Les activités américaines de BMO constituent un lien transfrontalier sans second comptage. [Une](https://byrvox.today/) · [Édition](https://byrvox.today/newswire?hour=2026-12-02T14) · [Registre](https://byrvox.today/api/newswire) · [RSS](https://byrvox.today/rss.xml)
+
+## Les 24 heures avant l’édition
+
+Fenêtre du 1er décembre à 14 h inclus au 2 décembre à 14 h exclu, en UTC. Les 45 reçus visibles au démarrage s’étendaient du 1er à 18:12:18 au 2 à 13:10:46. Le rang de chacun correspondait à l’identifiant de son article dans son manifeste. Pour les heures antérieures, les bilans de livraison complètent le registre. Le décompte glissant de 13 h, diminué des articles sortants sur la Floride et la zone euro et augmenté du seul reçu du Brésil à 13 h, donne **55 événements distincts : États-Unis 29, Canada 7, autres 19**. Parmi les cinq États prioritaires, Floride 3, New York 4, Texas 4, Californie 5 et Delaware 2. Aucun nouvel article n’a été compté pour le rang floridien signalé comme doublon à 13 h. [Bilan précédent](../2026-12-02T13/coverage.md) · [Créneau sortant](../2026-12-01T13/coverage.md)
+
+## Vérification et photographies
+
+- **Emploi américain.** Le communiqué mensuel d’ADP et le compte rendu de Reuters concordent sur la révision d’octobre et le chiffre de novembre. L’indicateur diffère des offres d’emploi et des enquêtes industrielles déjà couvertes. Aucun cliché de l’annonce avec une licence de republication établie n’a été trouvé. La photo d’ADPDigital montre le siège et le sigle de l’entreprise à Roseland le 29 juin 2010.
+- **Macy’s.** Le communiqué déposé à la SEC et le reportage de Reuters distinguent le groupe de l’enseigne Macy’s. Les photos du Black Friday repérées chez Reuters nécessitent une licence commerciale. Comparaison des façades des 29 novembre 2024 et 6 novembre 2025. Une autre vue porte des dates divergentes sur la fiche et dans les métadonnées. La photo retenue est celle de novembre 2025, signée Kidfly182.
+- **BMO.** Lecture des résultats de BMO, de Reuters et du Wall Street Journal. Le bénéfice net publié et le bénéfice ajusté figurent séparément. Le sujet est distinct des résultats de la Banque Scotia. Deux photos de Canmenwalker prises le 22 juin 2026 à une minute d’intervalle dans la succursale principale de Montréal étaient disponibles. La vue en longueur montre les comptoirs et les colonnes. L’article situe l’annonce à Toronto.
+- **Logement néo-zélandais.** Données de Stats NZ et article de Greg Ninness pour interest.co.nz. Le taux mensuel tient compte des variations saisonnières. Le total sur douze mois compte les logements au stade de l’autorisation. Comparaison d’un terrain en développement à Stonefields le 27 juillet 2024 et des Catalina Bay Apartments le 16 novembre 2024. Le bâtiment d’Hobsonville, photographié par Prosperosity, est clairement identifiable et légendé comme une archive. [Sources, crédits et licences des quatre rangs](edition.json)
+
+## Veille et pistes écartées
+
+| Zone | Sources et limites rencontrées |
+| --- | --- |
+| Delaware | Wilmington, Dover, New Castle, Kent et Sussex. Les recherches ont fait ressortir Delaware Public Media, WDEL et On the Delaware. Les pages de titres n’ont pas fourni deux confirmations d’une nouvelle décision locale. |
+| Floride | Miami-Dade, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Broward et Fort Lauderdale, Orlando. Miami Herald, Florida Politics, pages d’alertes de Lee et Collier. Plusieurs pages étaient des index ou des bulletins courants. Aucun développement vérifié sur les scrutins déjà traités. |
+| New York et Massachusetts | New York, Long Island, Nassau, Suffolk, Boston. Résultats d’entreprise vérifiés à New York. Pour le LIRR, les résultats mêlaient état du trafic et anciens horaires. À Boston, MassDOT annonçait une fermeture d’Ipswich Street. Les références retrouvées provenaient essentiellement de la même autorité. |
+| Texas | Houston, Dallas–Fort Worth, Austin, San Antonio. À Denton, l’ordre du jour municipal et le suivi local répertoriaient la deuxième lecture du moratoire sur les centres de données. Aucun résultat final recoupé permettant d’actualiser l’article précédent. Le Quorum Report relayait par ailleurs un dossier sur les semaines scolaires de quatre jours. |
+| Californie | Los Angeles, baie de San Francisco, Sacramento, San Diego. Reuters et AP sur les inondations, presse régionale sur les transports. Les intempéries du sud de l’État étaient déjà couvertes. |
+| Canada | Recherches sur le Québec, l’Ontario, l’Alberta, la Saskatchewan, le Manitoba, la Colombie-Britannique et les provinces atlantiques. TVA Nouvelles, Moisson Québec et Municipal Information Network. À Québec, le reportage de terrain et le Bilan-Faim éclairaient la demande d’aide alimentaire, mais les droits de la photo de l’entrepôt n’étaient pas établis pour la republication. |
+| Caraïbes | Recherches en français, anglais et espagnol sur Kingston et la Jamaïque, les Antilles françaises, Haïti, la République dominicaine, Porto Rico, Cuba, les Bahamas, Trinidad et la Barbade. Le Jamaica Gleaner, RCI, France-Antilles et Diario Libre ont surtout fourni des éditions, des sommaires et des éphémérides. |
+| Afrique | Veille sur les cinq sous-régions à travers APA, AllAfrica et les médias nationaux. Au Sénégal, APA et des médias locaux ont détaillé le calendrier syndical de décembre. Aucune photo réutilisable des enseignants mobilisés ou de leur annonce n’a été identifiée. Au Ghana, la dépêche de la Ghana News Agency situait la saisie au port de Tema plusieurs jours auparavant. La décision concernant l’ancien ministre gambien Sonko figurait déjà au registre. |
+| Asie | Est, Sud-Est, Sud, Centre et Moyen-Orient. Recherches en anglais, japonais, chinois, russe et arabe. Banque du Japon, Reuters, veille ISEAS et revue de presse d’Asie centrale. Les articles japonais retrouvés portaient surtout sur la communication et les perspectives monétaires. |
+| Océanie | Australie, Nouvelle-Zélande et îles du Pacifique. Stats NZ et interest.co.nz ont permis de vérifier la publication du jour. La recherche sur RNZ a aussi renvoyé des éléments anciens. |
+| Europe et Amérique latine | Calendrier et statistiques du chômage d’Eurostat, calendrier de l’INEGI et presse mexicaine en espagnol. Les résultats de calendrier ne suffisaient pas à confirmer une nouvelle valeur pour l’Europe. Les dernières livraisons comprenaient déjà le PIB brésilien et les envois de fonds au Mexique. |
+
+Le format à quatre articles reflète les sujets dont les faits et les photos ont pu être vérifiés. Au prochain passage, privilégier une nouvelle locale au Delaware, en Floride ou au Texas, puis reprendre une piste caribéenne ou africaine si une source de terrain et une photographie appropriée sont disponibles.
