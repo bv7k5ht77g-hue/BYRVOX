@@ -156,12 +156,19 @@ def fit_time(end):
 
 
 def call(model, prompt, end, tokens, photos=()):
-    try:
-        return model.ask(prompt, image_paths=photos, max_tokens=tokens, timeout=fit_time(end))
-    except LocalModelError as error:
-        if str(error) in {'local_output_incomplete','local_inference_failed_or_timed_out','local_llama_http_400'}:
-            raise Decline('local_editorial_output_incomplete') from None
-        raise EditorialError(str(error)) from None
+    # Retry a truncated JSON response once with more room. The original
+    # deadline and all validation still apply to the replacement response.
+    for max_tokens in (tokens, tokens * 2):
+        try:
+            return model.ask(prompt, image_paths=photos, max_tokens=max_tokens, timeout=fit_time(end))
+        except LocalModelError as error:
+            reason = str(error)
+            if reason == 'local_output_incomplete':
+                continue
+            if reason in {'local_inference_failed_or_timed_out', 'local_llama_http_400'}:
+                raise Decline(reason) from None
+            raise EditorialError(reason) from None
+    raise Decline('local_output_incomplete')
 
 
 def validate_copy(copy, language, french=None):
