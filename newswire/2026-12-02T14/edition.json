@@ -1,0 +1,314 @@
+{
+  "hour": "2026-12-02T14",
+  "articles": [
+    {
+      "eventKey": "emploi-prive-etats-unis-adp-novembre-2026",
+      "title": "Aux États-Unis, ADP estime à 76 000 les créations nettes d’emplois privés en novembre",
+      "category": "Économie",
+      "summary": "La révision du chiffre d’octobre ramène le gain de ce mois à 67 000 emplois. Les deux estimations portent sur les employeurs privés des États-Unis.",
+      "body": "Les employeurs privés américains ont créé 76 000 emplois nets en novembre, selon l’estimation publiée le 2 décembre par ADP depuis Roseland, dans le New Jersey. Le rapport, établi avec le Stanford Digital Economy Lab, mesure les variations d’effectifs à partir des données de paie. Il exclut les emplois publics.\n\nLa révision du mois précédent change la lecture de la tendance. ADP avait d’abord annoncé 86 000 créations en octobre et en retient désormais 67 000. Sur cette base révisée, le gain de novembre dépasse celui d’octobre de 9 000 emplois. Les économistes interrogés par Reuters attendaient une hausse de 80 000.",
+      "sources": [
+        {
+          "name": "ADP Research et Stanford Digital Economy Lab",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "ADP",
+        "context": "Roseland",
+        "capturedOn": "2010-06-29",
+        "license": "CC BY-SA 4.0",
+        "credit": "ADPDigital",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AADP_Headquarters.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/ADP_Headquarters.jpg/1280px-ADP_Headquarters.jpg",
+        "alt": "Le bâtiment portant le logo d’ADP, devant une pelouse à Roseland.",
+        "caption": "Archive du 29 juin 2010. Le siège d’ADP à Roseland, dans le New Jersey."
+      },
+      "translations": {
+        "en": {
+          "title": "ADP estimates US private employers added 76,000 jobs in November",
+          "summary": "The revised October gain stands at 67,000 jobs. Both estimates cover private employers in the United States.",
+          "body": "US private employers added a net 76,000 jobs in November, according to an estimate ADP released on December 2 in Roseland, New Jersey. Produced with the Stanford Digital Economy Lab, the report tracks changes in employment using payroll data. It excludes government jobs.\n\nA revision changes how the two months compare. ADP initially reported an increase of 86,000 jobs for October and now puts it at 67,000. On that revised basis, November’s gain exceeded October’s by 9,000 jobs. Economists polled by Reuters had expected an increase of 80,000.",
+          "photoAlt": "The building bearing ADP’s logo behind a lawn in Roseland.",
+          "photoCaption": "Archive photo, June 29, 2010. ADP headquarters in Roseland, New Jersey."
+        },
+        "es": {
+          "title": "ADP estima que el sector privado de Estados Unidos creó 76.000 empleos netos en noviembre",
+          "summary": "La revisión sitúa el aumento de octubre en 67.000 empleos. Ambas estimaciones corresponden a empleadores privados de Estados Unidos.",
+          "body": "Los empleadores privados estadounidenses sumaron 76.000 empleos netos en noviembre, según la estimación que ADP publicó el 2 de diciembre en Roseland, Nueva Jersey. Elaborado con el Stanford Digital Economy Lab, el informe mide la variación del empleo a partir de datos de nóminas. Excluye los empleos públicos.\n\nLa revisión de octubre cambia la lectura de la tendencia. ADP había anunciado inicialmente 86.000 nuevos empleos y ahora calcula que fueron 67.000. Sobre esa base revisada, el aumento de noviembre superó al de octubre en 9.000 puestos. Los economistas consultados por Reuters esperaban un aumento de 80.000.",
+          "photoAlt": "Edificio con el logotipo de ADP frente a un césped en Roseland.",
+          "photoCaption": "Foto de archivo del 29 de junio de 2010. Sede de ADP en Roseland, Nueva Jersey."
+        },
+        "ar": {
+          "title": "تقديرات ADP تشير إلى أن القطاع الخاص الأميركي أضاف 76 ألف وظيفة صافية في نوفمبر",
+          "summary": "خفضت المراجعة مكاسب أكتوبر إلى 67 ألف وظيفة. ويشمل التقديران أصحاب العمل في القطاع الخاص بالولايات المتحدة.",
+          "body": "أضاف أصحاب العمل في القطاع الخاص الأميركي 76 ألف وظيفة صافية في نوفمبر، وفق تقدير نشرته شركة ADP في 2 ديسمبر من روزلاند بولاية نيوجيرسي. ويتتبع التقرير، المعد بالتعاون مع مختبر ستانفورد للاقتصاد الرقمي، التغير في عدد العاملين اعتماداً على بيانات الرواتب، ويستثني الوظائف الحكومية.\n\nتغيّر مراجعة أرقام أكتوبر قراءة الاتجاه. فقد أعلنت ADP أولاً زيادة قدرها 86 ألف وظيفة، ثم عدّلتها إلى 67 ألفاً. وعلى هذا الأساس تجاوزت مكاسب نوفمبر مكاسب أكتوبر بتسعة آلاف وظيفة. وكان اقتصاديون استطلعت رويترز آراءهم يتوقعون زيادة قدرها 80 ألف وظيفة.",
+          "photoAlt": "مبنى يحمل شعار ADP أمامه مساحة عشبية في روزلاند.",
+          "photoCaption": "صورة أرشيفية من 29 يونيو 2010 لمقر شركة ADP في روزلاند بولاية نيوجيرسي."
+        },
+        "zh-CN": {
+          "title": "ADP估计美国私营部门11月净增7.6万个就业岗位",
+          "summary": "修订后，10月新增岗位为6.7万个。两个月的数据均涵盖美国私营部门雇主。",
+          "body": "ADP于12月2日在新泽西州罗斯兰发布估算，美国私营部门雇主11月净增7.6万个就业岗位。这份报告由ADP与斯坦福数字经济实验室合作编制，根据工资发放数据衡量就业人数变化，不包括政府岗位。\n\n修订改变了两个月之间的比较。ADP最初估计10月新增8.6万个岗位，如今将其下调至6.7万个。按修订后的数据，11月比10月多增9000个岗位。路透社调查的经济学家此前预计11月将增加8万个岗位。",
+          "photoAlt": "罗斯兰一片草坪后的建筑物上有ADP标志。",
+          "photoCaption": "资料照片，摄于2010年6月29日。美国新泽西州罗斯兰的ADP总部。"
+        },
+        "ru": {
+          "title": "По оценке ADP, частный сектор США в ноябре создал 76 тысяч рабочих мест",
+          "summary": "После пересмотра прирост за октябрь составил 67 тысяч рабочих мест. Обе оценки охватывают частных работодателей США.",
+          "body": "Число рабочих мест в частном секторе США в ноябре выросло на 76 тысяч, следует из оценки, которую ADP опубликовала 2 декабря в Розленде, штат Нью-Джерси. Доклад подготовлен совместно с Лабораторией цифровой экономики Стэнфорда. Изменение занятости рассчитывают по данным зарплатных ведомостей, исключая государственный сектор.\n\nПересмотр за октябрь меняет картину. Первоначально ADP сообщала о приросте на 86 тысяч рабочих мест, а теперь оценивает его в 67 тысяч. Таким образом, ноябрьский прирост превысил уточнённый октябрьский на 9 тысяч. Экономисты, опрошенные Reuters, ожидали роста на 80 тысяч.",
+          "photoAlt": "Здание с логотипом ADP за газоном в Розленде.",
+          "photoCaption": "Архивное фото от 29 июня 2010 года. Штаб-квартира ADP в Розленде, штат Нью-Джерси."
+        },
+        "ko": {
+          "title": "ADP, 미국 11월 민간 일자리 7만 6천 개 순증 추산",
+          "summary": "10월 증가분은 수정 결과 6만 7천 개였다. 두 달 모두 미국 민간 고용주를 대상으로 한 추정치다.",
+          "body": "ADP가 12월 2일 뉴저지주 로즐랜드에서 발표한 추정치에 따르면 11월 미국 민간 일자리가 7만 6천 개 순증했다. 스탠퍼드 디지털경제연구소와 함께 작성한 이 보고서는 급여 지급 자료로 고용 변화를 측정하며 공공 부문 일자리는 제외한다.\n\n10월 수치가 수정되면서 두 달의 비교도 달라졌다. ADP는 처음에 10월 일자리가 8만 6천 개 늘었다고 발표했으나 이를 6만 7천 개로 낮췄다. 수정치를 기준으로 11월 증가분이 10월보다 9천 개 많았다. 로이터가 조사한 경제학자들은 8만 개 증가를 예상했다.",
+          "photoAlt": "로즐랜드의 잔디밭 뒤로 ADP 로고가 붙은 건물이 보인다.",
+          "photoCaption": "2010년 6월 29일 자료 사진. 뉴저지주 로즐랜드에 있는 ADP 본사."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "macys-new-york-previsions-ventes-troisieme-trimestre-2026",
+      "title": "À New York, Macy’s relève sa prévision de ventes comparables pour 2026",
+      "category": "Économie",
+      "summary": "Le groupe prévoit une croissance annuelle des ventes comparables de 1,2 % à 1,6 %. Au troisième trimestre, Bloomingdale’s a progressé alors que l’enseigne Macy’s est restée stable.",
+      "body": "À New York, où se trouve son grand magasin Macy’s Herald Square, Macy’s, Inc. a relevé le 2 décembre sa prévision pour 2026. Le groupe attend désormais une hausse de ses ventes comparables de 1,2 % à 1,6 %, contre 1 % à 1,5 % auparavant, selon ses résultats trimestriels et Reuters.\n\nLes chiffres des enseignes éclairent cette décision avant les fêtes. Les ventes comparables de Bloomingdale’s ont augmenté de 5,8 % au troisième trimestre, tandis que celles de Macy’s sont restées au niveau de l’année précédente. Toutes enseignes confondues, le groupe a enregistré 4,70 milliards de dollars américains de ventes nettes.",
+      "sources": [
+        {
+          "name": "Macy’s, Inc. — résultats déposés auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/macys-raises-annual-comparable-sales-forecast-premium-banners-fuel-holiday-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Macy’s Herald Square",
+        "context": "New York",
+        "capturedOn": "2025-11-06",
+        "license": "CC BY 4.0",
+        "credit": "Kidfly182",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMacy%27s_Herald_Square_November_2025_001.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Macy%27s_Herald_Square_November_2025_001.jpg/1280px-Macy%27s_Herald_Square_November_2025_001.jpg",
+        "alt": "Façade en briques du magasin Macy’s Herald Square à New York.",
+        "caption": "Archive du 6 novembre 2025. La façade du grand magasin Macy’s Herald Square à New York."
+      },
+      "translations": {
+        "en": {
+          "title": "Macy’s raises its 2026 comparable sales forecast in New York",
+          "summary": "The group expects annual comparable sales growth of 1.2% to 1.6%. Bloomingdale’s grew in the third quarter while the Macy’s banner held steady.",
+          "body": "In New York, home to its Macy’s Herald Square department store, Macy’s, Inc. raised its 2026 forecast on December 2. The group now expects comparable sales to rise 1.2% to 1.6%, up from a previous range of 1% to 1.5%, according to its quarterly results and Reuters.\n\nThe banners’ results help explain the decision ahead of the holidays. Bloomingdale’s comparable sales rose 5.8% in the third quarter, while those at Macy’s were level with a year earlier. Across all banners, the group recorded US$4.70 billion in net sales.",
+          "photoAlt": "Brick façade of the Macy’s Herald Square store in New York.",
+          "photoCaption": "Archive photo, November 6, 2025. The façade of the Macy’s Herald Square department store in New York."
+        },
+        "es": {
+          "title": "Macy’s eleva en Nueva York su previsión de ventas comparables para 2026",
+          "summary": "El grupo prevé que las ventas comparables anuales crezcan entre el 1,2 % y el 1,6 %. Bloomingdale’s creció en el tercer trimestre, mientras que la cadena Macy’s se mantuvo estable.",
+          "body": "En Nueva York, donde se encuentra su gran almacén Macy’s Herald Square, Macy’s, Inc. elevó el 2 de diciembre su previsión para 2026. Ahora espera que sus ventas comparables crezcan entre el 1,2 % y el 1,6 %, frente al intervalo anterior del 1 % al 1,5 %, según sus resultados trimestrales y Reuters.\n\nLos resultados por cadena ayudan a explicar la decisión antes de las fiestas. Las ventas comparables de Bloomingdale’s crecieron un 5,8 % en el tercer trimestre, mientras que las de Macy’s se mantuvieron al nivel de un año antes. El grupo registró ventas netas de 4.700 millones de dólares estadounidenses entre todas sus cadenas.",
+          "photoAlt": "Fachada de ladrillo de la tienda Macy’s Herald Square en Nueva York.",
+          "photoCaption": "Foto de archivo del 6 de noviembre de 2025. Fachada del gran almacén Macy’s Herald Square en Nueva York."
+        },
+        "ar": {
+          "title": "«مايسيز» ترفع في نيويورك توقعاتها للمبيعات المقارنة في 2026",
+          "summary": "تتوقع المجموعة نمو المبيعات المقارنة السنوية بنسبة تتراوح بين 1.2% و1.6%. وسجلت بلومينغديلز نمواً في الربع الثالث فيما استقرت مبيعات سلسلة مايسيز.",
+          "body": "رفعت مجموعة مايسيز في 2 ديسمبر توقعاتها لعام 2026 في نيويورك، حيث يقع متجرها مايسيز هيرالد سكوير. وتتوقع الآن زيادة المبيعات المقارنة بنسبة بين 1.2% و1.6%، بعدما كانت تتوقع ما بين 1% و1.5%، وفق نتائجها الفصلية ووكالة رويترز.\n\nتوضح أرقام السلاسل أسباب القرار قبيل موسم الأعياد. فقد ارتفعت مبيعات بلومينغديلز المقارنة بنسبة 5.8% في الربع الثالث، في حين بقيت مبيعات مايسيز المقارنة عند مستوى العام السابق. وبلغ صافي مبيعات المجموعة بجميع سلاسلها 4.70 مليارات دولار أميركي.",
+          "photoAlt": "واجهة متجر مايسيز هيرالد سكوير المبنية بالطوب في نيويورك.",
+          "photoCaption": "صورة أرشيفية من 6 نوفمبر 2025 لواجهة متجر مايسيز هيرالد سكوير في نيويورك."
+        },
+        "zh-CN": {
+          "title": "梅西百货在纽约上调2026年可比销售额增长预期",
+          "summary": "集团预计全年可比销售额增长1.2%至1.6%。第三季度布鲁明戴尔百货销售增长，梅西百货同名品牌持平。",
+          "body": "12月2日，梅西百货集团在其先驱广场百货店所在的纽约上调了2026年预期。据季度业绩公告和路透社报道，集团预计可比销售额将增长1.2%至1.6%，此前预计增幅为1%至1.5%。\n\n各品牌业绩反映了集团在假日购物季前作出这一决定的背景。第三季度，布鲁明戴尔百货的可比销售额同比增长5.8%，梅西百货同名品牌与上年同期持平。集团各品牌净销售额合计47亿美元。",
+          "photoAlt": "纽约梅西百货先驱广场门店的砖砌外墙。",
+          "photoCaption": "资料照片，摄于2025年11月6日。纽约梅西百货先驱广场店外立面。"
+        },
+        "ru": {
+          "title": "Macy’s повысила в Нью-Йорке прогноз сопоставимых продаж на 2026 год",
+          "summary": "Группа ожидает роста годовых сопоставимых продаж на 1,2–1,6%. В третьем квартале у Bloomingdale’s они выросли, а у сети Macy’s остались прежними.",
+          "body": "2 декабря в Нью-Йорке, где расположен её универмаг Macy’s Herald Square, компания Macy’s, Inc. повысила прогноз на 2026 год. Согласно квартальной отчётности и сообщению Reuters, теперь группа ожидает роста сопоставимых продаж на 1,2–1,6% вместо прежних 1–1,5%.\n\nРезультаты отдельных сетей помогают понять это решение накануне праздников. В третьем квартале сопоставимые продажи Bloomingdale’s выросли на 5,8% год к году, а продажи сети Macy’s сохранились на прошлогоднем уровне. Чистая выручка группы от продаж по всем сетям составила 4,70 млрд долларов США.",
+          "photoAlt": "Кирпичный фасад универмага Macy’s Herald Square в Нью-Йорке.",
+          "photoCaption": "Архивное фото от 6 ноября 2025 года. Фасад универмага Macy’s Herald Square в Нью-Йорке."
+        },
+        "ko": {
+          "title": "메이시스, 뉴욕에서 2026년 비교 매출 증가율 전망 상향",
+          "summary": "그룹은 연간 비교 매출이 1.2~1.6% 늘 것으로 예상한다. 3분기 블루밍데일스의 비교 매출은 증가한 반면 메이시스 브랜드는 전년 수준을 유지했다.",
+          "body": "메이시스 그룹은 12월 2일 대표 백화점인 메이시스 헤럴드 스퀘어가 있는 뉴욕에서 2026년 전망을 높였다. 분기 실적 발표와 로이터 보도에 따르면 그룹의 비교 매출 증가율 전망은 종전 1~1.5%에서 1.2~1.6%로 높아졌다.\n\n연말 쇼핑철을 앞두고 내린 결정의 배경은 브랜드별 실적에서 드러난다. 3분기 블루밍데일스의 비교 매출은 전년 동기보다 5.8% 늘었고 메이시스 브랜드의 비교 매출은 전년 수준이었다. 모든 브랜드를 합한 그룹의 순매출은 47억 미국 달러였다.",
+          "photoAlt": "뉴욕 메이시스 헤럴드 스퀘어 백화점의 벽돌 외벽.",
+          "photoCaption": "2025년 11월 6일 자료 사진. 뉴욕 메이시스 헤럴드 스퀘어 백화점의 외관."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "bmo-benefice-dividende-quatrieme-trimestre-2026",
+      "title": "Au Canada, BMO relève son dividende après une hausse de son bénéfice trimestriel",
+      "category": "Économie",
+      "summary": "La Banque de Montréal a dégagé un bénéfice net de 2,52 milliards de dollars canadiens au quatrième trimestre. Le dividende trimestriel passe à 1,77 dollar par action ordinaire.",
+      "body": "La Banque de Montréal a annoncé le 2 décembre à Toronto, en Ontario, un bénéfice net de 2,52 milliards de dollars canadiens pour son quatrième trimestre, en hausse de 10 % sur un an. Elle augmente de six cents son dividende trimestriel, qui atteint 1,77 dollar par action ordinaire, selon son communiqué et le Wall Street Journal.\n\nLa banque a consacré 718 millions de dollars aux provisions pour pertes sur créances. Reuters relève que ce montant est inférieur aux attentes des analystes. Le bénéfice ajusté, qui fait l’objet d’un calcul distinct du résultat publié, s’élève à 2,76 milliards de dollars, ou 3,74 dollars par action.",
+      "sources": [
+        {
+          "name": "BMO Groupe financier",
+          "url": "https://newsroom.bmo.com/2026-12-02-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/bank-montreals-quarterly-profit-jumps-us-banking-strength-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Banque de Montréal",
+        "context": "Montréal",
+        "capturedOn": "2026-06-22",
+        "license": "CC BY 4.0",
+        "credit": "Canmenwalker",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABank_of_Montreal_Head_Office_interior_2026.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bank_of_Montreal_Head_Office_interior_2026.jpg/1280px-Bank_of_Montreal_Head_Office_interior_2026.jpg",
+        "alt": "Colonnes et comptoirs de la succursale principale de la Banque de Montréal.",
+        "caption": "Archive du 22 juin 2026. La salle de la succursale principale de la Banque de Montréal à Montréal, au Québec."
+      },
+      "translations": {
+        "en": {
+          "title": "Canada’s BMO raises its dividend after quarterly profit increases",
+          "summary": "Bank of Montreal earned C$2.52 billion in net income in the fourth quarter. The quarterly dividend rises to C$1.77 per common share.",
+          "body": "Bank of Montreal reported fourth-quarter net income of C$2.52 billion on December 2 in Toronto, Ontario, up 10% from a year earlier. It is raising its quarterly dividend by six cents to C$1.77 per common share, according to the bank’s release and The Wall Street Journal.\n\nThe bank set aside C$718 million for credit losses. Reuters reported that this was below analysts’ expectations. Adjusted net income, a measure calculated separately from reported earnings, reached C$2.76 billion, or C$3.74 per share.",
+          "photoAlt": "Columns and counters inside Bank of Montreal’s main Montreal branch.",
+          "photoCaption": "Archive photo, June 22, 2026. The banking hall at Bank of Montreal’s main branch in Montreal, Quebec."
+        },
+        "es": {
+          "title": "En Canadá, BMO sube su dividendo tras aumentar el beneficio trimestral",
+          "summary": "El Banco de Montreal obtuvo un beneficio neto de 2.520 millones de dólares canadienses en el cuarto trimestre. El dividendo trimestral sube a 1,77 dólares por acción ordinaria.",
+          "body": "El Banco de Montreal anunció el 2 de diciembre en Toronto, Ontario, un beneficio neto de 2.520 millones de dólares canadienses en su cuarto trimestre, un 10 % más que un año antes. Eleva en seis centavos su dividendo trimestral, a 1,77 dólares por acción ordinaria, según su comunicado y The Wall Street Journal.\n\nEl banco destinó 718 millones de dólares canadienses a provisiones por pérdidas crediticias. Reuters señala que la cifra quedó por debajo de las previsiones de los analistas. El beneficio neto ajustado, que se calcula por separado del resultado declarado, alcanzó los 2.760 millones de dólares, o 3,74 por acción.",
+          "photoAlt": "Columnas y mostradores en la sucursal principal del Banco de Montreal en Montreal.",
+          "photoCaption": "Foto de archivo del 22 de junio de 2026. Salón de la sucursal principal del Banco de Montreal en Montreal, Quebec."
+        },
+        "ar": {
+          "title": "بنك مونتريال الكندي يزيد توزيعات الأرباح بعد ارتفاع صافي ربحه الفصلي",
+          "summary": "بلغ صافي ربح بنك مونتريال 2.52 مليار دولار كندي في الربع الرابع. وارتفعت التوزيعات الفصلية إلى 1.77 دولار للسهم العادي.",
+          "body": "أعلن بنك مونتريال في 2 ديسمبر في تورونتو بمقاطعة أونتاريو أن صافي ربحه في الربع الرابع بلغ 2.52 مليار دولار كندي، بزيادة 10% على أساس سنوي. ورفع توزيعاته الفصلية ستة سنتات إلى 1.77 دولار للسهم العادي، وفق بيانه وصحيفة وول ستريت جورنال.\n\nخصص البنك 718 مليون دولار كندي لخسائر الائتمان. وذكرت رويترز أن المبلغ جاء دون توقعات المحللين. وبلغ صافي الربح المعدّل، الذي يُحسب بصورة منفصلة عن النتيجة المعلنة، 2.76 مليار دولار، أو 3.74 دولارات للسهم.",
+          "photoAlt": "أعمدة ومناضد في فرع بنك مونتريال الرئيسي بمدينة مونتريال.",
+          "photoCaption": "صورة أرشيفية من 22 يونيو 2026 لقاعة الفرع الرئيسي لبنك مونتريال في مونتريال بمقاطعة كيبيك."
+        },
+        "zh-CN": {
+          "title": "加拿大蒙特利尔银行季度利润增长后提高股息",
+          "summary": "蒙特利尔银行第四季度净利润达25.2亿加元，普通股季度股息提高至每股1.77加元。",
+          "body": "蒙特利尔银行12月2日在安大略省多伦多公布，第四季度净利润为25.2亿加元，同比增长10%。据该行公告和《华尔街日报》报道，普通股季度股息上调0.06加元，至每股1.77加元。\n\n该行计提了7.18亿加元的信贷损失准备。路透社指出，这一金额低于分析师预期。调整后净利润与报表净利润分别计算，为27.6亿加元，合每股3.74加元。",
+          "photoAlt": "蒙特利尔银行蒙特利尔主分行内的廊柱与柜台。",
+          "photoCaption": "资料照片，摄于2026年6月22日。魁北克省蒙特利尔市蒙特利尔银行主分行的营业大厅。"
+        },
+        "ru": {
+          "title": "Канадский BMO повышает дивиденд после роста квартальной прибыли",
+          "summary": "Чистая прибыль Bank of Montreal за четвёртый квартал достигла 2,52 млрд канадских долларов. Квартальный дивиденд увеличен до 1,77 доллара на обыкновенную акцию.",
+          "body": "2 декабря в Торонто, провинция Онтарио, Bank of Montreal сообщил, что его чистая прибыль за четвёртый квартал составила 2,52 млрд канадских долларов, на 10% больше, чем годом ранее. Согласно сообщению банка и газете The Wall Street Journal, квартальный дивиденд повышен на шесть центов до 1,77 доллара на обыкновенную акцию.\n\nНа резервы под кредитные убытки банк направил 718 млн канадских долларов. По данным Reuters, сумма оказалась ниже ожиданий аналитиков. Скорректированная чистая прибыль, которую рассчитывают отдельно от отчётной, составила 2,76 млрд долларов, или 3,74 доллара на акцию.",
+          "photoAlt": "Колонны и стойки в главном отделении Bank of Montreal в Монреале.",
+          "photoCaption": "Архивное фото от 22 июня 2026 года. Операционный зал главного отделения Bank of Montreal в Монреале, провинция Квебек."
+        },
+        "ko": {
+          "title": "캐나다 몬트리올은행, 분기 순이익 증가에 배당금 인상",
+          "summary": "몬트리올은행은 4분기 순이익 25억 2천만 캐나다달러를 기록했다. 분기 배당금은 보통주 1주당 1.77캐나다달러로 오른다.",
+          "body": "몬트리올은행은 12월 2일 온타리오주 토론토에서 4분기 순이익이 전년 동기보다 10% 증가한 25억 2천만 캐나다달러라고 발표했다. 은행 발표와 월스트리트저널에 따르면 보통주 1주당 분기 배당금은 6센트 인상된 1.77캐나다달러다.\n\n은행이 쌓은 신용손실충당금은 7억 1,800만 캐나다달러였다. 로이터는 이 금액이 시장 예상보다 작았다고 보도했다. 공시 순이익과 별도로 산출한 조정 순이익은 27억 6천만 캐나다달러로 주당 3.74캐나다달러였다.",
+          "photoAlt": "몬트리올은행 몬트리올 본점 영업장 내부의 기둥과 창구.",
+          "photoCaption": "2026년 6월 22일 자료 사진. 퀘벡주 몬트리올에 있는 몬트리올은행 본점 영업장."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "nouvelle-zelande-permis-logements-octobre-2026",
+      "title": "En Nouvelle-Zélande, les autorisations de logements reculent en octobre mais progressent sur un an",
+      "category": "Économie",
+      "summary": "Stats NZ recense 3 159 logements autorisés en octobre et 40 730 sur les douze mois terminés en octobre, soit près de 15 % de plus en un an.",
+      "body": "En Nouvelle-Zélande, les permis de construire délivrés en octobre portaient sur 3 159 logements neufs, selon les chiffres publiés le 2 décembre par Stats NZ. Après correction des variations saisonnières, le nombre de logements autorisés a diminué de 1,1 % par rapport à septembre.\n\nLe cumul sur douze mois donne une autre mesure de l’activité. À la fin d’octobre, il atteignait 40 730 logements, en hausse de 14,6 % par rapport aux douze mois précédents, selon le média néo-zélandais interest.co.nz. La série compte les autorisations au moment de leur délivrance. La photo d’archive montre un immeuble déjà construit, les Catalina Bay Apartments, dans l’ouest d’Auckland.",
+      "sources": [
+        {
+          "name": "Stats NZ",
+          "url": "https://www.stats.govt.nz/information-releases/building-consents-issued-October-2026/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "interest.co.nz",
+          "url": "https://www.interest.co.nz/property/141306/almost-41000-new-homes-consented-october-year-146-previous-12-months",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Catalina Bay Apartments",
+        "context": "Auckland",
+        "capturedOn": "2024-11-16",
+        "license": "CC BY 4.0",
+        "credit": "Prosperosity",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACatalina_Bay_Apartments_20241116_095652.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Catalina_Bay_Apartments_20241116_095652.jpg/1280px-Catalina_Bay_Apartments_20241116_095652.jpg",
+        "alt": "L’immeuble résidentiel Catalina Bay Apartments à Hobsonville, dans l’ouest d’Auckland.",
+        "caption": "Archive du 16 novembre 2024. Les Catalina Bay Apartments à Hobsonville, dans l’ouest d’Auckland."
+      },
+      "translations": {
+        "en": {
+          "title": "New Zealand home consents fall in October but rise over the full year",
+          "summary": "Stats NZ counted 3,159 new homes consented in October and 40,730 in the 12 months to October, nearly 15% more than in the previous year.",
+          "body": "Building consents issued in New Zealand in October covered 3,159 new homes, according to figures Stats NZ published on December 2. After seasonal adjustment, the number of new homes consented fell 1.1% from September.\n\nThe 12-month total offers another measure of activity. In the year to the end of October, it reached 40,730 homes, up 14.6% from the preceding 12 months, according to New Zealand outlet interest.co.nz. The series counts approvals when they are issued. The archive photo shows a completed building, Catalina Bay Apartments, in West Auckland.",
+          "photoAlt": "Catalina Bay Apartments in Hobsonville, West Auckland.",
+          "photoCaption": "Archive photo, November 16, 2024. Catalina Bay Apartments in Hobsonville, West Auckland."
+        },
+        "es": {
+          "title": "Nueva Zelanda autoriza menos viviendas en octubre, pero sube el total anual",
+          "summary": "Stats NZ contabilizó 3.159 viviendas autorizadas en octubre y 40.730 en los doce meses hasta octubre, casi un 15 % más que en el año anterior.",
+          "body": "Los permisos de construcción expedidos en octubre en Nueva Zelanda amparaban 3.159 viviendas nuevas, según los datos que Stats NZ publicó el 2 de diciembre. Tras el ajuste estacional, el número de viviendas autorizadas cayó un 1,1 % respecto a septiembre.\n\nEl acumulado de doce meses ofrece otra medida de la actividad. Al cierre de octubre llegó a 40.730 viviendas, un 14,6 % más que en los doce meses anteriores, según el medio neozelandés interest.co.nz. La serie contabiliza las autorizaciones cuando se expiden. La foto de archivo muestra un edificio ya construido, Catalina Bay Apartments, en el oeste de Auckland.",
+          "photoAlt": "El edificio residencial Catalina Bay Apartments en Hobsonville, al oeste de Auckland.",
+          "photoCaption": "Foto de archivo del 16 de noviembre de 2024. Catalina Bay Apartments en Hobsonville, al oeste de Auckland."
+        },
+        "ar": {
+          "title": "تراجع تراخيص المساكن في نيوزيلندا خلال أكتوبر وارتفاع حصيلتها السنوية",
+          "summary": "أحصت هيئة الإحصاء النيوزيلندية تراخيص تشمل 3159 مسكناً في أكتوبر و40730 مسكناً في الاثني عشر شهراً المنتهية فيه، بزيادة سنوية تقارب 15%.",
+          "body": "شملت تراخيص البناء التي أصدرتها نيوزيلندا في أكتوبر 3159 مسكناً جديداً، وفق بيانات نشرتها هيئة الإحصاء في 2 ديسمبر. وبعد التعديل الموسمي، انخفض عدد المساكن التي حصلت على تراخيص بنسبة 1.1% مقارنة بسبتمبر.\n\nيقدم مجموع اثني عشر شهراً مقياساً آخر للنشاط. فحتى نهاية أكتوبر وصل العدد إلى 40730 مسكناً، بزيادة 14.6% عن الاثني عشر شهراً السابقة، بحسب الموقع النيوزيلندي interest.co.nz. وتُحتسب الموافقات عند صدورها. وتظهر صورة الأرشيف مبنى مكتملاً هو كاتالينا باي أبارتمنتس في غرب أوكلاند.",
+          "photoAlt": "مبنى كاتالينا باي أبارتمنتس السكني في هوبسونفيل غرب أوكلاند.",
+          "photoCaption": "صورة أرشيفية من 16 نوفمبر 2024 لمبنى كاتالينا باي أبارتمنتس في هوبسونفيل غرب أوكلاند."
+        },
+        "zh-CN": {
+          "title": "新西兰10月获批住宅数环比下降，全年累计仍增长",
+          "summary": "新西兰统计局数据显示，10月有3159套新住宅获批，截至10月底的12个月累计有40730套获批，比前12个月增加近15%。",
+          "body": "新西兰统计局12月2日公布，10月发放的建筑许可共涉及3159套新住宅。经季节调整后，获批新住宅数比9月减少1.1%。\n\n12个月的累计数反映了更长时间内的活动。截至10月底，共有40730套住宅获批，比此前12个月增加14.6%，据新西兰媒体interest.co.nz报道。这一统计按许可发放时间计数。资料照片中是奥克兰西部已经建成的卡塔利娜湾公寓。",
+          "photoAlt": "位于奥克兰西部霍布森维尔的卡塔利娜湾公寓。",
+          "photoCaption": "资料照片，摄于2024年11月16日。位于奥克兰西部霍布森维尔的卡塔利娜湾公寓。"
+        },
+        "ru": {
+          "title": "В Новой Зеландии число разрешённых к строительству домов снизилось в октябре, но выросло за год",
+          "summary": "По данным Stats NZ, в октябре было разрешено строительство 3159 новых жилищ, а за 12 месяцев по октябрь — 40 730, почти на 15% больше, чем за предыдущий год.",
+          "body": "Разрешения на строительство, выданные в Новой Зеландии в октябре, охватывали 3159 новых жилищ, следует из данных Stats NZ от 2 декабря. С сезонной корректировкой число разрешённых жилищ снизилось на 1,1% по сравнению с сентябрём.\n\nИтог за 12 месяцев даёт другую картину активности. За год по конец октября было разрешено строительство 40 730 жилищ, на 14,6% больше, чем за предыдущие 12 месяцев, сообщает новозеландское издание interest.co.nz. Жильё учитывается в момент выдачи разрешения. На архивном фото — уже построенный жилой комплекс Catalina Bay Apartments на западе Окленда.",
+          "photoAlt": "Жилой комплекс Catalina Bay Apartments в Хобсонвилле на западе Окленда.",
+          "photoCaption": "Архивное фото от 16 ноября 2024 года. Catalina Bay Apartments в Хобсонвилле на западе Окленда."
+        },
+        "ko": {
+          "title": "뉴질랜드 10월 주택 건축 허가 감소, 12개월 누계는 증가",
+          "summary": "뉴질랜드 통계청에 따르면 10월 허가된 신규 주택은 3,159가구였다. 10월까지 12개월 누계는 4만 730가구로 직전 12개월보다 약 15% 늘었다.",
+          "body": "뉴질랜드 통계청이 12월 2일 발표한 자료에 따르면 10월 발급된 건축 허가는 신규 주택 3,159가구에 해당했다. 계절 요인을 조정한 신규 주택 허가 물량은 9월보다 1.1% 감소했다.\n\n12개월 누계는 더 긴 기간의 주택 건설 계획을 보여준다. 뉴질랜드 매체 interest.co.nz에 따르면 10월 말까지 허가된 주택은 4만 730가구로 직전 12개월보다 14.6% 늘었다. 이 통계는 허가가 발급되는 시점에 집계한다. 자료 사진은 오클랜드 서부에 이미 지어진 카탈리나 베이 아파트를 보여준다.",
+          "photoAlt": "오클랜드 서부 홉슨빌에 있는 카탈리나 베이 아파트.",
+          "photoCaption": "2024년 11월 16일 자료 사진. 오클랜드 서부 홉슨빌에 있는 카탈리나 베이 아파트."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
