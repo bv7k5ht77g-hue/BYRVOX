@@ -34,6 +34,38 @@
         },
         "checkedAt": "2026-12-02T04:03:33.485054+00:00"
       }
+    ],
+    "46806709404/2": [
+      {
+        "status": "completed",
+        "regions": [
+          "Belize",
+          "Brésil",
+          "Floride",
+          "Quebec",
+          "Royaume-Uni",
+          "Slovaquie",
+          "États-Unis"
+        ],
+        "obstacles": [
+          "no_approved_candidates"
+        ],
+        "results": [],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 0,
+          "recorded": 0,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 0,
+          "discarded": 0,
+          "written": 0,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-02T04:18:12.830075+00:00"
+      }
     ]
   },
   "status": "completed",
