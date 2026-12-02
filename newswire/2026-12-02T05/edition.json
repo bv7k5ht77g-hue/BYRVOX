@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-02T05",
+  "articles": [
+    {
+      "eventKey": "panthers-brady-tkachuk-double-600-match-islanders-elmont",
+      "title": "À Elmont, Brady Tkachuk signe un doublé pour son 600e match dans la LNH",
+      "category": "LNH",
+      "summary": "Les Panthers de la Floride ont battu les Islanders de New York 6 à 3 le 1er décembre à Elmont, dans l’État de New York. Leurs trois premiers buts ont été inscrits en deux minutes et 46 secondes.",
+      "body": "Brady Tkachuk a ouvert la marque à 9 min 51 s de la première période. Selon la feuille de match de la LNH, Lars Eller a doublé l’avance des Panthers de la Floride 31 secondes plus tard. À 12 min 37 s, Tkachuk a dévié un tir de Seth Jones pour porter le score à 3 à 0.\n\nLes Islanders sont revenus à 3 à 2 grâce à Mathew Barzal, puis à Cal Ritchie en avantage numérique. Aaron Ekblad et Carter Verhaeghe ont marqué à 38 secondes d’intervalle en deuxième période, redonnant trois buts d’avance aux visiteurs.",
+      "photo": {
+        "subject": "Brady Tkachuk",
+        "context": "Panthers de la Floride",
+        "alt": "Brady Tkachuk sur la glace en maillot rouge des Panthers de la Floride, bâton en main.",
+        "caption": "Archive du 12 novembre 2026. Brady Tkachuk en tenue des Panthers de la Floride.",
+        "capturedOn": "2026-11-12",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brady_Tkachuk_with_the_Florida_Panthers_in_November_2026.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Brady_Tkachuk_with_the_Florida_Panthers_in_November_2026.jpg",
+        "license": "CC BY-SA 4.0",
+        "credit": "Gatorfan252525",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "sources": [
+        {
+          "name": "LNH — feuille de match",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020438/landing",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Field Level Media / Reuters",
+          "url": "https://www.reuters.com/sports/nhl/brady-tkachuk-tallies-twice-panthers-trounce-islanders--flm-2026-12-02/",
+          "publishedAt": "2026-12-02T02:57:00Z"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Brady Tkachuk scores twice in Elmont in his 600th NHL game",
+          "summary": "The Florida Panthers beat the New York Islanders 6–3 on December 1 in Elmont, New York. Florida scored its first three goals in two minutes and 46 seconds.",
+          "body": "Brady Tkachuk opened the scoring 9:51 into the first period. According to the NHL game sheet, Lars Eller doubled the Florida Panthers’ lead 31 seconds later. At 12:37, Tkachuk tipped a shot by Seth Jones to make it 3–0.\n\nThe Islanders cut the lead to 3–2 on goals by Mathew Barzal and then Cal Ritchie on the power play. Aaron Ekblad and Carter Verhaeghe scored 38 seconds apart in the second period to restore the visitors’ three-goal lead.",
+          "photoAlt": "Brady Tkachuk on the ice in a red Florida Panthers jersey, holding his stick.",
+          "photoCaption": "Archive photo, November 12, 2026. Brady Tkachuk in his Florida Panthers uniform."
+        },
+        "es": {
+          "title": "Brady Tkachuk marca dos goles en Elmont en su partido número 600 en la NHL",
+          "summary": "Los Panthers de Florida vencieron 6-3 a los Islanders de Nueva York el 1 de diciembre en Elmont, en el estado de Nueva York. Los visitantes marcaron sus tres primeros goles en dos minutos y 46 segundos.",
+          "body": "Brady Tkachuk abrió el marcador a los 9:51 del primer periodo. Según el acta de la NHL, Lars Eller duplicó la ventaja de los Panthers de Florida 31 segundos después. A los 12:37, Tkachuk desvió un disparo de Seth Jones para poner el 3-0.\n\nLos Islanders se acercaron al 3-2 con goles de Mathew Barzal y de Cal Ritchie, este último en superioridad numérica. Aaron Ekblad y Carter Verhaeghe marcaron con 38 segundos de diferencia en el segundo periodo y devolvieron a los visitantes la ventaja de tres goles.",
+          "photoAlt": "Brady Tkachuk sobre el hielo con la camiseta roja de los Panthers de Florida y el stick en la mano.",
+          "photoCaption": "Foto de archivo del 12 de noviembre de 2026. Brady Tkachuk con el uniforme de los Panthers de Florida."
+        },
+        "ar": {
+          "title": "برادي تكاتشوك يسجل هدفين في إلمونت في مباراته الـ600 بدوري الهوكي الوطني",
+          "summary": "فاز فلوريدا بانثرز على نيويورك آيلاندرز 6-3 في الأول من ديسمبر في إلمونت بولاية نيويورك. وسجل فلوريدا أهدافه الثلاثة الأولى خلال دقيقتين و46 ثانية.",
+          "body": "افتتح برادي تكاتشوك التسجيل بعد 9 دقائق و51 ثانية من الشوط الأول. ووفقاً لسجل المباراة الرسمي، ضاعف لارس إيلر تقدم فلوريدا بانثرز بعد 31 ثانية. وفي الدقيقة 12 والثانية 37، غيّر تكاتشوك مسار تسديدة سيث جونز لترتفع النتيجة إلى 3-0.\n\nوقلّص آيلاندرز الفارق إلى 3-2 بهدفي ماثيو بارزال ثم كال ريتشي مستفيداً من التفوق العددي. وسجل آرون إكبلاد وكارتر فيرهيغي بفارق 38 ثانية في الشوط الثاني، ليستعيد الضيوف تقدمهم بثلاثة أهداف.",
+          "photoAlt": "برادي تكاتشوك على الجليد بقميص فلوريدا بانثرز الأحمر ممسكاً بعصا الهوكي.",
+          "photoCaption": "صورة أرشيفية من 12 نوفمبر 2026. برادي تكاتشوك بزي فلوريدا بانثرز."
+        },
+        "zh-CN": {
+          "title": "布雷迪·特卡丘克在埃尔蒙特迎来NHL第600场比赛，独进两球",
+          "summary": "12月1日，佛罗里达美洲豹队在纽约州埃尔蒙特以6比3击败纽约岛人队。客队在2分46秒内连进三球。",
+          "body": "首节进行到9分51秒时，布雷迪·特卡丘克首开纪录。据NHL官方比赛记录，31秒后拉尔斯·埃勒将佛罗里达美洲豹队的领先优势扩大到两球。首节12分37秒，特卡丘克将塞思·琼斯的射门变线送入球门，比分变为3比0。\n\n马修·巴尔扎尔先为岛人队扳回一球，卡尔·里奇再利用人数优势得分，将比分追至2比3。第二节，阿龙·埃克布拉德和卡特·维尔海吉在38秒内相继破门，客队再次领先三球。",
+          "photoAlt": "布雷迪·特卡丘克身穿佛罗里达美洲豹队的红色球衣，手持球杆站在冰面上。",
+          "photoCaption": "资料照片，摄于2026年11月12日。布雷迪·特卡丘克身穿佛罗里达美洲豹队队服。"
+        },
+        "ru": {
+          "title": "Брэди Ткачук оформил дубль в Элмонте в своём 600-м матче в НХЛ",
+          "summary": "1 декабря в Элмонте, штат Нью-Йорк, «Флорида Пантерз» обыграла «Нью-Йорк Айлендерс» со счётом 6:3. Первые три шайбы гости забросили за две минуты и 46 секунд.",
+          "body": "Брэди Ткачук открыл счёт на отметке 9:51 первого периода. Согласно протоколу НХЛ, через 31 секунду Ларс Эллер удвоил преимущество «Флориды». На отметке 12:37 Ткачук подправил шайбу после броска Сета Джонса и сделал счёт 3:0.\n\nМэтью Барзал, а затем Кэл Ричи, реализовавший большинство, сократили отставание «Айлендерс» до 2:3. Во втором периоде Аарон Экблад и Картер Верхаге забили с интервалом в 38 секунд и вернули гостям преимущество в три шайбы.",
+          "photoAlt": "Брэди Ткачук с клюшкой на льду в красной форме «Флорида Пантерз».",
+          "photoCaption": "Архивное фото от 12 ноября 2026 года. Брэди Ткачук в форме «Флорида Пантерз»."
+        },
+        "ko": {
+          "title": "브레이디 커척, 엘몬트에서 NHL 통산 600번째 경기 맞아 두 골",
+          "summary": "플로리다 팬서스가 12월 1일 뉴욕주 엘몬트에서 뉴욕 아일런더스를 6대 3으로 꺾었다. 플로리다는 첫 골부터 세 번째 골까지 2분 46초밖에 걸리지 않았다.",
+          "body": "브레이디 커척이 1피리어드 9분 51초에 선제골을 넣었다. NHL 공식 기록에 따르면 31초 뒤 라르스 엘러가 플로리다 팬서스의 추가골을 터뜨렸다. 커척은 12분 37초에 세스 존스의 슛 방향을 바꿔 3대 0을 만들었다.\n\n아일런더스는 매슈 바잘의 득점에 이어 칼 리치가 파워플레이에서 골을 넣으며 2대 3으로 따라붙었다. 그러나 2피리어드에 에런 에크블라드와 카터 버헤이기가 38초 간격으로 득점해 원정팀이 다시 세 골 차로 앞섰다.",
+          "photoAlt": "플로리다 팬서스의 빨간 유니폼을 입고 스틱을 든 채 빙판에 서 있는 브레이디 커척.",
+          "photoCaption": "2026년 11월 12일 자료 사진. 플로리다 팬서스 유니폼을 입은 브레이디 커척."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "fidji-vatulele-secheresse-eau-ecole-decembre-2026",
+      "title": "Aux Fidji, des familles de Vatulele vont chercher leur eau dans un autre village",
+      "category": "Fidji",
+      "summary": "Sur l’île de Vatulele, la baisse des réserves d’eau de pluie oblige des habitants à rationner l’eau. L’école primaire locale a fermé, selon un reportage de Reuters publié le 2 décembre.",
+      "body": "Aux Fidji, Vilisi Jackson a raconté à Reuters que sa famille transportait l’eau en brouette depuis un village situé à environ deux kilomètres. À Vatulele, la pénurie dure depuis près de trois mois, selon son témoignage. L’achat d’eau en bouteille sur l’île principale représente une dépense supplémentaire.\n\nLe service météorologique fidjien a indiqué à Reuters que le gouvernement acheminait de l’eau par bateau vers plusieurs îles, dont Vatulele. Les Fidji ont déclaré l’état de catastrophe nationale le 18 novembre. Le ministère de l’Éducation a ensuite demandé aux écoles de fermer aux élèves du 30 novembre au 4 décembre.",
+      "photo": {
+        "subject": "Vatulele",
+        "context": "Fidji",
+        "alt": "La mer et les vagues devant la côte boisée de Vatulele, aux Fidji.",
+        "caption": "Archive du 4 avril 2008. La pointe sud de Vatulele, aux Fidji, vue du sud-ouest.",
+        "capturedOn": "2008-04-04",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Tip_Vatulele%2C_Fiji_-_from_SW_-_panoramio.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Southern_Tip_Vatulele%2C_Fiji_-_from_SW_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "credit": "catlin.wolfard",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/environment/pacific-islands-drought-deepens-el-nino-pushes-island-communities-brink-2026-12-02/",
+          "publishedAt": "2026-12-02T02:03:00Z"
+        },
+        {
+          "name": "Gouvernement des Fidji",
+          "url": "https://www.fiji.gov.fj/fiji-declares-national-state-of-disaster-as-el-nino-drought-reaches-crisis-level/",
+          "publishedAt": "2026-11-18"
+        },
+        {
+          "name": "The Fiji Times",
+          "url": "https://www.fijitimes.com.fj/all-schools-to-close-on-friday-as-el-nino-drought-worsens/",
+          "publishedAt": "2026-11-24"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "In Fiji, families on Vatulele fetch water from another village",
+          "summary": "Dwindling rainwater reserves are forcing residents of Vatulele to ration water. The local primary school has closed, according to a Reuters report published on December 2.",
+          "body": "In Fiji, Vilisi Jackson told Reuters that her family was hauling water by wheelbarrow from a village about two kilometres away. She said the shortage on Vatulele had lasted nearly three months. Buying bottled water from the main island adds to household expenses.\n\nFiji’s meteorological service told Reuters that the government was shipping water to several islands, including Vatulele. Fiji declared a national state of disaster on November 18. The Education Ministry subsequently directed schools to close to students from November 30 through December 4.",
+          "photoAlt": "Sea and breaking waves off the wooded coast of Vatulele in Fiji.",
+          "photoCaption": "Archive photo, April 4, 2008. The southern tip of Vatulele, Fiji, seen from the southwest."
+        },
+        "es": {
+          "title": "Familias de Vatulele, en Fiyi, van a buscar agua a otra aldea",
+          "summary": "La caída de las reservas de agua de lluvia obliga a los habitantes de Vatulele a racionar el agua. La escuela primaria local ha cerrado, según un reportaje de Reuters publicado el 2 de diciembre.",
+          "body": "En Fiyi, Vilisi Jackson contó a Reuters que su familia transportaba agua en carretilla desde una aldea situada a unos dos kilómetros. Según su testimonio, la escasez en Vatulele dura desde hace casi tres meses. Comprar agua embotellada en la isla principal supone un gasto adicional.\n\nEl servicio meteorológico de Fiyi indicó a Reuters que el Gobierno enviaba agua por barco a varias islas, entre ellas Vatulele. Fiyi declaró el estado de desastre nacional el 18 de noviembre. El Ministerio de Educación dispuso después que las escuelas permanecieran cerradas al alumnado del 30 de noviembre al 4 de diciembre.",
+          "photoAlt": "El mar y las olas frente a la costa arbolada de Vatulele, en Fiyi.",
+          "photoCaption": "Foto de archivo del 4 de abril de 2008. El extremo sur de Vatulele, en Fiyi, visto desde el suroeste."
+        },
+        "ar": {
+          "title": "عائلات في جزيرة فاتوليلي الفيجية تجلب المياه من قرية أخرى",
+          "summary": "يدفع تراجع مخزون مياه الأمطار سكاناً في جزيرة فاتوليلي إلى تقنين الاستهلاك. وأغلقت المدرسة الابتدائية المحلية أبوابها، بحسب تقرير نشرته رويترز في 2 ديسمبر.",
+          "body": "في فيجي، قالت فيليسي جاكسون لرويترز إن أسرتها تنقل المياه بعربة يدوية من قرية تبعد نحو كيلومترين. وأضافت أن نقص المياه في فاتوليلي مستمر منذ قرابة ثلاثة أشهر. ويمثل شراء المياه المعبأة من الجزيرة الرئيسية عبئاً مالياً إضافياً.\n\nوأبلغت هيئة الأرصاد الجوية في فيجي رويترز بأن الحكومة تنقل المياه بالسفن إلى عدة جزر بينها فاتوليلي. وأعلنت فيجي حالة كارثة وطنية في 18 نوفمبر. ثم وجّهت وزارة التعليم المدارس إلى إغلاق أبوابها أمام الطلاب من 30 نوفمبر إلى 4 ديسمبر.",
+          "photoAlt": "البحر والأمواج أمام ساحل فاتوليلي المشجّر في فيجي.",
+          "photoCaption": "صورة أرشيفية من 4 أبريل 2008. الطرف الجنوبي لجزيرة فاتوليلي في فيجي كما يبدو من جهة الجنوب الغربي."
+        },
+        "zh-CN": {
+          "title": "斐济瓦图莱莱岛居民到邻村取水",
+          "summary": "雨水储备不断减少，斐济瓦图莱莱岛部分居民不得不节约用水。据路透社12月2日刊发的报道，当地小学已经停课。",
+          "body": "斐济居民维利西·杰克逊告诉路透社，她的家人用独轮手推车从约两公里外的一个村庄运水。她说，瓦图莱莱岛缺水已持续近三个月。从主岛购买瓶装水也给家庭增添了开支。\n\n斐济气象部门向路透社表示，政府正在用船向包括瓦图莱莱岛在内的多个岛屿运水。斐济于11月18日宣布进入全国灾害状态。教育部随后要求各校从11月30日至12月4日暂停学生到校。",
+          "photoAlt": "斐济瓦图莱莱岛林木覆盖的海岸外，海浪拍打着岸边。",
+          "photoCaption": "资料照片，摄于2008年4月4日。从西南方向看斐济瓦图莱莱岛的南端。"
+        },
+        "ru": {
+          "title": "На фиджийском острове Ватулеле семьи ходят за водой в соседнюю деревню",
+          "summary": "Запасы дождевой воды на Ватулеле истощаются, и жители вынуждены ограничивать её расход. Местная начальная школа закрылась, сообщило агентство Reuters в репортаже от 2 декабря.",
+          "body": "Жительница Фиджи Вилиси Джексон рассказала Reuters, что её семья возит воду на тачке из деревни примерно в двух километрах от дома. По её словам, нехватка воды на Ватулеле ощущается уже почти три месяца. Покупка бутилированной воды с главного острова оборачивается дополнительными расходами.\n\nМетеорологическая служба Фиджи сообщила Reuters, что правительство доставляет воду морем на несколько островов, в том числе на Ватулеле. 18 ноября власти Фиджи объявили режим национального бедствия. Затем министерство образования распорядилось закрыть школы для учеников с 30 ноября по 4 декабря.",
+          "photoAlt": "Море и прибой у лесистого побережья фиджийского острова Ватулеле.",
+          "photoCaption": "Архивное фото от 4 апреля 2008 года. Южная оконечность острова Ватулеле на Фиджи, вид с юго-запада."
+        },
+        "ko": {
+          "title": "피지 바툴렐레섬 주민들, 이웃 마을까지 가서 물 길어 와",
+          "summary": "피지 바툴렐레섬에서는 모아 둔 빗물이 줄면서 주민들이 물을 아껴 쓰고 있다. 로이터가 12월 2일 보도한 바에 따르면 현지 초등학교도 문을 닫았다.",
+          "body": "피지 주민 빌리시 잭슨은 로이터에 가족들이 약 2킬로미터 떨어진 마을에서 손수레로 물을 실어 온다고 말했다. 잭슨에 따르면 바툴렐레의 물 부족은 거의 석 달째다. 본섬에서 생수를 사 오는 일도 가계에 추가 부담이 된다.\n\n피지 기상 당국은 정부가 바툴렐레를 포함한 여러 섬에 배로 물을 공급하고 있다고 로이터에 밝혔다. 피지는 11월 18일 국가재난사태를 선포했다. 이후 교육부는 11월 30일부터 12월 4일까지 학생들의 등교를 중단하도록 각 학교에 지시했다.",
+          "photoAlt": "피지 바툴렐레의 나무가 우거진 해안 앞바다와 부서지는 파도.",
+          "photoCaption": "2008년 4월 4일 자료 사진. 남서쪽에서 바라본 피지 바툴렐레섬 남단."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
