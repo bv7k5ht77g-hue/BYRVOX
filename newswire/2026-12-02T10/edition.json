@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-02T10",
+  "articles": [
+    {
+      "eventKey": "californie-pluie-records-los-angeles-oxnard-camarillo-decembre-2026",
+      "title": "En Californie, trois records de pluie du 1er décembre tombent après 101 ans",
+      "summary": "Le centre de Los Angeles, Camarillo et Oxnard ont dépassé des marques établies en 1925. Les relevés provisoires atteignaient déjà environ 120 mm dans deux stations du comté de Ventura.",
+      "body": "Dans son bulletin du mardi 1er décembre au soir, le National Weather Service relevait 2,93 pouces de pluie, soit environ 74 mm, dans le centre de Los Angeles. Le précédent record pour cette date était de 1,40 pouce. Au large de la Californie, le satellite Aqua de la NASA a photographié la tempête le même jour.\n\nLe contraste est encore plus marqué dans le comté de Ventura. Camarillo totalisait 4,74 pouces et la station du service météorologique à Oxnard, 4,78 pouces, contre un ancien record de 2,03 pouces dans chacune des deux stations. Selon CBS Los Angeles, la pluie continuait par endroits au moment du relevé. Ces chiffres provisoires concernent le 1er décembre dans chaque station.",
+      "category": "États-Unis",
+      "sources": [
+        {
+          "name": "National Weather Service Los Angeles/Oxnard",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=RERLOX&e=202612020257",
+          "publishedAt": "2026-12-02T02:57:00Z"
+        },
+        {
+          "name": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/here-are-the-rainfall-totals-for-los-angeles-and-ventura-counties/",
+          "publishedAt": "2026-12-01T20:05:00-08:00"
+        }
+      ],
+      "photo": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:December_2026_California_winter_storm_2026-12-01_2325Z.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/December_2026_California_winter_storm_2026-12-01_2325Z.jpg/1280px-December_2026_California_winter_storm_2026-12-01_2325Z.jpg",
+        "subject": "tempête",
+        "context": "Californie",
+        "capturedOn": "2026-12-01",
+        "credit": "NASA, Aqua/MODIS",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+        "alt": "Une bande de nuages s’enroule au large de la Californie.",
+        "caption": "La tempête au large de la Californie, photographiée le 1er décembre 2026 par le capteur MODIS du satellite Aqua de la NASA."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Three California rainfall records for December 1 fall after 101 years",
+          "summary": "Downtown Los Angeles, Camarillo and Oxnard surpassed marks set in 1925. Preliminary readings at two Ventura County stations had already reached roughly 120 mm.",
+          "body": "In its bulletin on the evening of Tuesday, December 1, the National Weather Service reported 2.93 inches of rain, about 74 mm, in downtown Los Angeles. The previous record for that date was 1.40 inches. NASA’s Aqua satellite photographed the storm off California the same day.\n\nThe difference was even greater in Ventura County. Camarillo recorded 4.74 inches and the weather service station in Oxnard 4.78 inches, against a previous record of 2.03 inches at each site. CBS Los Angeles reported that rain was still falling in places when the readings were taken. These preliminary figures are specific to December 1 at each station.",
+          "photoAlt": "A band of clouds curls off the California coast.",
+          "photoCaption": "The storm off California on December 1, 2026, photographed by the MODIS instrument aboard NASA’s Aqua satellite."
+        },
+        "es": {
+          "title": "Tres récords de lluvia para el 1 de diciembre caen en California tras 101 años",
+          "summary": "El centro de Los Ángeles, Camarillo y Oxnard superaron marcas de 1925. Los registros provisionales ya rondaban los 120 mm en dos estaciones del condado de Ventura.",
+          "body": "En su boletín de la tarde del martes 1 de diciembre, el Servicio Meteorológico Nacional registró 2,93 pulgadas de lluvia, unos 74 mm, en el centro de Los Ángeles. El récord anterior para esa fecha era de 1,40 pulgadas. El satélite Aqua de la NASA fotografió la tormenta frente a California ese mismo día.\n\nLa diferencia fue mayor en el condado de Ventura. Camarillo acumulaba 4,74 pulgadas y la estación del servicio meteorológico en Oxnard, 4,78, frente al récord anterior de 2,03 pulgadas en cada estación. Según CBS Los Angeles, aún llovía en algunos lugares cuando se tomaron las mediciones. Estas cifras provisionales corresponden al 1 de diciembre en cada estación.",
+          "photoAlt": "Una banda de nubes forma una espiral frente a la costa de California.",
+          "photoCaption": "Tormenta frente a California, fotografiada el 1 de diciembre de 2026 por el instrumento MODIS del satélite Aqua de la NASA."
+        },
+        "ar": {
+          "title": "تحطّم ثلاثة أرقام قياسية لأمطار الأول من ديسمبر في كاليفورنيا بعد ١٠١ عام",
+          "summary": "تجاوز وسط لوس أنجلوس وكاماريو وأوكسنارد مستويات سُجلت عام ١٩٢٥. وبلغت القراءات الأولية نحو ١٢٠ مليمتراً في محطتين بمقاطعة فينتورا.",
+          "body": "أفادت هيئة الأرصاد الجوية الوطنية في نشرتها مساء الثلاثاء الأول من ديسمبر بأن وسط لوس أنجلوس شهد هطول ٢٫٩٣ بوصة من المطر، أي نحو ٧٤ مليمتراً. وكان الرقم القياسي السابق لهذا التاريخ ١٫٤٠ بوصة. وفي اليوم نفسه صوّر القمر الصناعي أكوا التابع لناسا العاصفة قبالة سواحل كاليفورنيا.\n\nوكان الفارق أكبر في مقاطعة فينتورا. فقد بلغ الهطول ٤٫٧٤ بوصة في كاماريو و٤٫٧٨ بوصة في محطة الأرصاد في أوكسنارد، مقابل رقم قياسي سابق قدره ٢٫٠٣ بوصة في كل منهما. وذكرت قناة CBS Los Angeles أن المطر كان لا يزال يهطل في بعض المناطق وقت القياس. وتخص الأرقام الأولية يوم الأول من ديسمبر في كل محطة.",
+          "photoAlt": "شريط من السحب يلتف قبالة ساحل كاليفورنيا.",
+          "photoCaption": "العاصفة قبالة كاليفورنيا في الأول من ديسمبر ٢٠٢٦ بعدسة جهاز موديس على متن القمر الصناعي أكوا التابع لناسا."
+        },
+        "zh-CN": {
+          "title": "加州三地打破保持101年的12月1日降雨纪录",
+          "summary": "洛杉矶市中心、卡马里奥和奥克斯纳德均超过1925年创下的纪录。文图拉县两个测站的初步雨量都已达到约120毫米。",
+          "body": "美国国家气象局在12月1日星期二晚间的通报中说，洛杉矶市中心录得2.93英寸降雨，约合74毫米；此前当地12月1日的纪录为1.40英寸。美国国家航空航天局的“水”卫星当天拍下了加州近海的风暴。\n\n文图拉县的新旧纪录差距更大。卡马里奥录得4.74英寸，奥克斯纳德的气象局测站录得4.78英寸，两地此前的纪录均为2.03英寸。据CBS洛杉矶台报道，统计时部分地区仍在下雨。这些初步数据比较的是各站历年12月1日的降雨量。",
+          "photoAlt": "一道云带在加州近海盘旋。",
+          "photoCaption": "2026年12月1日，美国国家航空航天局“水”卫星上的MODIS仪器拍摄的加州近海风暴。"
+        },
+        "ru": {
+          "title": "В Калифорнии спустя 101 год побиты три рекорда осадков для 1 декабря",
+          "summary": "В центре Лос-Анджелеса, Камарильо и Окснарде превышены показатели 1925 года. На двух станциях округа Вентура предварительная сумма осадков уже достигла примерно 120 мм.",
+          "body": "Вечером во вторник, 1 декабря, Национальная метеослужба США сообщила, что в центре Лос-Анджелеса выпало 2,93 дюйма осадков, или около 74 мм. Прежний рекорд для этой даты составлял 1,40 дюйма. В тот же день спутник НАСА Aqua сфотографировал шторм у берегов Калифорнии.\n\nВ округе Вентура разрыв оказался ещё больше. В Камарильо зарегистрировали 4,74 дюйма, а на станции метеослужбы в Окснарде — 4,78 дюйма. Предыдущий рекорд на каждой из этих станций составлял 2,03 дюйма. По данным CBS Los Angeles, на момент замеров местами продолжался дождь. Предварительные показатели относятся именно к 1 декабря на каждой станции.",
+          "photoAlt": "Облачная полоса закручивается у побережья Калифорнии.",
+          "photoCaption": "Шторм у берегов Калифорнии, снятый 1 декабря 2026 года прибором MODIS на спутнике НАСА Aqua."
+        },
+        "ko": {
+          "title": "캘리포니아 세 곳, 101년 만에 12월 1일 강수량 기록 경신",
+          "summary": "로스앤젤레스 도심과 캐머릴로, 옥스나드에서 1925년 기록을 넘어섰다. 벤투라 카운티의 두 관측소에서는 잠정 강수량이 이미 약 120㎜에 달했다.",
+          "body": "미 국립기상청은 12월 1일 화요일 저녁 발표에서 로스앤젤레스 도심에 2.93인치, 약 74㎜의 비가 내렸다고 밝혔다. 이 날짜의 종전 기록은 1.40인치였다. 같은 날 미 항공우주국(NASA)의 아쿠아 위성이 캘리포니아 앞바다의 폭풍을 촬영했다.\n\n벤투라 카운티에서는 차이가 더 컸다. 캐머릴로에는 4.74인치, 옥스나드 기상청 관측소에는 4.78인치가 내렸다. 두 곳의 종전 기록은 각각 2.03인치였다. CBS 로스앤젤레스에 따르면 집계 당시 일부 지역에는 여전히 비가 내리고 있었다. 이 잠정치는 관측소별 역대 12월 1일 강수량을 비교한 수치다.",
+          "photoAlt": "캘리포니아 앞바다에서 구름띠가 소용돌이치고 있다.",
+          "photoCaption": "2026년 12월 1일 NASA 아쿠아 위성에 탑재된 MODIS 관측기가 촬영한 캘리포니아 앞바다의 폭풍."
+        }
+      }
+    },
+    {
+      "eventKey": "mexique-remesas-octobre-six-milliards-2026",
+      "title": "Le Mexique reçoit plus de six milliards de dollars de transferts de fonds en octobre",
+      "summary": "Les envois de fonds des migrants vers le Mexique ont atteint 6,069 milliards de dollars américains en octobre, en hausse de 6,3 % par rapport au même mois de 2025.",
+      "body": "Les données de Banco de México publiées le 1er décembre placent octobre au troisième rang des mois les plus élevés pour les transferts de fonds reçus de l’étranger. Selon la comparaison de BBVA Research, seuls juin et août 2024 avaient fait mieux, avec respectivement 6,226 et 6,110 milliards de dollars.\n\nDe janvier à octobre, le Mexique a reçu 53,255 milliards de dollars, soit 2,6 % de plus que sur les dix premiers mois de 2025, rapporte El País. Cette progression sur dix mois est donc moins rapide que celle du seul mois d’octobre. Le musée de Banco de México, à Mexico, occupe le bâtiment historique de l’institution qui publie ces statistiques.",
+      "category": "Économie",
+      "sources": [
+        {
+          "name": "Banco de México — CE81",
+          "url": "https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?accion=consultarCuadro&idCuadro=CE81&locale=es",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "BBVA Research",
+          "url": "https://www.bbvaresearch.com/publicaciones/mexico-remesas-vuelven-a-superar-los-6000-md-crecieron-63-en-octubre/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "El País México",
+          "url": "https://elpais.com/mexico/economia/2026-12-01/las-remesas-a-mexico-alcanzan-su-mayor-nivel-en-dos-anos-y-acumulan-53255-millones-de-dolares.html",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "photo": {
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banco_de_M%C3%A9xico_31_de_Octubre_de_2025_03.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Banco_de_M%C3%A9xico_31_de_Octubre_de_2025_03.jpg/1280px-Banco_de_M%C3%A9xico_31_de_Octubre_de_2025_03.jpg",
+        "subject": "musée de Banco de México",
+        "context": "Mexico",
+        "capturedOn": "2025-10-31",
+        "credit": "WendyAvilesR",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façade en pierre du musée de Banco de México à un carrefour de Mexico.",
+        "caption": "Archive du 31 octobre 2025. Le musée de Banco de México, dans le centre de Mexico."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Mexico received more than $6 billion in remittances in October",
+          "summary": "Migrants sent US$6.069 billion to Mexico in October, up 6.3% from the same month in 2025.",
+          "body": "Banco de México figures released on December 1 place October third among all months for remittances received from abroad. According to a comparison by BBVA Research, only June and August 2024 had higher totals, at $6.226 billion and $6.110 billion respectively.\n\nFrom January through October, Mexico received $53.255 billion, up 2.6% from the first ten months of 2025, El País reported. Growth over the ten-month period was therefore slower than October’s year-on-year increase. In Mexico City, the Banco de México museum occupies the historic building of the institution that publishes the figures.",
+          "photoAlt": "The stone façade of the Banco de México museum at an intersection in Mexico City.",
+          "photoCaption": "Archive photo, October 31, 2025. The Banco de México museum in central Mexico City."
+        },
+        "es": {
+          "title": "México recibió más de 6.000 millones de dólares en remesas en octubre",
+          "summary": "Los migrantes enviaron a México 6.069 millones de dólares estadounidenses en octubre, un 6,3 % más que en el mismo mes de 2025.",
+          "body": "Las cifras del Banco de México publicadas el 1 de diciembre sitúan a octubre como el tercer mes con mayores ingresos por remesas del exterior. Según la comparación de BBVA Research, solo junio y agosto de 2024 registraron cifras superiores, con 6.226 y 6.110 millones de dólares, respectivamente.\n\nEntre enero y octubre México recibió 53.255 millones de dólares, un 2,6 % más que en los primeros diez meses de 2025, informó El País. El crecimiento en el periodo de diez meses fue, por tanto, menor que el aumento interanual de octubre. En la Ciudad de México, el Museo Banco de México ocupa el edificio histórico de la institución que publica estas estadísticas.",
+          "photoAlt": "Fachada de piedra del Museo Banco de México en un cruce de la Ciudad de México.",
+          "photoCaption": "Foto de archivo del 31 de octubre de 2025. Museo Banco de México, en el centro de la Ciudad de México."
+        },
+        "ar": {
+          "title": "المكسيك تتلقى تحويلات مالية تتجاوز ستة مليارات دولار في أكتوبر",
+          "summary": "بلغت تحويلات المهاجرين إلى المكسيك ٦٫٠٦٩ مليارات دولار أميركي في أكتوبر، بزيادة ٦٫٣٪ عن الشهر نفسه من ٢٠٢٥.",
+          "body": "تضع بيانات بنك المكسيك المنشورة في الأول من ديسمبر شهر أكتوبر في المرتبة الثالثة بين أعلى الشهور من حيث التحويلات الواردة من الخارج. ووفق مقارنة أجرتها مؤسسة BBVA Research، لم تتجاوز هذا المستوى سوى تحويلات يونيو وأغسطس ٢٠٢٤، وبلغت ٦٫٢٢٦ و٦٫١١٠ مليارات دولار على التوالي.\n\nومن يناير إلى أكتوبر تلقت المكسيك ٥٣٫٢٥٥ مليار دولار، بزيادة ٢٫٦٪ عن الأشهر العشرة الأولى من ٢٠٢٥، بحسب صحيفة إل باييس. وبذلك كان نمو التحويلات خلال الأشهر العشرة أبطأ من الزيادة السنوية المسجلة في أكتوبر وحده. وفي مدينة مكسيكو يشغل متحف بنك المكسيك المبنى التاريخي للمؤسسة التي تنشر هذه الإحصاءات.",
+          "photoAlt": "الواجهة الحجرية لمتحف بنك المكسيك عند تقاطع في مدينة مكسيكو.",
+          "photoCaption": "صورة أرشيفية من ٣١ أكتوبر ٢٠٢٥. متحف بنك المكسيك في وسط مدينة مكسيكو."
+        },
+        "zh-CN": {
+          "title": "墨西哥10月收到逾60亿美元侨汇",
+          "summary": "10月，移民向墨西哥汇入60.69亿美元，比2025年同月增长6.3%。",
+          "body": "墨西哥央行12月1日公布的数据显示，10月的境外侨汇收入在历月中排名第三。据BBVA研究部门比较，只有2024年6月和8月高于这一水平，当时分别为62.26亿美元和61.10亿美元。\n\n据《国家报》报道，1至10月墨西哥共收到532.55亿美元侨汇，比2025年前十个月增长2.6%。因此，前十个月的累计增速低于10月单月的同比增速。在墨西哥城，墨西哥央行博物馆设在这家统计发布机构的历史建筑内。",
+          "photoAlt": "墨西哥城一处路口旁，墨西哥央行博物馆的石质外立面。",
+          "photoCaption": "资料照片，摄于2025年10月31日。墨西哥城市中心的墨西哥央行博物馆。"
+        },
+        "ru": {
+          "title": "В октябре Мексика получила более шести миллиардов долларов денежных переводов",
+          "summary": "В октябре мигранты перечислили в Мексику 6,069 млрд долларов США, на 6,3% больше, чем в том же месяце 2025 года.",
+          "body": "По данным Банка Мексики, опубликованным 1 декабря, октябрь занял третье место среди всех месяцев по объёму переводов из-за рубежа. По расчётам BBVA Research, более высокие суммы поступили только в июне и августе 2024 года — 6,226 и 6,110 млрд долларов соответственно.\n\nС января по октябрь Мексика получила 53,255 млрд долларов, что на 2,6% больше, чем за первые десять месяцев 2025 года, сообщает El País. Таким образом, за десять месяцев переводы росли медленнее, чем в отдельно взятом октябре в годовом выражении. Музей Банка Мексики в Мехико расположен в историческом здании учреждения, публикующего эту статистику.",
+          "photoAlt": "Каменный фасад музея Банка Мексики на перекрёстке в Мехико.",
+          "photoCaption": "Архивный снимок от 31 октября 2025 года. Музей Банка Мексики в центре Мехико."
+        },
+        "ko": {
+          "title": "멕시코, 10월 해외 송금 유입액 60억 달러 넘어",
+          "summary": "10월 이주민들이 멕시코로 보낸 돈은 60억 6,900만 미국 달러로, 2025년 같은 달보다 6.3% 늘었다.",
+          "body": "멕시코 중앙은행이 12월 1일 발표한 자료에 따르면 10월 해외 송금 유입액은 역대 월간 기준 세 번째였다. BBVA 리서치의 비교에 따르면 이를 웃돈 달은 2024년 6월과 8월뿐이었다. 두 달의 유입액은 각각 62억 2,600만 달러와 61억 1,000만 달러였다.\n\n엘파이스에 따르면 1월부터 10월까지 멕시코가 받은 송금은 532억 5,500만 달러로, 2025년 같은 기간보다 2.6% 늘었다. 열 달간의 증가율은 10월 한 달의 전년 동월 대비 증가율보다 낮았다. 멕시코시티의 멕시코 중앙은행 박물관은 이 통계를 발표하는 중앙은행의 역사적인 건물에 자리하고 있다.",
+          "photoAlt": "멕시코시티 교차로에 있는 멕시코 중앙은행 박물관의 석조 외벽.",
+          "photoCaption": "2025년 10월 31일 자료 사진. 멕시코시티 도심에 있는 멕시코 중앙은행 박물관."
+        }
+      }
+    }
+  ]
+}
