@@ -154,15 +154,32 @@
         },
         "checkedAt": "2026-12-01T23:24:51.582094+00:00"
       }
+    ],
+    "46720771995/7": [
+      {
+        "status": "publishing",
+        "regions": [],
+        "obstacles": [],
+        "results": [
+          {
+            "rank": 1,
+            "status": "recorded",
+            "id": "michael-caine-alfie-batman-mort-93-ans-2026",
+            "verified": false
+          }
+        ],
+        "observed": {},
+        "checkedAt": "2026-12-02T04:11:25.802108+00:00"
+      }
     ]
   },
-  "status": "blocked",
+  "status": "publishing",
   "counts": {
     "newlyPublished": 0,
     "verifiedPublic": 0,
     "publishedReceipts": 0,
     "duplicates": 0,
-    "recorded": 0,
+    "recorded": 1,
     "pausedCount": 0,
     "noEntry": 0
   },
