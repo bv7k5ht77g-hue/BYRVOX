@@ -108,9 +108,33 @@ def get_manifest(directory, hour):
     return data
 
 
+def validate_delivery_manifest(manifest, hour):
+    """Check the CMS envelope before approving or reusing a delivery."""
+    if set(manifest) - {'hour', 'articles', 'settingsVersion'} or manifest.get('hour') != hour:
+        raise ApprovalError('manifest_envelope_invalid')
+    if 'settingsVersion' in manifest:
+        version = manifest['settingsVersion']
+        if type(version) is not int or not 0 <= version <= 2147483646:
+            raise ApprovalError('manifest_settings_version_invalid')
+    articles = manifest.get('articles')
+    if not isinstance(articles, list) or not 1 <= len(articles) <= 15:
+        raise ApprovalError('manifest_article_count_invalid')
+    seen = set()
+    for article in articles:
+        event_key = article.get('eventKey') if isinstance(article, dict) else None
+        if not isinstance(event_key, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', event_key) or not 3 <= len(event_key) <= 130 or event_key in seen:
+            raise ApprovalError('manifest_article_id_invalid')
+        seen.add(event_key)
+        translations = article.get('translations')
+        if not isinstance(translations, dict) or set(translations) - {'sw'} != LANGUAGES:
+            raise ApprovalError('manifest_active_languages_invalid')
+    return manifest
+
+
 def existing_edition(hour):
     edition_time(hour)
-    return get_manifest(directory_at(current_head())[1], hour)
+    manifest = get_manifest(directory_at(current_head())[1], hour)
+    return validate_delivery_manifest(manifest, hour) if manifest is not None else None
 
 
 def https_parts(value):
@@ -437,6 +461,7 @@ def approve_edition(hour, articles, *, origin, max_articles, before_commit=None,
         manifest = {'hour':hour,'articles':chosen}
         if settings_version is not None:
             manifest['settingsVersion'] = settings_version
+        validate_delivery_manifest(manifest, hour)
         files.append({'path':prefix+'edition.json','mode':'100644','type':'blob',
                       'content':json.dumps(manifest, ensure_ascii=False, indent=2)+'\n'})
         if before_commit:
