@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-02T09",
+  "articles": [
+    {
+      "eventKey": "virginie-reagan-national-report-reprise-vols-armee-decembre-2026",
+      "title": "Près de Washington, l’armée reporte la reprise de ses vols d’entraînement en hélicoptère",
+      "summary": "L’armée américaine avait prévu de reprendre ces vols en décembre autour de l’aéroport Reagan National, à Arlington, en Virginie. Elle a informé des élus du Congrès que ce calendrier était repoussé.",
+      "body": "Les hélicoptères de l’armée de terre américaine ne reprendront pas en décembre leurs vols d’entraînement autour de Reagan National. Le sénateur Jerry Moran a confirmé le report le 1er décembre. Selon Reuters, le responsable de l’aviation civile américaine a indiqué au Congrès que son agence n’avait pas encore reçu de demande formelle de reprise.\n\nCes vols avaient été suspendus après la collision du 29 janvier 2025 entre un avion régional et un hélicoptère militaire, qui avait fait 67 morts. Deux jours plus tard, Todd Inman et Chihoon Shin, du NTSB, examinaient le site sur le Potomac. Moran demande que les mesures de sécurité recommandées soient mises en place avec l’accord de l’autorité fédérale de l’aviation avant toute reprise.",
+      "category": "États-Unis",
+      "sources": [
+        {
+          "name": "Sénateur Jerry Moran",
+          "url": "https://www.moran.senate.gov/public/index.cfm/news-releases?id=D8DF56CE-4318-485C-A5A5-EB8CF5C2C53F",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-army-agrees-delay-resumption-washington-area-helicopter-flights-2026-12-01/",
+          "publishedAt": "2026-12-01T18:19:00Z"
+        }
+      ],
+      "photo": {
+        "subject": "Todd Inman et Chihoon Shin",
+        "context": "NTSB",
+        "capturedOn": "2025-02-01",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NTSB_Board_Member_Todd_Inman_speaks_with_Chihoon_Shin_at_the_crash_site_of_the_Bombardier_CRJ700_and_Sikorsky_UH-60_Black_Hawk_mid-air_collision_on_the_Potomac_River_near_Reagan_National_Airport_on_1_February.png",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTSB_Board_Member_Todd_Inman_speaks_with_Chihoon_Shin_at_the_crash_site_of_the_Bombardier_CRJ700_and_Sikorsky_UH-60_Black_Hawk_mid-air_collision_on_the_Potomac_River_near_Reagan_National_Airport_on_1_February.png/1280px-NTSB_Board_Member_Todd_Inman_speaks_with_Chihoon_Shin_at_the_crash_site_of_the_Bombardier_CRJ700_and_Sikorsky_UH-60_Black_Hawk_mid-air_collision_on_the_Potomac_River_near_Reagan_National_Airport_on_1_February.png",
+        "credit": "National Transportation Safety Board",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+        "alt": "Todd Inman et Chihoon Shin, du NTSB, à bord d’une embarcation sur le Potomac.",
+        "caption": "Archive du 1er février 2025. Todd Inman et Chihoon Shin, du NTSB, examinent le site de la collision sur le Potomac, près de Reagan National."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "US Army postpones return of helicopter training flights near Washington",
+          "summary": "The Army had planned to resume the flights in December around Reagan National Airport in Arlington, Virginia. It has told members of Congress that the timetable has slipped.",
+          "body": "US Army helicopters will not resume training flights around Reagan National in December. Senator Jerry Moran confirmed the postponement on December 1. According to Reuters, the head of the Federal Aviation Administration told Congress that his agency had yet to receive a formal request to resume flights.\n\nThe flights were suspended after a regional airliner and a military helicopter collided on January 29, 2025, killing 67 people. Two days later, Todd Inman and Chihoon Shin of the National Transportation Safety Board (NTSB) surveyed the site on the Potomac. Moran wants the recommended safety measures in place with FAA approval before flights resume.",
+          "photoAlt": "Todd Inman and Chihoon Shin of the NTSB aboard a boat on the Potomac.",
+          "photoCaption": "Archive photo, February 1, 2025. Todd Inman and Chihoon Shin of the NTSB survey the collision site on the Potomac near Reagan National."
+        },
+        "es": {
+          "title": "El Ejército de EE. UU. aplaza la reanudación de los vuelos de entrenamiento en helicóptero cerca de Washington",
+          "summary": "El Ejército tenía previsto retomar estos vuelos en diciembre alrededor del aeropuerto Reagan National, en Arlington, Virginia. Ha comunicado el aplazamiento a miembros del Congreso.",
+          "body": "Los helicópteros del Ejército estadounidense no retomarán en diciembre los vuelos de entrenamiento en torno a Reagan National. El senador Jerry Moran confirmó el aplazamiento el 1 de diciembre. Según Reuters, el jefe de la Administración Federal de Aviación informó al Congreso de que su organismo aún no había recibido una solicitud formal para reanudar los vuelos.\n\nLos vuelos se suspendieron tras el choque entre un avión regional y un helicóptero militar que dejó 67 muertos el 29 de enero de 2025. Dos días después, Todd Inman y Chihoon Shin, de la Junta Nacional de Seguridad en el Transporte (NTSB), inspeccionaron el lugar en el río Potomac. Moran pide que se apliquen las medidas de seguridad recomendadas con la aprobación de la autoridad federal de aviación antes de retomar los vuelos.",
+          "photoAlt": "Todd Inman y Chihoon Shin, de la NTSB, en una embarcación en el Potomac.",
+          "photoCaption": "Archivo del 1 de febrero de 2025. Todd Inman y Chihoon Shin, de la NTSB, inspeccionan el lugar del choque en el Potomac, cerca de Reagan National."
+        },
+        "ar": {
+          "title": "الجيش الأميركي يؤجل استئناف رحلات التدريب بالمروحيات قرب واشنطن",
+          "summary": "كان الجيش يعتزم استئناف الرحلات في ديسمبر حول مطار ريغان الوطني في أرلينغتون بولاية فرجينيا، لكنه أبلغ أعضاء في الكونغرس بتأجيل الموعد.",
+          "body": "لن تستأنف مروحيات القوات البرية الأميركية رحلات التدريب حول مطار ريغان الوطني في ديسمبر. وأكد السناتور جيري موران التأجيل في الأول من ديسمبر. ووفقاً لرويترز، أبلغ رئيس إدارة الطيران الفدرالية الكونغرس بأن إدارته لم تتلق بعد طلباً رسمياً لاستئناف الرحلات.\n\nعُلّقت الرحلات بعد اصطدام طائرة ركاب إقليمية بمروحية عسكرية في ٢٩ يناير ٢٠٢٥، ما أسفر عن مقتل ٦٧ شخصاً. وبعد يومين، عاين تود إنمان وتشيهون شين من المجلس الوطني لسلامة النقل الموقع على نهر بوتوماك. ويطالب موران بتنفيذ تدابير السلامة الموصى بها بموافقة إدارة الطيران الفدرالية قبل استئناف الرحلات.",
+          "photoAlt": "تود إنمان وتشيهون شين من المجلس الوطني لسلامة النقل على متن قارب في نهر بوتوماك.",
+          "photoCaption": "صورة أرشيفية من ١ فبراير ٢٠٢٥. تود إنمان وتشيهون شين من المجلس الوطني لسلامة النقل يعاينان موقع الاصطدام على نهر بوتوماك قرب مطار ريغان الوطني."
+        },
+        "zh-CN": {
+          "title": "美军推迟恢复华盛顿附近的直升机训练飞行",
+          "summary": "美国陆军原计划于12月恢复在弗吉尼亚州阿灵顿里根国家机场周边的训练飞行，现已告知国会议员这一安排将推迟。",
+          "body": "美国陆军直升机不会在12月恢复里根国家机场周边的训练飞行。参议员杰里·莫兰于12月1日证实了这一消息。据路透社报道，美国联邦航空管理局局长向国会表示，该局尚未收到正式复飞申请。\n\n2025年1月29日，一架支线客机与一架军用直升机相撞，造成67人死亡。此后，相关训练飞行暂停。两天后，美国国家运输安全委员会的托德·英曼和奇洪·申前往波托马克河上的事故现场勘查。莫兰要求在联邦航空管理局批准下落实建议的安全措施，然后再恢复飞行。",
+          "photoAlt": "美国国家运输安全委员会的托德·英曼和奇洪·申乘船在波托马克河上勘查。",
+          "photoCaption": "资料照片，摄于2025年2月1日。美国国家运输安全委员会的托德·英曼和奇洪·申在里根国家机场附近的波托马克河上勘查相撞事故现场。"
+        },
+        "ru": {
+          "title": "Армия США отложила возобновление учебных полётов вертолётов под Вашингтоном",
+          "summary": "Армия планировала возобновить полёты в декабре у аэропорта имени Рональда Рейгана в Арлингтоне, штат Вирджиния. Военные уведомили членов Конгресса о переносе сроков.",
+          "body": "Учебные полёты вертолётов сухопутных войск США у аэропорта имени Рейгана в декабре не возобновятся. Сенатор Джерри Моран подтвердил перенос 1 декабря. По данным Reuters, глава Федерального управления гражданской авиации сообщил Конгрессу, что ведомство пока не получило официального запроса на возобновление полётов.\n\nПолёты приостановили после столкновения регионального пассажирского самолёта и военного вертолёта 29 января 2025 года, когда погибли 67 человек. Два дня спустя Тодд Инман и Чихун Шин из Национального совета по безопасности на транспорте (NTSB) осматривали место катастрофы на реке Потомак. Моран призывает до возобновления полётов внедрить рекомендованные меры безопасности с одобрения авиационного регулятора.",
+          "photoAlt": "Тодд Инман и Чихун Шин из NTSB на борту катера на Потомаке.",
+          "photoCaption": "Архивный снимок от 1 февраля 2025 года. Тодд Инман и Чихун Шин из NTSB обследуют место столкновения на Потомаке у аэропорта имени Рейгана."
+        },
+        "ko": {
+          "title": "미 육군, 워싱턴 인근 헬기 훈련 비행 재개 연기",
+          "summary": "미 육군은 12월 버지니아주 알링턴의 레이건 내셔널 공항 주변에서 비행을 재개할 예정이었으나 일정을 미룬다고 의원들에게 알렸다.",
+          "body": "미 육군 헬기는 12월에 레이건 내셔널 공항 주변에서 훈련 비행을 재개하지 않는다. 제리 모런 상원의원은 12월 1일 연기 사실을 확인했다. 로이터에 따르면 미 연방항공청장은 의회에서 비행 재개를 위한 공식 요청을 아직 받지 못했다고 밝혔다.\n\n훈련 비행은 2025년 1월 29일 지역 노선 여객기와 군용 헬기가 충돌해 67명이 숨진 뒤 중단됐다. 이틀 뒤 미 국가교통안전위원회(NTSB)의 토드 인먼과 치훈 신은 포토맥강의 사고 현장을 조사했다. 모런 의원은 연방항공청의 승인을 받아 권고된 안전 조치를 시행한 뒤 비행을 재개해야 한다고 밝혔다.",
+          "photoAlt": "NTSB의 토드 인먼과 치훈 신이 포토맥강에서 배에 타고 있다.",
+          "photoCaption": "2025년 2월 1일 자료 사진. NTSB의 토드 인먼과 치훈 신이 레이건 내셔널 공항 인근 포토맥강의 충돌 현장을 조사하고 있다."
+        }
+      }
+    },
+    {
+      "eventKey": "pakistan-inflation-prix-novembre-2026",
+      "title": "Au Pakistan, les prix augmentent de 9,7 % sur un an en novembre",
+      "summary": "La hausse annuelle des prix à la consommation dépasse 10 % en zone rurale. À l’échelle du pays, la progression d’un mois sur l’autre a ralenti.",
+      "body": "Au Pakistan, les prix à la consommation étaient en novembre supérieurs de 9,7 % à ceux de novembre 2025, après une hausse annuelle de 9,6 % en octobre. Les données publiées le 1er décembre par le Bureau pakistanais des statistiques montrent un écart entre les villes, où la hausse annuelle avoisine 9,3 %, et les zones rurales, où elle dépasse 10 %.\n\nLa comparaison avec le seul mois précédent donne une autre mesure du mouvement des prix. Ils ont augmenté de 0,5 % en novembre, contre 1,1 % en octobre, selon les chiffres également rapportés par Dawn. Le marché de fruits et légumes du secteur I-11, à Islamabad, illustre le commerce alimentaire urbain. L’indice national couvre aussi les dépenses non alimentaires et les achats des ménages ruraux.",
+      "category": "Économie",
+      "sources": [
+        {
+          "name": "Pakistan Bureau of Statistics",
+          "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-November-2026.pdf",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2048476",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40451681",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "marché de fruits et légumes du secteur I-11",
+        "context": "Islamabad",
+        "capturedOn": "2021-08-30",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:I-11_Sabze_Mande%2C_Islamabad.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/I-11_Sabze_Mande%2C_Islamabad.jpg/1280px-I-11_Sabze_Mande%2C_Islamabad.jpg",
+        "credit": "Pakieditor",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Des étals sous un auvent au marché de fruits et légumes du secteur I-11, à Islamabad.",
+        "caption": "Archive du 30 août 2021. Le marché de fruits et légumes du secteur I-11, à Islamabad, au Pakistan."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Pakistan’s consumer prices rise 9.7% year on year in November",
+          "summary": "Annual consumer price inflation exceeded 10% in rural areas. Nationwide, prices rose more slowly than in October on a month-to-month basis.",
+          "body": "Consumer prices in Pakistan were 9.7% higher in November than in November 2025, after an annual rise of 9.6% in October. Figures released on December 1 by the Pakistan Bureau of Statistics show a gap between cities, where annual inflation was about 9.3%, and rural areas, where it exceeded 10%.\n\nComparing prices with the previous month gives a different measure of the trend. Prices rose 0.5% in November, against 1.1% in October, according to figures also reported by Dawn. The fruit and vegetable market in Islamabad’s I-11 sector illustrates the urban food trade. The national index also covers non-food spending and rural household purchases.",
+          "photoAlt": "Stalls under an awning at the fruit and vegetable market in Islamabad’s I-11 sector.",
+          "photoCaption": "Archive photo, August 30, 2021. The fruit and vegetable market in Islamabad’s I-11 sector, Pakistan."
+        },
+        "es": {
+          "title": "Los precios al consumidor suben un 9,7 % interanual en noviembre en Pakistán",
+          "summary": "El aumento anual de los precios superó el 10 % en las zonas rurales. En todo el país, el ritmo mensual fue más lento que en octubre.",
+          "body": "Los precios al consumidor en Pakistán fueron en noviembre un 9,7 % superiores a los de noviembre de 2025, tras un alza interanual del 9,6 % en octubre. Los datos publicados el 1 de diciembre por la Oficina de Estadística de Pakistán muestran una diferencia entre las ciudades, donde el aumento anual rondó el 9,3 %, y las zonas rurales, donde superó el 10 %.\n\nLa comparación con el mes inmediatamente anterior ofrece otra medida de la evolución. Los precios subieron un 0,5 % en noviembre, frente al 1,1 % en octubre, según las cifras que también recoge Dawn. El mercado de frutas y verduras del sector I-11 de Islamabad ilustra el comercio urbano de alimentos. El índice nacional también incluye gastos no alimentarios y compras de los hogares rurales.",
+          "photoAlt": "Puestos bajo un toldo en el mercado de frutas y verduras del sector I-11 de Islamabad.",
+          "photoCaption": "Foto de archivo del 30 de agosto de 2021. Mercado de frutas y verduras del sector I-11 de Islamabad, Pakistán."
+        },
+        "ar": {
+          "title": "أسعار المستهلكين في باكستان ترتفع ٩٫٧٪ على أساس سنوي في نوفمبر",
+          "summary": "تجاوز ارتفاع الأسعار السنوي ١٠٪ في الريف، بينما تباطأت وتيرة الزيادة الشهرية على مستوى البلاد مقارنة بأكتوبر.",
+          "body": "ارتفعت أسعار المستهلكين في باكستان في نوفمبر بنسبة ٩٫٧٪ مقارنة بنوفمبر ٢٠٢٥، بعد زيادة سنوية قدرها ٩٫٦٪ في أكتوبر. وتظهر بيانات نشرها مكتب الإحصاء الباكستاني في الأول من ديسمبر فارقاً بين المدن، حيث قاربت الزيادة السنوية ٩٫٣٪، والمناطق الريفية، حيث تجاوزت ١٠٪.\n\nوتقدم المقارنة مع الشهر السابق مقياساً آخر لحركة الأسعار. فقد ارتفعت ٠٫٥٪ في نوفمبر مقابل ١٫١٪ في أكتوبر، وفق الأرقام التي أوردتها أيضاً صحيفة داون. وتقدم سوق الخضار والفواكه في القطاع I-11 بإسلام آباد مثالاً على تجارة الأغذية في المدن. ويشمل المؤشر الوطني كذلك الإنفاق على غير الأغذية ومشتريات الأسر الريفية.",
+          "photoAlt": "بسطات تحت مظلة في سوق الخضار والفواكه في القطاع I-11 بإسلام آباد.",
+          "photoCaption": "صورة أرشيفية من ٣٠ أغسطس ٢٠٢١. سوق الخضار والفواكه في القطاع I-11 في إسلام آباد بباكستان."
+        },
+        "zh-CN": {
+          "title": "巴基斯坦11月消费价格同比上涨9.7%",
+          "summary": "农村地区消费价格同比涨幅超过10%。从全国看，价格环比涨幅较10月收窄。",
+          "body": "巴基斯坦11月消费价格比2025年11月上涨9.7%，10月的同比涨幅为9.6%。巴基斯坦统计局12月1日公布的数据显示，城乡涨幅不同：城市消费价格同比上涨约9.3%，农村涨幅超过10%。\n\n与上一个月相比，物价走势呈现另一面。《黎明报》也报道了这组数据：11月消费价格环比上涨0.5%，低于10月的1.1%。伊斯兰堡I-11区的果蔬市场是城市食品交易的一个缩影。全国消费价格指数还涵盖非食品支出和农村家庭的采购。",
+          "photoAlt": "伊斯兰堡I-11区果蔬市场内，遮棚下排列着摊位。",
+          "photoCaption": "资料照片，摄于2021年8月30日。巴基斯坦伊斯兰堡I-11区的果蔬市场。"
+        },
+        "ru": {
+          "title": "В Пакистане потребительские цены в ноябре выросли на 9,7% за год",
+          "summary": "В сельской местности годовое подорожание превысило 10%. По стране в целом месячный рост цен замедлился по сравнению с октябрём.",
+          "body": "В ноябре потребительские цены в Пакистане были на 9,7% выше, чем в ноябре 2025 года. В октябре годовой прирост составлял 9,6%. По данным Бюро статистики Пакистана, опубликованным 1 декабря, в городах цены выросли примерно на 9,3% за год, а в сельской местности — более чем на 10%.\n\nСравнение с предыдущим месяцем даёт другую картину динамики цен. В ноябре они выросли на 0,5% против 1,1% в октябре, следует из данных, которые также приводит газета Dawn. Плодоовощной рынок в секторе I-11 Исламабада иллюстрирует городскую торговлю продовольствием. Национальный индекс учитывает также непродовольственные расходы и покупки сельских домохозяйств.",
+          "photoAlt": "Торговые ряды под навесом на плодоовощном рынке в секторе I-11 Исламабада.",
+          "photoCaption": "Архивный снимок от 30 августа 2021 года. Плодоовощной рынок в секторе I-11 Исламабада, Пакистан."
+        },
+        "ko": {
+          "title": "파키스탄 11월 소비자물가 전년 대비 9.7% 상승",
+          "summary": "농촌 지역의 연간 소비자물가 상승률은 10%를 넘었다. 전국 물가의 전월 대비 상승 속도는 10월보다 느려졌다.",
+          "body": "파키스탄의 11월 소비자물가는 2025년 11월보다 9.7% 올랐다. 10월의 전년 동월 대비 상승률은 9.6%였다. 파키스탄 통계청이 12월 1일 발표한 자료에 따르면 도시 지역의 연간 상승률은 약 9.3%였고 농촌 지역에서는 10%를 넘었다.\n\n직전 달과 비교하면 물가의 움직임을 다른 각도에서 볼 수 있다. 현지 일간지 돈도 보도한 통계에 따르면 전월 대비 상승률은 10월 1.1%에서 11월 0.5%로 낮아졌다. 이슬라마바드 I-11 지구의 청과시장은 도시의 식료품 거래를 보여 주는 한 사례다. 전국 지수에는 비식품 지출과 농촌 가구의 구매도 포함된다.",
+          "photoAlt": "이슬라마바드 I-11 지구 청과시장의 차양 아래에 늘어선 가판대.",
+          "photoCaption": "2021년 8월 30일 자료 사진. 파키스탄 이슬라마바드 I-11 지구 청과시장."
+        }
+      }
+    }
+  ]
+}
