@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-02T13",
+  "articles": [
+    {
+      "title": "Au Brésil, le recul des services entraîne une baisse de 0,4 % du PIB",
+      "summary": "Entre le deuxième et le troisième trimestre de 2026, le commerce a reculé de 1,3 %. L’industrie et l’agriculture ont progressé, sans compenser la baisse des services.",
+      "body": "L’économie brésilienne a produit 0,4 % de moins entre juillet et septembre qu’au trimestre précédent, selon les comptes publiés le 2 décembre par l’IBGE, l’institut national de statistique. Il s’agit du premier recul trimestriel depuis 2021. Sur un an, le produit intérieur brut reste en hausse de 1,1 %.\n\nLes services, première composante de l’économie du pays, ont cédé 0,4 %. Le commerce, illustré ici par la Rua 25 de Março à São Paulo, a reculé de 1,3 % à l’échelle nationale. À l’inverse, l’industrie a progressé de 1 % et l’agriculture de 0,6 %, selon les données de l’IBGE reprises par Reuters et UOL.",
+      "sources": [
+        {
+          "name": "IBGE — Comptes nationaux trimestriels, tableau 5932",
+          "url": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/202603/c11255/all",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/brazil-economy-contracts-first-time-since-2021-high-rates-hit-demand-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "UOL Economia",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/02/pib-3t26.ghtm",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Rua 25 de Março",
+        "context": "São Paulo",
+        "capturedOn": "2022-07-23",
+        "credit": "Rag2.Brazil / Wikimedia Commons",
+        "alt": "Des passants entre les boutiques de la Rua 25 de Março à São Paulo.",
+        "caption": "Archive du 23 juillet 2022. La Rua 25 de Março, rue commerçante de São Paulo, au Brésil.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25_de_Mar%C3%A7o%2C_S%C3%A3o_Paulo_SP.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/25_de_Mar%C3%A7o%2C_S%C3%A3o_Paulo_SP.jpg/1280px-25_de_Mar%C3%A7o%2C_S%C3%A3o_Paulo_SP.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "category": "Brésil",
+      "eventKey": "bresil-pib-recul-troisieme-trimestre-2026",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Brazil’s GDP falls 0.4% as services contract",
+          "summary": "Trade fell 1.3% between the second and third quarters of 2026. Industry and agriculture grew, but their gains could not offset the decline in services.",
+          "body": "Brazil’s economy produced 0.4% less from July to September than in the previous quarter, according to accounts released on December 2 by IBGE, the national statistics institute. It was the first quarterly decline since 2021. Gross domestic product was still up 1.1% year over year.\n\nServices, the largest part of Brazil’s economy, fell 0.4%. Trade, illustrated here by Rua 25 de Março in São Paulo, fell 1.3% nationwide. By contrast, industry grew 1% and agriculture 0.6%, according to IBGE figures reported by Reuters and UOL.",
+          "photoAlt": "People walk between shops on Rua 25 de Março in São Paulo.",
+          "photoCaption": "Archive photo, July 23, 2022. Rua 25 de Março, a shopping street in São Paulo, Brazil."
+        },
+        "es": {
+          "title": "El retroceso de los servicios arrastra el PIB de Brasil a una caída del 0,4 %",
+          "summary": "El comercio cayó un 1,3 % entre el segundo y el tercer trimestre de 2026. La industria y la agricultura crecieron, aunque sus avances no compensaron el descenso de los servicios.",
+          "body": "La economía brasileña produjo un 0,4 % menos entre julio y septiembre que en el trimestre anterior, según las cuentas publicadas el 2 de diciembre por el IBGE, el instituto nacional de estadística. Fue la primera caída trimestral desde 2021. En términos interanuales, el producto interior bruto aún creció un 1,1 %.\n\nLos servicios, el mayor componente de la economía brasileña, cedieron un 0,4 %. El comercio, ilustrado aquí por la Rua 25 de Março de São Paulo, cayó un 1,3 % en el país. En cambio, la industria creció un 1 % y la agricultura un 0,6 %, según los datos del IBGE recogidos por Reuters y UOL.",
+          "photoAlt": "Transeúntes entre las tiendas de la Rua 25 de Março de São Paulo.",
+          "photoCaption": "Foto de archivo del 23 de julio de 2022. La Rua 25 de Março, calle comercial de São Paulo, Brasil."
+        },
+        "ar": {
+          "title": "انخفاض الخدمات يدفع الناتج المحلي البرازيلي إلى التراجع بنسبة 0.4%",
+          "summary": "تراجعت التجارة بنسبة 1.3% بين الربعين الثاني والثالث من 2026. ونما قطاعا الصناعة والزراعة دون أن يعوضا انخفاض الخدمات.",
+          "body": "انخفض إنتاج الاقتصاد البرازيلي بين يوليو وسبتمبر بنسبة 0.4% مقارنة بالربع السابق، وفق الحسابات التي نشرها المعهد البرازيلي للجغرافيا والإحصاء في 2 ديسمبر. وهو أول تراجع فصلي منذ عام 2021. أما مقارنة بالفترة نفسها من العام الماضي فظل الناتج المحلي الإجمالي أعلى بنسبة 1.1%.\n\nتراجع قطاع الخدمات، وهو أكبر مكونات الاقتصاد البرازيلي، بنسبة 0.4%. وانكمشت التجارة، التي يظهر شارع روا 25 دي مارسُو في ساو باولو مثالاً عليها في الصورة، بنسبة 1.3% على مستوى البلاد. في المقابل نمت الصناعة بنسبة 1% والزراعة بنسبة 0.6%، وفق أرقام المعهد التي نقلتها رويترز وUOL.",
+          "photoAlt": "مارة بين متاجر شارع روا 25 دي مارسو في ساو باولو.",
+          "photoCaption": "صورة أرشيفية بتاريخ 23 يوليو 2022. شارع روا 25 دي مارسو التجاري في مدينة ساو باولو البرازيلية."
+        },
+        "zh-CN": {
+          "title": "巴西服务业萎缩，国内生产总值环比下降0.4%",
+          "summary": "2026年第三季度，巴西商贸业较第二季度下降1.3%。工业和农业均有增长，但不足以抵消服务业的下滑。",
+          "body": "巴西地理统计局12月2日公布的国民经济核算数据显示，7月至9月巴西经济产出较上一季度减少0.4%。这是2021年以来首次出现季度环比下降。与去年同期相比，国内生产总值仍增长1.1%。\n\n服务业是巴西经济中占比最大的部门，本季度环比下降0.4%。照片中的圣保罗三月二十五日街是巴西商业街的一例，全国商贸业环比下降1.3%。据路透社和巴西媒体UOL报道，统计局数据显示，工业和农业则分别增长1%和0.6%。",
+          "photoAlt": "行人走在圣保罗三月二十五日街两旁的商铺之间。",
+          "photoCaption": "资料照片，摄于2022年7月23日。巴西圣保罗的商业街三月二十五日街。"
+        },
+        "ru": {
+          "title": "ВВП Бразилии снизился на 0,4% на фоне спада в сфере услуг",
+          "summary": "Сo второго по третий квартал 2026 года объём торговли сократился на 1,3%. Рост в промышленности и сельском хозяйстве не компенсировал спад в сфере услуг.",
+          "body": "С июля по сентябрь экономика Бразилии произвела на 0,4% меньше, чем в предыдущем квартале. Об этом свидетельствуют данные национального статистического института IBGE, опубликованные 2 декабря. Квартальное снижение стало первым с 2021 года. В годовом выражении ВВП вырос на 1,1%.\n\nОбъём услуг, крупнейшего сектора бразильской экономики, сократился на 0,4%. Торговля, которую на фотографии иллюстрирует улица Руа 25-де-Марсу в Сан-Паулу, сократилась по стране на 1,3%. Промышленность, напротив, выросла на 1%, а сельское хозяйство — на 0,6%, согласно данным IBGE, которые приводят Reuters и UOL.",
+          "photoAlt": "Прохожие среди магазинов на улице Руа 25-де-Марсу в Сан-Паулу.",
+          "photoCaption": "Архивное фото от 23 июля 2022 года. Торговая улица Руа 25-де-Марсу в бразильском городе Сан-Паулу."
+        },
+        "ko": {
+          "title": "브라질 3분기 GDP 0.4% 감소…서비스업 위축 영향",
+          "summary": "2026년 3분기 브라질 상업 부문은 전 분기보다 1.3% 줄었다. 산업과 농업은 성장했지만 서비스업 감소분을 메우지 못했다.",
+          "body": "브라질 지리통계원(IBGE)이 12월 2일 발표한 국민계정에 따르면 7~9월 브라질 경제의 생산은 직전 분기보다 0.4% 줄었다. 전 분기 대비 감소는 2021년 이후 처음이다. 전년 동기와 비교하면 국내총생산은 여전히 1.1% 증가했다.\n\n브라질 경제에서 가장 큰 비중을 차지하는 서비스업은 0.4% 감소했다. 사진 속 상파울루의 3월 25일 거리는 상업 지구의 한 예로, 전국 상업 부문은 1.3% 줄었다. 반면 로이터와 UOL이 인용한 통계원 자료에 따르면 산업은 1%, 농업은 0.6% 성장했다.",
+          "photoAlt": "상파울루의 3월 25일 거리에서 상점 사이를 걷는 사람들.",
+          "photoCaption": "2022년 7월 23일 촬영한 자료 사진. 브라질 상파울루의 상업 거리인 3월 25일 거리."
+        }
+      }
+    },
+    {
+      "title": "En Floride, Jay Chernoff et Dayanara Torres en tête du second tour à North Miami Beach",
+      "summary": "Les douze secteurs électoraux ont transmis leurs résultats. Chernoff devance Jasmine Rivera de 113 voix pour le siège du groupe 2 et Torres devance Linda Joseph de 222 voix pour celui du groupe 4.",
+      "body": "À North Miami Beach, dans le comté de Miami-Dade, deux sièges de la commission municipale se jouaient le 1er décembre. Pour le groupe 2, Jay R. Chernoff a obtenu 1 518 voix contre 1 405 pour Jasmine Rivera, selon le décompte du comté. Pour le groupe 4, Dayanara Torres a réuni 1 584 voix contre 1 362 pour Linda Joseph.\n\nDecision Desk HQ donne Chernoff et Torres gagnants avec respectivement 51,93 % et 53,77 % des voix. Les douze secteurs ont transmis leur décompte. Le comté précise que les résultats restent provisoires jusqu’à leur certification. La photographie d’archive montre le monument Fulford by the Sea à North Miami Beach.",
+      "sources": [
+        {
+          "name": "Miami-Dade — résultats provisoires",
+          "url": "https://enr.electionsfl.org/DAD/4134/Summary/",
+          "publishedAt": "2026-12-01T20:31:09-05:00"
+        },
+        {
+          "name": "Decision Desk HQ — groupe 2",
+          "url": "https://votes.decisiondeskhq.com/races/2026-12-01/florida-north-miami-beach-city-commission-group-2-runoff",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Decision Desk HQ — groupe 4",
+          "url": "https://votes.decisiondeskhq.com/races/2026-12-01/florida-north-miami-beach-city-commission-group-4-runoff",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "photo": {
+        "subject": "Fulford by the Sea",
+        "context": "North Miami Beach",
+        "capturedOn": "2011-04-22",
+        "credit": "Ebyabe / Wikimedia Commons",
+        "alt": "Le monument Fulford by the Sea et ses arches coiffées d’un dôme à North Miami Beach.",
+        "caption": "Archive du 22 avril 2011. Le monument Fulford by the Sea à North Miami Beach, en Floride.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Miami_FL_Fulford_by_the_Sea_Entrance02.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/North_Miami_FL_Fulford_by_the_Sea_Entrance02.jpg/1280px-North_Miami_FL_Fulford_by_the_Sea_Entrance02.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "category": "États-Unis",
+      "eventKey": "floride-north-miami-beach-commission-second-tour-decembre-2026",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Jay Chernoff and Dayanara Torres lead in North Miami Beach runoff",
+          "summary": "All 12 precincts have reported. Chernoff leads Jasmine Rivera by 113 votes for the Group 2 seat, while Torres leads Linda Joseph by 222 votes for Group 4.",
+          "body": "Two city commission seats were on the December 1 ballot in North Miami Beach, in Florida’s Miami-Dade County. In Group 2, Jay R. Chernoff received 1,518 votes to Jasmine Rivera’s 1,405, according to the county tally. In Group 4, Dayanara Torres received 1,584 votes to Linda Joseph’s 1,362.\n\nDecision Desk HQ called the races for Chernoff and Torres with 51.93% and 53.77% of the vote, respectively. All 12 precincts have reported. The county says the results remain unofficial until certification. The archive photo shows the Fulford by the Sea monument in North Miami Beach.",
+          "photoAlt": "The domed arches of the Fulford by the Sea monument in North Miami Beach.",
+          "photoCaption": "Archive photo, April 22, 2011. The Fulford by the Sea monument in North Miami Beach, Florida."
+        },
+        "es": {
+          "title": "Jay Chernoff y Dayanara Torres lideran la segunda vuelta en North Miami Beach, Florida",
+          "summary": "Los doce distritos electorales han entregado sus resultados. Chernoff aventaja a Jasmine Rivera por 113 votos para el escaño del grupo 2 y Torres a Linda Joseph por 222 para el del grupo 4.",
+          "body": "El 1 de diciembre se disputaron dos escaños de la comisión municipal de North Miami Beach, en el condado floridano de Miami-Dade. En el grupo 2, Jay R. Chernoff obtuvo 1.518 votos frente a los 1.405 de Jasmine Rivera, según el recuento del condado. En el grupo 4, Dayanara Torres consiguió 1.584 votos y Linda Joseph, 1.362.\n\nDecision Desk HQ dio por ganadores a Chernoff y Torres, con el 51,93 % y el 53,77 % de los votos, respectivamente. Los doce distritos comunicaron sus cifras. El condado señala que los resultados son provisionales hasta su certificación. La foto de archivo muestra el monumento Fulford by the Sea en North Miami Beach.",
+          "photoAlt": "Arcos coronados por una cúpula en el monumento Fulford by the Sea de North Miami Beach.",
+          "photoCaption": "Foto de archivo del 22 de abril de 2011. Monumento Fulford by the Sea en North Miami Beach, Florida."
+        },
+        "ar": {
+          "title": "جاي تشيرنوف ودايانارا توريس يتصدران جولة الإعادة في نورث ميامي بيتش بفلوريدا",
+          "summary": "أعلنت الدوائر الاثنتا عشرة نتائجها. ويتقدم تشيرنوف على جاسمين ريفيرا بـ113 صوتاً في سباق المقعد الثاني، وتسبق توريس ليندا جوزيف بـ222 صوتاً في سباق المقعد الرابع.",
+          "body": "تنافس المرشحون يوم 1 ديسمبر على مقعدين في المجلس البلدي لنورث ميامي بيتش في مقاطعة ميامي ديد بولاية فلوريدا. وبحسب حصيلة المقاطعة حصل جاي آر تشيرنوف على 1518 صوتاً في المجموعة الثانية مقابل 1405 أصوات لجاسمين ريفيرا. وفي المجموعة الرابعة حصلت دايانارا توريس على 1584 صوتاً مقابل 1362 لليندا جوزيف.\n\nرجّحت منصة ديسيجن ديسك إتش كيو فوز تشيرنوف وتوريس بنسبة 51.93% و53.77% على التوالي. وقدمت الدوائر الاثنتا عشرة حصيلتها. وأوضحت المقاطعة أن النتائج تبقى أولية إلى حين التصديق عليها. وتظهر الصورة الأرشيفية معلم فولفورد باي ذا سي في نورث ميامي بيتش.",
+          "photoAlt": "أقواس تعلوها قبة في معلم فولفورد باي ذا سي في نورث ميامي بيتش.",
+          "photoCaption": "صورة أرشيفية من 22 أبريل 2011. معلم فولفورد باي ذا سي في نورث ميامي بيتش بولاية فلوريدا."
+        },
+        "zh-CN": {
+          "title": "佛罗里达州北迈阿密比奇市决选：切尔诺夫和托雷斯领先",
+          "summary": "全部12个投票区均已上报结果。第二组席位之争中，切尔诺夫领先里韦拉113票；第四组席位之争中，托雷斯领先约瑟夫222票。",
+          "body": "12月1日，佛罗里达州迈阿密-戴德县北迈阿密比奇市就市委员会的两个席位举行决选。县计票数据显示，在第二组，杰伊·R·切尔诺夫获1518票，贾丝明·里韦拉获1405票。在第四组，达亚纳拉·托雷斯获1584票，琳达·约瑟夫获1362票。\n\n选举数据机构Decision Desk HQ判定切尔诺夫和托雷斯胜出，得票率分别为51.93%和53.77%。全部12个投票区均已上报票数。县方表示，结果在认证前仍属初步统计。资料照片展示了北迈阿密比奇市的富尔福德滨海纪念建筑。",
+          "photoAlt": "北迈阿密比奇市富尔福德滨海纪念建筑的拱门及圆顶。",
+          "photoCaption": "资料照片，摄于2011年4月22日。佛罗里达州北迈阿密比奇市的富尔福德滨海纪念建筑。"
+        },
+        "ru": {
+          "title": "Джей Чернофф и Даянара Торрес лидируют во втором туре выборов в Норт-Майами-Бич",
+          "summary": "Все 12 участков представили результаты. В борьбе за место по группе 2 Чернофф опережает Жасмин Риверу на 113 голосов, а по группе 4 Торрес опережает Линду Джозеф на 222 голоса.",
+          "body": "1 декабря в Норт-Майами-Бич, округ Майами-Дейд штата Флорида, прошли выборы на два места в городской комиссии. По данным округа, в группе 2 Джей Р. Чернофф получил 1518 голосов, Жасмин Ривера — 1405. В группе 4 Даянара Торрес получила 1584 голоса, а Линда Джозеф — 1362.\n\nСлужба Decision Desk HQ объявила победителями Черноффа и Торрес, набравших соответственно 51,93% и 53,77% голосов. Данные поступили со всех 12 участков. Округ отмечает, что до официального утверждения результаты остаются предварительными. На архивном снимке показан памятник Фулфорд-бай-зе-Си в Норт-Майами-Бич.",
+          "photoAlt": "Арки памятника Фулфорд-бай-зе-Си под куполом в Норт-Майами-Бич.",
+          "photoCaption": "Архивное фото от 22 апреля 2011 года. Памятник Фулфорд-бай-зе-Си в Норт-Майами-Бич, штат Флорида."
+        },
+        "ko": {
+          "title": "플로리다 노스마이애미비치 결선투표에서 제이 처노프·다야나라 토레스 선두",
+          "summary": "12개 투표구가 모두 결과를 보고했다. 2그룹 의석에서는 처노프가 재스민 리베라를 113표, 4그룹에서는 토레스가 린다 조지프를 222표 앞섰다.",
+          "body": "12월 1일 플로리다주 마이애미데이드 카운티의 노스마이애미비치에서 시의회 두 의석을 놓고 결선투표가 열렸다. 카운티 집계에 따르면 2그룹에서 제이 R. 처노프는 1,518표, 재스민 리베라는 1,405표를 받았다. 4그룹에서는 다야나라 토레스가 1,584표, 린다 조지프가 1,362표를 얻었다.\n\n선거 분석기관 디시전 데스크 HQ는 각각 51.93%와 53.77%를 득표한 처노프와 토레스의 승리를 예측했다. 12개 투표구가 모두 집계를 마쳤다. 카운티는 공식 인증 전까지 결과는 잠정치라고 밝혔다. 자료 사진에는 노스마이애미비치의 풀퍼드 바이 더 시 기념물이 담겼다.",
+          "photoAlt": "노스마이애미비치의 풀퍼드 바이 더 시 기념물에 돔을 받치는 아치가 보인다.",
+          "photoCaption": "2011년 4월 22일 촬영한 자료 사진. 플로리다주 노스마이애미비치의 풀퍼드 바이 더 시 기념물."
+        }
+      }
+    }
+  ]
+}
