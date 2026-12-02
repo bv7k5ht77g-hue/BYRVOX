@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-02T16",
+  "articles": [
+    {
+      "eventKey": "texas-denton-adoption-moratoire-centres-donnees-decembre-2026",
+      "title": "Au Texas, Denton adopte un moratoire de 90 jours sur les nouveaux centres de données",
+      "category": "États-Unis",
+      "summary": "Le conseil municipal a approuvé la suspension des nouveaux projets. La ville invoque les limites de ses réseaux d’eau, d’assainissement et d’électricité.",
+      "body": "À Denton, dans le nord du Texas, le projet de moratoire sur les centres de données a franchi le cap du vote. Le conseil municipal a approuvé le 1er décembre une pause de 90 jours sur les nouveaux projets, selon les comptes rendus de la presse locale. Daily Denton, qui cite Star Local Media, rapporte six voix pour et aucune contre. Lors de notre précédente édition sur ce dossier, le vote restait à venir.\n\nLe dossier présenté au conseil met en cause la capacité des équipements publics à fournir l’eau et l’électricité et à traiter les eaux usées. La municipalité juge aussi ses règles d’aménagement insuffisantes. La décision lui donne le temps de revoir ces règles avant d’accueillir de nouvelles demandes.",
+      "sources": [
+        {
+          "name": "Ville de Denton — dossier du conseil 26-1609",
+          "url": "https://denton-tx.legistar.com/LegislationDetail.aspx?G=A1619B3C-1B45-4681-B45C-0B3DA512F5D1&GUID=8AAF4FAD-C1BC-4A67-8DDB-9C7C6B2ED08D&ID=8328276&Options=&Search=",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "Daily Denton, d’après Star Local Media",
+          "url": "https://dailydenton.com/local-news/editions/12-02-2026",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Dallas Morning News, résumé par Data Center Signal",
+          "url": "https://datacentersignal.com/clip/92b335dd-e0f1-430a-9e69-112da53dcfe6",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Denton",
+        "context": "Texas",
+        "capturedOn": "2015-09-12",
+        "alt": "Façade de l’hôtel de ville de Denton, au Texas, derrière un arbre et un bassin.",
+        "caption": "Archive du 12 septembre 2015. L’hôtel de ville de Denton, au Texas, vu depuis le jardin.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denton_September_2015_14_(City_Hall).jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Denton_September_2015_14_%28City_Hall%29.jpg/1280px-Denton_September_2015_14_%28City_Hall%29.jpg",
+        "credit": "Michael Barera",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "translations": {
+        "en": {
+          "title": "Denton, Texas, adopts 90-day moratorium on new data centers",
+          "summary": "The city council approved a pause on new projects, citing limits on water, wastewater and electricity infrastructure.",
+          "body": "In Denton, north Texas, the proposed moratorium on data centers has come to a vote. On December 1 the city council approved a 90-day pause on new projects, according to local news reports. Daily Denton, citing Star Local Media, reported six votes in favor and none against. When we last covered the proposal, the vote was still pending.\n\nThe council document raises concerns about the capacity of public infrastructure to supply water and electricity and treat wastewater. The city also considers its development rules inadequate. The decision gives it time to review those rules before taking new applications.",
+          "photoAlt": "Denton City Hall in Texas, behind a tree and a reflecting pool.",
+          "photoCaption": "Archive photo, September 12, 2015. Denton City Hall in Texas, seen from the garden."
+        },
+        "es": {
+          "title": "Denton, en Texas, aprueba una moratoria de 90 días para nuevos centros de datos",
+          "summary": "El concejo municipal aprobó la pausa para nuevos proyectos. La ciudad señala los límites de sus redes de agua, saneamiento y electricidad.",
+          "body": "En Denton, en el norte de Texas, la propuesta de moratoria para centros de datos ya se ha votado. El concejo municipal aprobó el 1 de diciembre una pausa de 90 días para nuevos proyectos, según la prensa local. Daily Denton, que cita a Star Local Media, informó de seis votos a favor y ninguno en contra. En nuestra cobertura anterior, la votación seguía pendiente.\n\nEl expediente presentado al concejo cuestiona la capacidad de la infraestructura pública para suministrar agua y electricidad y tratar las aguas residuales. El municipio también considera insuficientes sus normas urbanísticas. La decisión le da tiempo para revisarlas antes de recibir nuevas solicitudes.",
+          "photoAlt": "Fachada del ayuntamiento de Denton, en Texas, detrás de un árbol y un estanque.",
+          "photoCaption": "Foto de archivo del 12 de septiembre de 2015. Ayuntamiento de Denton, en Texas, visto desde el jardín."
+        },
+        "ar": {
+          "title": "دنتون في تكساس تقر وقف مشاريع مراكز البيانات الجديدة لمدة 90 يوماً",
+          "summary": "أقر المجلس البلدي تعليق المشاريع الجديدة، مشيراً إلى محدودية قدرات شبكات المياه والصرف الصحي والكهرباء.",
+          "body": "طرحت دنتون في شمال تكساس مقترح تعليق مشاريع مراكز البيانات للتصويت. وأقر المجلس البلدي في الأول من ديسمبر وقف المشاريع الجديدة لمدة 90 يوماً، بحسب الصحافة المحلية. وذكرت ديلي دنتون نقلاً عن ستار لوكال ميديا أن ستة أعضاء صوتوا لصالح القرار ولم يعارضه أحد. وكان التصويت لا يزال مرتقباً عند تغطيتنا السابقة للموضوع.\n\nيثير الملف المعروض على المجلس مسألة قدرة المرافق العامة على إمداد المشاريع بالمياه والكهرباء ومعالجة مياه الصرف. وترى البلدية أيضاً أن قواعد التطوير العمراني الحالية غير كافية. ويتيح لها القرار مراجعتها قبل تلقي طلبات جديدة.",
+          "photoAlt": "واجهة مبنى بلدية دنتون في تكساس خلف شجرة وبركة مياه.",
+          "photoCaption": "صورة أرشيفية من 12 سبتمبر 2015 لمبنى بلدية دنتون في تكساس كما يبدو من الحديقة."
+        },
+        "zh-CN": {
+          "title": "得克萨斯州登顿市通过90天新建数据中心暂缓令",
+          "summary": "市议会批准暂停新项目。市政府指出，当地供水、污水处理和供电设施的承载能力有限。",
+          "body": "美国得克萨斯州北部登顿市已就数据中心暂缓令完成表决。据当地媒体报道，市议会12月1日批准暂停新项目90天。《每日登顿》援引Star Local Media报道称，表决结果为6票赞成、0票反对。我们上次报道这项提案时，表决尚未举行。\n\n提交议会的文件对公共设施能否提供充足的水电并处理污水提出疑问。市政府还认为现行开发规定不够完善。这项决定为市政府留出时间，在接受新申请前重新审视这些规定。",
+          "photoAlt": "得克萨斯州登顿市政厅外立面，前方有树木和水池。",
+          "photoCaption": "资料照片，摄于2015年9月12日。从花园看得克萨斯州登顿市政厅。"
+        },
+        "ru": {
+          "title": "Дентон в Техасе ввёл 90-дневный мораторий на новые центры обработки данных",
+          "summary": "Городской совет одобрил паузу в рассмотрении новых проектов. Власти ссылаются на ограничения систем водоснабжения, канализации и электроснабжения.",
+          "body": "В Дентоне на севере Техаса состоялось голосование по мораторию на центры обработки данных. По сообщениям местной прессы, 1 декабря городской совет одобрил приостановку новых проектов на 90 дней. Издание Daily Denton со ссылкой на Star Local Media сообщает о шести голосах за и ни одном против. На момент нашей предыдущей публикации голосование ещё предстояло.\n\nВ материалах совета поставлен вопрос о том, хватит ли мощностей коммунальных служб для подачи воды и электричества и очистки сточных вод. Город также считает недостаточными действующие правила застройки. Решение даёт время пересмотреть их перед приёмом новых заявок.",
+          "photoAlt": "Фасад мэрии Дентона в Техасе за деревом и водоёмом.",
+          "photoCaption": "Архивное фото от 12 сентября 2015 года. Вид на мэрию Дентона в Техасе из сада."
+        },
+        "ko": {
+          "title": "미국 텍사스주 덴턴, 신규 데이터센터 90일간 유예",
+          "summary": "시의회는 신규 사업을 일시 중단하기로 했다. 시는 상수도와 하수 처리, 전력 공급 시설의 용량 한계를 이유로 들었다.",
+          "body": "미국 텍사스주 북부 덴턴에서 데이터센터 유예안이 표결을 통과했다. 현지 언론에 따르면 시의회는 12월 1일 신규 사업을 90일간 유예하기로 했다. 데일리 덴턴은 스타 로컬 미디어를 인용해 찬성 6표, 반대 0표였다고 전했다. 앞선 보도 당시에는 표결을 앞두고 있었다.\n\n시의회에 제출된 자료는 공공시설이 물과 전력을 충분히 공급하고 하수를 처리할 수 있는지 문제를 제기했다. 시는 현행 개발 규정도 충분하지 않다고 본다. 이번 결정으로 신규 신청을 받기 전에 규정을 검토할 시간을 확보했다.",
+          "photoAlt": "나무와 연못 뒤로 보이는 텍사스주 덴턴 시청 건물.",
+          "photoCaption": "2015년 9월 12일 자료 사진. 정원에서 바라본 텍사스주 덴턴 시청."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "kenya-turkana-lokichar-debut-production-commerciale-petrole",
+      "title": "Au Kenya, le Turkana entre dans la production commerciale de pétrole",
+      "category": "Économie",
+      "summary": "Le président William Ruto a inauguré la production à Kochodin le 2 décembre, près de quinze ans après la découverte de pétrole dans le bassin de Lokichar.",
+      "body": "Le Kenya a lancé le 2 décembre la production commerciale de pétrole dans le comté du Turkana. Le président William Ruto a inauguré les opérations à Kochodin, dans le sud du bassin de Lokichar, selon la chaîne publique KBC. Le programme officiel identifie Gulf Energy comme exploitant du champ.\n\nLa découverte de brut par Tullow Oil dans ce bassin remonte à 2012. Selon Reuters, le manque d’infrastructures pour acheminer le pétrole vers l’exportation, le retrait d’investisseurs et les difficultés de financement ont retardé la mise en production. La photographie d’archive montre une équipe qui se préparait en 2014 à déplacer une installation de forage à Lokichar.",
+      "sources": [
+        {
+          "name": "Cérémonie officielle du Kenya à Kochodin",
+          "url": "https://eventsaccreditation.go.ke/event/58/overview",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Kenya Broadcasting Corporation",
+          "url": "https://www.kbc.co.ke/turkana-ruto-commissions-kenyas-first-commercial-oil-production/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/kenya-start-great-rift-oil-production-after-nearly-15-year-wait-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Lokichar",
+        "context": "Kenya",
+        "capturedOn": "2014-09-11",
+        "alt": "Une équipe en gilets de sécurité devant deux camions pour un projet de forage à Lokichar, au Kenya.",
+        "caption": "Archive du 11 septembre 2014. Une équipe se prépare à déplacer une installation de forage à Lokichar, au Kenya.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APrepairing_the_team_for_oilfield_project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Prepairing_the_team_for_oilfield_project.jpg/1280px-Prepairing_the_team_for_oilfield_project.jpg",
+        "credit": "Emengich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "translations": {
+        "en": {
+          "title": "Commercial oil production begins in Kenya’s Turkana County",
+          "summary": "President William Ruto inaugurated production at Kochodin on December 2, nearly 15 years after oil was discovered in the Lokichar basin.",
+          "body": "Kenya launched commercial oil production in Turkana County on December 2. President William Ruto inaugurated operations at Kochodin in the southern Lokichar basin, according to public broadcaster KBC. The official program identifies Gulf Energy as the field operator.\n\nTullow Oil discovered crude in the basin in 2012. Reuters reports that a lack of infrastructure to move oil for export, investor withdrawals and financing difficulties delayed production. The archive photograph shows a team preparing in 2014 to move a drilling rig in Lokichar.",
+          "photoAlt": "A crew in safety vests in front of two trucks for a drilling project in Lokichar, Kenya.",
+          "photoCaption": "Archive photo, September 11, 2014. A team prepares to move a drilling rig in Lokichar, Kenya."
+        },
+        "es": {
+          "title": "Comienza la producción comercial de petróleo en el condado keniano de Turkana",
+          "summary": "El presidente William Ruto inauguró la producción en Kochodin el 2 de diciembre, casi quince años después del descubrimiento de petróleo en la cuenca de Lokichar.",
+          "body": "Kenia inició el 2 de diciembre la producción comercial de petróleo en el condado de Turkana. El presidente William Ruto inauguró las operaciones en Kochodin, en el sur de la cuenca de Lokichar, según la radiotelevisión pública KBC. El programa oficial identifica a Gulf Energy como operador del yacimiento.\n\nTullow Oil descubrió crudo en esta cuenca en 2012. Según Reuters, la falta de infraestructura para transportar el petróleo destinado a la exportación, la retirada de inversores y las dificultades de financiación retrasaron la producción. La foto de archivo muestra a un equipo que en 2014 se preparaba para trasladar una instalación de perforación en Lokichar.",
+          "photoAlt": "Un equipo con chalecos de seguridad ante dos camiones para un proyecto de perforación en Lokichar, Kenia.",
+          "photoCaption": "Foto de archivo del 11 de septiembre de 2014. Un equipo se prepara para trasladar una instalación de perforación en Lokichar, Kenia."
+        },
+        "ar": {
+          "title": "بدء الإنتاج التجاري للنفط في مقاطعة توركانا الكينية",
+          "summary": "دشّن الرئيس وليام روتو الإنتاج في كوتشودين في 2 ديسمبر، بعد نحو خمسة عشر عاماً من اكتشاف النفط في حوض لوكيتشار.",
+          "body": "أطلقت كينيا في 2 ديسمبر الإنتاج التجاري للنفط في مقاطعة توركانا. ودشّن الرئيس وليام روتو العمليات في كوتشودين بجنوب حوض لوكيتشار، بحسب هيئة البث العامة الكينية KBC. ويحدد البرنامج الرسمي شركة غلف إنرجي بوصفها مشغّل الحقل.\n\nاكتشفت شركة تولو أويل الخام في الحوض عام 2012. وبحسب رويترز، أخّر بدء الإنتاج نقص البنية التحتية لنقل النفط من أجل التصدير وانسحاب مستثمرين وصعوبات التمويل. وتظهر الصورة الأرشيفية فريقاً كان يستعد في عام 2014 لنقل منصة حفر في لوكيتشار.",
+          "photoAlt": "فريق يرتدي سترات سلامة أمام شاحنتين ضمن مشروع للحفر في لوكيتشار بكينيا.",
+          "photoCaption": "صورة أرشيفية من 11 سبتمبر 2014 لفريق يستعد لنقل منصة حفر في لوكيتشار بكينيا."
+        },
+        "zh-CN": {
+          "title": "肯尼亚图尔卡纳县启动商业石油生产",
+          "summary": "12月2日，肯尼亚总统威廉·鲁托在科乔丁主持投产仪式，距离洛基查尔盆地发现石油已近15年。",
+          "body": "肯尼亚于12月2日在图尔卡纳县启动商业石油生产。据公共广播机构肯尼亚广播公司报道，总统威廉·鲁托在洛基查尔盆地南部的科乔丁主持了投产仪式。官方活动资料显示，油田由海湾能源公司运营。\n\n图洛石油公司于2012年在该盆地发现原油。路透社报道，输送原油供出口的基础设施不足、投资者退出以及融资困难，均延误了投产。资料照片中，一支作业队于2014年在洛基查尔准备搬运钻机。",
+          "photoAlt": "肯尼亚洛基查尔，一支参与钻探项目的队伍身穿安全背心，站在两辆卡车前。",
+          "photoCaption": "资料照片，摄于2014年9月11日。作业队在肯尼亚洛基查尔准备搬运钻机。"
+        },
+        "ru": {
+          "title": "В кенийском округе Туркана началась коммерческая добыча нефти",
+          "summary": "2 декабря президент Уильям Руто открыл производство в Кочодине, почти через 15 лет после открытия нефти в бассейне Локичар.",
+          "body": "2 декабря Кения начала коммерческую добычу нефти в округе Туркана. По сообщению общественной телерадиокомпании KBC, президент Уильям Руто дал старт работам в Кочодине на юге бассейна Локичар. В официальной программе оператором месторождения названа компания Gulf Energy.\n\nКомпания Tullow Oil обнаружила нефть в этом бассейне в 2012 году. По данным Reuters, начало добычи задержали нехватка инфраструктуры для транспортировки нефти на экспорт, уход инвесторов и трудности с финансированием. На архивной фотографии бригада готовится к перевозке буровой установки в Локичаре в 2014 году.",
+          "photoAlt": "Бригада в сигнальных жилетах перед двумя грузовиками для бурового проекта в Локичаре, Кения.",
+          "photoCaption": "Архивное фото от 11 сентября 2014 года. Бригада готовится к перевозке буровой установки в Локичаре, Кения."
+        },
+        "ko": {
+          "title": "케냐 투르카나에서 상업적 석유 생산 시작",
+          "summary": "윌리엄 루토 대통령이 12월 2일 코초딘에서 생산 개시를 알렸다. 로키차르 분지에서 석유가 발견된 지 약 15년 만이다.",
+          "body": "케냐가 12월 2일 투르카나 카운티에서 상업적 석유 생산을 시작했다. 공영방송 KBC에 따르면 윌리엄 루토 대통령은 로키차르 분지 남부 코초딘에서 가동식을 열었다. 공식 행사 자료에는 걸프 에너지가 유전 운영사로 기재돼 있다.\n\n털로 오일이 이 분지에서 원유를 발견한 것은 2012년이다. 로이터에 따르면 수출용 원유를 운송할 기반시설 부족과 투자자 이탈, 자금 조달 어려움으로 생산이 늦어졌다. 자료 사진은 2014년 로키차르에서 시추 설비를 옮길 준비를 하는 작업팀의 모습이다.",
+          "photoAlt": "케냐 로키차르에서 시추 사업에 참여한 작업팀이 안전조끼를 입고 트럭 두 대 앞에 서 있다.",
+          "photoCaption": "2014년 9월 11일 자료 사진. 케냐 로키차르에서 작업팀이 시추 설비를 옮길 준비를 하고 있다."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
