@@ -1,0 +1,140 @@
+{
+  "hour": "2026-12-01T19-initial-1",
+  "articles": [
+    {
+      "eventKey": "netflix-david-michel-ange-420000-euros-2026",
+      "category": "cine-series",
+      "tags": [
+        "pop-culture"
+      ],
+      "eventDate": "2026-10-08",
+      "readMinutes": 2,
+      "verified": true,
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Italy fines Netflix over joke about Michelangelo’s David genitals",
+          "url": "https://www.reuters.com/business/media-telecom/italy-fines-netflix-over-joke-about-michelangelos-david-genitals-2026-12-01/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Netflix’s joke about the size of Michelangelo’s David comes with a fine",
+          "url": "https://apnews.com/article/9ba498253c03338c78f74d5b19578277",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "publisher": "AFP",
+          "title": "Netflix to appeal over fine for David sculpture penis joke",
+          "url": "https://www.afp.com/en/netflix-appeal-over-fine-david-sculpture-penis-joke",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "translations": {
+        "fr": {
+          "title": "Netflix : une blague sur le David de Michel-Ange coûte 420 000 euros",
+          "excerpt": "Une scène de 6 Underground vaut à Netflix et à deux sociétés de cinéma une condamnation en Italie. Netflix annonce un nouveau recours.",
+          "body": [
+            "Sept ans après sa sortie, 6 Underground fait de nouveau parler de lui. Dans le film d’action de Michael Bay sorti en 2019 avec Ryan Reynolds, des personnages plaisantent sur les parties intimes du David de Michel-Ange. Cette courte scène a donné lieu à un litige autour du patrimoine culturel italien.",
+            "Le 8 octobre 2026, la cour d’appel de Florence a condamné Netflix Services Italy, Eagle Pictures et Panorama Films à verser ensemble 420 000 euros au ministère italien de la Culture. La décision, relayée le 1er décembre par Reuters, AP et AFP, réduit l’indemnité fixée en première instance : 320 000 euros concernent l’usage commercial non autorisé de l’image et 100 000 euros le préjudice non patrimonial.",
+            "Les juges ont également ordonné le retrait des séquences montrant le David. Selon Reuters, le film a été temporairement retiré du catalogue italien. Netflix conteste la décision et entend exercer un nouveau recours. L’affaire judiciaire n’est donc pas terminée.",
+            "Derrière cette affaire insolite se pose une question plus large : comment concilier la liberté artistique et la protection des images du patrimoine culturel ? Plus de cinq siècles après sa création, le David de Florence se trouve ainsi au cœur d’un débat très contemporain entre cinéma et droit."
+          ],
+          "alt": "Moulage du David de Michel-Ange au Victoria and Albert Museum, à Londres.",
+          "imageCredit": "Photo d’illustration : moulage londonien, et non l’original à Florence. APK / Wikimedia Commons, 15 mai 2026 — CC BY 4.0."
+        },
+        "en": {
+          "title": "Netflix: a joke about Michelangelo’s David costs €420,000",
+          "excerpt": "A scene in 6 Underground led to a ruling against Netflix and two film companies in Italy. Netflix intends to appeal.",
+          "body": [
+            "Seven years after its release, 6 Underground is making headlines again. In Michael Bay’s 2019 action film starring Ryan Reynolds, characters joke about the intimate anatomy of Michelangelo’s David. The short scene prompted a legal dispute over Italy’s cultural heritage.",
+            "On October 8, 2026, the Florence Court of Appeal ordered Netflix Services Italy, Eagle Pictures and Panorama Films to pay a combined €420,000 to Italy’s Ministry of Culture. Reported on December 1 by Reuters, AP and AFP, the decision reduced the first-instance award: €320,000 relates to unauthorized commercial use of the image and €100,000 to non-pecuniary harm.",
+            "The judges also ordered the removal of sequences showing David. According to Reuters, the film was temporarily withdrawn from the Italian catalogue. Netflix disputes the decision and intends to appeal again. The legal case is therefore not over.",
+            "Behind this unusual case lies a wider question: how can artistic freedom be reconciled with protection of cultural heritage images? More than five centuries after its creation, Florence’s David is at the centre of a contemporary debate between cinema and law."
+          ],
+          "alt": "Cast of Michelangelo’s David at the Victoria and Albert Museum in London.",
+          "imageCredit": "Illustration: the London cast, not the original in Florence. APK / Wikimedia Commons, 15 May 2026 — CC BY 4.0."
+        },
+        "es": {
+          "title": "Netflix: una broma sobre el David de Miguel Ángel cuesta 420.000 euros",
+          "excerpt": "Una escena de 6 Underground motivó una condena contra Netflix y dos compañías cinematográficas en Italia. Netflix anuncia un nuevo recurso.",
+          "body": [
+            "Siete años después de su estreno, 6 Underground vuelve a ser noticia. En la película de acción de Michael Bay de 2019, protagonizada por Ryan Reynolds, los personajes bromean sobre las partes íntimas del David de Miguel Ángel. La breve escena provocó un litigio sobre el patrimonio cultural italiano.",
+            "El 8 de octubre de 2026, el Tribunal de Apelación de Florencia condenó a Netflix Services Italy, Eagle Pictures y Panorama Films a pagar conjuntamente 420.000 euros al Ministerio de Cultura italiano. Difundida el 1 de diciembre por Reuters, AP y AFP, la decisión reduce la indemnización de primera instancia: 320.000 euros corresponden al uso comercial no autorizado de la imagen y 100.000 al daño no patrimonial.",
+            "Los jueces también ordenaron eliminar las secuencias en las que aparece el David. Según Reuters, la película fue retirada temporalmente del catálogo italiano. Netflix discrepa de la decisión y pretende recurrirla de nuevo. El litigio no ha terminado.",
+            "Este caso insólito plantea una cuestión más amplia: ¿cómo conciliar la libertad artística con la protección de las imágenes del patrimonio cultural? Más de cinco siglos después de su creación, el David de Florencia está en el centro de un debate contemporáneo entre cine y derecho."
+          ],
+          "alt": "Vaciado del David de Miguel Ángel en el Victoria and Albert Museum de Londres.",
+          "imageCredit": "Imagen ilustrativa: vaciado de Londres, no el original de Florencia. APK / Wikimedia Commons, 15 de mayo de 2026 — CC BY 4.0."
+        },
+        "it": {
+          "title": "Netflix: una battuta sul David di Michelangelo costa 420.000 euro",
+          "excerpt": "Una scena di 6 Underground ha portato alla condanna di Netflix e di due società cinematografiche in Italia. Netflix annuncia un nuovo ricorso.",
+          "body": [
+            "A sette anni dall’uscita, 6 Underground torna a far parlare di sé. Nel film d’azione di Michael Bay del 2019 con Ryan Reynolds, i personaggi scherzano sulle parti intime del David di Michelangelo. La breve scena ha dato origine a una controversia sul patrimonio culturale italiano.",
+            "L’8 ottobre 2026, la Corte d’appello di Firenze ha condannato Netflix Services Italy, Eagle Pictures e Panorama Films a versare complessivamente 420.000 euro al Ministero della Cultura. La decisione, riportata il 1° dicembre da Reuters, AP e AFP, riduce il risarcimento di primo grado: 320.000 euro riguardano l’uso commerciale non autorizzato dell’immagine e 100.000 euro il danno non patrimoniale.",
+            "I giudici hanno inoltre ordinato la rimozione delle sequenze in cui compare il David. Secondo Reuters, il film è stato temporaneamente ritirato dal catalogo italiano. Netflix contesta la decisione e intende presentare un nuovo ricorso. La vicenda giudiziaria non è quindi conclusa.",
+            "Dietro questa insolita vicenda emerge una questione più ampia: come conciliare la libertà artistica con la tutela delle immagini del patrimonio culturale? A oltre cinque secoli dalla sua realizzazione, il David di Firenze è al centro di un dibattito attuale tra cinema e diritto."
+          ],
+          "alt": "Calco del David di Michelangelo al Victoria and Albert Museum di Londra.",
+          "imageCredit": "Foto illustrativa: il calco londinese, non l’originale di Firenze. APK / Wikimedia Commons, 15 maggio 2026 — CC BY 4.0."
+        },
+        "zh": {
+          "title": "网飞因调侃米开朗琪罗《大卫》雕像被判赔偿42万欧元",
+          "excerpt": "《鬼影特攻：以暴制暴》的一段情节导致网飞和两家电影公司在意大利被判赔偿。网飞宣布将再次上诉。",
+          "body": [
+            "上映七年后，《鬼影特攻：以暴制暴》（6 Underground）再度受到关注。这部由迈克尔·贝执导、瑞安·雷诺兹主演的2019年动作片中，角色拿米开朗琪罗《大卫》雕像的私处开玩笑。这段短短的情节引发了涉及意大利文化遗产的法律纠纷。",
+            "2026年10月8日，佛罗伦萨上诉法院判令Netflix Services Italy、Eagle Pictures和Panorama Films共同向意大利文化部支付42万欧元赔偿金。路透社、美联社和法新社12月1日报道的这一裁决降低了一审赔偿金额。其中32万欧元涉及未经授权将艺术品图像用于商业用途，10万欧元为非财产损害赔偿。",
+            "法院还要求删除出现《大卫》雕像的片段。据路透社报道，该影片已暂时从网飞意大利片库下架。网飞不认同裁决，并计划再次上诉，因此案件尚未结束。",
+            "这起不同寻常的纠纷提出了一个更广泛的问题：如何在艺术创作自由与文化遗产图像保护之间取得平衡？诞生五百多年后，佛罗伦萨著名的《大卫》雕像成为当代电影与法律争议的焦点。"
+          ],
+          "alt": "伦敦维多利亚与阿尔伯特博物馆收藏的米开朗基罗《大卫》复制雕像。",
+          "imageCredit": "配图：伦敦的石膏复制品，并非佛罗伦萨原作。APK / Wikimedia Commons，2026年5月15日 — CC BY 4.0。"
+        },
+        "ko": {
+          "title": "넷플릭스, 미켈란젤로 다비드상 농담으로 42만 유로 배상 판결",
+          "excerpt": "영화 6 언더그라운드의 한 장면으로 넷플릭스와 두 영화 회사가 이탈리아에서 배상 판결을 받았다. 넷플릭스는 다시 불복할 예정이다.",
+          "body": [
+            "개봉 7년 만에 영화 6 언더그라운드가 다시 주목받고 있다. 마이클 베이 감독과 라이언 레이놀즈가 참여한 2019년 액션 영화에서 등장인물들은 미켈란젤로의 다비드상 성기를 두고 농담한다. 이 짧은 장면은 이탈리아 문화유산을 둘러싼 법적 분쟁으로 이어졌다.",
+            "2026년 10월 8일 피렌체 항소법원은 Netflix Services Italy, Eagle Pictures, Panorama Films에 이탈리아 문화부에 총 42만 유로를 공동 배상하라고 판결했다. 로이터, AP, AFP가 12월 1일 보도한 이 판결은 1심 배상액을 줄였다. 32만 유로는 작품 이미지의 무단 상업적 이용에, 10만 유로는 비재산적 손해에 해당한다.",
+            "법원은 다비드상이 등장하는 장면을 삭제하라고도 명령했다. 로이터에 따르면 영화는 이탈리아 넷플릭스 목록에서 일시적으로 내려갔다. 넷플릭스는 판결에 동의하지 않으며 다시 불복하겠다는 뜻을 밝혀 법적 절차는 아직 끝나지 않았다.",
+            "이 이례적인 분쟁은 예술 창작의 자유와 문화유산 이미지 보호를 어떻게 조화시킬 것인지라는 더 넓은 질문을 던진다. 제작된 지 500년이 넘은 피렌체의 다비드상이 영화와 법이 충돌하는 현대적 논쟁의 중심에 섰다."
+          ],
+          "alt": "런던 빅토리아 앤 앨버트 박물관에 있는 미켈란젤로의 다비드상 석고 복제품.",
+          "imageCredit": "자료 사진: 피렌체 원작이 아닌 런던의 복제품. APK / Wikimedia Commons, 2026년 5월 15일 — CC BY 4.0."
+        },
+        "ru": {
+          "title": "Netflix: шутка о статуе Давида обошлась в 420 тысяч евро",
+          "excerpt": "Из-за сцены в фильме «Призрачная шестёрка» суд в Италии обязал Netflix и две кинокомпании выплатить компенсацию. Netflix намерена обжаловать решение.",
+          "body": [
+            "Спустя семь лет после выхода фильм «Призрачная шестёрка» (6 Underground) вновь оказался в новостях. В боевике Майкла Бэя 2019 года с Райаном Рейнольдсом персонажи шутят об интимных частях статуи Давида работы Микеланджело. Короткая сцена привела к судебному спору об итальянском культурном наследии.",
+            "8 октября 2026 года Апелляционный суд Флоренции обязал Netflix Services Italy, Eagle Pictures и Panorama Films совместно выплатить 420 тысяч евро Министерству культуры Италии. О решении 1 декабря сообщили Reuters, AP и AFP. Сумма компенсации уменьшилась по сравнению с первой инстанцией: 320 тысяч евро относятся к неразрешённому коммерческому использованию изображения произведения, а 100 тысяч — к неимущественному ущербу.",
+            "Суд также распорядился удалить эпизоды, в которых показан Давид. По данным Reuters, фильм временно убрали из итальянского каталога Netflix. Компания не согласна с решением и намерена вновь его обжаловать, поэтому судебный спор ещё не завершён.",
+            "За необычным делом стоит более широкий вопрос: как совместить свободу творчества с защитой изображений культурного наследия? Более чем через пять веков после создания флорентийский Давид оказался в центре современного спора между кино и правом."
+          ],
+          "alt": "Слепок «Давида» Микеланджело в лондонском Музее Виктории и Альберта.",
+          "imageCredit": "Иллюстрация: лондонский слепок, а не оригинал во Флоренции. APK / Wikimedia Commons, 15 мая 2026 года — CC BY 4.0."
+        },
+        "ar": {
+          "title": "مزحة حول تمثال داود تكلّف نتفليكس 420 ألف يورو",
+          "excerpt": "أدت لقطة في فيلم 6 Underground إلى صدور حكم بحق نتفليكس وشركتين سينمائيتين في إيطاليا. وأعلنت المنصة عزمها الطعن مجدداً.",
+          "body": [
+            "بعد سبع سنوات من عرضه، عاد فيلم 6 Underground إلى واجهة الأخبار. ففي فيلم الحركة الذي أخرجه مايكل باي عام 2019 وشارك في بطولته رايان رينولدز، تتبادل الشخصيات المزاح حول الأعضاء التناسلية لتمثال داود الذي نحته مايكل أنجلو. وأدى المشهد القصير إلى نزاع قضائي بشأن التراث الثقافي الإيطالي.",
+            "في 8 أكتوبر 2026، قضت محكمة الاستئناف في فلورنسا بإلزام Netflix Services Italy وEagle Pictures وPanorama Films بدفع 420 ألف يورو مجتمعة لوزارة الثقافة الإيطالية. ونقلت رويترز وأسوشيتد برس ووكالة فرانس برس القرار في الأول من ديسمبر. وخفض الحكم قيمة التعويض المقررة في الدرجة الأولى، إذ يتعلق 320 ألف يورو بالاستخدام التجاري غير المصرح به لصورة العمل الفني و100 ألف يورو بالضرر غير المادي.",
+            "وأمر القضاة كذلك بحذف المقاطع التي يظهر فيها تمثال داود. وبحسب رويترز، سُحب الفيلم مؤقتاً من قائمة نتفليكس في إيطاليا. وأعلنت المنصة رفضها للقرار وعزمها الطعن فيه مجدداً، ولذلك لم ينتهِ النزاع القضائي بعد.",
+            "وتطرح هذه القضية غير المألوفة سؤالاً أوسع: كيف يمكن التوفيق بين حرية الإبداع الفني وحماية صور التراث الثقافي؟ فبعد أكثر من خمسة قرون على إنجازه، يجد تمثال داود في فلورنسا نفسه في قلب جدل معاصر يجمع بين السينما والقانون."
+          ],
+          "alt": "نسخة قالب لتمثال داوود لمايكل أنجلو في متحف فيكتوريا وألبرت في لندن.",
+          "imageCredit": "صورة توضيحية للنسخة الموجودة في لندن، وليست التمثال الأصلي في فلورنسا. APK / Wikimedia Commons، 15 مايو 2026 — CC BY 4.0."
+        }
+      },
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cast_of_David_by_Michelangelo_Buonarroti_in_the_Victoria_and_Albert_Museum.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cast_of_David_by_Michelangelo_Buonarroti_in_the_Victoria_and_Albert_Museum.jpg",
+        "credit": "APK",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
+}
