@@ -170,19 +170,58 @@
         ],
         "observed": {},
         "checkedAt": "2026-12-02T04:11:25.802108+00:00"
+      },
+      {
+        "status": "completed",
+        "regions": [],
+        "obstacles": [],
+        "results": [
+          {
+            "rank": 1,
+            "status": "recorded",
+            "id": "michael-caine-alfie-batman-mort-93-ans-2026",
+            "verified": true
+          },
+          {
+            "rank": 1,
+            "status": "published",
+            "id": "michael-caine-alfie-batman-mort-93-ans-2026",
+            "verified": false
+          }
+        ],
+        "observed": {
+          "newlyPublished": 0,
+          "publishedReceipts": 0,
+          "verifiedPublic": 1,
+          "recorded": 1,
+          "duplicates": 0,
+          "pausedCount": 0,
+          "noEntry": 0,
+          "selected": 1,
+          "discarded": 0,
+          "written": 0,
+          "previousWithoutPublicReadback": 0
+        },
+        "checkedAt": "2026-12-02T04:11:30.744301+00:00"
       }
     ]
   },
-  "status": "publishing",
+  "status": "completed",
   "counts": {
-    "newlyPublished": 0,
-    "verifiedPublic": 0,
-    "publishedReceipts": 0,
+    "newlyPublished": 1,
+    "verifiedPublic": 1,
+    "publishedReceipts": 1,
     "duplicates": 0,
     "recorded": 1,
     "pausedCount": 0,
     "noEntry": 0
   },
-  "verifiedLinks": [],
+  "verifiedLinks": [
+    {
+      "rank": 1,
+      "id": "michael-caine-alfie-batman-mort-93-ans-2026",
+      "url": "https://buzzeur.byrvox.today/article/?id=michael-caine-alfie-batman-mort-93-ans-2026&lang=fr"
+    }
+  ],
   "conflictingRanks": []
 }
