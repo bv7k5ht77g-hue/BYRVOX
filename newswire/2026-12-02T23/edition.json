@@ -1,0 +1,253 @@
+{
+  "hour": "2026-12-02T23",
+  "articles": [
+    {
+      "title": "À San Francisco, Salesforce annonce des revenus trimestriels en hausse de 13 %",
+      "summary": "L’éditeur de logiciels californien a réalisé 11,6 milliards de dollars américains de chiffre d’affaires au trimestre clos le 31 octobre. Il relève aussi sa prévision annuelle.",
+      "body": "Salesforce a annoncé le 2 décembre un chiffre d’affaires de 11,6 milliards de dollars américains pour son troisième trimestre de l’exercice 2027, en hausse de 13 % sur un an. L’entreprise, dont le siège se trouve dans la Salesforce Tower à San Francisco, a clos ce trimestre le 31 octobre.\n\nPour le trimestre suivant, Salesforce prévoit des ventes comprises entre 12,14 et 12,29 milliards de dollars. Cette fourchette se situe sous le consensus de 12,34 milliards compilé par FactSet et rapporté par MarketWatch.\n\nÀ l’échelle de l’exercice, la société relève néanmoins sa prévision de chiffre d’affaires. Elle vise désormais de 46,25 à 46,40 milliards de dollars. Le groupe indique que le renforcement du dollar réduit l’avantage de change qu’il anticipait auparavant.",
+      "photo": {
+        "subject": "Salesforce Tower",
+        "context": "San Francisco",
+        "capturedOn": "2023-07-18",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Salesforce_and_Millennium_towers%2C_San_Francisco_2023-07-18.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salesforce_and_Millennium_towers,_San_Francisco_2023-07-18.jpg",
+        "credit": "The wub / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "À San Francisco, la Salesforce Tower au sommet arrondi se dresse à gauche de la Millennium Tower.",
+        "caption": "Photo d’archives. La Salesforce Tower, à gauche, et la Millennium Tower vues de la rue à San Francisco le 18 juillet 2023."
+      },
+      "eventKey": "salesforce-resultats-trimestre-octobre-2026",
+      "category": "Économie",
+      "sources": [
+        {
+          "name": "Salesforce",
+          "url": "https://s205.q4cdn.com/626266368/files/content_files/CRM-Q3-FY27-Earnings-Press-Release-w-financials.pdf",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "San Francisco’s Salesforce reports a 13% rise in quarterly revenue",
+          "summary": "The California software company recorded US$11.6 billion in revenue for the quarter ended October 31. It also raised its full-year forecast.",
+          "body": "Salesforce reported on December 2 that revenue for its fiscal 2027 third quarter rose 13% from a year earlier to US$11.6 billion. The company, headquartered in Salesforce Tower in San Francisco, closed the quarter on October 31.\n\nSalesforce forecasts sales of $12.14 billion to $12.29 billion for the following quarter. That range falls below the $12.34 billion consensus estimate compiled by FactSet and reported by MarketWatch.\n\nSalesforce nevertheless raised its full-year revenue forecast. It now expects $46.25 billion to $46.40 billion. The company said a stronger dollar would reduce the currency benefit it previously expected.",
+          "photoAlt": "The round-topped Salesforce Tower stands to the left of Millennium Tower in San Francisco.",
+          "photoCaption": "Archive photo. Salesforce Tower, left, and Millennium Tower seen from the street in San Francisco on July 18, 2023."
+        },
+        "es": {
+          "title": "Salesforce anuncia en San Francisco un alza del 13 % en sus ingresos trimestrales",
+          "summary": "La empresa californiana de software facturó 11.600 millones de dólares estadounidenses en el trimestre cerrado el 31 de octubre. También elevó su previsión anual.",
+          "body": "Salesforce anunció el 2 de diciembre que sus ingresos del tercer trimestre del ejercicio fiscal 2027 alcanzaron los 11.600 millones de dólares estadounidenses, un 13 % más que un año antes. La empresa, con sede en la Salesforce Tower de San Francisco, cerró el trimestre el 31 de octubre.\n\nPara el trimestre siguiente, Salesforce prevé ventas de entre 12.140 y 12.290 millones de dólares. El rango queda por debajo de los 12.340 millones del consenso de analistas recopilado por FactSet y citado por MarketWatch.\n\nPese a ello, la empresa elevó su previsión anual de ingresos a una horquilla de 46.250 a 46.400 millones de dólares. Según Salesforce, el fortalecimiento del dólar reduce el efecto favorable de los tipos de cambio que esperaba anteriormente.",
+          "photoAlt": "En San Francisco, la Salesforce Tower, de remate redondeado, se alza a la izquierda de la Millennium Tower.",
+          "photoCaption": "Foto de archivo. La Salesforce Tower, a la izquierda, y la Millennium Tower vistas desde la calle en San Francisco el 18 de julio de 2023."
+        },
+        "ar": {
+          "title": "سيلزفورس تعلن في سان فرانسيسكو ارتفاع إيراداتها الفصلية 13%",
+          "summary": "سجلت شركة البرمجيات في كاليفورنيا إيرادات بلغت 11.6 مليار دولار أمريكي في الربع المنتهي في 31 أكتوبر، ورفعت توقعاتها للعام بأكمله.",
+          "body": "أعلنت سيلزفورس في 2 ديسمبر أن إيرادات الربع الثالث من سنتها المالية 2027 بلغت 11.6 مليار دولار أمريكي، بزيادة قدرها 13% على أساس سنوي. وانتهى الربع في 31 أكتوبر. ويقع مقر الشركة في برج سيلزفورس في سان فرانسيسكو.\n\nوتتوقع الشركة مبيعات تتراوح بين 12.14 و12.29 مليار دولار للربع التالي. ويقل هذا النطاق عن متوسط توقعات المحللين البالغ 12.34 مليار دولار وفق بيانات فاكت ست التي أوردها موقع ماركت ووتش.\n\nومع ذلك، رفعت الشركة توقعاتها لإيرادات السنة المالية كاملة إلى نطاق بين 46.25 و46.40 مليار دولار. وقالت إن ارتفاع قيمة الدولار يقلص الأثر الإيجابي الذي كانت تتوقعه من أسعار الصرف.",
+          "photoAlt": "برج سيلزفورس ذو القمة المستديرة إلى يسار برج ميلينيوم في سان فرانسيسكو.",
+          "photoCaption": "صورة أرشيفية لبرج سيلزفورس إلى اليسار وبرج ميلينيوم كما بدوا من الشارع في سان فرانسيسكو في 18 يوليو 2023."
+        },
+        "zh-CN": {
+          "title": "旧金山软件公司赛富时季度营收同比增长13%",
+          "summary": "这家加利福尼亚州软件公司截至10月31日的季度营收为116亿美元，并上调了全年营收预期。",
+          "body": "赛富时12月2日公布，2027财年第三季度营收为116亿美元，同比增长13%。公司总部位于旧金山的赛富时大厦，该季度于10月31日结束。\n\n赛富时预计下一季度销售额为121.4亿至122.9亿美元。这一区间低于MarketWatch报道的FactSet汇总的分析师一致预期123.4亿美元。\n\n不过，赛富时上调了整个财年的营收预期，目前预计为462.5亿至464亿美元。公司表示，美元走强意味着汇率带来的利好将小于此前预期。",
+          "photoAlt": "旧金山的赛富时大厦位于千禧大厦左侧，顶部呈圆弧形。",
+          "photoCaption": "资料照片：2023年7月18日，从旧金山街头仰望赛富时大厦（左）和千禧大厦。"
+        },
+        "ru": {
+          "title": "Salesforce из Сан-Франциско сообщила о росте квартальной выручки на 13%",
+          "summary": "Выручка калифорнийского разработчика ПО за квартал, завершившийся 31 октября, составила 11,6 млрд долларов США. Компания также повысила годовой прогноз.",
+          "body": "2 декабря Salesforce сообщила, что выручка за третий квартал 2027 финансового года выросла на 13% в годовом исчислении и достигла 11,6 млрд долларов США. Квартал завершился 31 октября. Штаб-квартира компании находится в небоскрёбе Salesforce Tower в Сан-Франциско.\n\nНа следующий квартал Salesforce прогнозирует продажи в пределах 12,14–12,29 млрд долларов. Этот диапазон ниже консенсус-прогноза аналитиков в 12,34 млрд долларов, который составила FactSet и привела MarketWatch.\n\nВместе с тем компания повысила прогноз годовой выручки. Теперь она ожидает от 46,25 до 46,40 млрд долларов. По оценке Salesforce, укрепление доллара уменьшит положительный эффект от валютных курсов по сравнению с прежними ожиданиями.",
+          "photoAlt": "Небоскрёб Salesforce Tower с округлой вершиной стоит слева от Millennium Tower в Сан-Франциско.",
+          "photoCaption": "Архивное фото. Вид с улицы на Salesforce Tower (слева) и Millennium Tower в Сан-Франциско 18 июля 2023 года."
+        },
+        "ko": {
+          "title": "샌프란시스코 세일즈포스, 분기 매출 전년 대비 13% 증가",
+          "summary": "캘리포니아 소프트웨어 기업 세일즈포스가 10월 31일 마감한 분기에 매출 116억 달러를 기록했다. 연간 매출 전망치도 높였다.",
+          "body": "세일즈포스는 12월 2일 2027회계연도 3분기 매출이 116억 미국 달러로 전년 동기보다 13% 늘었다고 발표했다. 샌프란시스코의 세일즈포스 타워에 본사를 둔 이 회사의 해당 분기는 10월 31일에 끝났다.\n\n세일즈포스가 예상한 다음 분기 매출은 121억 4천만~122억 9천만 달러다. 마켓워치가 인용한 팩트셋의 시장 예상치 123억 4천만 달러를 밑돈다.\n\n다만 회사는 연간 매출 전망을 462억 5천만~464억 달러로 상향했다. 달러 강세로 환율이 실적에 미치는 긍정적 효과는 당초 예상보다 작아질 것으로 내다봤다.",
+          "photoAlt": "샌프란시스코의 밀레니엄 타워 왼쪽에 꼭대기가 둥근 세일즈포스 타워가 서 있다.",
+          "photoCaption": "자료 사진. 2023년 7월 18일 샌프란시스코 거리에서 바라본 세일즈포스 타워(왼쪽)와 밀레니엄 타워."
+        }
+      }
+    },
+    {
+      "title": "À Montréal, le Canadien annonce le retour de Josh Anderson après huit matchs d’absence",
+      "summary": "L’ailier doit retrouver sa place contre le Lightning de Tampa Bay mercredi soir au Centre Bell, au Québec. Owen Beck pourrait lui céder sa place.",
+      "body": "Le Canadien de Montréal a annoncé le 2 décembre que Josh Anderson retrouverait sa formation face au Lightning de Tampa Bay. L’ailier a manqué huit matchs après une blessure au bas du corps. La rencontre est prévue à 19 h 30, heure de Montréal, au Centre Bell.\n\nAprès l’entraînement du matin, l’entraîneur Martin St-Louis a indiqué qu’Owen Beck participerait à l’échauffement, mais qu’il serait probablement laissé de côté. Selon Sportsnet, Anderson s’est blessé lors du match du 14 novembre contre l’Avalanche du Colorado.\n\nLa formation projetée par la LNH place Anderson à la droite d’Oliver Kapanen, avec Florian Xhekaj à l’autre aile. Le club a également signalé la présence des défenseurs Kaiden Guhle et Mike Matheson aux exercices du matin. Selon la LNH, leur retour au jeu devra attendre.",
+      "photo": {
+        "subject": "Josh Anderson",
+        "context": "Canadien de Montréal",
+        "capturedOn": "2025-03-12",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jani_Nyman_1st_3_12_%2854383734970%29.jpg/1280px-Jani_Nyman_1st_3_12_%2854383734970%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jani_Nyman_1st_3_12_(54383734970).jpg",
+        "credit": "Jenn G / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "alt": "À droite, Josh Anderson porte le maillot blanc numéro 17 du Canadien de Montréal aux côtés d’un joueur de Seattle.",
+        "caption": "Photo d’archives. Josh Anderson, à droite, sous les couleurs du Canadien de Montréal contre le Kraken de Seattle le 12 mars 2025."
+      },
+      "eventKey": "canadiens-montreal-retour-josh-anderson-tampa-decembre-2026",
+      "category": "LNH",
+      "sources": [
+        {
+          "name": "Canadien de Montréal",
+          "url": "https://www.nhl.com/canadiens/news/lines-and-defense-pairings-at-morning-skate-dec-2026",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nhl/article/canadiens-josh-anderson-set-to-return-against-lightning/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "LNH",
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-montreal-canadiens-game-preview-december-2-2026",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Montreal Canadiens announce Josh Anderson’s return after eight games out",
+          "summary": "The winger is set to face the Tampa Bay Lightning on Wednesday night at the Bell Centre in Quebec. Owen Beck could make way for him.",
+          "body": "The Montreal Canadiens announced on December 2 that Josh Anderson would return to the lineup against the Tampa Bay Lightning. The winger missed eight games with a lower-body injury. The game is scheduled for 7:30 p.m. Montreal time at the Bell Centre.\n\nAfter the morning skate, coach Martin St-Louis said Owen Beck would take part in warmups but would probably sit out. According to Sportsnet, Anderson was injured in the November 14 game against the Colorado Avalanche.\n\nThe NHL’s projected lineup puts Anderson on Oliver Kapanen’s right wing, with Florian Xhekaj on the other side. The club also reported that defensemen Kaiden Guhle and Mike Matheson took part in morning drills. According to the NHL, neither is ready to return to play.",
+          "photoAlt": "On the right, Josh Anderson wears the Montreal Canadiens’ white No. 17 jersey next to a Seattle player.",
+          "photoCaption": "Archive photo. Josh Anderson, right, playing for the Montreal Canadiens against the Seattle Kraken on March 12, 2025."
+        },
+        "es": {
+          "title": "Los Canadiens de Montreal anuncian el regreso de Josh Anderson tras ocho partidos de baja",
+          "summary": "El extremo volverá ante el Tampa Bay Lightning el miércoles por la noche en el Centre Bell, en Quebec. Owen Beck podría cederle su lugar.",
+          "body": "Los Canadiens de Montreal anunciaron el 2 de diciembre que Josh Anderson regresaría a la alineación ante el Tampa Bay Lightning. El extremo se perdió ocho partidos por una lesión en la parte inferior del cuerpo. El encuentro está programado para las 19:30, hora de Montreal, en el Centre Bell.\n\nTras la práctica matutina, el entrenador Martin St-Louis dijo que Owen Beck participaría en el calentamiento, aunque probablemente se quedaría fuera del partido. Según Sportsnet, Anderson se lesionó el 14 de noviembre contra el Colorado Avalanche.\n\nLa alineación prevista por la NHL sitúa a Anderson en el ala derecha de Oliver Kapanen y a Florian Xhekaj en la banda opuesta. El club informó de que los defensas Kaiden Guhle y Mike Matheson participaron en los ejercicios de la mañana. Según la NHL, ambos tendrán que esperar para volver a jugar.",
+          "photoAlt": "A la derecha, Josh Anderson luce la camiseta blanca con el número 17 de los Canadiens de Montreal junto a un jugador de Seattle.",
+          "photoCaption": "Foto de archivo. Josh Anderson, a la derecha, con los Canadiens de Montreal ante el Seattle Kraken el 12 de marzo de 2025."
+        },
+        "ar": {
+          "title": "مونتريال كنديانز يعلن عودة جوش أندرسون بعد غيابه ثماني مباريات",
+          "summary": "من المقرر أن يشارك الجناح أمام تامبا باي لايتنينغ مساء الأربعاء في مركز بيل بمقاطعة كيبيك. وقد يترك أوين بيك مكانه له.",
+          "body": "أعلن مونتريال كنديانز في 2 ديسمبر أن جوش أندرسون سيعود إلى التشكيلة أمام تامبا باي لايتنينغ. وغاب الجناح عن ثماني مباريات بسبب إصابة في الجزء السفلي من الجسم. وتبدأ المباراة في مركز بيل الساعة السابعة والنصف مساء بتوقيت مونتريال.\n\nوقال المدرب مارتن سان لوي بعد التدريب الصباحي إن أوين بيك سيشارك في الإحماء، لكنه سيغيب على الأرجح عن المباراة. وبحسب شبكة سبورتسنت، أصيب أندرسون خلال مباراة 14 نوفمبر أمام كولورادو أفالانش.\n\nوتضع التشكيلة المتوقعة لدوري هوكي الجليد الوطني أندرسون على يمين أوليفر كابانن وفلوريان شيكاي على الجناح الآخر. وأفاد النادي بأن المدافعين كايدن غولي ومايك ماثيسون شاركا في تمارين الصباح. وبحسب الدوري، سيتعين عليهما الانتظار قبل العودة إلى المباريات.",
+          "photoAlt": "جوش أندرسون إلى اليمين بقميص مونتريال كنديانز الأبيض رقم 17 بجانب لاعب من سياتل.",
+          "photoCaption": "صورة أرشيفية. جوش أندرسون إلى اليمين بزي مونتريال كنديانز أمام سياتل كراكن في 12 مارس 2025."
+        },
+        "zh-CN": {
+          "title": "蒙特利尔加拿大人队宣布乔什·安德森缺阵八场后将复出",
+          "summary": "这名边锋预计将在周三晚于魁北克省贝尔中心对阵坦帕湾闪电队。欧文·贝克可能为他让出位置。",
+          "body": "蒙特利尔加拿大人队12月2日宣布，乔什·安德森将在对阵坦帕湾闪电队时重返阵容。这名边锋因下半身受伤缺席了八场比赛。比赛定于蒙特利尔时间晚上7时30分在贝尔中心开始。\n\n主教练马丁·圣路易在晨练后表示，欧文·贝克将参加热身，但很可能不会上场。据Sportsnet报道，安德森在11月14日对阵科罗拉多雪崩队时受伤。\n\n按照北美职业冰球联盟（NHL）预测的阵容，安德森将担任奥利弗·卡帕宁的右边锋，弗洛里安·谢凯在另一翼。俱乐部也确认后卫凯登·古勒和迈克·马瑟森参加了晨练。据NHL报道，两人仍需等待才能复出。",
+          "photoAlt": "右侧的乔什·安德森身穿蒙特利尔加拿大人队的白色17号球衣，旁边是一名西雅图球员。",
+          "photoCaption": "资料照片：2025年3月12日，乔什·安德森（右）代表蒙特利尔加拿大人队对阵西雅图海怪队。"
+        },
+        "ru": {
+          "title": "«Монреаль» объявил о возвращении Джоша Андерсона после восьми пропущенных матчей",
+          "summary": "Крайний нападающий должен сыграть против «Тампы-Бэй» в среду вечером в «Белл-центре» в Квебеке. Место в составе ему может уступить Оуэн Бек.",
+          "body": "2 декабря «Монреаль Канадиенс» объявил, что Джош Андерсон вернётся в состав на игру с «Тампа-Бэй Лайтнинг». Из-за травмы нижней части тела нападающий пропустил восемь матчей. Игра в «Белл-центре» начнётся в 19:30 по монреальскому времени.\n\nПосле утренней раскатки тренер Мартен Сен-Луи сказал, что Оуэн Бек выйдет на разминку, но, вероятно, пропустит матч. По данным Sportsnet, Андерсон получил травму 14 ноября в игре с «Колорадо Эвеланш».\n\nВ предполагаемом составе, опубликованном НХЛ, Андерсон играет справа в звене Оливера Капанена, а Флориан Джекай — слева. Клуб также сообщил, что защитники Кайден Гуле и Майк Мэтисон участвовали в утренних упражнениях. По данным НХЛ, оба пока не готовы вернуться на лёд в официальном матче.",
+          "photoAlt": "Справа Джош Андерсон в белой форме «Монреаль Канадиенс» под номером 17 рядом с игроком «Сиэтла».",
+          "photoCaption": "Архивное фото. Джош Андерсон (справа) в форме «Монреаль Канадиенс» в матче с «Сиэтл Кракен» 12 марта 2025 года."
+        },
+        "ko": {
+          "title": "몬트리올 캐네이디언스, 여덟 경기 결장한 조시 앤더슨 복귀 예고",
+          "summary": "앤더슨은 수요일 저녁 퀘벡주 벨 센터에서 탬파베이 라이트닝을 상대할 예정이다. 오언 벡이 앤더슨에게 자리를 내줄 가능성이 있다.",
+          "body": "몬트리올 캐네이디언스는 12월 2일 조시 앤더슨이 탬파베이 라이트닝전에 복귀한다고 밝혔다. 앤더슨은 하체 부상으로 여덟 경기에 결장했다. 경기는 몬트리올 시간 오후 7시 30분 벨 센터에서 열릴 예정이다.\n\n아침 훈련 뒤 마르탱 생루이 감독은 오언 벡이 경기 전 몸풀기에는 참여하지만 본경기에는 나서지 않을 가능성이 크다고 말했다. 스포츠넷에 따르면 앤더슨은 11월 14일 콜로라도 애벌랜치전에서 다쳤다.\n\n북미아이스하키리그(NHL)가 예상한 조합에서 앤더슨은 올리버 카파넨의 오른쪽 윙에, 플로리안 제카이는 반대편에 선다. 구단은 수비수 케이든 굴리와 마이크 매서슨도 아침 훈련에 참가했다고 밝혔다. NHL에 따르면 두 선수의 실전 복귀까지는 시간이 더 필요하다.",
+          "photoAlt": "오른쪽의 조시 앤더슨이 몬트리올 캐네이디언스의 흰색 17번 유니폼을 입고 시애틀 선수 옆을 달린다.",
+          "photoCaption": "자료 사진. 2025년 3월 12일 시애틀 크라켄전에서 몬트리올 캐네이디언스 유니폼을 입은 조시 앤더슨(오른쪽)."
+        }
+      }
+    },
+    {
+      "title": "À Londres, le FTSE 100 bat son record de clôture à 10 924,10 points",
+      "summary": "L’indice des grandes valeurs britanniques a gagné 1,3 % mercredi. Les moyennes capitalisations ont progressé plus modestement, de 0,2 %.",
+      "body": "À la Bourse de Londres, le FTSE 100 a terminé la séance du 2 décembre à 10 924,10 points, en hausse de 138,71 points. Il dépasse le précédent record de clôture de 10 910,55 points du 27 février, selon Sharecast. Le sommet atteint en cours de séance le 31 juillet, à 10 989,45 points, reste plus élevé, rappelle Alliance News.\n\nLes grandes valeurs ont davantage profité de la hausse que les entreprises de taille intermédiaire. Le FTSE 250, qui suit ces dernières, a fini à 24 259,63 points, un gain de 0,2 %. Reuters relève que la hausse des cours des matières premières a soutenu le marché britannique.\n\nLe FTSE 100 suit les grandes sociétés cotées à Londres. Leur poids dans l’indice dépend de leur capitalisation boursière. La Bourse de Londres a son siège à Paternoster Square.",
+      "photo": {
+        "subject": "Bourse de Londres",
+        "context": "Paternoster Square",
+        "capturedOn": "2016-07-30",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/17/Corner_of_the_London_Stock_Exchange_%2828061584473%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corner_of_the_London_Stock_Exchange_(28061584473).jpg",
+        "credit": "Paul Trafford / Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Façade de la Bourse de Londres sur Paternoster Square, avec ses colonnes au niveau de la rue.",
+        "caption": "Photo d’archives. Un angle du bâtiment de la Bourse de Londres, sur Paternoster Square, le 30 juillet 2016."
+      },
+      "eventKey": "royaume-uni-ftse-100-record-cloture-2-decembre-2026",
+      "category": "Économie",
+      "sources": [
+        {
+          "name": "London Stock Exchange",
+          "url": "https://www.londonstockexchange.com/en/indices",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Alliance News",
+          "url": "https://www.lse.co.uk/news/london-market-close-ftse-100-achieves-record-close-but-new-york-mixed-cmenpyr5prxwddy.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Sharecast",
+          "url": "https://www.lse.co.uk/news/london-close-ftse-100-hits-record-closing-high-buui47koxmvnw6z.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/ftse-100-closes-record-high-after-broad-based-rally",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "London’s FTSE 100 sets a closing record at 10,924.10",
+          "summary": "The UK blue-chip index climbed 1.3% on Wednesday. Mid-cap shares recorded a smaller gain of 0.2%.",
+          "body": "The FTSE 100 ended the December 2 session on the London Stock Exchange at 10,924.10, up 138.71 points. It surpassed the previous closing record of 10,910.55 set on February 27, according to Sharecast. The intraday high of 10,989.45 reached on July 31 remains higher, Alliance News noted.\n\nLarge companies outpaced mid-sized firms. The FTSE 250, which tracks the latter, closed at 24,259.63, up 0.2%. Reuters reported that rising commodity prices helped lift the UK market.\n\nThe FTSE 100 tracks large companies listed in London and weights them by market capitalization. The London Stock Exchange is based in Paternoster Square.",
+          "photoAlt": "Columns at street level along the facade of the London Stock Exchange in Paternoster Square.",
+          "photoCaption": "Archive photo. A corner of the London Stock Exchange building in Paternoster Square on July 30, 2016."
+        },
+        "es": {
+          "title": "El FTSE 100 de Londres marca un récord de cierre en 10.924,10 puntos",
+          "summary": "El índice de las grandes empresas británicas ganó un 1,3 % el miércoles. Las de mediana capitalización avanzaron un 0,2 %.",
+          "body": "El FTSE 100 terminó la sesión del 2 de diciembre en la Bolsa de Londres en 10.924,10 puntos, tras subir 138,71 puntos. Superó el anterior récord de cierre de 10.910,55 puntos del 27 de febrero, según Sharecast. El máximo intradía de 10.989,45 puntos alcanzado el 31 de julio sigue siendo superior, recordó Alliance News.\n\nLas grandes compañías avanzaron más que las de tamaño intermedio. El FTSE 250, que sigue a estas últimas, cerró en 24.259,63 puntos, con un alza del 0,2 %. Reuters señaló que el encarecimiento de las materias primas impulsó el mercado británico.\n\nEl FTSE 100 sigue a las grandes sociedades cotizadas en Londres y las pondera según su capitalización bursátil. La Bolsa de Londres tiene su sede en Paternoster Square.",
+          "photoAlt": "Fachada de la Bolsa de Londres en Paternoster Square, con columnas a nivel de la calle.",
+          "photoCaption": "Foto de archivo. Una esquina del edificio de la Bolsa de Londres en Paternoster Square el 30 de julio de 2016."
+        },
+        "ar": {
+          "title": "مؤشر فوتسي 100 في لندن يسجل أعلى إغلاق له عند 10,924.10 نقطة",
+          "summary": "صعد مؤشر كبرى الشركات البريطانية 1.3% يوم الأربعاء، بينما حققت أسهم الشركات المتوسطة مكاسب أقل بلغت 0.2%.",
+          "body": "أنهى مؤشر فوتسي 100 جلسة 2 ديسمبر في بورصة لندن عند 10,924.10 نقطة، مرتفعاً 138.71 نقطة. وتجاوز بذلك الرقم القياسي السابق للإغلاق البالغ 10,910.55 نقطة والمسجل في 27 فبراير، وفق شيركاست. وأشارت ألاينس نيوز إلى أن أعلى مستوى خلال التداول، وهو 10,989.45 نقطة في 31 يوليو، ما زال أعلى من الإغلاق الجديد.\n\nوتفوقت مكاسب الشركات الكبرى على مكاسب الشركات المتوسطة. وأغلق مؤشر فوتسي 250 الذي يتتبع الأخيرة عند 24,259.63 نقطة، بزيادة 0.2%. وذكرت رويترز أن ارتفاع أسعار السلع الأولية ساعد في دعم السوق البريطانية.\n\nيتتبع فوتسي 100 كبرى الشركات المدرجة في لندن، ويعتمد وزن كل شركة فيه على قيمتها السوقية. ويقع مقر بورصة لندن في ساحة باترنوستر.",
+          "photoAlt": "واجهة بورصة لندن في ساحة باترنوستر وأعمدتها عند مستوى الشارع.",
+          "photoCaption": "صورة أرشيفية لزاوية من مبنى بورصة لندن في ساحة باترنوستر في 30 يوليو 2016."
+        },
+        "zh-CN": {
+          "title": "伦敦富时100指数收于10924.10点，创收盘新高",
+          "summary": "英国大盘股指数周三上涨1.3%，中盘股涨幅较小，为0.2%。",
+          "body": "12月2日，伦敦证券交易所的富时100指数上涨138.71点，收于10924.10点。据Sharecast报道，这超过了2月27日创下的10910.55点收盘纪录。Alliance News指出，7月31日创下的10989.45点盘中高位仍高于此次收盘点位。\n\n大盘股涨幅超过中型企业股票。追踪中盘股的富时250指数收于24259.63点，上涨0.2%。路透社报道，大宗商品价格上涨为英国市场提供了支撑。\n\n富时100指数追踪在伦敦上市的大型企业，并按市值确定各公司的权重。伦敦证券交易所总部位于帕特诺斯特广场。",
+          "photoAlt": "帕特诺斯特广场上的伦敦证券交易所外墙，临街一层可见立柱。",
+          "photoCaption": "资料照片：2016年7月30日，帕特诺斯特广场上的伦敦证券交易所大楼一角。"
+        },
+        "ru": {
+          "title": "В Лондоне FTSE 100 установил рекорд закрытия на отметке 10 924,10 пункта",
+          "summary": "Британский индекс акций крупнейших компаний вырос в среду на 1,3%. Акции компаний средней капитализации прибавили 0,2%.",
+          "body": "По итогам торгов 2 декабря на Лондонской фондовой бирже индекс FTSE 100 прибавил 138,71 пункта и закрылся на отметке 10 924,10. По данным Sharecast, он превзошёл прежний рекорд закрытия — 10 910,55 пункта, установленный 27 февраля. Как отмечает Alliance News, внутридневной максимум 31 июля в 10 989,45 пункта по-прежнему выше нового уровня закрытия.\n\nКрупные компании опередили по темпам роста компании средней капитализации. Отслеживающий последние индекс FTSE 250 поднялся на 0,2% до 24 259,63 пункта. По данным Reuters, британскому рынку помог рост цен на сырьё.\n\nFTSE 100 отражает динамику крупных компаний, акции которых торгуются в Лондоне. Их вес в индексе зависит от рыночной капитализации. Штаб-квартира Лондонской фондовой биржи находится на Патерностер-сквер.",
+          "photoAlt": "Фасад Лондонской фондовой биржи на Патерностер-сквер с колоннами на уровне улицы.",
+          "photoCaption": "Архивное фото. Угол здания Лондонской фондовой биржи на Патерностер-сквер, 30 июля 2016 года."
+        },
+        "ko": {
+          "title": "런던 FTSE 100 지수, 10,924.10으로 사상 최고 종가 경신",
+          "summary": "영국 대형주 지수가 수요일 1.3% 올랐다. 중형주 지수는 이보다 작은 0.2%의 상승률을 기록했다.",
+          "body": "12월 2일 런던증권거래소에서 FTSE 100 지수는 138.71포인트 오른 10,924.10에 마감했다. 셰어캐스트에 따르면 2월 27일의 종전 최고 종가인 10,910.55를 넘어섰다. 얼라이언스 뉴스는 7월 31일 기록한 장중 최고치 10,989.45는 여전히 이번 종가보다 높다고 전했다.\n\n대형주 상승폭은 중형주를 웃돌았다. 중형주를 추종하는 FTSE 250 지수는 0.2% 오른 24,259.63에 마감했다. 로이터는 원자재 가격 상승이 영국 증시에 힘을 보탰다고 전했다.\n\nFTSE 100은 런던에 상장된 대기업 주가를 추종하며, 개별 기업의 지수 내 비중은 시가총액에 따라 달라진다. 런던증권거래소 본사는 패터노스터 광장에 있다.",
+          "photoAlt": "패터노스터 광장에서 본 런던증권거래소 외벽과 도로 높이에 늘어선 기둥.",
+          "photoCaption": "자료 사진. 2016년 7월 30일 패터노스터 광장에서 촬영한 런던증권거래소 건물 모퉁이."
+        }
+      }
+    }
+  ]
+}
