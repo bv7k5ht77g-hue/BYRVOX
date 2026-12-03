@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-03T01",
+  "articles": [
+    {
+      "eventKey": "etats-unis-demandes-prets-immobiliers-thanksgiving-novembre-2026",
+      "title": "Aux États-Unis, les demandes de refinancement immobilier reculent de 13 %",
+      "category": "Économie",
+      "summary": "Pendant la semaine de Thanksgiving, les demandes de prêt pour acheter un logement ont augmenté de 2 %. Leur volume restait inférieur de 16 % à celui de la même semaine de 2025.",
+      "body": "Les emprunteurs américains ont moins sollicité leurs prêteurs pendant la semaine terminée le 27 novembre. Selon l’enquête publiée le 2 décembre par la Mortgage Bankers Association, le volume total des demandes de crédit immobilier a baissé de 3,6 % en une semaine, après correction des variations saisonnières et du jour férié.\n\nLes deux usages du crédit ont évolué en sens opposé. Les demandes pour refinancer un prêt existant ont diminué de 13 %, tandis que celles destinées à l’achat d’un logement ont progressé de 2 %. Le taux contractuel moyen des prêts conformes à taux fixe sur trente ans est passé de 7,38 % à 7,28 %.\n\nL’enquête porte sur des demandes de prêt, en amont de la vente. Le panneau de vente photographié à Eugene, dans l’Oregon, illustre le marché résidentiel américain.",
+      "sources": [
+        {
+          "name": "Mortgage Bankers Association",
+          "url": "https://www.mba.org/news-and-research/newsroom/news/2026/12/02/mortgage-applications-decrease-in-latest-mba-weekly-survey",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Scotsman Guide",
+          "url": "https://www.scotsmanguide.com/news/purchase-mortgage-applications-increased-again-last-week/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/mortgage-refinance-applications-drop-rates-above-7-percent-120226",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "panneau de vente",
+        "context": "Eugene",
+        "capturedOn": "2025-09-03",
+        "credit": "Rick Obst / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Home_for_Sale_Sign_in_Eugene,_Oregon.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_for_Sale_Sign_in_Eugene,_Oregon.jpg",
+        "alt": "Panneau de vente blanc au bord d’une allée à Eugene, dans l’Oregon.",
+        "caption": "Archive du 3 septembre 2025. Panneau de vente à Eugene, dans l’Oregon, en illustration du marché résidentiel américain."
+      },
+      "translations": {
+        "en": {
+          "title": "US mortgage refinancing applications fall 13%",
+          "summary": "Applications to buy a home rose 2% during Thanksgiving week. Their volume was still 16% below the same week in 2025.",
+          "body": "US borrowers submitted fewer mortgage applications in the week ending November 27. The Mortgage Bankers Association’s December 2 survey showed total application volume down 3.6% from the previous week after adjustment for seasonal patterns and the holiday.\n\nThe two uses of credit moved in opposite directions. Applications to refinance an existing loan fell 13%, while those to buy a home rose 2%. The average contract rate on conforming 30-year fixed-rate mortgages fell from 7.38% to 7.28%.\n\nThe survey measures loan applications, a step that comes before a sale. The for-sale sign photographed in Eugene, Oregon, illustrates the US housing market.",
+          "photoAlt": "White for-sale sign beside a walkway in Eugene, Oregon.",
+          "photoCaption": "Archive photograph, September 3, 2025. A for-sale sign in Eugene, Oregon, illustrates the US housing market."
+        },
+        "es": {
+          "title": "Las solicitudes de refinanciación hipotecaria caen un 13 % en Estados Unidos",
+          "summary": "Las solicitudes para comprar vivienda subieron un 2 % en la semana de Acción de Gracias. Su volumen seguía un 16 % por debajo de la misma semana de 2025.",
+          "body": "Los prestatarios estadounidenses presentaron menos solicitudes hipotecarias en la semana que terminó el 27 de noviembre. Según la encuesta publicada el 2 de diciembre por la Mortgage Bankers Association, el volumen total cayó un 3,6 % semanal tras el ajuste por estacionalidad y por el festivo.\n\nLos dos usos del crédito siguieron caminos distintos. Las solicitudes para refinanciar un préstamo bajaron un 13 %, mientras que las destinadas a comprar vivienda aumentaron un 2 %. El tipo contractual medio de las hipotecas conformes a tipo fijo a treinta años bajó del 7,38 % al 7,28 %.\n\nLa encuesta mide las solicitudes de préstamo, un paso previo a la compraventa. El cartel de venta fotografiado en Eugene, Oregón, ilustra el mercado residencial estadounidense.",
+          "photoAlt": "Cartel blanco de venta junto a un camino en Eugene, Oregón.",
+          "photoCaption": "Archivo del 3 de septiembre de 2025. Cartel de venta en Eugene, Oregón, como ilustración del mercado residencial estadounidense."
+        },
+        "ar": {
+          "title": "طلبات إعادة تمويل الرهن العقاري تتراجع 13% في الولايات المتحدة",
+          "summary": "زادت طلبات تمويل شراء المساكن 2% خلال أسبوع عيد الشكر. وظل حجمها أقل بنسبة 16% من الأسبوع نفسه من عام 2025.",
+          "body": "قدّم المقترضون الأميركيون طلبات رهن عقاري أقل في الأسبوع المنتهي في 27 نوفمبر. وأظهر مسح جمعية المصرفيين العقاريين المنشور في 2 ديسمبر أن إجمالي حجم الطلبات انخفض 3.6% مقارنة بالأسبوع السابق بعد التعديل الموسمي ومراعاة أثر العطلة.\n\nواتخذ الغرضان من الاقتراض مسارين مختلفين. فقد تراجعت طلبات إعادة تمويل القروض القائمة 13%، بينما زادت طلبات شراء المساكن 2%. وانخفض متوسط الفائدة التعاقدية للقروض العقارية المطابقة للمعايير ذات الفائدة الثابتة لأجل ثلاثين عاماً من 7.38% إلى 7.28%.\n\nويقيس المسح طلبات الاقتراض، وهي مرحلة تسبق إتمام البيع. وتوضح لافتة البيع المصوّرة في يوجين بولاية أوريغون جانباً من سوق الإسكان الأميركية.",
+          "photoAlt": "لافتة بيع بيضاء بجوار ممر في يوجين بولاية أوريغون.",
+          "photoCaption": "صورة أرشيفية بتاريخ 3 سبتمبر 2025. لافتة بيع في يوجين بولاية أوريغون لتوضيح سوق الإسكان الأميركية."
+        },
+        "zh-CN": {
+          "title": "美国住房抵押贷款再融资申请下降13%",
+          "summary": "感恩节当周，美国购房贷款申请量环比增长2%，但仍比2025年同期低16%。",
+          "body": "截至11月27日的一周，美国借款人提交的住房抵押贷款申请减少。美国抵押贷款银行家协会12月2日发布的调查显示，经季节和假日因素调整后，申请总量较前一周下降3.6%。\n\n两类贷款需求走势相反。现有贷款的再融资申请减少13%，购房贷款申请增加2%。符合标准的30年期固定利率抵押贷款平均合同利率从7.38%降至7.28%。\n\n调查统计的是房屋成交之前的贷款申请。资料照片拍摄于俄勒冈州尤金市，以一块售房标牌展示美国住宅市场的一个侧面。",
+          "photoAlt": "俄勒冈州尤金市一条小路旁的白色售房标牌。",
+          "photoCaption": "资料照片摄于2025年9月3日。俄勒冈州尤金市的售房标牌，用于说明美国住宅市场。"
+        },
+        "ru": {
+          "title": "В США заявки на рефинансирование ипотеки сократились на 13 %",
+          "summary": "За неделю Дня благодарения заявки на покупку жилья выросли на 2 %. Их объём по-прежнему был на 16 % ниже, чем за ту же неделю 2025 года.",
+          "body": "За неделю, завершившуюся 27 ноября, американские заёмщики подали меньше ипотечных заявок. Согласно опросу Ассоциации ипотечных банков, опубликованному 2 декабря, общий объём заявок снизился на 3,6 % к предыдущей неделе с поправкой на сезонность и праздничный день.\n\nДва направления кредитования показали разную динамику. Объём заявок на рефинансирование действующих кредитов упал на 13 %, а на покупку жилья вырос на 2 %. Средняя договорная ставка по стандартным ипотечным кредитам с фиксированной ставкой на 30 лет снизилась с 7,38 % до 7,28 %.\n\nОпрос учитывает заявки на кредит, которые предшествуют сделке купли-продажи. Табличка о продаже, снятая в Юджине, штат Орегон, иллюстрирует американский рынок жилья.",
+          "photoAlt": "Белая табличка о продаже у дорожки в Юджине, штат Орегон.",
+          "photoCaption": "Архивное фото от 3 сентября 2025 года. Табличка о продаже в Юджине, штат Орегон, иллюстрирует рынок жилья США."
+        },
+        "ko": {
+          "title": "미국 주택담보대출 대환 신청 13% 감소",
+          "summary": "추수감사절이 낀 주에 주택 구입용 대출 신청은 2% 늘었다. 다만 신청 규모는 2025년 같은 주보다 16% 적었다.",
+          "body": "11월 27일로 끝난 한 주 동안 미국의 주택담보대출 신청이 줄었다. 미국 모기지은행협회가 12월 2일 발표한 조사에 따르면 계절 요인과 휴일 효과를 조정한 전체 신청 규모는 전주보다 3.6% 감소했다.\n\n대출 목적에 따라 흐름은 엇갈렸다. 기존 대출을 갈아타기 위한 신청은 13% 줄었고 주택 구입용 신청은 2% 늘었다. 적격 30년 만기 고정금리 주택담보대출의 평균 계약금리는 7.38%에서 7.28%로 낮아졌다.\n\n이 조사는 주택 매매가 성사되기 전 단계인 대출 신청을 집계한다. 오리건주 유진에서 촬영한 매물 표지판은 미국 주택시장을 보여 주는 자료 사진이다.",
+          "photoAlt": "오리건주 유진의 보행로 옆에 세워진 흰색 주택 매물 표지판.",
+          "photoCaption": "2025년 9월 3일 촬영한 자료 사진. 미국 주택시장을 보여 주는 오리건주 유진의 매물 표지판."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "alberta-enbridge-dividende-previsions-2027-calgary",
+      "title": "En Alberta, Enbridge porte son dividende trimestriel à un dollar canadien",
+      "category": "Alberta",
+      "summary": "Le groupe de Calgary relève son dividende de trois cents par action ordinaire. Il prévoit pour 2027 un bénéfice ajusté avant intérêts, impôts et amortissements de 21,2 à 22 milliards de dollars canadiens.",
+      "body": "Enbridge a annoncé le 2 décembre à Calgary que son dividende trimestriel passerait de 97 cents à un dollar canadien par action ordinaire. Au nouveau rythme, le versement représente quatre dollars par an, contre 3,88 dollars auparavant. La hausse s’élève à 3,1 %.\n\nLe groupe de pipelines et de services publics a aussi publié ses prévisions pour 2027. Sa fourchette de 21,2 à 22 milliards de dollars canadiens porte sur le bénéfice ajusté avant intérêts, impôts et amortissements pour l’ensemble de l’exercice. Le dividende, lui, est un montant déclaré par action.\n\nLe groupe a ses bureaux à Fifth Avenue Place, au centre-ville de Calgary. La photographie d’archives montre le bâtiment et une passerelle du réseau piétonnier surélevé de la ville.",
+      "sources": [
+        {
+          "name": "Enbridge",
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "publishedAt": "2026-12-02T06:58:00-05:00"
+        },
+        {
+          "name": "La Presse canadienne / Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/business/2026/12/02/enbridge-raises-quarterly-dividend-releases-guidance-for-2027",
+          "publishedAt": "2026-12-02T08:33:00-05:00"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.ca/2026/12/enbridge-raises-dividend-forecasts-higher-2027-core-profit/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Fifth Avenue Place",
+        "context": "Calgary",
+        "capturedOn": "2020-06-09",
+        "credit": "Mule hollandaise / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Calgary_-_Fifth_Avenue_Place_and_%2B15.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calgary_-_Fifth_Avenue_Place_and_%2B15.jpg",
+        "alt": "Façade vitrée de Fifth Avenue Place et passerelle surélevée à Calgary.",
+        "caption": "Archive du 9 juin 2020. Fifth Avenue Place à Calgary, avec la passerelle du réseau +15 au premier plan."
+      },
+      "translations": {
+        "en": {
+          "title": "Alberta’s Enbridge raises quarterly dividend to one Canadian dollar",
+          "summary": "The Calgary group is raising its dividend by three cents per common share. It forecasts 2027 adjusted earnings before interest, taxes, depreciation and amortization of C$21.2 billion to C$22 billion.",
+          "body": "Enbridge announced in Calgary on December 2 that its quarterly dividend would rise from 97 Canadian cents to one Canadian dollar per common share. At the new rate, the payout amounts to four dollars a year, up from C$3.88, an increase of 3.1%.\n\nThe pipeline and utility group also issued its outlook for 2027. Its C$21.2 billion to C$22 billion range is for adjusted earnings before interest, taxes, depreciation and amortization for the full year. The dividend is the amount declared per share.\n\nThe group has offices at Fifth Avenue Place in downtown Calgary. The archive photograph shows the building and a bridge on the city's elevated pedestrian network.",
+          "photoAlt": "Glass facade of Fifth Avenue Place and an elevated walkway in Calgary.",
+          "photoCaption": "Archive photograph, June 9, 2020. Fifth Avenue Place in Calgary with a +15 pedestrian bridge in the foreground."
+        },
+        "es": {
+          "title": "En Alberta, Enbridge eleva su dividendo trimestral a un dólar canadiense",
+          "summary": "El grupo de Calgary sube el dividendo tres centavos por acción ordinaria. Para 2027 prevé un beneficio ajustado antes de intereses, impuestos, depreciaciones y amortizaciones de entre 21.200 y 22.000 millones de dólares canadienses.",
+          "body": "Enbridge anunció en Calgary el 2 de diciembre que su dividendo trimestral pasaría de 97 centavos a un dólar canadiense por acción ordinaria. Al nuevo ritmo, el pago equivale a cuatro dólares al año, frente a los 3,88 anteriores, un aumento del 3,1 %.\n\nEl grupo de oleoductos, gasoductos y servicios públicos también publicó sus previsiones para 2027. El intervalo de 21.200 a 22.000 millones de dólares canadienses corresponde al beneficio ajustado antes de intereses, impuestos, depreciaciones y amortizaciones de todo el ejercicio. El dividendo es el importe declarado por acción.\n\nEl grupo tiene oficinas en Fifth Avenue Place, en el centro de Calgary. La fotografía de archivo muestra el edificio y una pasarela de la red peatonal elevada de la ciudad.",
+          "photoAlt": "Fachada acristalada de Fifth Avenue Place y pasarela elevada en Calgary.",
+          "photoCaption": "Archivo del 9 de junio de 2020. Fifth Avenue Place en Calgary, con una pasarela de la red +15 en primer plano."
+        },
+        "ar": {
+          "title": "إنبريدج في ألبرتا ترفع توزيعات الأرباح الفصلية إلى دولار كندي للسهم",
+          "summary": "ترفع المجموعة التي تتخذ من كالغاري مقراً لها التوزيعات بثلاثة سنتات للسهم العادي. وتتوقع لعام 2027 أرباحاً معدلة قبل الفوائد والضرائب والإهلاك والاستهلاك تتراوح بين 21.2 و22 مليار دولار كندي.",
+          "body": "أعلنت إنبريدج في كالغاري في 2 ديسمبر رفع التوزيعات الفصلية من 97 سنتاً كندياً إلى دولار كندي واحد للسهم العادي. وبالمعدل الجديد تبلغ التوزيعات أربعة دولارات سنوياً مقابل 3.88 دولارات سابقاً، أي بزيادة 3.1%.\n\nونشرت مجموعة خطوط الأنابيب والمرافق العامة أيضاً توقعاتها لعام 2027. ويخص نطاق 21.2 إلى 22 مليار دولار كندي الأرباح المعدلة قبل الفوائد والضرائب والإهلاك والاستهلاك للسنة المالية كاملة. أما التوزيعات فهي المبلغ المعلن لكل سهم.\n\nوللمجموعة مكاتب في مبنى فيفث أفينيو بليس وسط كالغاري. وتظهر الصورة الأرشيفية المبنى وأحد جسور شبكة المشاة المرتفعة في المدينة.",
+          "photoAlt": "الواجهة الزجاجية لمبنى فيفث أفينيو بليس وجسر مشاة مرتفع في كالغاري.",
+          "photoCaption": "صورة أرشيفية من 9 يونيو 2020. مبنى فيفث أفينيو بليس في كالغاري وأمامه جسر للمشاة من شبكة ‎+15."
+        },
+        "zh-CN": {
+          "title": "阿尔伯塔省的恩桥将季度股息提高至每股1加元",
+          "summary": "这家位于卡尔加里的集团将每股普通股股息上调3加分，预计2027年调整后息税折旧摊销前利润为212亿至220亿加元。",
+          "body": "恩桥公司12月2日在卡尔加里宣布，每股普通股季度股息将从97加分提高至1加元。按新标准折算，年股息将由3.88加元升至4加元，涨幅为3.1%。\n\n这家管道和公用事业集团还发布了2027年业绩展望。212亿至220亿加元的预测区间指的是整个财年的调整后息税折旧摊销前利润。股息则是公司宣布向每股派发的金额。\n\n集团在卡尔加里市中心的第五大道广场设有办公室。资料照片展示了这座建筑和该市架空步行系统的一座天桥。",
+          "photoAlt": "卡尔加里第五大道广场的玻璃外墙与架空人行天桥。",
+          "photoCaption": "资料照片摄于2020年6月9日，画面为卡尔加里第五大道广场，前景是“+15”步行系统的一座天桥。"
+        },
+        "ru": {
+          "title": "В Альберте Enbridge повысила квартальный дивиденд до одного канадского доллара",
+          "summary": "Группа из Калгари повышает дивиденд на три цента на обыкновенную акцию. В 2027 году она ожидает скорректированную прибыль до вычета процентов, налогов и амортизации в размере 21,2–22 млрд канадских долларов.",
+          "body": "2 декабря в Калгари Enbridge объявила о повышении квартального дивиденда с 97 канадских центов до одного канадского доллара на обыкновенную акцию. В годовом пересчёте выплата составит четыре доллара вместо прежних 3,88. Рост составит 3,1 %.\n\nГруппа, управляющая трубопроводами и предприятиями коммунальной инфраструктуры, также опубликовала прогноз на 2027 год. Диапазон от 21,2 до 22 млрд канадских долларов относится к скорректированной прибыли до вычета процентов, налогов и амортизации за весь финансовый год. Дивиденд же представляет собой объявленную сумму выплаты на акцию.\n\nОфисы группы расположены в комплексе Fifth Avenue Place в центре Калгари. На архивном снимке видны здание и мост городской сети надземных пешеходных переходов.",
+          "photoAlt": "Стеклянный фасад Fifth Avenue Place и надземный пешеходный переход в Калгари.",
+          "photoCaption": "Архивное фото от 9 июня 2020 года. Fifth Avenue Place в Калгари, на переднем плане переход пешеходной сети +15."
+        },
+        "ko": {
+          "title": "앨버타주 엔브리지, 분기 배당금 1캐나다달러로 인상",
+          "summary": "캘거리의 엔브리지가 보통주 1주당 배당금을 3센트 올린다. 회사는 2027년 조정 EBITDA(이자·세금·감가상각비 차감 전 이익)를 212억~220억 캐나다달러로 전망했다.",
+          "body": "엔브리지는 12월 2일 캘거리에서 보통주 1주당 분기 배당금을 97캐나다센트에서 1캐나다달러로 올린다고 발표했다. 새 배당률을 연간으로 환산하면 3.88달러에서 4달러로 3.1% 늘어난다.\n\n파이프라인과 공공설비 사업을 운영하는 이 그룹은 2027년 전망도 발표했다. 212억~220억 캐나다달러라는 범위는 회계연도 전체의 조정 EBITDA 전망치다. 배당금은 회사가 주당 지급하기로 선언한 금액이다.\n\n그룹은 캘거리 도심의 피프스 애비뉴 플레이스에 사무실을 두고 있다. 자료 사진에는 건물과 시내 고가 보행망의 연결 통로가 보인다.",
+          "photoAlt": "캘거리 피프스 애비뉴 플레이스의 유리 외벽과 고가 보행 통로.",
+          "photoCaption": "2020년 6월 9일 촬영한 자료 사진. 캘거리 피프스 애비뉴 플레이스 앞쪽으로 +15 보행망의 연결 통로가 보인다."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
