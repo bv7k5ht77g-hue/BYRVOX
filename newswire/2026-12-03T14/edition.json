@@ -1,0 +1,243 @@
+{
+  "hour": "2026-12-03T14",
+  "articles": [
+    {
+      "eventKey": "etats-unis-demandes-assurance-chomage-28-novembre-2026",
+      "title": "Aux États-Unis, les nouvelles demandes d’assurance-chômage reculent à 181 000",
+      "category": "Économie",
+      "summary": "La semaine close le 28 novembre, les premières demandes ont diminué de 10 000. Le nombre de personnes qui continuaient à demander des prestations a, lui, augmenté sur une période décalée d’une semaine.",
+      "body": "Le département du Travail a recensé 181 000 premières demandes d’assurance-chômage aux États-Unis pour la semaine du 28 novembre, après correction des variations saisonnières. Dans son bulletin du 3 décembre, il relève à 191 000 le chiffre de la semaine précédente, initialement estimé à 189 000. La baisse atteint donc 10 000 demandes, comme le rapporte aussi le Wall Street Journal.\n\nLa moyenne sur quatre semaines s’établit à 194 000, selon le bulletin et Associated Press. Un autre indicateur suit les personnes qui continuent de demander des prestations après leur première demande. Pour la semaine close le 21 novembre, la plus récente disponible pour cet indicateur, leur nombre a augmenté de 44 000 pour atteindre 1,73 million.\n\nÀ Washington, le panneau devant le Frances Perkins Building identifie le département qui publie ces séries nationales.",
+      "sources": [
+        {
+          "name": "Département du Travail des États-Unis — bulletin hebdomadaire",
+          "url": "https://oui.doleta.gov/press/2026/120326.pdf",
+          "publishedAt": "2026-12-03T13:30:00Z"
+        },
+        {
+          "name": "The Wall Street Journal — Dean Seal",
+          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774",
+          "publishedAt": "2026-12-03T13:48:00Z"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb",
+          "publishedAt": "2026-12-03T13:31:34Z"
+        }
+      ],
+      "photo": {
+        "subject": "département du Travail",
+        "context": "Frances Perkins Building",
+        "capturedOn": "2025-02-07",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Department_of_Labor_sign_Washington_DC_2025-02-07_15-38-08.jpg/1280px-Department_of_Labor_sign_Washington_DC_2025-02-07_15-38-08.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Department_of_Labor_sign_Washington_DC_2025-02-07_15-38-08.jpg",
+        "credit": "G. Edward Johnson",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Panneau du département du Travail devant le Frances Perkins Building à Washington.",
+        "caption": "Archive du 7 février 2025. Le panneau du département du Travail sur Constitution Avenue, devant le Frances Perkins Building à Washington."
+      },
+      "translations": {
+        "en": {
+          "title": "US initial jobless claims fall to 181,000",
+          "summary": "Initial claims fell by 10,000 in the week ended November 28. The number of people continuing to claim benefits rose over a reporting period that ends one week earlier.",
+          "body": "The Labor Department recorded 181,000 initial claims for unemployment insurance in the United States in the week ended November 28, after seasonal adjustment. In its December 3 bulletin, the department revised the previous week’s figure from 189,000 to 191,000. That puts the weekly decline at 10,000 claims, as The Wall Street Journal also reported.\n\nThe four-week average stood at 194,000, according to the bulletin and The Associated Press. A separate measure tracks people who continue to claim benefits after their initial application. In the week ended November 21, the latest available for that measure, their number rose by 44,000 to 1.73 million.\n\nIn Washington, the sign outside the Frances Perkins Building identifies the department that publishes these national figures.",
+          "photoAlt": "Labor Department sign outside the Frances Perkins Building in Washington.",
+          "photoCaption": "Archive photo, February 7, 2025. The Labor Department sign on Constitution Avenue outside the Frances Perkins Building in Washington."
+        },
+        "es": {
+          "title": "Las solicitudes iniciales de subsidio por desempleo en EE. UU. bajan a 181.000",
+          "summary": "Las solicitudes iniciales disminuyeron en 10.000 en la semana concluida el 28 de noviembre. El número de personas que seguían solicitando prestaciones aumentó en un período que termina una semana antes.",
+          "body": "El Departamento de Trabajo contabilizó 181.000 solicitudes iniciales de seguro de desempleo en Estados Unidos en la semana concluida el 28 de noviembre, tras el ajuste estacional. En su boletín del 3 de diciembre revisó al alza la cifra de la semana anterior, de 189.000 a 191.000. La caída fue, por tanto, de 10.000 solicitudes, como también informó The Wall Street Journal.\n\nLa media de cuatro semanas se situó en 194.000, según el boletín y The Associated Press. Otro indicador recoge a quienes siguen solicitando prestaciones después de su primera solicitud. En la semana concluida el 21 de noviembre, la última disponible para ese indicador, su número aumentó en 44.000 hasta 1,73 millones.\n\nEn Washington, el letrero frente al edificio Frances Perkins identifica al departamento que publica estas cifras nacionales.",
+          "photoAlt": "Letrero del Departamento de Trabajo frente al edificio Frances Perkins en Washington.",
+          "photoCaption": "Foto de archivo del 7 de febrero de 2025. Letrero del Departamento de Trabajo en la avenida Constitución, frente al edificio Frances Perkins en Washington."
+        },
+        "ar": {
+          "title": "تراجع طلبات إعانة البطالة الجديدة في الولايات المتحدة إلى 181 ألفاً",
+          "summary": "انخفضت الطلبات الأولية بعشرة آلاف في الأسبوع المنتهي في 28 نوفمبر. وارتفع عدد من واصلوا طلب الإعانة في فترة قياس تنتهي قبل ذلك بأسبوع.",
+          "body": "سجّلت وزارة العمل الأميركية 181 ألف طلب أولي للحصول على إعانة البطالة في الأسبوع المنتهي في 28 نوفمبر بعد التعديل الموسمي. ورفعت الوزارة في نشرتها الصادرة في 3 ديسمبر تقدير الأسبوع السابق من 189 ألفاً إلى 191 ألفاً. وبذلك بلغ التراجع عشرة آلاف طلب، وهو ما أوردته أيضاً صحيفة وول ستريت جورنال.\n\nوبلغ متوسط الأسابيع الأربعة 194 ألف طلب، بحسب النشرة ووكالة أسوشيتد برس. ويقيس مؤشر منفصل عدد الذين يواصلون طلب الإعانة بعد تقديم طلبهم الأول. وفي الأسبوع المنتهي في 21 نوفمبر، وهو أحدث أسبوع تتوافر عنه بيانات هذا المؤشر، ارتفع عددهم بمقدار 44 ألفاً إلى 1.73 مليون.\n\nوفي واشنطن، تحمل اللافتة أمام مبنى فرانسيس بيركنز اسم الوزارة التي تنشر هذه الإحصاءات الوطنية.",
+          "photoAlt": "لافتة وزارة العمل أمام مبنى فرانسيس بيركنز في واشنطن.",
+          "photoCaption": "صورة أرشيفية من 7 فبراير 2025. لافتة وزارة العمل في جادة الدستور أمام مبنى فرانسيس بيركنز في واشنطن."
+        },
+        "zh-CN": {
+          "title": "美国首次申请失业救济人数降至18.1万",
+          "summary": "截至11月28日的一周，首次申请人数减少1万。持续申请失业救济的人数有所增加，该指标的统计期比首次申请数据早一周结束。",
+          "body": "美国劳工部公布，经季节性调整，截至11月28日的一周，美国首次申请失业救济人数为18.1万。劳工部在12月3日的周报中，将前一周的人数从初步估计的18.9万上修至19.1万。因此，本周比上周减少1万人。《华尔街日报》也报道了这一降幅。\n\n据劳工部周报和美联社报道，首次申请人数的四周移动平均值为19.4万。另一项指标统计首次申请后继续申领失业救济的人数。该指标的最新数据截至11月21日，当周持续申领人数增加4.4万，达到173万。\n\n在华盛顿，弗朗西丝·珀金斯大楼前的标牌上写着发布这些全国统计数据的政府部门的名称。",
+          "photoAlt": "华盛顿弗朗西丝·珀金斯大楼前的美国劳工部标牌。",
+          "photoCaption": "资料照片，摄于2025年2月7日。华盛顿宪法大道上，弗朗西丝·珀金斯大楼前的美国劳工部标牌。"
+        },
+        "ru": {
+          "title": "В США число первичных заявок на пособие по безработице снизилось до 181 тысячи",
+          "summary": "За неделю, завершившуюся 28 ноября, число первичных заявок сократилось на 10 тысяч. Число тех, кто продолжал обращаться за пособием, выросло за отчётный период, который заканчивается неделей раньше.",
+          "body": "Министерство труда США зарегистрировало 181 тысячу первичных заявок на пособие по безработице за неделю, завершившуюся 28 ноября, с поправкой на сезонные колебания. В сводке от 3 декабря ведомство повысило оценку за предыдущую неделю со 189 до 191 тысячи. Таким образом, снижение составило 10 тысяч заявок, о чём также сообщила The Wall Street Journal.\n\nСреднее за четыре недели составило 194 тысячи заявок, по данным министерства и Associated Press. Отдельный показатель учитывает тех, кто продолжает обращаться за пособием после первой заявки. За неделю, закончившуюся 21 ноября, последнюю, за которую доступен этот показатель, их число выросло на 44 тысячи до 1,73 миллиона.\n\nВ Вашингтоне перед зданием имени Фрэнсис Перкинс установлена табличка с названием ведомства, которое публикует эти данные по стране.",
+          "photoAlt": "Табличка Министерства труда у здания имени Фрэнсис Перкинс в Вашингтоне.",
+          "photoCaption": "Архивное фото от 7 февраля 2025 года. Табличка Министерства труда на Конститьюшен-авеню у здания имени Фрэнсис Перкинс в Вашингтоне."
+        },
+        "ko": {
+          "title": "미국 신규 실업수당 청구 18만 1천 건으로 감소",
+          "summary": "11월 28일로 끝난 주의 신규 청구는 1만 건 줄었다. 집계 기간이 한 주 앞서 끝나는 계속 청구 인원은 증가했다.",
+          "body": "미국 노동부에 따르면 11월 28일로 끝난 주의 계절조정 신규 실업수당 청구 건수는 18만 1천 건이었다. 노동부는 12월 3일 주간 보고서에서 직전 주 수치를 잠정치인 18만 9천 건에서 19만 1천 건으로 상향 조정했다. 이에 따라 한 주 동안 1만 건 줄었으며 월스트리트저널도 같은 감소 폭을 보도했다.\n\n노동부 보고서와 AP통신에 따르면 4주 이동평균은 19만 4천 건이었다. 별도의 지표는 처음 수당을 신청한 뒤 계속 청구하는 사람의 수를 집계한다. 이 지표의 최신 집계 기간인 11월 21일 종료 주에는 4만 4천 명 늘어난 173만 명이었다.\n\n워싱턴의 프랜시스 퍼킨스 빌딩 앞에는 이 전국 통계를 발표하는 노동부의 표지판이 서 있다.",
+          "photoAlt": "워싱턴 프랜시스 퍼킨스 빌딩 앞 미국 노동부 표지판.",
+          "photoCaption": "2025년 2월 7일 자료사진. 워싱턴 컨스티튜션 애비뉴의 프랜시스 퍼킨스 빌딩 앞에 있는 미국 노동부 표지판."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "ontario-toronto-td-resultats-dividende-quatrieme-trimestre-2026",
+      "title": "À Toronto, TD relève son dividende après un trimestre en hausse",
+      "category": "Économie",
+      "summary": "La Banque Toronto-Dominion annonce un bénéfice net de 4,2 milliards de dollars canadiens pour le trimestre clos le 31 octobre. Son dividende trimestriel passe de 1,12 à 1,16 dollar par action ordinaire.",
+      "body": "À Toronto, en Ontario, la Banque Toronto-Dominion a publié le 3 décembre un bénéfice net de 4,2 milliards de dollars canadiens pour son quatrième trimestre, contre 3,28 milliards un an auparavant. Le bénéfice dilué par action est passé de 1,82 à 2,43 dollars. Ces chiffres, également rapportés par le Wall Street Journal, portent sur les trois mois clos le 31 octobre.\n\nLa banque a déclaré un dividende de 1,16 dollar canadien par action ordinaire, quatre cents de plus que le précédent. La hausse atteint ainsi environ 3,6 %. Sur une base ajustée, qui exclut certains éléments des comptes publiés, TD chiffre son bénéfice dilué à 2,44 dollars par action, contre 2,18 dollars un an plus tôt.\n\nLa succursale TD Canada Trust de Bloor West Village, à Toronto, illustre la présence locale du groupe. Les résultats annoncés couvrent l’ensemble de ses activités.",
+      "sources": [
+        {
+          "name": "Groupe Banque TD — résultats trimestriels",
+          "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-q4-earnings-newsrelease-en.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Banque Toronto-Dominion — déclaration de dividende",
+          "url": "https://tdfr.mediaroom.com/2026-12-03-LE-GROUPE-BANQUE-TD-DECLARE-DES-DIVIDENDES",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "The Wall Street Journal — Robb M. Stewart",
+          "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b",
+          "publishedAt": "2026-12-03T13:47:00Z"
+        }
+      ],
+      "photo": {
+        "subject": "TD Canada Trust",
+        "context": "Bloor West Village",
+        "capturedOn": "2025-08-07",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/TD_Bank_in_Bloor_West_Village%2C_Toronto_2025.jpg/1280px-TD_Bank_in_Bloor_West_Village%2C_Toronto_2025.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:TD_Bank_in_Bloor_West_Village,_Toronto_2025.jpg",
+        "credit": "Chicken4War",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façade d’une succursale TD Canada Trust à un carrefour de Bloor West Village, à Toronto.",
+        "caption": "Archive du 7 août 2025. Une succursale TD Canada Trust dans le quartier de Bloor West Village à Toronto, en Ontario."
+      },
+      "translations": {
+        "en": {
+          "title": "In Toronto, TD raises its dividend after quarterly profit rises",
+          "summary": "Toronto-Dominion Bank reported net income of C$4.2 billion for the quarter ended October 31. Its quarterly dividend rises from C$1.12 to C$1.16 per common share.",
+          "body": "In Toronto, Ontario, Toronto-Dominion Bank reported fourth-quarter net income of C$4.2 billion on December 3, up from C$3.28 billion a year earlier. Diluted earnings per share rose from C$1.82 to C$2.43. The figures, also reported by The Wall Street Journal, cover the three months ended October 31.\n\nThe bank declared a dividend of C$1.16 per common share, four cents more than the previous payout, an increase of about 3.6%. On an adjusted basis, which excludes certain items from reported results, TD earned C$2.44 per diluted share, up from C$2.18 a year earlier.\n\nThe TD Canada Trust branch in Toronto’s Bloor West Village illustrates the group’s local presence. The results cover its entire business.",
+          "photoAlt": "A TD Canada Trust branch at an intersection in Toronto’s Bloor West Village.",
+          "photoCaption": "Archive photo, August 7, 2025. A TD Canada Trust branch in the Bloor West Village neighbourhood of Toronto, Ontario."
+        },
+        "es": {
+          "title": "TD eleva su dividendo en Toronto tras el aumento del beneficio trimestral",
+          "summary": "El Banco Toronto-Dominion obtuvo un beneficio neto de 4.200 millones de dólares canadienses en el trimestre cerrado el 31 de octubre. El dividendo trimestral sube de 1,12 a 1,16 dólares canadienses por acción ordinaria.",
+          "body": "El Banco Toronto-Dominion anunció el 3 de diciembre en Toronto, Ontario, un beneficio neto de 4.200 millones de dólares canadienses en su cuarto trimestre, frente a 3.280 millones un año antes. El beneficio diluido por acción pasó de 1,82 a 2,43 dólares canadienses. Estas cifras, recogidas también por The Wall Street Journal, corresponden a los tres meses cerrados el 31 de octubre.\n\nEl banco declaró un dividendo de 1,16 dólares canadienses por acción ordinaria, cuatro centavos más que el anterior, un aumento de aproximadamente el 3,6 %. En términos ajustados, que excluyen ciertas partidas de las cuentas declaradas, TD obtuvo un beneficio diluido de 2,44 dólares por acción, frente a 2,18 un año antes.\n\nLa sucursal de TD Canada Trust en Bloor West Village, Toronto, ilustra la presencia local del grupo. Los resultados corresponden al conjunto de sus actividades.",
+          "photoAlt": "Sucursal de TD Canada Trust en una esquina de Bloor West Village, en Toronto.",
+          "photoCaption": "Foto de archivo del 7 de agosto de 2025. Sucursal de TD Canada Trust en el barrio de Bloor West Village de Toronto, Ontario."
+        },
+        "ar": {
+          "title": "بنك تورونتو دومينيون يرفع توزيعات الأرباح بعد ارتفاع أرباحه الفصلية",
+          "summary": "أعلن البنك صافي ربح بلغ 4.2 مليارات دولار كندي للربع المنتهي في 31 أكتوبر. ورفع التوزيعات الفصلية من 1.12 إلى 1.16 دولار كندي للسهم العادي.",
+          "body": "أعلن بنك تورونتو دومينيون في تورونتو بمقاطعة أونتاريو يوم 3 ديسمبر أن صافي أرباحه في الربع الرابع بلغ 4.2 مليارات دولار كندي، مقابل 3.28 مليارات قبل عام. وارتفع ربح السهم المخفف من 1.82 إلى 2.43 دولار كندي. وتغطي هذه الأرقام، التي أوردتها أيضاً صحيفة وول ستريت جورنال، الأشهر الثلاثة المنتهية في 31 أكتوبر.\n\nوأعلن البنك توزيع 1.16 دولار كندي للسهم العادي، بزيادة أربعة سنتات عن التوزيع السابق، أي نحو 3.6%. وعلى أساس معدّل يستبعد بنوداً معينة من النتائج المعلنة، بلغ ربح السهم المخفف 2.44 دولار، مقابل 2.18 دولار قبل عام.\n\nويظهر فرع «تي دي كندا تراست» في حي بلور ويست فيليج بتورونتو جانباً من حضور المجموعة محلياً. أما النتائج فتشمل مجمل أنشطتها.",
+          "photoAlt": "واجهة فرع تي دي كندا تراست عند تقاطع في حي بلور ويست فيليج بتورونتو.",
+          "photoCaption": "صورة أرشيفية من 7 أغسطس 2025. فرع تي دي كندا تراست في حي بلور ويست فيليج بمدينة تورونتو في أونتاريو."
+        },
+        "zh-CN": {
+          "title": "道明银行在多伦多公布季度利润增长并上调股息",
+          "summary": "多伦多道明银行截至10月31日的季度净利润为42亿加元。普通股季度股息由每股1.12加元上调至1.16加元。",
+          "body": "多伦多道明银行12月3日在安大略省多伦多公布，第四季度净利润为42亿加元，高于上年同期的32.8亿加元。摊薄每股收益由1.82加元增至2.43加元。这些数字涵盖截至10月31日的三个月，《华尔街日报》也报道了这组业绩数据。\n\n该行宣布普通股每股派息1.16加元，比上一次多4加分，增幅约为3.6%。按调整后口径计算，即剔除财报中的某些项目后，道明银行摊薄每股收益为2.44加元，上年同期为2.18加元。\n\n多伦多布洛尔西村的道明加拿大信托分行体现了集团在当地的业务布局。本次公布的业绩涵盖集团的全部业务。",
+          "photoAlt": "多伦多布洛尔西村街角的道明加拿大信托分行外观。",
+          "photoCaption": "资料照片，摄于2025年8月7日。安大略省多伦多布洛尔西村的一家道明加拿大信托分行。"
+        },
+        "ru": {
+          "title": "В Торонто TD повысил дивиденд после роста квартальной прибыли",
+          "summary": "Чистая прибыль банка Toronto-Dominion за квартал, завершившийся 31 октября, составила 4,2 млрд канадских долларов. Квартальный дивиденд повышен с 1,12 до 1,16 канадского доллара на обыкновенную акцию.",
+          "body": "3 декабря в Торонто, провинция Онтарио, банк Toronto-Dominion сообщил о чистой прибыли в 4,2 млрд канадских долларов за четвёртый квартал против 3,28 млрд годом ранее. Разводнённая прибыль на акцию выросла с 1,82 до 2,43 канадского доллара. Эти показатели, которые также приводит The Wall Street Journal, охватывают три месяца по 31 октября.\n\nБанк объявил дивиденд в размере 1,16 канадского доллара на обыкновенную акцию. Это на четыре цента, или примерно на 3,6%, больше предыдущей выплаты. На скорректированной основе, исключающей ряд статей отчётности, разводнённая прибыль TD составила 2,44 доллара на акцию против 2,18 годом ранее.\n\nОтделение TD Canada Trust в районе Блур-Уэст-Виллидж в Торонто иллюстрирует местное присутствие группы. Объявленные результаты охватывают все направления её деятельности.",
+          "photoAlt": "Фасад отделения TD Canada Trust на перекрёстке в районе Блур-Уэст-Виллидж в Торонто.",
+          "photoCaption": "Архивное фото от 7 августа 2025 года. Отделение TD Canada Trust в районе Блур-Уэст-Виллидж в Торонто, провинция Онтарио."
+        },
+        "ko": {
+          "title": "토론토도미니언은행, 분기 순이익 증가로 배당금 인상",
+          "summary": "토론토도미니언은행은 10월 31일 마감 분기에 순이익 42억 캐나다달러를 기록했다. 분기 배당금은 보통주 1주당 1.12캐나다달러에서 1.16캐나다달러로 올랐다.",
+          "body": "토론토도미니언은행(TD)은 12월 3일 온타리오주 토론토에서 4분기 순이익이 42억 캐나다달러라고 발표했다. 전년 동기 순이익은 32억 8천만 캐나다달러였다. 희석주당순이익은 1.82캐나다달러에서 2.43캐나다달러로 올랐다. 월스트리트저널도 보도한 이 수치는 10월 31일로 끝난 3개월간의 실적이다.\n\n은행이 발표한 보통주 배당금은 주당 1.16캐나다달러로, 직전 배당금보다 4센트, 약 3.6% 늘었다. 공시 실적에서 일부 항목을 제외한 조정 희석주당순이익은 2.44캐나다달러로, 전년 동기에는 2.18캐나다달러였다.\n\n토론토 블루어 웨스트 빌리지에 있는 TD 캐나다 트러스트 지점은 이 그룹의 현지 영업망을 보여 준다. 발표된 실적은 그룹 전체 사업을 포괄한다.",
+          "photoAlt": "토론토 블루어 웨스트 빌리지 교차로의 TD 캐나다 트러스트 지점 외관.",
+          "photoCaption": "2025년 8월 7일 자료사진. 온타리오주 토론토 블루어 웨스트 빌리지의 TD 캐나다 트러스트 지점."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "manchester-city-haaland-cent-buts-domicile-decembre-2026",
+      "title": "À Manchester, Erling Haaland marque son 100e but à l’Etihad contre Leeds",
+      "category": "Soccer",
+      "summary": "Manchester City a battu Leeds United 2-0 le 2 décembre. Après l’ouverture du score d’Enzo Fernández, le Norvégien a inscrit son 178e but pour City, toutes compétitions confondues.",
+      "body": "À Manchester, Erling Haaland a marqué mercredi son 100e but à l’Etihad Stadium sous les couleurs de Manchester City. Son but, juste avant la pause contre Leeds United, a fixé à 2-0 le score de cette rencontre de Premier League, selon le compte rendu du club et Reuters.\n\nJérémy Doku a servi Enzo Fernández pour l’ouverture du score à la 28e minute. Sur le deuxième but, Iliman Ndiaye a lancé Haaland en profondeur et l’attaquant a battu James Trafford. Ce 100e but dans le stade de City porte à 178 son total pour le club, à domicile et en déplacement. Il dépasse ainsi Eric Brook au classement historique de City. Seul Sergio Agüero le devance, avec 260 buts.",
+      "sources": [
+        {
+          "name": "Manchester City FC — compte rendu du match",
+          "url": "https://pt.mancity.com/news/mens/manchester-city-leeds-united-202627-match-report-63931844",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/haaland-reaches-100-home-goals-manchester-city-return-winning-ways-2026-12-02/",
+          "publishedAt": "2026-12-02T21:40:36Z"
+        }
+      ],
+      "photo": {
+        "subject": "Erling Haaland",
+        "context": "Manchester City",
+        "capturedOn": "2025-08-09",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Palermo_FC_v_Manchester_City_FC%2C_9_August_2025_-_02.jpg/1280px-Palermo_FC_v_Manchester_City_FC%2C_9_August_2025_-_02.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_Manchester_City_FC,_9_August_2025_-_02.jpg",
+        "credit": "SonoGrazy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Erling Haaland en tenue sombre de Manchester City parmi des joueurs de Palerme en rose.",
+        "caption": "Archive du 9 août 2025. Erling Haaland en tenue de Manchester City face à Palerme, au stade Renzo-Barbera en Italie."
+      },
+      "translations": {
+        "en": {
+          "title": "In Manchester, Erling Haaland scores his 100th Etihad goal against Leeds",
+          "summary": "Manchester City beat Leeds United 2–0 on December 2. After Enzo Fernández opened the scoring, the Norwegian struck for the 178th time for City in all competitions.",
+          "body": "In Manchester on Wednesday, Erling Haaland scored his 100th goal at the Etihad Stadium in a Manchester City shirt. His finish just before half-time against Leeds United settled the Premier League game at 2–0, according to the club’s match report and Reuters.\n\nJérémy Doku set up Enzo Fernández for the opening goal in the 28th minute. For the second, Iliman Ndiaye played Haaland through and the striker beat James Trafford. His 100th goal at City’s ground took his overall tally for the club, home and away, to 178. He overtook Eric Brook on City’s all-time scoring list. Only Sergio Agüero remains ahead of him, on 260 goals.",
+          "photoAlt": "Erling Haaland in Manchester City’s dark kit among Palermo players wearing pink.",
+          "photoCaption": "Archive photo, August 9, 2025. Erling Haaland playing for Manchester City against Palermo at the Stadio Renzo Barbera in Italy."
+        },
+        "es": {
+          "title": "Erling Haaland marca ante el Leeds su gol número 100 en el Etihad de Manchester",
+          "summary": "El Manchester City venció al Leeds United por 2-0 el 2 de diciembre. Tras el primer gol de Enzo Fernández, el noruego anotó el número 178 de su cuenta con el City en todas las competiciones.",
+          "body": "Erling Haaland marcó el miércoles en Manchester su gol número 100 en el Etihad Stadium con la camiseta del Manchester City. Su tanto justo antes del descanso ante el Leeds United dejó el definitivo 2-0 en este encuentro de la Premier League, según la crónica del club y Reuters.\n\nJérémy Doku asistió a Enzo Fernández en el primer gol, en el minuto 28. En el segundo, Iliman Ndiaye lanzó un pase en profundidad para Haaland, que batió a James Trafford. Con su gol número 100 en el estadio del City, el delantero suma 178 con el club entre partidos en casa y a domicilio. Supera así a Eric Brook en la clasificación histórica del equipo. Solo Sergio Agüero le precede, con 260 goles.",
+          "photoAlt": "Erling Haaland con el uniforme oscuro del Manchester City entre jugadores del Palermo vestidos de rosa.",
+          "photoCaption": "Foto de archivo del 9 de agosto de 2025. Erling Haaland con la camiseta del Manchester City ante el Palermo, en el estadio Renzo Barbera de Italia."
+        },
+        "ar": {
+          "title": "هالاند يسجل أمام ليدز هدفه المئة على استاد الاتحاد في مانشستر",
+          "summary": "فاز مانشستر سيتي على ليدز يونايتد 2-0 يوم 2 ديسمبر. وبعد هدف الافتتاح لإنزو فرنانديز، سجل المهاجم النرويجي هدفه الـ178 لسيتي في مختلف المسابقات.",
+          "body": "سجّل إرلينغ هالاند يوم الأربعاء في مانشستر هدفه المئة على استاد الاتحاد بقميص مانشستر سيتي. وجاء الهدف أمام ليدز يونايتد قبل نهاية الشوط الأول بقليل ليحسم نتيجة مباراة الدوري الإنجليزي الممتاز 2-0، وفق تقرير النادي ووكالة رويترز.\n\nومرّر جيريمي دوكو إلى إنزو فرنانديز ليسجل هدف الافتتاح في الدقيقة 28. وفي الهدف الثاني، أرسل إليمان ندياي كرة بينية إلى هالاند الذي تغلب على الحارس جيمس ترافورد. ورفع هدفه المئة على ملعب سيتي رصيده الإجمالي مع الفريق داخل أرضه وخارجها إلى 178 هدفاً. وتجاوز بذلك إريك بروك في قائمة هدافي النادي عبر تاريخه، ولم يعد يتقدمه سوى سيرخيو أغويرو برصيد 260 هدفاً.",
+          "photoAlt": "إرلينغ هالاند بزي مانشستر سيتي الداكن بين لاعبين من باليرمو يرتدون الوردي.",
+          "photoCaption": "صورة أرشيفية من 9 أغسطس 2025. إرلينغ هالاند بقميص مانشستر سيتي أمام باليرمو في ملعب رينزو باربيرا بإيطاليا."
+        },
+        "zh-CN": {
+          "title": "在曼彻斯特对阵利兹联，哈兰德打进个人伊蒂哈德球场第100球",
+          "summary": "12月2日，曼城以2比0击败利兹联。恩佐·费尔南德斯首开纪录后，挪威前锋哈兰德打进自己各项赛事为曼城攻入的第178球。",
+          "body": "周三在曼彻斯特，埃尔林·哈兰德打进了他身披曼城球衣在伊蒂哈德球场取得的第100个进球。据曼城赛后报道和路透社报道，这个进球出现在对阵利兹联的上半场临近结束时，把这场英超比赛的最终比分锁定为2比0。\n\n第28分钟，热雷米·多库助攻恩佐·费尔南德斯首开纪录。第二球由伊利曼·恩迪亚耶送出直塞，哈兰德面对门将詹姆斯·特拉福德破门。凭借这粒在曼城主场打进的第100球，哈兰德代表球队在主客场的总进球数达到178个。他由此超越埃里克·布鲁克，在曼城队史射手榜上仅次于打进260球的塞尔希奥·阿圭罗。",
+          "photoAlt": "哈兰德身穿曼城深色球衣，旁边是身穿粉色球衣的巴勒莫球员。",
+          "photoCaption": "资料照片，摄于2025年8月9日。哈兰德身披曼城球衣，在意大利伦佐·巴尔贝拉球场对阵巴勒莫。"
+        },
+        "ru": {
+          "title": "В Манчестере Холанд забил «Лидсу» свой сотый гол на «Этихаде»",
+          "summary": "2 декабря «Манчестер Сити» победил «Лидс Юнайтед» со счётом 2:0. После гола Энцо Фернандеса норвежский нападающий забил свой 178-й мяч за «Сити» во всех турнирах.",
+          "body": "В среду в Манчестере Эрлинг Холанд забил свой сотый гол на стадионе «Этихад» в составе «Манчестер Сити». По данным клуба и Reuters, его мяч в ворота «Лидс Юнайтед» незадолго до перерыва установил окончательный счёт матча Премьер-лиги — 2:0.\n\nНа 28-й минуте Жереми Доку отдал голевую передачу Энцо Фернандесу, который открыл счёт. Во втором голевом эпизоде Илиман Ндиай вывел Холанда на ворота, и нападающий переиграл Джеймса Траффорда. Сотый гол на стадионе «Сити» стал для Холанда 178-м за клуб с учётом домашних и выездных матчей. Он обошёл Эрика Брука в списке лучших бомбардиров «Сити» за всю историю. Впереди только Серхио Агуэро с 260 голами.",
+          "photoAlt": "Эрлинг Холанд в тёмной форме «Манчестер Сити» среди игроков «Палермо» в розовой форме.",
+          "photoCaption": "Архивное фото от 9 августа 2025 года. Эрлинг Холанд в форме «Манчестер Сити» в матче против «Палермо» на стадионе «Ренцо Барбера» в Италии."
+        },
+        "ko": {
+          "title": "맨체스터에서 홀란, 리즈 상대로 에티하드 스타디움 통산 100호 골",
+          "summary": "맨체스터 시티가 12월 2일 리즈 유나이티드에 2대 0으로 승리했다. 엔소 페르난데스의 선제골에 이어 노르웨이 공격수 홀란이 맨시티 소속 공식전 통산 178호 골을 터뜨렸다.",
+          "body": "엘링 홀란이 수요일 맨체스터에서 맨체스터 시티 유니폼을 입고 에티하드 스타디움 통산 100번째 골을 넣었다. 구단 경기 보고서와 로이터에 따르면 홀란은 리즈 유나이티드를 상대로 전반 종료 직전 득점해 프리미어리그 경기의 최종 점수인 2대 0을 만들었다.\n\n전반 28분 제레미 도쿠의 패스를 받은 엔소 페르난데스가 선제골을 넣었다. 두 번째 골에서는 일리만 은디아예의 침투 패스를 받은 홀란이 골키퍼 제임스 트래퍼드를 뚫었다. 맨시티 안방에서 넣은 100호 골로 홀란의 홈·원정 합계는 178골이 됐다. 홀란은 에릭 브룩을 제치고 구단 역대 득점 순위 2위에 올랐다. 그보다 많은 골을 기록한 선수는 260골을 넣은 세르히오 아궤로뿐이다.",
+          "photoAlt": "맨체스터 시티의 짙은색 유니폼을 입은 엘링 홀란과 분홍색 유니폼을 입은 팔레르모 선수들.",
+          "photoCaption": "2025년 8월 9일 자료사진. 이탈리아 렌초 바르베라 경기장에서 맨체스터 시티 소속으로 팔레르모와 맞선 엘링 홀란."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
