@@ -1,0 +1,37 @@
+# Édition du 3 décembre 2026 à 11 h UTC (6 h à Toronto)
+
+Deux événements livrés. Les deux rangs figurent dans le registre public, à la une et dans le RSS. Les 14 pages ont été comparées au manifeste pour les titres, résumés, paragraphes, textes alternatifs, légendes, crédits et liens de licence. Les deux fichiers photographiques servis par le site ont été ouverts et décodés.
+
+| Rang | Article | Pays principal | Reçu du site en UTC |
+| --- | --- | --- | --- |
+| 1 | [Les ventes trimestrielles de Five Below](https://byrvox.today/article/five-below-ventes-troisieme-trimestre-octobre-2026) | États-Unis, Pennsylvanie (annonce à Philadelphie portant sur la chaîne nationale) | `wire:2026-12-03T11:1` à 11:07:25.873 |
+| 2 | [L’Australie et la Colombie font match nul à Geelong](https://byrvox.today/article/geelong-australie-colombie-sayer-caicedo-amical-decembre-2026) | Australie, État de Victoria | `wire:2026-12-03T11:2` à 11:07:23.751 |
+
+États-Unis 1 (Pennsylvanie 1, autres États 0), Canada 0, autres pays 1 (Australie). La Colombie est l’adversaire de l’Australie. Le match est compté une fois, au lieu où il s’est joué. [Une](https://byrvox.today/) · [Édition](https://byrvox.today/newswire?hour=2026-12-03T11) · [Registre](https://byrvox.today/api/newswire)
+
+## Historique avant sélection
+
+Les 24 manifestes vont du 2 décembre à 11 h inclus au 3 décembre à 11 h UTC exclu. Les 45 reçus visibles au début du passage vont du 2 décembre à 14:24:27.079 au 3 décembre à 10:11:02.438. Huit autres livraisons de la fenêtre sont documentées dans les bilans des éditions de 11 à 14 h du 2 décembre. Le rang refusé à North Miami Beach est exclu. Après rapprochement par identifiant d’événement, 53 articles livrés, dont 28 aux États-Unis, 8 au Canada et 17 ailleurs. Parmi les États prioritaires, Californie 6, Texas 5, Floride 4, New York 4 et Delaware 3. [Bilan précédent](../2026-12-03T10/coverage.md) · [Bilan du rang refusé](../2026-12-02T13/coverage.md)
+
+## Sources et images des articles livrés
+
+- **Philadelphie.** Les chiffres du trimestre et les prévisions de ventes annuelles ont été recoupés entre la publication de Five Below déposée auprès de la SEC, Benzinga et Investing.com. Faute de cliché réutilisable établi de l’annonce, la photo montre le premier magasin de la chaîne, à Wayne le 20 décembre 2025. Cette vue de façade situe l’enseigne en Pennsylvanie et est plus récente que le cliché de caisses examiné à Miami, pris en janvier 2025. Crédit Chsdrummajor07, CC BY 4.0. [Résultats déposés à la SEC](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/q32026fivebelowexhibit991.htm) · [Benzinga](https://www.benzinga.com/markets/earnings/26/12/63816172/five-below-stock-jumps-on-q3-earnings-beat-raised-guidance) · [Photo](https://commons.wikimedia.org/wiki/File:Five_Below_1st_store_Wayne_pa_2025.jpg)
+- **Geelong.** Le rapport de Football Australia et le récit d’ABC Sport concordent sur le résultat et les deux buts. La recherche d’une photo du match a notamment fait ressortir une galerie de presse dont les droits de republication n’ont pas été établis. L’image retenue montre Linda Caicedo en sélection colombienne face aux États-Unis le 7 mars 2026. L’archive et son contexte sont identifiés dans les sept langues. Crédit Bryan Berlin, CC BY-SA 4.0. [Football Australia](https://matildas.com.au/news/commbank-matildas-end-2026-1-1-draw-against-colombia) · [ABC Sport](https://www.abc.net.au/news/2026-12-02/matildas-draw-with-colombia-after-late-caicedo-goal/107453158) · [Photo recadrée](https://commons.wikimedia.org/wiki/File:Linda_Caicedo_USWNT_v_Colombia_Mar_7_2026-97_%28cropped%29.jpg)
+
+## Veille et pistes écartées
+
+Les recherches ci-dessous incluent des index et extraits de résultats. Seules les références recoupées et les images dont les droits ont été établis ont servi aux articles.
+
+| Zone | Sources et portée de la recherche | Motif de sélection ou d’exclusion |
+| --- | --- | --- |
+| Delaware | Delaware Public Media et Delaware River and Bay Authority. Wilmington, Dover, comtés de New Castle, Kent et Sussex. | La décision sur les péages du Delaware Memorial Bridge remontait au 17 novembre. Le programme alimentaire de Dover figurait déjà au registre. |
+| Floride | Requêtes sur Miami-Dade, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Broward et Fort Lauderdale, Orlando. Communiqués de Miami-Dade et avis locaux. | Le communiqué sur l’accident d’avion-cargo à Miami renvoyait à septembre. L’avis sur les déplacements à Doral avait été publié. |
+| New York et Massachusetts | Ville et État de New York, Nassau et Suffolk, Boston et Massachusetts. Page de JFK, annonce sur le terminal 6 et recherche d’images. | La photo du terminal 7 ne correspondait pas. Les droits d’un cliché pertinent du terminal 6 n’ont pas été établis. Aucun autre fait local n’a franchi les vérifications. |
+| Texas | Houston, Dallas–Fort Worth, Austin et San Antonio. Ordre du jour municipal à Dallas, résultats NBA et compte rendu de la rencontre Orlando–Dallas. | Un point à l’ordre du jour ne confirmait pas une décision. Le résultat du match était vérifiable, mais les clichés repérés montraient notamment Tristan da Silva et Cooper Flagg sous leurs anciens maillots universitaires. |
+| Californie | Los Angeles, San Francisco et Bay Area, Sacramento, San Diego. Proclamation du gouverneur, couverture des intempéries et alertes ferroviaires. | L’urgence à Los Angeles et Ventura avait déjà été livrée. Les renseignements de circulation ne confirmaient pas un nouveau développement distinct. |
+| Canada | Québec et Ontario, Prairies dont l’Alberta et Wainwright, et provinces atlantiques. CIBC, Banque du Canada et Institut de la statistique du Québec. | Les calendriers de résultats et les avis d’événements ne confirmaient pas les chiffres trimestriels recherchés. La veille groupée n’a pas donné de dossier local recoupé pour chaque province. |
+| Caraïbes | Kingston et Jamaïque, Antilles françaises, Haïti, République dominicaine, Porto Rico, Cuba, Bahamas, Barbade et Trinité-et-Tobago. Jamaica Information Service, points de presse et recherches en français, anglais et espagnol. | L’annonce jamaïcaine de dépenses après l’ouragan Melissa remontait au 1er décembre. Les reprises n’établissaient pas de nouvelle décision. |
+| Afrique, Asie, Europe et Amérique latine | Recherches groupées sur les cinq sous-régions africaines, zoom Kenya (Stanbic, Business Daily), Asie orientale, du Sud, centrale, du Sud-Est et occidentale, dont la Turquie. Index de JETRO, Eurostat, Bundesbank, recherches sur le Chili, le Mexique et le Brésil. | Plusieurs résultats étaient des calendriers ou traitaient de périodes antérieures. Les recherches groupées ne permettent pas d’attester une vérification locale dans chaque pays. |
+| Océanie | Australie, Nouvelle-Zélande, Fidji et Samoa. Football Australia, ABC Sport, statistiques australiennes, Stats NZ et FBC News. | Le match à Geelong est retenu. Les permis de construire néo-zélandais et l’excédent commercial australien figuraient déjà dans la fenêtre examinée. |
+
+L’édition est plus courte que la cible de sept. Deux sujets seulement réunissaient les confirmations indépendantes et une photographie réutilisable dans le bon contexte. Pour le prochain passage, reprendre les sources locales du Delaware, de Floride et de New York, vérifier les résultats bancaires canadiens une fois publiés et approfondir une piste locale en Afrique ou dans les Caraïbes.
