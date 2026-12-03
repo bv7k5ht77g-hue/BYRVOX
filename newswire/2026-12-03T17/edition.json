@@ -1,0 +1,400 @@
+{
+  "hour": "2026-12-03T17",
+  "articles": [
+    {
+      "eventKey": "floride-lehigh-acres-eau-lee-boulevard-decembre-2026",
+      "title": "En Floride, un avis d’ébullition touche 1 487 branchements à Lehigh Acres",
+      "summary": "L’eau coule de nouveau dans le secteur de Lee Boulevard. Le service des eaux demande aux usagers concernés de la faire bouillir pendant une minute avant de la boire ou de cuisiner.",
+      "body": "À Lehigh Acres, dans le comté de Lee, la rupture d’une conduite au 902 Lee Boulevard a touché 1 487 branchements, selon la Florida Governmental Utility Authority. Dans sa mise à jour du 2 décembre, le service confirme le retour de l’eau et maintient un avis d’ébullition à titre préventif pour les adresses concernées.\n\nLa consigne est de porter l’eau destinée à la boisson ou à la cuisine à forte ébullition pendant une minute, ou d’utiliser de l’eau embouteillée. Le service des eaux indique qu’il lèvera l’avis lorsque les analyses d’un laboratoire indépendant certifié par la Floride auront confirmé que l’eau est potable.",
+      "category": "États-Unis",
+      "sources": [
+        {
+          "name": "Florida Governmental Utility Authority",
+          "url": "https://www.fgua.com/outages_notices/lehigh-acres-8-inch-water-main-break-at-902-lee-blvd/",
+          "publishedAt": "2026-12-02T10:54:00-05:00"
+        },
+        {
+          "name": "WBBH · Gulf Coast News",
+          "url": "https://www.gulfcoastnewsnow.com/article/lehigh-acres-boil-water-notice-lee-boulevard/74593783",
+          "publishedAt": "2026-12-02T19:03:00-05:00"
+        },
+        {
+          "name": "Boil Water Map",
+          "url": "https://boilwatermap.com/boil-water-advisory/lehigh-acres-fl-2026-12-02/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Boiling_water_in_transparent_kettle.jpg/960px-Boiling_water_in_transparent_kettle.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiling_water_in_transparent_kettle.jpg",
+        "subject": "eau",
+        "context": "ébullition",
+        "capturedOn": "2026-10-29",
+        "credit": "Jakub T. Jankiewicz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "De grosses bulles se forment dans l’eau d’une bouilloire transparente.",
+        "caption": "Photo d’illustration prise le 29 octobre 2026. L’eau est à forte ébullition dans une bouilloire transparente."
+      },
+      "translations": {
+        "en": {
+          "title": "Boil-water advisory covers 1,487 connections in Lehigh Acres, Florida",
+          "summary": "Water is flowing again in the Lee Boulevard area. The utility asks affected customers to boil it for one minute before drinking it or cooking with it.",
+          "body": "A water main break at 902 Lee Boulevard in Lehigh Acres, Lee County, affected 1,487 connections, according to the Florida Governmental Utility Authority. In its December 2 update, the utility confirmed that service had been restored and kept a precautionary boil-water advisory in place for the affected addresses.\n\nCustomers should bring water used for drinking or cooking to a rolling boil for one minute or use bottled water. The utility says it will lift the advisory once tests by an independent, state-certified laboratory confirm that the water is safe to drink.",
+          "photoAlt": "Large bubbles form in the water inside a clear kettle.",
+          "photoCaption": "Illustrative photograph taken October 29, 2026. Water comes to a rolling boil in a clear kettle."
+        },
+        "es": {
+          "title": "Un aviso de hervir el agua afecta a 1.487 conexiones en Lehigh Acres, Florida",
+          "summary": "El agua vuelve a correr en la zona de Lee Boulevard. La empresa de servicios pide a los usuarios afectados que la hiervan durante un minuto antes de beberla o utilizarla para cocinar.",
+          "body": "La rotura de una tubería en el 902 de Lee Boulevard, en Lehigh Acres, condado de Lee, afectó a 1.487 conexiones, según la Florida Governmental Utility Authority. En su actualización del 2 de diciembre, el organismo confirmó el restablecimiento del suministro y mantuvo el aviso preventivo para las direcciones afectadas.\n\nLos usuarios deben mantener el agua destinada a beber o cocinar en ebullición intensa durante un minuto, o usar agua embotellada. La autoridad levantará el aviso cuando los análisis de un laboratorio independiente certificado por el estado de Florida confirmen que el agua es potable.",
+          "photoAlt": "Grandes burbujas se forman en el agua de un hervidor transparente.",
+          "photoCaption": "Fotografía de ilustración tomada el 29 de octubre de 2026. El agua hierve intensamente en un hervidor transparente."
+        },
+        "ar": {
+          "title": "تنبيه بغلي المياه يشمل 1487 وصلة في ليهاي إيكرز بفلوريدا",
+          "summary": "عاد إمداد المياه في محيط شارع لي بوليفارد. وتطلب الهيئة من المشتركين المشمولين بالتنبيه غلي الماء لمدة دقيقة قبل شربه أو استخدامه للطهي.",
+          "body": "أفادت هيئة المرافق الحكومية في فلوريدا بأن كسرًا في أنبوب رئيسي عند الرقم 902 في شارع لي بوليفارد في ليهاي إيكرز بمقاطعة لي أثّر في 1487 وصلة مياه. وأكدت الهيئة في تحديثها في 2 ديسمبر عودة الإمداد، وأبقت التنبيه الاحترازي بغلي المياه ساريًا في العناوين المعنية.\n\nوتوصي الهيئة بإبقاء الماء المخصص للشرب أو الطهي في حالة غليان شديد لمدة دقيقة، أو باستخدام المياه المعبأة. وقالت إنها سترفع التنبيه متى أكدت تحاليل مختبر مستقل معتمد من ولاية فلوريدا أن الماء صالح للشرب.",
+          "photoAlt": "تتكون فقاعات كبيرة في الماء داخل غلاية شفافة.",
+          "photoCaption": "صورة توضيحية التقطت في 29 أكتوبر 2026 لماء يغلي بقوة داخل غلاية شفافة."
+        },
+        "zh-CN": {
+          "title": "美国佛罗里达州利海埃克斯发布煮水通知，涉及1487处供水接点",
+          "summary": "李大道一带已恢复供水。供水部门提醒受影响的用户，饮用或烹饪前应将水持续煮沸一分钟。",
+          "body": "佛罗里达州政府公用事业管理局表示，李县利海埃克斯李大道902号的一条供水主管破裂，影响了1487处供水接点。该局在12月2日的通报中确认已经恢复供水，受影响地址仍须遵循预防性煮水通知。\n\n用户应将饮用水或烹饪用水持续煮至剧烈沸腾一分钟，也可以使用瓶装水。管理局表示，待佛罗里达州认证的独立实验室检测确认水质符合饮用要求后，才会解除通知。",
+          "photoAlt": "透明水壶中，沸水冒出大气泡。",
+          "photoCaption": "示意照片摄于2026年10月29日。透明水壶中的水正在剧烈沸腾。"
+        },
+        "ru": {
+          "title": "Во Флориде рекомендация кипятить воду затронула 1 487 подключений в Лихай-Эйкерс",
+          "summary": "В районе бульвара Ли восстановили подачу воды. Коммунальная служба просит потребителей на затронутом участке кипятить её одну минуту перед питьём или приготовлением пищи.",
+          "body": "Из-за разрыва водопровода у дома 902 на бульваре Ли в Лихай-Эйкерс, округ Ли, пострадали 1 487 подключений, сообщает Управление коммунального хозяйства Флориды. В сообщении от 2 декабря управление подтвердило, что водоснабжение восстановлено. Для затронутых адресов продолжает действовать предупредительная рекомендация кипятить воду.\n\nВоду для питья и приготовления пищи следует держать при бурном кипении одну минуту либо использовать бутилированную воду. Управление отменит рекомендацию, когда анализы независимой лаборатории, сертифицированной штатом Флорида, подтвердят, что воду можно пить.",
+          "photoAlt": "В воде внутри прозрачного чайника образуются крупные пузырьки.",
+          "photoCaption": "Иллюстративный снимок от 29 октября 2026 года. В прозрачном чайнике бурно кипит вода."
+        },
+        "ko": {
+          "title": "미국 플로리다주 리하이 에이커스 급수 연결 1,487곳에 수돗물 끓이기 권고",
+          "summary": "리 대로 일대에 수돗물 공급이 재개됐다. 수도 당국은 해당 지역 이용자에게 마시거나 요리할 물을 1분간 팔팔 끓여 달라고 요청했다.",
+          "body": "플로리다 정부공공서비스청에 따르면 리 카운티 리하이 에이커스의 리 대로 902번지에서 상수도관이 파손돼 급수 연결 1,487곳이 영향을 받았다. 당국은 12월 2일 공지에서 급수가 재개됐다고 밝히고 해당 주소에 내린 예방적 수돗물 끓이기 권고를 유지했다.\n\n마시거나 요리에 쓸 물은 팔팔 끓는 상태로 1분간 두거나 대신 생수를 써야 한다. 당국은 플로리다주가 인증한 독립 검사기관의 분석 결과 물을 마셔도 안전하다고 확인되면 권고를 해제하겠다고 밝혔다.",
+          "photoAlt": "투명한 주전자 속의 물에 큰 기포가 생기고 있다.",
+          "photoCaption": "2026년 10월 29일 촬영한 설명용 사진. 투명한 주전자에서 물이 팔팔 끓고 있다."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "bresil-production-industrielle-octobre-2026",
+      "title": "Au Brésil, la production industrielle recule de 2,8 % sur un an en octobre",
+      "summary": "Les fabricants d’électronique et de vêtements enregistrent des baisses à deux chiffres. La branche automobile fait exception, avec une hausse de 3,9 %.",
+      "body": "La production industrielle du Brésil a reculé de 0,2 % en octobre par rapport à septembre, après correction des variations saisonnières. Sur un an, le recul atteint 2,8 %, selon l’enquête mensuelle de l’Institut brésilien de géographie et de statistique (IBGE), publiée le 3 décembre.\n\nLes moyennes masquent des écarts entre usines. Par rapport à octobre 2025, la fabrication de matériel informatique, électronique et optique a chuté de 17,6 %, et celle de vêtements et accessoires de 15 %. À l’inverse, la branche des véhicules, remorques et carrosseries a progressé de 3,9 %. L’usine BYD de Camaçari, dans l’État de Bahia, illustre cette activité. Le chiffre de l’IBGE porte sur l’ensemble de la branche au Brésil.",
+      "category": "Brésil",
+      "sources": [
+        {
+          "name": "IBGE · Enquête industrielle mensuelle, ensemble de l’industrie",
+          "url": "https://apisidra.ibge.gov.br/values/t/8888/n1/1/v/all/p/202610/c544/129314",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "UOL Economia",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/03/producao-industrial-outubro-2026.ghtm",
+          "publishedAt": "2026-12-03T09:30:00-03:00"
+        },
+        {
+          "name": "IBGE · Résultats par activité",
+          "url": "https://apisidra.ibge.gov.br/values/t/8888/n1/1/v/11602/p/202610/c544/all",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/1a/09.10.2025_%E2%80%93_Visita_%C3%A0_linha_de_montagem_de_ve%C3%ADculos_da_BYD_%2854842306552%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:09.10.2025_%E2%80%93_Visita_%C3%A0_linha_de_montagem_de_ve%C3%ADculos_da_BYD_(54842306552).jpg",
+        "subject": "BYD",
+        "context": "Camaçari",
+        "capturedOn": "2025-10-09",
+        "credit": "Ricardo Stuckert / Presidência da República · Lula Oficial",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Un groupe pose devant une carrosserie sur la ligne de montage BYD à Camaçari.",
+        "caption": "Archive du 9 octobre 2025. Visite du président Luiz Inácio Lula da Silva sur la ligne de montage BYD à Camaçari, dans l’État de Bahia."
+      },
+      "translations": {
+        "en": {
+          "title": "Brazil’s industrial output fell 2.8% year over year in October",
+          "summary": "Electronics and clothing manufacturers recorded double-digit declines. The automotive industry bucked that trend, growing 3.9%.",
+          "body": "Brazil’s industrial output fell 0.2% in October from September after seasonal adjustment. Output was down 2.8% from a year earlier, according to the monthly survey released December 3 by the Brazilian Institute of Geography and Statistics (IBGE).\n\nThe averages conceal differences across factories. Compared with October 2025, production of computers, electronics and optical products fell 17.6%, while clothing and accessories fell 15%. By contrast, output of motor vehicles, trailers and bodies rose 3.9%. The BYD factory in Camaçari, in the state of Bahia, illustrates that activity. The IBGE figure covers the industry across Brazil.",
+          "photoAlt": "A group poses in front of a vehicle body on the BYD assembly line in Camaçari.",
+          "photoCaption": "Archive photograph, October 9, 2025. President Luiz Inácio Lula da Silva visits the BYD assembly line in Camaçari, Bahia."
+        },
+        "es": {
+          "title": "La producción industrial de Brasil cayó un 2,8 % interanual en octubre",
+          "summary": "Los fabricantes de electrónica y prendas de vestir registraron caídas de dos dígitos. El sector del automóvil fue una excepción, con un crecimiento del 3,9 %.",
+          "body": "La producción industrial de Brasil bajó un 0,2 % en octubre respecto de septiembre, una vez descontados los efectos estacionales. La caída interanual fue del 2,8 %, según la encuesta mensual del Instituto Brasileño de Geografía y Estadística (IBGE), publicada el 3 de diciembre.\n\nLos promedios ocultan diferencias entre fábricas. Respecto de octubre de 2025, la fabricación de equipos informáticos, electrónicos y ópticos cayó un 17,6 %, y la de prendas de vestir y accesorios, un 15 %. En cambio, la producción de vehículos, remolques y carrocerías creció un 3,9 %. La planta de BYD en Camaçari, en el estado de Bahía, ilustra esta actividad. El dato del IBGE abarca al conjunto del sector en Brasil.",
+          "photoAlt": "Un grupo posa delante de una carrocería en la línea de montaje de BYD en Camaçari.",
+          "photoCaption": "Foto de archivo del 9 de octubre de 2025. El presidente Luiz Inácio Lula da Silva visita la línea de montaje de BYD en Camaçari, estado de Bahía."
+        },
+        "ar": {
+          "title": "الإنتاج الصناعي في البرازيل يتراجع 2.8% على أساس سنوي في أكتوبر",
+          "summary": "سجّل مصنعو الإلكترونيات والملابس تراجعات بنسب من خانتين، فيما خالف قطاع السيارات الاتجاه وارتفع إنتاجه 3.9%.",
+          "body": "تراجع الإنتاج الصناعي في البرازيل في أكتوبر بنسبة 0.2% مقارنة بسبتمبر بعد التعديل الموسمي. وبلغ الانخفاض السنوي 2.8%، وفق المسح الشهري الذي نشره المعهد البرازيلي للجغرافيا والإحصاء في 3 ديسمبر.\n\nويخفي المتوسط تفاوتًا بين المصانع. فقد انخفض إنتاج أجهزة الحاسوب والمنتجات الإلكترونية والبصرية 17.6% مقارنة بأكتوبر 2025، وهبط إنتاج الملابس وملحقاتها 15%. في المقابل، ارتفع إنتاج المركبات والمقطورات وهياكل المركبات 3.9%. ويمثل مصنع «بي واي دي» في كاماساري بولاية باهيا مثالًا على هذا النشاط. ويشمل رقم المعهد القطاع بأكمله في البرازيل.",
+          "photoAlt": "مجموعة تقف لالتقاط صورة أمام هيكل سيارة على خط تجميع «بي واي دي» في كاماساري.",
+          "photoCaption": "صورة أرشيفية من 9 أكتوبر 2025. الرئيس لويز إيناسيو لولا دا سيلفا يزور خط تجميع «بي واي دي» في كاماساري بولاية باهيا."
+        },
+        "zh-CN": {
+          "title": "巴西10月工业产出同比下降2.8%",
+          "summary": "电子产品和服装制造业产出均出现两位数降幅。汽车行业逆势增长3.9%。",
+          "body": "经季节调整，巴西10月工业产出较9月下降0.2%。巴西地理统计局（IBGE）12月3日发布的月度调查显示，与上年同期相比，工业产出下降2.8%。\n\n平均值掩盖了不同工厂之间的差异。与2025年10月相比，计算机、电子及光学产品产出下降17.6%，服装及配饰产出下降15%。相比之下，机动车、挂车及车身制造业产出增长3.9%。比亚迪位于巴伊亚州卡马萨里的工厂是这一行业的一个实例。统计局的数据涵盖巴西全国的该行业。",
+          "photoAlt": "一群人在卡马萨里比亚迪装配线上一具车身前合影。",
+          "photoCaption": "资料照片，摄于2025年10月9日。巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦参观巴伊亚州卡马萨里的比亚迪装配线。"
+        },
+        "ru": {
+          "title": "В октябре промышленное производство Бразилии сократилось на 2,8% в годовом выражении",
+          "summary": "Выпуск электроники и одежды сократился двузначными темпами. Исключением стал автопром, где производство выросло на 3,9%.",
+          "body": "Промышленное производство Бразилии в октябре сократилось на 0,2% по сравнению с сентябрём с учётом сезонных колебаний. В годовом выражении спад составил 2,8%, следует из ежемесячного обследования Бразильского института географии и статистики (IBGE), опубликованного 3 декабря.\n\nЗа средними показателями скрывается разная динамика на предприятиях. По сравнению с октябрём 2025 года выпуск компьютеров, электроники и оптического оборудования упал на 17,6%, одежды и аксессуаров — на 15%. Производство автомобилей, прицепов и кузовов, напротив, выросло на 3,9%. Пример предприятия отрасли — завод BYD в Камасари, штат Баия. Показатель IBGE охватывает всю отрасль в Бразилии.",
+          "photoAlt": "Группа людей позирует перед кузовом автомобиля на сборочной линии BYD в Камасари.",
+          "photoCaption": "Архивное фото от 9 октября 2025 года. Президент Луис Инасиу Лула да Силва посетил сборочную линию BYD в Камасари, штат Баия."
+        },
+        "ko": {
+          "title": "브라질 10월 산업생산, 전년 동월보다 2.8% 감소",
+          "summary": "전자제품과 의류 생산이 두 자릿수 감소율을 기록했다. 반면 자동차 부문 생산은 3.9% 늘었다.",
+          "body": "브라질의 10월 산업생산은 계절 조정 기준으로 9월보다 0.2% 줄었다. 브라질 지리통계원(IBGE)이 12월 3일 발표한 월간 조사에 따르면 전년 동월 대비 감소율은 2.8%였다.\n\n평균치 뒤에는 업종별 차이가 있다. 2025년 10월보다 컴퓨터·전자·광학 제품 생산은 17.6%, 의류 및 액세서리 생산은 15% 줄었다. 반면 자동차·트레일러·차체 생산은 3.9% 늘었다. 바이아주 카마사리에 있는 BYD 공장은 이 업종의 한 예다. 통계원의 수치는 브라질 전국의 해당 업종을 집계한 것이다.",
+          "photoAlt": "카마사리 BYD 조립 라인의 차체 앞에서 여러 사람이 기념사진을 찍고 있다.",
+          "photoCaption": "2025년 10월 9일 자료사진. 루이스 이나시우 룰라 다 시우바 대통령이 바이아주 카마사리의 BYD 조립 라인을 방문했다."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "alberta-gaz-projet-loi-45-appui-decembre-2026",
+      "title": "En Alberta, TC Energy et Canadian Utilities appuient le nouveau cadre gazier",
+      "summary": "Les dirigeants des deux entreprises ont donné leur appui au texte après son adoption en troisième lecture. Il organise la planification des gazoducs dans la province.",
+      "body": "Le 2 décembre, les dirigeants de TC Energy et de Canadian Utilities ont exprimé leur soutien au nouveau cadre de planification du réseau gazier de l’Alberta. La veille, à Edmonton, l’Assemblée législative avait adopté en troisième lecture le projet de loi 45, le Natural Gas Infrastructure Act.\n\nSelon le gouvernement provincial, l’industrie restera chargée en priorité de développer le réseau. Le texte donne à la province des moyens de coordonner les investissements et d’agir si la capacité de transport devient insuffisante. La Presse canadienne rapporte que la version adoptée retire une disposition sur les accords de planification existants. L’entrée en vigueur se fera par proclamation.",
+      "category": "Alberta",
+      "sources": [
+        {
+          "name": "Gouvernement de l’Alberta",
+          "url": "https://www.alberta.ca/release.cfm?xID=9823536660D95-B471-9859-ECFA94B0493FD7A1",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "La Presse canadienne · BOE Report",
+          "url": "https://boereport.com/2026/12/02/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Gouvernement de l’Alberta · Projet de loi 45",
+          "url": "https://www.alberta.ca/strengthening-albertas-natural-gas-network",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_08.jpg/1280px-Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_08.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_08.jpg",
+        "subject": "Assemblée législative",
+        "context": "Edmonton",
+        "capturedOn": "2026-09-27",
+        "credit": "Chris Woodrich",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Escalier et colonnes de l’entrée ouest de l’Assemblée législative de l’Alberta à Edmonton.",
+        "caption": "Archive du 27 septembre 2026. L’entrée ouest de l’Assemblée législative de l’Alberta à Edmonton."
+      },
+      "translations": {
+        "en": {
+          "title": "TC Energy and Canadian Utilities back Alberta’s new gas planning framework",
+          "summary": "The two companies’ chief executives endorsed the bill after it passed third reading. It sets out how Alberta will plan its gas pipeline network.",
+          "body": "On December 2, the heads of TC Energy and Canadian Utilities voiced support for a new framework for planning Alberta’s gas network. A day earlier in Edmonton, the Legislative Assembly had passed Bill 45, the Natural Gas Infrastructure Act, at third reading.\n\nThe provincial government says industry will continue to take the lead in developing the network. The bill gives the province tools to coordinate investment and intervene if transmission capacity falls short. The Canadian Press reports that the version passed removed a provision on existing planning agreements. The legislation will come into force by proclamation.",
+          "photoAlt": "Steps and columns at the west entrance of the Alberta Legislature Building in Edmonton.",
+          "photoCaption": "Archive photograph, September 27, 2026. The west entrance of the Alberta Legislature Building in Edmonton."
+        },
+        "es": {
+          "title": "TC Energy y Canadian Utilities respaldan el nuevo marco de Alberta para su red de gas",
+          "summary": "Los directivos de ambas empresas apoyaron el proyecto tras su aprobación en tercera lectura. El texto regula la planificación de los gasoductos en la provincia.",
+          "body": "El 2 de diciembre, los directivos de TC Energy y Canadian Utilities expresaron su apoyo al nuevo marco de planificación de la red de gas de Alberta. La víspera, en Edmonton, la Asamblea Legislativa había aprobado en tercera lectura el proyecto de ley 45, la Natural Gas Infrastructure Act.\n\nSegún el gobierno provincial, la industria seguirá al frente del desarrollo de la red. El texto da a la provincia instrumentos para coordinar inversiones e intervenir si resulta insuficiente la capacidad de transporte. Según The Canadian Press, la versión aprobada eliminó una disposición sobre los acuerdos de planificación existentes. La ley entrará en vigor por proclamación.",
+          "photoAlt": "Escalinata y columnas de la entrada oeste del edificio de la Asamblea Legislativa de Alberta en Edmonton.",
+          "photoCaption": "Foto de archivo del 27 de septiembre de 2026. Entrada oeste del edificio de la Asamblea Legislativa de Alberta en Edmonton."
+        },
+        "ar": {
+          "title": "«تي سي إنرجي» و«كنديان يوتيليتيز» تؤيدان إطار ألبرتا الجديد لتخطيط شبكة الغاز",
+          "summary": "أعلن رئيسا الشركتين تأييدهما لمشروع القانون بعد إقراره في القراءة الثالثة. وينظم النص تخطيط شبكة أنابيب الغاز في المقاطعة.",
+          "body": "في 2 ديسمبر، أعرب رئيسا شركتي «تي سي إنرجي» و«كنديان يوتيليتيز» عن تأييدهما للإطار الجديد لتخطيط شبكة الغاز في ألبرتا. وكانت الجمعية التشريعية في إدمونتون قد أقرت في اليوم السابق مشروع القانون رقم 45، المسمى قانون البنية التحتية للغاز الطبيعي، في قراءته الثالثة.\n\nوتقول حكومة المقاطعة إن القطاع سيظل يقود تطوير الشبكة. ويمنحها النص أدوات لتنسيق الاستثمارات والتدخل إذا لم تعد سعة النقل كافية. وأفادت وكالة «ذا كنديان برس» بأن الصيغة التي أُقرت حذفت بندًا يتعلق باتفاقات التخطيط القائمة. ويدخل القانون حيز التنفيذ بموجب إعلان رسمي.",
+          "photoAlt": "درج وأعمدة عند المدخل الغربي لمبنى الجمعية التشريعية لألبرتا في إدمونتون.",
+          "photoCaption": "صورة أرشيفية من 27 سبتمبر 2026 للمدخل الغربي لمبنى الجمعية التشريعية لألبرتا في إدمونتون."
+        },
+        "zh-CN": {
+          "title": "TC Energy和Canadian Utilities支持艾伯塔省天然气管网规划新框架",
+          "summary": "法案三读通过后，两家公司的负责人表示支持。法案规定了该省天然气管道的规划方式。",
+          "body": "12月2日，TC Energy和Canadian Utilities的负责人表示支持艾伯塔省天然气管网规划新框架。前一天，位于埃德蒙顿的省议会三读通过了第45号法案《天然气基础设施法》。\n\n省政府表示，管网开发仍将以业界为主导。法案赋予省政府协调投资的手段，并允许其在输送能力不足时介入。据加拿大通讯社报道，通过的版本删除了一项涉及现有规划协议的条文。该法将经公告生效。",
+          "photoAlt": "埃德蒙顿的艾伯塔省议会大楼西侧入口处的台阶和立柱。",
+          "photoCaption": "资料照片，摄于2026年9月27日。图为埃德蒙顿的艾伯塔省议会大楼西侧入口。"
+        },
+        "ru": {
+          "title": "TC Energy и Canadian Utilities поддержали новые правила планирования газовой сети Альберты",
+          "summary": "Руководители двух компаний поддержали законопроект после его принятия в третьем чтении. Документ определяет порядок планирования газопроводов в провинции.",
+          "body": "2 декабря руководители TC Energy и Canadian Utilities высказались в поддержку новой системы планирования газовой сети Альберты. Накануне Законодательное собрание в Эдмонтоне приняло в третьем чтении законопроект № 45 об инфраструктуре природного газа (Natural Gas Infrastructure Act).\n\nПо заявлению правительства провинции, ведущая роль в развитии сети останется за отраслью. Документ даёт провинции инструменты для координации инвестиций и вмешательства при нехватке пропускной способности. Как сообщает The Canadian Press, из принятой редакции исключено положение о ранее заключённых соглашениях по планированию. Закон вступит в силу после официального провозглашения.",
+          "photoAlt": "Ступени и колонны у западного входа в здание Законодательного собрания Альберты в Эдмонтоне.",
+          "photoCaption": "Архивное фото от 27 сентября 2026 года. Западный вход в здание Законодательного собрания Альберты в Эдмонтоне."
+        },
+        "ko": {
+          "title": "TC에너지·캐나디안 유틸리티스, 앨버타주 가스망 계획 새 제도 지지",
+          "summary": "두 회사의 최고경영자는 법안이 제3독회를 통과한 뒤 지지 입장을 밝혔다. 이 법안은 앨버타주 가스관망의 계획 절차를 정한다.",
+          "body": "TC에너지와 캐나디안 유틸리티스의 최고경영자는 12월 2일 앨버타주의 새로운 가스망 계획 제도를 지지한다고 밝혔다. 전날 에드먼턴의 주의회는 제45호 법안인 천연가스 인프라법을 제3독회에서 통과시켰다.\n\n주정부는 업계가 계속해서 가스망 개발을 주도할 것이라고 밝혔다. 법안은 주정부가 투자를 조율하고 수송 용량이 부족할 때 개입할 수 있도록 한다. 캐나디안 프레스에 따르면 통과된 법안에서는 기존 계획 협약에 관한 조항이 삭제됐다. 법은 공식 포고로 발효된다.",
+          "photoAlt": "에드먼턴에 있는 앨버타 주의회 의사당 서쪽 출입구의 계단과 기둥.",
+          "photoCaption": "2026년 9월 27일 자료사진. 에드먼턴 앨버타 주의회 의사당의 서쪽 출입구."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "ohio-kroger-ventes-comparables-troisieme-trimestre-2026",
+      "title": "Aux États-Unis, les ventes comparables de Kroger progressent de 0,1 % hors carburant",
+      "summary": "Le distributeur de Cincinnati, dans l’Ohio, conserve sa fourchette annuelle, mais s’attend à finir près du bas de celle-ci. Il renoue aussi avec les bénéfices.",
+      "body": "Kroger a enregistré une hausse de 0,1 % de ses ventes comparables hors carburant au trimestre clos le 7 novembre. Le distributeur, dont le siège est à Cincinnati, a publié ses résultats le 3 décembre. Il dégage un bénéfice net de 662 millions de dollars américains, après une perte de 1,32 milliard un an plus tôt.\n\nPour l’exercice 2026, Kroger maintient une prévision de croissance de 0,2 % à 0,8 % pour ses ventes comparables hors carburant. Selon le Wall Street Journal, le directeur financier David Kennerley s’attend désormais à un résultat proche du bas de cette fourchette au vu des trois premiers trimestres.",
+      "category": "Économie",
+      "sources": [
+        {
+          "name": "Kroger · Résultats déposés auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/retail/kroger-trims-sales-expectations-on-sluggish-third-quarter-growth-44edc2d9",
+          "publishedAt": "2026-12-03T12:28:00Z"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kroger_HQ_from_northeast_2025.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kroger_HQ_from_northeast_2025.jpg",
+        "subject": "Kroger",
+        "context": "Cincinnati",
+        "capturedOn": "2025-05-26",
+        "credit": "Visviva",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "La tour du siège de Kroger vue depuis un carrefour de Cincinnati.",
+        "caption": "Archive du 26 mai 2025. Le siège de Kroger à Cincinnati, vu du carrefour de Walnut Street et de Central Parkway."
+      },
+      "translations": {
+        "en": {
+          "title": "Kroger’s US identical sales excluding fuel edge up 0.1%",
+          "summary": "The Cincinnati, Ohio, retailer kept its full-year sales growth range but expects a result near the low end. It also returned to profit.",
+          "body": "Kroger reported a 0.1% increase in identical sales excluding fuel for the quarter ended November 7. The retailer, headquartered in Cincinnati, released its results on December 3. Net income was US$662 million, compared with a loss of $1.32 billion a year earlier.\n\nFor fiscal 2026, Kroger retained its forecast for identical sales growth excluding fuel of 0.2% to 0.8%. According to The Wall Street Journal, chief financial officer David Kennerley now expects the result to be near the bottom of that range given the performance of the first three quarters.",
+          "photoAlt": "Kroger’s headquarters tower seen from a Cincinnati intersection.",
+          "photoCaption": "Archive photograph, May 26, 2025. Kroger’s headquarters in Cincinnati, seen from the intersection of Walnut Street and Central Parkway."
+        },
+        "es": {
+          "title": "Las ventas comparables de Kroger en Estados Unidos crecen un 0,1 % sin contar el combustible",
+          "summary": "El distribuidor de Cincinnati, Ohio, mantiene su previsión anual, aunque espera un resultado cerca del límite inferior. También vuelve a obtener beneficios.",
+          "body": "Kroger registró un aumento del 0,1 % en sus ventas comparables sin combustible en el trimestre cerrado el 7 de noviembre. El distribuidor, con sede en Cincinnati, publicó sus resultados el 3 de diciembre. Obtuvo un beneficio neto de 662 millones de dólares estadounidenses, frente a una pérdida de 1.320 millones un año antes.\n\nPara el ejercicio 2026, Kroger mantiene su previsión de crecimiento de entre el 0,2 % y el 0,8 % en ventas comparables sin combustible. Según The Wall Street Journal, el director financiero David Kennerley espera ahora un resultado próximo al límite inferior del intervalo, a la vista de los tres primeros trimestres.",
+          "photoAlt": "Torre de la sede de Kroger vista desde un cruce en Cincinnati.",
+          "photoCaption": "Foto de archivo del 26 de mayo de 2025. Sede de Kroger en Cincinnati, vista desde el cruce de Walnut Street y Central Parkway."
+        },
+        "ar": {
+          "title": "مبيعات «كروغر» المماثلة في الولايات المتحدة ترتفع 0.1% باستثناء الوقود",
+          "summary": "أبقت شركة التجزئة التي تتخذ من سينسيناتي بولاية أوهايو مقرًا لها نطاق توقعاتها السنوية، لكنها تتوقع نتيجة قريبة من حده الأدنى. كما عادت إلى الربحية.",
+          "body": "سجلت «كروغر» زيادة بنسبة 0.1% في المبيعات المماثلة باستثناء الوقود خلال الربع المنتهي في 7 نوفمبر. وأعلنت الشركة، ومقرها سينسيناتي، نتائجها في 3 ديسمبر. وبلغ صافي ربحها 662 مليون دولار أمريكي، مقابل خسارة قدرها 1.32 مليار دولار قبل عام.\n\nوأبقت «كروغر» توقعاتها لنمو المبيعات المماثلة باستثناء الوقود في السنة المالية 2026 بين 0.2% و0.8%. ووفقًا لصحيفة وول ستريت جورنال، يتوقع المدير المالي ديفيد كينرلي الآن نتيجة قريبة من الحد الأدنى لهذا النطاق في ضوء أداء الأرباع الثلاثة الأولى.",
+          "photoAlt": "برج مقر «كروغر» كما يبدو من تقاطع طرق في سينسيناتي.",
+          "photoCaption": "صورة أرشيفية التقطت في 26 مايو 2025. مقر «كروغر» في سينسيناتي من تقاطع شارع وولنت وسنترال باركواي."
+        },
+        "zh-CN": {
+          "title": "美国克罗格公司不含燃油的可比销售额增长0.1%",
+          "summary": "这家总部位于俄亥俄州辛辛那提的零售商维持全年销售增长预测区间，但预计结果将接近下限。公司也恢复了盈利。",
+          "body": "截至11月7日的季度，克罗格公司不含燃油的可比销售额增长0.1%。这家总部位于辛辛那提的零售商于12月3日公布业绩。公司净利润为6.62亿美元，上年同期净亏损13.2亿美元。\n\n克罗格维持2026财年不含燃油的可比销售额增长0.2%至0.8%的预期。据《华尔街日报》报道，首席财务官戴维·肯纳利表示，鉴于前三个季度的表现，现在预计最终结果将接近该区间下限。",
+          "photoAlt": "从辛辛那提一处路口望向克罗格总部大楼。",
+          "photoCaption": "资料照片，摄于2025年5月26日。从核桃街与中央公园大道交叉口可见辛辛那提的克罗格总部。"
+        },
+        "ru": {
+          "title": "Сопоставимые продажи Kroger в США без учёта топлива выросли на 0,1%",
+          "summary": "Розничная сеть из Цинциннати, штат Огайо, сохранила годовой диапазон прогноза, но ожидает результат ближе к его нижней границе. Компания вновь получила прибыль.",
+          "body": "За квартал, завершившийся 7 ноября, сопоставимые продажи Kroger без учёта топлива выросли на 0,1%. Компания со штаб-квартирой в Цинциннати опубликовала результаты 3 декабря. Чистая прибыль составила 662 млн долларов США против убытка в 1,32 млрд долларов годом ранее.\n\nНа 2026 финансовый год Kroger сохранила прогноз роста сопоставимых продаж без учёта топлива на уровне от 0,2% до 0,8%. По данным The Wall Street Journal, финансовый директор Дэвид Кеннерли теперь ожидает результат ближе к нижней границе диапазона с учётом показателей первых трёх кварталов.",
+          "photoAlt": "Здание штаб-квартиры Kroger на перекрёстке в Цинциннати.",
+          "photoCaption": "Архивное фото от 26 мая 2025 года. Штаб-квартира Kroger в Цинциннати, вид с перекрёстка Уолнат-стрит и Сентрал-паркуэй."
+        },
+        "ko": {
+          "title": "미국 크로거, 연료 제외 비교매출 0.1% 증가",
+          "summary": "오하이오주 신시내티에 본사를 둔 유통업체 크로거는 연간 매출 증가율 전망 범위를 유지했지만 실제 수치는 하단에 가까울 것으로 내다봤다. 순이익도 흑자로 돌아섰다.",
+          "body": "크로거는 11월 7일 마감한 분기의 연료 제외 비교매출이 0.1% 증가했다고 12월 3일 발표했다. 신시내티에 본사를 둔 이 회사의 순이익은 6억6,200만 달러로, 1년 전 13억2,000만 달러 순손실에서 흑자 전환했다.\n\n크로거는 2026회계연도 연료 제외 비교매출 증가율 전망을 0.2~0.8%로 유지했다. 월스트리트저널에 따르면 데이비드 케널리 최고재무책임자는 첫 세 분기의 실적을 고려할 때 연간 증가율이 이 범위의 하단에 가까울 것으로 예상했다.",
+          "photoAlt": "신시내티의 한 교차로에서 바라본 크로거 본사 건물.",
+          "photoCaption": "2025년 5월 26일 자료사진. 신시내티 월넛 스트리트와 센트럴 파크웨이 교차로에서 바라본 크로거 본사."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "texas-dallas-orlando-magic-wagner-remontee-decembre-2026",
+      "title": "À Dallas, le Magic d’Orlando efface 17 points de retard et bat les Mavericks",
+      "summary": "Franz Wagner a inscrit 26 points et pris 12 rebonds dans la victoire de 104 à 96 au Texas. Sorti du banc, Tristan da Silva a réussi ses sept tirs à trois points.",
+      "body": "Le Magic d’Orlando a remporté une troisième victoire de suite le 2 décembre à Dallas, au Texas. Mené de 17 points en cours de rencontre et de sept à la pause (56-49), Orlando s’est imposé 104 à 96 grâce notamment aux 26 points et 12 rebonds de Franz Wagner, selon la feuille de match de la NBA et le compte rendu de l’Associated Press.\n\nTristan da Silva a ajouté 23 points en sortie de banc. Il n’a manqué qu’un seul de ses neuf tirs et a réussi ses sept tentatives à trois points. Desmond Bane a inscrit 22 points pour Orlando. Du côté de Dallas, Cooper Flagg a cumulé 28 points, dix passes décisives et huit rebonds.",
+      "category": "Sports",
+      "sources": [
+        {
+          "name": "NBA · Feuille de match officielle",
+          "url": "https://statsdmz.nba.com/pdfs/20261202/20261202_ORLDAL.pdf",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Associated Press · WRAL",
+          "url": "https://www.wral.com/news/ap/72732-franz-wagner-scores-26-points-for-magic-in-104-96-comeback-win-against-mavericks/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wagner2022.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagner2022.jpg",
+        "subject": "Franz Wagner",
+        "context": "Magic d’Orlando",
+        "capturedOn": "2022-01-12",
+        "credit": "All-Pro Reels",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "alt": "Franz Wagner sur le terrain avec le maillot noir numéro 22 du Magic d’Orlando.",
+        "caption": "Archive du 12 janvier 2022. Franz Wagner porte le maillot numéro 22 du Magic d’Orlando lors d’une rencontre antérieure à celle de Dallas."
+      },
+      "translations": {
+        "en": {
+          "title": "Orlando Magic erase 17-point deficit to beat Mavericks in Dallas",
+          "summary": "Franz Wagner had 26 points and 12 rebounds in the 104–96 win in Texas. Tristan da Silva came off the bench to hit all seven of his three-point attempts.",
+          "body": "The Orlando Magic won their third straight game on December 2 in Dallas, Texas. Down by as many as 17 points and trailing 56–49 at halftime, Orlando won 104–96 behind Franz Wagner’s 26 points and 12 rebounds, according to the NBA box score and the Associated Press game report.\n\nTristan da Silva added 23 points off the bench. He missed just one of his nine shots from the field and made all seven of his three-point attempts. Desmond Bane scored 22 for Orlando. For Dallas, Cooper Flagg finished with 28 points, ten assists and eight rebounds.",
+          "photoAlt": "Franz Wagner on the court in the Orlando Magic’s black number 22 jersey.",
+          "photoCaption": "Archive photograph, January 12, 2022. Franz Wagner wears number 22 for the Orlando Magic in an earlier game, before the meeting in Dallas."
+        },
+        "es": {
+          "title": "Orlando Magic remonta 17 puntos y vence a los Mavericks en Dallas",
+          "summary": "Franz Wagner sumó 26 puntos y 12 rebotes en la victoria por 104-96 en Texas. Tristan da Silva salió del banquillo y encestó sus siete intentos de triple.",
+          "body": "Orlando Magic consiguió su tercera victoria consecutiva el 2 de diciembre en Dallas, Texas. Llegó a perder por 17 puntos y se fue al descanso con siete de desventaja (56-49). Sin embargo, se impuso por 104-96 con 26 puntos y 12 rebotes de Franz Wagner, según el acta de la NBA y la crónica de Associated Press.\n\nTristan da Silva aportó 23 puntos desde el banquillo. Solo falló uno de sus nueve tiros de campo y acertó sus siete triples. Desmond Bane sumó 22 puntos para Orlando. Por Dallas, Cooper Flagg firmó 28 puntos, diez asistencias y ocho rebotes.",
+          "photoAlt": "Franz Wagner en la cancha con la camiseta negra número 22 de Orlando Magic.",
+          "photoCaption": "Foto de archivo del 12 de enero de 2022. Franz Wagner lleva el número 22 de Orlando Magic en un partido anterior al de Dallas."
+        },
+        "ar": {
+          "title": "أورلاندو ماجيك يقلب تأخره بـ17 نقطة ويفوز على مافريكس في دالاس",
+          "summary": "سجل فرانتس فاغنر 26 نقطة واستحوذ على 12 كرة مرتدة في الفوز 104-96 في تكساس. ونجح البديل تريستان دا سيلفا في محاولاته السبع من خارج القوس.",
+          "body": "حقق أورلاندو ماجيك فوزه الثالث على التوالي في 2 ديسمبر في دالاس بولاية تكساس. وتخلف بفارق وصل إلى 17 نقطة، وبسبع نقاط عند الاستراحة (56-49)، قبل أن يفوز 104-96 بفضل 26 نقطة و12 متابعة لفرانتس فاغنر، وفق إحصاءات دوري كرة السلة الأمريكي للمحترفين وتقرير وكالة أسوشيتد برس.\n\nوأضاف تريستان دا سيلفا 23 نقطة من مقاعد البدلاء. وأهدر واحدة فقط من تسع تسديدات ميدانية، وسجل محاولاته الثلاثية السبع. وأحرز ديزموند باين 22 نقطة لأورلاندو، فيما أنهى كوبر فلاغ المباراة بـ28 نقطة وعشر تمريرات حاسمة وثماني متابعات لدالاس.",
+          "photoAlt": "فرانتس فاغنر على الملعب بقميص أورلاندو ماجيك الأسود رقم 22.",
+          "photoCaption": "صورة أرشيفية التقطت في 12 يناير 2022. فرانتس فاغنر يرتدي القميص رقم 22 لأورلاندو ماجيك في مباراة سابقة للقاء دالاس."
+        },
+        "zh-CN": {
+          "title": "奥兰多魔术在达拉斯逆转17分落后，击败独行侠",
+          "summary": "弗朗茨·瓦格纳拿下26分和12个篮板，帮助魔术在得克萨斯州以104比96取胜。替补出场的特里斯坦·达席尔瓦三分球7投全中。",
+          "body": "12月2日，奥兰多魔术在得克萨斯州达拉斯取得三连胜。据NBA官方技术统计和美联社赛后报道，魔术一度落后17分，半场以49比56落后，最终凭借弗朗茨·瓦格纳的26分和12个篮板，以104比96取胜。\n\n特里斯坦·达席尔瓦替补得到23分，全场9次出手仅失手一次，7次三分出手全部命中。德斯蒙德·贝恩为魔术贡献22分。达拉斯方面，库珀·弗拉格得到28分、10次助攻和8个篮板。",
+          "photoAlt": "弗朗茨·瓦格纳身穿奥兰多魔术队黑色22号球衣站在场上。",
+          "photoCaption": "资料照片，摄于2022年1月12日。弗朗茨·瓦格纳在早于此次达拉斯比赛的一场比赛中身穿魔术队22号球衣。"
+        },
+        "ru": {
+          "title": "«Орландо» отыграл 17 очков и победил «Маверикс» в Далласе",
+          "summary": "Франц Вагнер набрал 26 очков и сделал 12 подборов в матче в Техасе, завершившемся со счётом 104:96. Тристан да Силва вышел со скамейки и реализовал семь трёхочковых из семи.",
+          "body": "2 декабря в Далласе, штат Техас, «Орландо Мэджик» одержал третью победу подряд. По ходу матча команда уступала до 17 очков, а к большому перерыву проигрывала 49:56. По данным протокола НБА и отчёта Associated Press, «Орландо» победил 104:96, а Франц Вагнер записал на свой счёт 26 очков и 12 подборов.\n\nТристан да Силва принёс 23 очка со скамейки запасных. Он промахнулся лишь однажды за девять бросков с игры и реализовал все семь попыток из-за дуги. Десмонд Бэйн набрал для «Орландо» 22 очка. У «Далласа» Купер Флэгг набрал 28 очков, отдал десять результативных передач и сделал восемь подборов.",
+          "photoAlt": "Франц Вагнер на площадке в чёрной майке «Орландо Мэджик» под номером 22.",
+          "photoCaption": "Архивное фото от 12 января 2022 года. Франц Вагнер в майке «Орландо» под номером 22 на одном из матчей до этой встречи в Далласе."
+        },
+        "ko": {
+          "title": "올랜도 매직, 댈러스에서 17점 차 뒤집고 매버릭스에 승리",
+          "summary": "프란츠 바그너가 26점 12리바운드로 텍사스 원정 104-96 승리를 이끌었다. 벤치에서 출전한 트리스탄 다 실바는 3점슛 7개를 모두 넣었다.",
+          "body": "올랜도 매직이 12월 2일 텍사스주 댈러스에서 3연승을 거뒀다. NBA 공식 기록과 AP통신 보도에 따르면 올랜도는 한때 17점 차로 밀렸고 전반을 49-56으로 마쳤지만, 프란츠 바그너의 26점 12리바운드에 힘입어 104-96으로 이겼다.\n\n트리스탄 다 실바는 교체 출전해 23점을 더했다. 야투 9개 중 하나만 놓쳤고, 3점슛은 7개 모두 성공했다. 데즈먼드 베인은 올랜도에 22점을 보탰다. 댈러스에서는 쿠퍼 플래그가 28점 10어시스트 8리바운드를 기록했다.",
+          "photoAlt": "올랜도 매직의 검은색 22번 유니폼을 입고 코트에 선 프란츠 바그너.",
+          "photoCaption": "2022년 1월 12일 자료사진. 프란츠 바그너가 이번 댈러스전보다 앞선 경기에서 올랜도 매직의 22번 유니폼을 입고 있다."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
