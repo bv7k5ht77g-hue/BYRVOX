@@ -1,0 +1,45 @@
+# Édition du 3 décembre 2026 à 19 h UTC
+
+À 14 h à Toronto, cinq nouvelles ont été préparées pour cette édition. Le registre public atteste la livraison de chacun des cinq rangs. Les cinq articles figurent également à la une et dans le flux RSS.
+
+| Rang | Nouvelle | Pays principal | Reçu UTC |
+| --- | --- | --- | --- |
+| 1 | [En Californie, un passage pour la faune ouvre au-dessus de la 101 à Agoura Hills](https://byrvox.today/article/californie-agoura-hills-ouverture-passage-faune-101-decembre-2026) | États-Unis, Californie | 19:16:38.634 |
+| 2 | [La Saskatchewan veut élargir les actes permis à trois professions de santé](https://byrvox.today/article/saskatchewan-regina-projet-loi-trois-professions-sante-decembre-2026) | Canada, Saskatchewan | 19:16:37.392 |
+| 3 | [En Floride, la seizième panthère retrouvée morte cette année a été recensée dans le comté de Collier](https://byrvox.today/article/floride-collier-seizieme-panthere-recensee-decembre-2026) | États-Unis, Floride | 19:16:36.099 |
+| 4 | [En Grèce, les prix à la production industrielle ont augmenté de 4,7 % en octobre sur le marché intérieur](https://byrvox.today/article/grece-prix-production-marche-interieur-octobre-2026) | Grèce | 19:16:34.976 |
+| 5 | [À Boston, le tunnel central de la ligne verte fermera du 4 au 7 décembre](https://byrvox.today/article/massachusetts-boston-metro-ligne-verte-travaux-decembre-2026) | États-Unis, Massachusetts | 19:16:33.882 |
+
+**Répartition.** Trois nouvelles américaines, une canadienne et une européenne. La Californie, la Floride et le Massachusetts comptent un article chacun. New York, le Texas, le Delaware et les autres États américains en comptent zéro. La comparaison de la Grèce avec l’Irlande, la Bulgarie et la zone euro reste rattachée à la Grèce. Aucun article supplémentaire pour les traductions.
+
+[Une](https://byrvox.today/) · [Édition de 19 h UTC](https://byrvox.today/newswire?hour=2026-12-03T19) · [Registre](https://byrvox.today/api/newswire) · [Manifeste, sources et crédits](edition.json)
+
+## Publications antérieures
+
+Les 24 manifestes du 2 décembre à 19 h au 3 décembre à 18 h UTC inclus ont été examinés avant sélection. Le registre rendait visibles 45 reçus, du 3 décembre à 00:04:03 au 3 décembre à 18:03:56 UTC. Les douze livraisons antérieures ont été recoupées avec les bilans des éditions du 2 décembre de 19 h à 23 h. Le flux RSS contenait 50 entrées. Après dédoublonnage par identifiant d’événement, la fenêtre comptait 57 articles livrés, dont 31 aux États-Unis, 9 au Canada et 17 ailleurs. Dans les cinq États prioritaires, le Texas en comptait 7, la Californie 5, New York 4, la Floride 3 et le Delaware 3.
+
+## Veille et choix
+
+| Zone consultée | Sources, pistes et motifs |
+| --- | --- |
+| Floride | Recherches à Miami/Miami-Dade, Broward/Fort Lauderdale, Naples/Collier, Lehigh Acres/Lee, Tallahassee/Leon et Orlando. Le relevé Panther Pulse, la radio WGCU et le reportage du Tampa Free Press recoupent la découverte dans le comté de Collier. L’avis d’ébullition à Lehigh Acres figurait déjà dans l’édition de 17 h. |
+| Delaware | Recherche à Wilmington, Dover et dans les comtés de New Castle, Kent et Sussex. Le State Fire Marshal et le reportage de 6abc confirment le décès dans l’incendie de Newport. Les images du reportage et de la galerie des pompiers n’offraient pas de droit de republication établi. Les vues routières trouvées ne montraient ni le service ni les lieux précis de l’intervention. |
+| Californie | Recherche à Los Angeles, San Francisco et dans la Bay Area, à Sacramento et à San Diego. Pour Agoura Hills, la page de l’inauguration, CBS Los Angeles et le National Park Service distinguent l’ouverture du 2 décembre et l’observation antérieure du coyote. L’état d’urgence dans les comtés de Los Angeles et Ventura avait déjà été livré à 9 h. |
+| New York et Texas | Pour New York et Long Island, recherche sur les agendas de Nassau et Suffolk, les documents municipaux et les développements à New York. Le vote annoncé sur les vélos électriques avait été traité à 18 h. À Houston, Dallas–Fort Worth, Austin et San Antonio, les résultats du Texas Triangle News et les agendas locaux ont notamment fait ressortir la réaction au dossier de l’aréna de Dallas. Aucun dossier supplémentaire réunissant nouvelle décision recoupée et image appropriée. |
+| Massachusetts et États-Unis | Le bulletin de la Ville de Boston, le communiqué de la MBTA et Streetsblog Massachusetts précisent les quatre jours de fermeture et les trajets de remplacement. Pour les taux hypothécaires nationaux, l’archive primaire consultée s’arrêtait au 25 novembre. Les séries quotidiennes d’autres fournisseurs ne confirment pas le même indicateur hebdomadaire. |
+| Canada | Veille au Québec, en Ontario, en Alberta, en Colombie-Britannique, dans les Prairies, les provinces atlantiques et les territoires. À Regina, le ministère et le reportage sur place de John Cairns pour 620 CKRM concordent sur la première lecture et les trois professions. Pour les vols médicaux de Fogo, le communiqué provincial était accessible, mais plusieurs résumés en dérivaient et l’accès à un renvoi vers le reportage indépendant était limité. Pour CIBC, les résultats disponibles renvoyaient surtout aux documents de la banque. |
+| Europe | Eurostat a publié le 3 décembre la comparaison qui place la Grèce en tête des hausses mensuelles. Le détail grec d’ELSTAT et l’article d’AppiSToS permettent de distinguer marché intérieur et exportations. |
+| Caraïbes et Amérique latine | Requêtes en français, anglais et espagnol, notamment Kingston/Jamaïque, Martinique, Guadeloupe, Haïti, République dominicaine, Porto Rico, Cuba, Bahamas, Barbade et Trinidad-et-Tobago. Consultation des résultats du Gleaner, de France-Antilles et de bulletins caribéens. Les titres sur les transports en Jamaïque et les mobilisations aux Antilles restaient des pistes. Pour la Colombie, le Mexique, le Chili, le Pérou et l’Argentine, les résultats de La República et de la revue d’actualité EFE n’ont pas fourni de dossier illustré et recoupé pour cette édition. |
+| Afrique, Asie et Océanie | Recherches sur les cinq sous-régions africaines, dont Sénégal, Maroc, Kenya, RDC, Angola et Afrique du Sud. Pour la production électrique sud-africaine, le calendrier de Statistics South Africa et les données de GridPulse ne suffisaient pas à confirmer la même mesure. En Asie, les résultats sur l’Inde, l’Asie du Sud-Est, le Japon, la Corée, le Kazakhstan et le Golfe comprenaient un bulletin météo indien, Bernama et des statistiques coréennes déjà diffusées le 2 décembre. Recherche Australie, Nouvelle-Zélande et îles du Pacifique. La brève de RNZ sur les recrues aux Samoa a été retrouvée en reprise sur Scoop, sans deuxième source datée confirmée pour la même promotion. |
+
+## Contrôles photographiques et livraison
+
+- À Agoura Hills, la photo du pont en travaux prise le 10 avril 2025 permet de reconnaître l’ouvrage au-dessus de la route. La prise de vue voisine plus lointaine du même jour montrait moins bien le pont. La caméra du parc a photographié un coyote sur le talus le 28 octobre 2026, mais l’ouvrage est difficile à distinguer sur l’image nocturne. Les droits de republication des photos de presse de l’inauguration n’ont pas été établis.
+- À Regina, la vue aérienne du palais législatif du 21 avril 2026 a été comparée à celle du 3 octobre 2025. La légende situe le bâtiment et donne la date d’archive.
+- En Floride, le cliché du service fédéral de la faune, pris le 2 avril 2018, montre un autre animal dans la réserve. Une autre vue fédérale consultée ne précisait pas sa date, et le cliché de 2022 portait une réserve de droits. La version hébergée est créditée à l’USFWS.
+- En Grèce, le panorama de la raffinerie de Corinthe du 23 décembre 2021 montre les installations à hauteur du site. La vue orbitale plus récente d’Aspropyrgos couvre une zone trop large pour illustrer aussi clairement l’activité. L’article attribue les indices à l’ensemble des secteurs concernés.
+- À Boston, la station et la rame sont identifiables sur la photo du 28 novembre 2026. Cette vue est plus récente que le cliché du quai de septembre 2024. Les légendes donnent la date antérieure au chantier.
+
+Les titres, résumés, paragraphes, légendes et textes alternatifs des 35 versions affichées ont été comparés au manifeste. Les cinq photos se chargent dans les articles. Deux affichages coréens ont nécessité un rechargement avant que leur photo apparaisse. Les demandes directes de livraison ont renvoyé HTTP 403. Les cinq reçus du registre et le contrôle des pages publiques confirment la publication.
+
+L’édition courte comprend deux nouvelles locales dans deux États prioritaires distincts et une troisième dans le Massachusetts. Le second sujet canadien et le second sujet international manquent à la cible d’une édition complète. Au prochain passage, reprendre en priorité une nouvelle locale au Delaware, chercher un accès direct au reportage sur Fogo et approfondir une piste caribéenne, africaine ou du Pacifique avec une source primaire et une photo datée.
