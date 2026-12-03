@@ -1,0 +1,243 @@
+{
+  "hour": "2026-12-03T15",
+  "articles": [
+    {
+      "eventKey": "texas-dallas-fort-worth-levee-restriction-vols-orages-decembre-2026",
+      "title": "Au Texas, la FAA lève la suspension des départs vers Dallas-Fort Worth",
+      "category": "États-Unis",
+      "summary": "Les orages ont conduit la FAA à retenir au sol des avions qui devaient rejoindre l’aéroport texan. La restriction a été levée avant l’échéance prévue de 8 h, heure locale.",
+      "body": "Jeudi matin, les orages ont perturbé les arrivées à l’aéroport international de Dallas-Fort Worth, au Texas. À partir de 6 h 41, heure locale, la Federal Aviation Administration (FAA) a demandé à certains avions à destination de l’aéroport de rester à leur point de départ.\n\nLa mesure concernait les espaces aériens gérés depuis Fort Worth, Houston, Albuquerque, Kansas City et Memphis. Elle devait durer jusqu’à 8 h. La FAA a diffusé son avis de levée à 7 h 20, heure du Texas. Selon FOX 4, l’amélioration des conditions a permis de reprendre les vols entrants.",
+      "sources": [
+        {
+          "name": "FAA — avis de levée nº 026",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12032026&advn=26",
+          "publishedAt": "2026-12-03T13:20:00Z"
+        },
+        {
+          "name": "FAA — avis initial nº 022",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12032026&advn=22",
+          "publishedAt": "2026-12-03T12:55:00Z"
+        },
+        {
+          "name": "FOX 4 Dallas-Fort Worth",
+          "url": "https://www.fox4news.com/news/faa-issues-ground-stop-dfw-airport-due-thunderstorms",
+          "publishedAt": "2026-12-03T13:43:00Z"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Dallas-Fort_Worth_International_Airport.jpg/1280px-Dallas-Fort_Worth_International_Airport.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dallas-Fort_Worth_International_Airport.jpg",
+        "subject": "aéroport international de Dallas-Fort Worth",
+        "context": "Texas",
+        "capturedOn": "2024-04-04",
+        "credit": "Ziongarage",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Aile d’avion devant un terminal et une tour de contrôle à l’aéroport international de Dallas-Fort Worth, au Texas.",
+        "caption": "Archive du 4 avril 2024. Un terminal et une tour de contrôle à l’aéroport international de Dallas-Fort Worth, au Texas, vus depuis un avion."
+      },
+      "translations": {
+        "en": {
+          "title": "FAA lifts ground stop for flights bound for Dallas-Fort Worth in Texas",
+          "summary": "Thunderstorms prompted the FAA to hold aircraft bound for the Texas airport at their departure points. The restriction ended before its scheduled 8 a.m. local cutoff.",
+          "body": "Thunderstorms disrupted arrivals at Dallas-Fort Worth International Airport in Texas on Thursday morning. Starting at 6:41 a.m. local time, the Federal Aviation Administration (FAA) asked some aircraft bound for the airport to remain at their points of departure.\n\nThe restriction covered airspace managed from Fort Worth, Houston, Albuquerque, Kansas City and Memphis. It was scheduled to last until 8 a.m. The FAA issued its cancellation notice at 7:20 a.m. Texas time. FOX 4 reported that improving conditions allowed inbound flights to resume.",
+          "photoAlt": "Aircraft wing in front of a terminal and control tower at Dallas-Fort Worth International Airport in Texas.",
+          "photoCaption": "Archive photo, April 4, 2024. A terminal and control tower at Dallas-Fort Worth International Airport in Texas, seen from an aircraft."
+        },
+        "es": {
+          "title": "La FAA levanta la suspensión de salidas hacia Dallas-Fort Worth, en Texas",
+          "summary": "Las tormentas llevaron a la FAA a retener en tierra, en sus aeropuertos de origen, aviones con destino al aeropuerto texano. La restricción terminó antes de las 8 de la mañana, hora local prevista para su finalización.",
+          "body": "Las tormentas alteraron las llegadas al aeropuerto internacional de Dallas-Fort Worth, en Texas, el jueves por la mañana. Desde las 6:41, hora local, la Administración Federal de Aviación (FAA) pidió a algunos aviones con destino a ese aeropuerto que permanecieran en sus puntos de partida.\n\nLa medida abarcaba espacios aéreos gestionados desde Fort Worth, Houston, Albuquerque, Kansas City y Memphis. Debía durar hasta las 8:00. La FAA emitió el aviso de cancelación a las 7:20, hora de Texas. Según FOX 4, la mejora de las condiciones permitió reanudar los vuelos de llegada.",
+          "photoAlt": "Ala de avión frente a una terminal y una torre de control del aeropuerto internacional de Dallas-Fort Worth, en Texas.",
+          "photoCaption": "Foto de archivo del 4 de abril de 2024. Una terminal y una torre de control del aeropuerto internacional de Dallas-Fort Worth, en Texas, vistas desde un avión."
+        },
+        "ar": {
+          "title": "إدارة الطيران الأميركية ترفع تعليق الإقلاع نحو مطار دالاس فورت وورث في تكساس",
+          "summary": "دفعت العواصف الرعدية إدارة الطيران إلى إبقاء طائرات متجهة إلى المطار في نقاط انطلاقها. ورُفع القيد قبل الثامنة صباحاً بالتوقيت المحلي، وهو الموعد المقرر لانتهائه.",
+          "body": "عطّلت العواصف الرعدية حركة الوصول إلى مطار دالاس فورت وورث الدولي في تكساس صباح الخميس. واعتباراً من الساعة 6:41 صباحاً بالتوقيت المحلي، طلبت إدارة الطيران الفدرالية من بعض الطائرات المتجهة إلى المطار البقاء في نقاط انطلاقها.\n\nوشمل القيد مناطق المجال الجوي التي تُدار من فورت وورث وهيوستن وألباكركي وكانساس سيتي وممفيس. وكان مقرراً أن يستمر حتى الثامنة صباحاً. وأصدرت الإدارة إشعار الإلغاء الساعة 7:20 صباحاً بتوقيت تكساس. وأفادت قناة فوكس 4 بأن تحسن الظروف سمح باستئناف الرحلات القادمة.",
+          "photoAlt": "جناح طائرة أمام مبنى للركاب وبرج مراقبة في مطار دالاس فورت وورث الدولي في تكساس.",
+          "photoCaption": "صورة أرشيفية من 4 أبريل 2024. مبنى للركاب وبرج مراقبة في مطار دالاس فورت وورث الدولي في تكساس كما يبدوان من طائرة."
+        },
+        "zh-CN": {
+          "title": "美国联邦航空局解除飞往得州达拉斯－沃思堡机场的起飞限制",
+          "summary": "受雷暴影响，联邦航空局要求部分飞往这座得州机场的飞机在始发地等待。限制原定当地时间上午8时结束，后来提前解除。",
+          "body": "周四上午，雷暴干扰了得克萨斯州达拉斯－沃思堡国际机场的进港航班。当地时间上午6时41分起，美国联邦航空局要求部分飞往该机场的飞机暂留始发地。\n\n措施涉及沃思堡、休斯敦、阿尔伯克基、堪萨斯城和孟菲斯管制中心负责的空域，原定持续到上午8时。得州当地时间上午7时20分，联邦航空局发布取消通知。据当地电视台FOX 4报道，天气好转使飞往该机场的航班得以恢复。",
+          "photoAlt": "得州达拉斯－沃思堡国际机场，一架飞机的机翼前方是航站楼和塔台。",
+          "photoCaption": "资料照片，摄于2024年4月4日。从飞机上看到的得州达拉斯－沃思堡国际机场航站楼和塔台。"
+        },
+        "ru": {
+          "title": "В Техасе сняли временный запрет на вылет рейсов в Даллас — Форт-Уэрт",
+          "summary": "Из-за гроз авиадиспетчеры задержали в аэропортах отправления самолёты, направлявшиеся в этот аэропорт Техаса. Ограничение сняли до намеченных восьми утра по местному времени.",
+          "body": "В четверг утром грозы нарушили график прибытия рейсов в международный аэропорт Даллас — Форт-Уэрт в Техасе. С 6:41 по местному времени Федеральное управление гражданской авиации США (FAA) предписало части самолётов, направлявшихся туда, оставаться в пунктах отправления.\n\nМера охватывала зоны ответственности диспетчерских центров Форт-Уэрта, Хьюстона, Альбукерке, Канзас-Сити и Мемфиса. Ограничение должно было действовать до 8:00. FAA выпустило уведомление об отмене в 7:20 по времени Техаса. По данным FOX 4, улучшение погоды позволило возобновить рейсы в аэропорт.",
+          "photoAlt": "Крыло самолёта на фоне терминала и диспетчерской вышки аэропорта Даллас — Форт-Уэрт в Техасе.",
+          "photoCaption": "Архивное фото от 4 апреля 2024 года. Вид из самолёта на терминал и диспетчерскую вышку международного аэропорта Даллас — Форт-Уэрт в Техасе."
+        },
+        "ko": {
+          "title": "미 연방항공청, 텍사스 댈러스포트워스행 항공편 출발 제한 해제",
+          "summary": "뇌우로 연방항공청이 텍사스의 이 공항으로 향하는 일부 항공기를 출발지에서 대기시켰다. 제한은 당초 예정된 현지 시각 오전 8시보다 일찍 해제됐다.",
+          "body": "목요일 오전 뇌우가 텍사스주 댈러스포트워스 국제공항 도착편 운항에 차질을 빚었다. 미 연방항공청(FAA)은 현지 시각 오전 6시 41분부터 이 공항을 목적지로 하는 일부 항공기에 출발지에서 대기하도록 했다.\n\n조치는 포트워스, 휴스턴, 앨버커키, 캔자스시티, 멤피스 관제센터 관할 공역에 적용됐으며 오전 8시까지 이어질 예정이었다. FAA는 텍사스 시각 오전 7시 20분에 해제 공지를 냈다. 현지 방송 FOX 4에 따르면 기상 여건이 나아지면서 공항으로 향하는 항공편이 운항을 재개했다.",
+          "photoAlt": "텍사스주 댈러스포트워스 국제공항 터미널과 관제탑 앞에 보이는 항공기 날개.",
+          "photoCaption": "2024년 4월 4일 자료사진. 항공기에서 바라본 텍사스주 댈러스포트워스 국제공항의 터미널과 관제탑."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "nouvelle-zelande-deficit-comptes-quatre-mois-octobre-2026",
+      "title": "En Nouvelle-Zélande, le déficit sur quatre mois est inférieur aux prévisions",
+      "category": "Économie",
+      "summary": "Le déficit de fonctionnement sous-jacent atteint 3,6 milliards de dollars néo-zélandais à fin octobre. Il est inférieur de 1,1 milliard à ce qu’attendait le Trésor.",
+      "body": "Les comptes publiés le 3 décembre par le Trésor néo-zélandais font apparaître un déficit de fonctionnement sous-jacent de 3,6 milliards de dollars néo-zélandais pour les quatre mois clos le 31 octobre. C’est 1,1 milliard de moins que prévu. Cet indicateur exclut notamment les gains et pertes de placement et les résultats de l’organisme public d’indemnisation des accidents.\n\nLes recettes fiscales de l’administration centrale ont atteint 42,4 milliards de dollars, un montant proche des prévisions. Les dépenses ont été inférieures d’environ 740 millions au montant attendu. Le Trésor et RNZ relèvent aussi que les entreprises publiques ont obtenu de meilleurs résultats que prévu. À Wellington, le Beehive abrite l’aile exécutive du Parlement néo-zélandais.",
+      "sources": [
+        {
+          "name": "Trésor néo-zélandais",
+          "url": "https://www.treasury.govt.nz/publications/media-statement/interim-financial-statements-government-new-zealand-four-months-ended-31-october-2026",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "RNZ — Jeffrey Halley, repris par Scoop",
+          "url": "https://www.scoop.co.nz/stories/BU2612/S00058/government-deficit-smaller-than-forecast-but-debt-and-spending-pressures-remain.htm",
+          "publishedAt": "2026-12-03T15:03:00+13:00"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/The_Beehive_and_Parliament_House%2C_May_2026.jpg/1280px-The_Beehive_and_Parliament_House%2C_May_2026.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Beehive_and_Parliament_House%2C_May_2026.jpg",
+        "subject": "Beehive",
+        "context": "Wellington",
+        "capturedOn": "2026-05-01",
+        "credit": "Jakob (TheLoyalOrder)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Le Beehive de Wellington et le bâtiment voisin du Parlement néo-zélandais.",
+        "caption": "Archive du 1er mai 2026. Le Beehive, aile exécutive du Parlement néo-zélandais, à côté du bâtiment du Parlement à Wellington."
+      },
+      "translations": {
+        "en": {
+          "title": "New Zealand’s four-month operating deficit comes in below forecast",
+          "summary": "The underlying operating deficit was NZ$3.6 billion at the end of October, NZ$1.1 billion less than the Treasury had forecast.",
+          "body": "Accounts released by New Zealand’s Treasury on December 3 show an underlying operating deficit of NZ$3.6 billion for the four months ended October 31. That was NZ$1.1 billion less than forecast. The measure excludes investment gains and losses and the results of the public accident compensation scheme.\n\nCore Crown tax revenue reached NZ$42.4 billion, close to forecast. Spending was about NZ$740 million below expectations. Both the Treasury and RNZ also noted that state-owned enterprises performed better than expected. In Wellington, the Beehive houses the executive wing of New Zealand’s Parliament.",
+          "photoAlt": "The Beehive in Wellington and the adjacent New Zealand Parliament House.",
+          "photoCaption": "Archive photo, May 1, 2026. The Beehive, the executive wing, beside Parliament House in Wellington."
+        },
+        "es": {
+          "title": "El déficit de Nueva Zelanda en cuatro meses queda por debajo de lo previsto",
+          "summary": "El déficit operativo subyacente alcanzó los 3.600 millones de dólares neozelandeses al cierre de octubre, 1.100 millones menos de lo que esperaba el Tesoro.",
+          "body": "Las cuentas publicadas el 3 de diciembre por el Tesoro de Nueva Zelanda muestran un déficit operativo subyacente de 3.600 millones de dólares neozelandeses en los cuatro meses hasta el 31 de octubre, 1.100 millones menos de lo previsto. El indicador excluye las ganancias y pérdidas de inversiones y los resultados del organismo público de indemnización por accidentes.\n\nLos ingresos tributarios del gobierno central alcanzaron los 42.400 millones de dólares neozelandeses, cerca de lo previsto. El gasto quedó unos 740 millones por debajo de la previsión. El Tesoro y RNZ señalan que las empresas estatales también obtuvieron resultados mejores de lo esperado. En Wellington, el Beehive alberga el ala ejecutiva del Parlamento neozelandés.",
+          "photoAlt": "El Beehive de Wellington junto al edificio del Parlamento de Nueva Zelanda.",
+          "photoCaption": "Foto de archivo del 1 de mayo de 2026. El Beehive, sede del ala ejecutiva, junto al edificio del Parlamento en Wellington."
+        },
+        "ar": {
+          "title": "العجز التشغيلي في نيوزيلندا دون التوقعات خلال أربعة أشهر",
+          "summary": "بلغ العجز التشغيلي الأساسي 3.6 مليارات دولار نيوزيلندي بنهاية أكتوبر، أي أقل بمقدار 1.1 مليار من توقعات الخزانة.",
+          "body": "أظهرت الحسابات التي نشرتها الخزانة النيوزيلندية في 3 ديسمبر أن العجز التشغيلي الأساسي بلغ 3.6 مليارات دولار نيوزيلندي في الأشهر الأربعة المنتهية في 31 أكتوبر، أي أقل من المتوقع بمقدار 1.1 مليار. ويستبعد هذا المؤشر مكاسب الاستثمارات وخسائرها ونتائج الهيئة العامة للتعويض عن الحوادث.\n\nبلغت الإيرادات الضريبية للحكومة المركزية 42.4 مليار دولار نيوزيلندي، قريباً من المتوقع. وكان الإنفاق أقل بمقدار نحو 740 مليوناً من التقديرات. وأشارت الخزانة وإذاعة نيوزيلندا أيضاً إلى أن الشركات المملوكة للدولة حققت نتائج أفضل من المتوقع. وفي ويلينغتون، يضم مبنى «خلية النحل» الجناح التنفيذي للبرلمان النيوزيلندي.",
+          "photoAlt": "مبنى «خلية النحل» في ويلينغتون وإلى جواره مبنى البرلمان النيوزيلندي.",
+          "photoCaption": "صورة أرشيفية من 1 مايو 2026. مبنى «خلية النحل» الذي يضم الجناح التنفيذي، بجوار مبنى البرلمان في ويلينغتون."
+        },
+        "zh-CN": {
+          "title": "新西兰四个月基本运营赤字低于预期",
+          "summary": "截至10月底，基本运营赤字为36亿新西兰元，比财政部的预测少11亿新西兰元。",
+          "body": "新西兰财政部12月3日公布的账目显示，截至10月31日的四个月，基本运营赤字为36亿新西兰元，比预期少11亿。这项指标剔除了投资损益以及公共事故赔偿机构的经营结果。\n\n中央政府税收为424亿新西兰元，与预期相近。支出比预计少约7.4亿新西兰元。财政部和新西兰广播电台还指出，国有企业的业绩好于预期。在惠灵顿，有“蜂巢”之称的大楼是新西兰议会建筑群中的行政办公楼。",
+          "photoAlt": "惠灵顿的“蜂巢”大楼及旁边的新西兰议会大厦。",
+          "photoCaption": "资料照片，摄于2026年5月1日。惠灵顿的“蜂巢”行政办公楼，旁边是议会大厦。"
+        },
+        "ru": {
+          "title": "В Новой Зеландии операционный дефицит за четыре месяца оказался ниже прогноза",
+          "summary": "К концу октября базовый операционный дефицит составил 3,6 млрд новозеландских долларов, на 1,1 млрд меньше прогноза казначейства.",
+          "body": "Согласно отчётности, опубликованной казначейством Новой Зеландии 3 декабря, базовый операционный дефицит за четыре месяца по 31 октября составил 3,6 млрд новозеландских долларов. Это на 1,1 млрд меньше прогноза. Показатель исключает инвестиционные прибыли и убытки, а также результаты государственной организации по выплате компенсаций пострадавшим от несчастных случаев.\n\nНалоговые поступления центрального правительства достигли 42,4 млрд новозеландских долларов, что близко к прогнозу. Расходы оказались примерно на 740 млн ниже ожидаемых. Казначейство и RNZ также отмечают, что государственные предприятия показали результаты лучше прогноза. В Веллингтоне здание «Улей» служит исполнительным крылом парламента Новой Зеландии.",
+          "photoAlt": "«Улей» в Веллингтоне и соседнее здание парламента Новой Зеландии.",
+          "photoCaption": "Архивное фото от 1 мая 2026 года. Исполнительное крыло «Улей» рядом со зданием парламента в Веллингтоне."
+        },
+        "ko": {
+          "title": "뉴질랜드 4개월 기초 운영적자, 재무부 전망치 밑돌아",
+          "summary": "10월 말까지 기초 운영적자는 36억 뉴질랜드달러로, 재무부가 예상했던 규모보다 11억 뉴질랜드달러 적었다.",
+          "body": "뉴질랜드 재무부가 12월 3일 발표한 재정 자료에 따르면 10월 31일로 끝난 4개월간 기초 운영적자는 36억 뉴질랜드달러였다. 전망치보다 11억 뉴질랜드달러 적었다. 이 지표는 투자 손익과 공공 사고보상기관의 실적 등을 제외한다.\n\n중앙정부 세수는 424억 뉴질랜드달러로 전망치에 근접했다. 지출은 예상보다 약 7억 4천만 뉴질랜드달러 적었다. 재무부와 뉴질랜드 라디오(RNZ)는 국영기업 실적도 예상보다 좋았다고 전했다. 웰링턴에 있는 비하이브는 뉴질랜드 의회 단지에서 행정부가 사용하는 건물이다.",
+          "photoAlt": "웰링턴 비하이브와 그 옆에 있는 뉴질랜드 의사당.",
+          "photoCaption": "2026년 5월 1일 자료사진. 웰링턴 의사당 옆에 자리한 행정부 청사 비하이브."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "tennessee-dollar-general-ventes-trimestrielles-octobre-2026",
+      "title": "Au Tennessee, Dollar General annonce une hausse de 4,5 % de ses ventes trimestrielles",
+      "category": "Économie",
+      "summary": "La chaîne américaine a réalisé 11,13 milliards de dollars de ventes au troisième trimestre. Dans les magasins comparables, la fréquentation et le montant moyen par transaction ont tous deux augmenté.",
+      "body": "Dollar General, dont le siège est à Goodlettsville, au Tennessee, a annoncé le 3 décembre des ventes nettes de 11,13 milliards de dollars américains pour les treize semaines closes le 30 octobre. Cela représente une hausse de 4,5 % sur un an, selon son rapport trimestriel et le Wall Street Journal.\n\nLes ventes à magasins comparables ont progressé de 3,1 %. D’après le rapport déposé auprès de la SEC, le montant moyen par transaction a augmenté de 1,6 % et la fréquentation de 1,4 %, deux évolutions également rapportées par Barron’s. Le magasin Dollar General de Fairmont, en Virginie-Occidentale, illustre le réseau. Les chiffres publiés portent sur la chaîne.",
+      "sources": [
+        {
+          "name": "Dollar General — rapport trimestriel déposé auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/retail/dollar-general-sales-rise-as-company-lays-out-2027-growth-plan-7e0a62fc",
+          "publishedAt": "2026-12-03T12:21:00Z"
+        },
+        {
+          "name": "Barron’s",
+          "url": "https://www.barrons.com/articles/dollar-general-earnings-stock-dollar-tree-94fb569f",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Dollar_General_on_Adams_Street%2C_Fairmont%2C_West_Virginia%2C_08-23-2026.jpg/1280px-Dollar_General_on_Adams_Street%2C_Fairmont%2C_West_Virginia%2C_08-23-2026.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dollar_General_on_Adams_Street%2C_Fairmont%2C_West_Virginia%2C_08-23-2026.jpg",
+        "subject": "Dollar General",
+        "context": "Fairmont",
+        "capturedOn": "2026-08-23",
+        "credit": "Cutlass",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Enseigne jaune Dollar General au-dessus de l’entrée du magasin de Fairmont.",
+        "caption": "Archive du 23 août 2026. Le magasin Dollar General sur Adams Street à Fairmont, en Virginie-Occidentale."
+      },
+      "translations": {
+        "en": {
+          "title": "Tennessee-based Dollar General reports a 4.5% rise in quarterly sales",
+          "summary": "The US chain recorded $11.13 billion in third-quarter sales. Customer traffic and the average amount spent per transaction both increased at comparable stores.",
+          "body": "Dollar General, based in Goodlettsville, Tennessee, reported net sales of US$11.13 billion on December 3 for the thirteen weeks ended October 30. That was up 4.5% from a year earlier, according to its quarterly report and The Wall Street Journal.\n\nSame-store sales rose 3.1%. In its filing with the SEC, the company said the average transaction amount increased 1.6% and customer traffic rose 1.4%. Barron’s also reported both figures. The Dollar General store in Fairmont, West Virginia, illustrates the chain’s network. The figures cover the chain as a whole.",
+          "photoAlt": "Yellow Dollar General sign above the entrance to the Fairmont store.",
+          "photoCaption": "Archive photo, August 23, 2026. The Dollar General store on Adams Street in Fairmont, West Virginia."
+        },
+        "es": {
+          "title": "Desde Tennessee, Dollar General anuncia un alza del 4,5 % de sus ventas trimestrales",
+          "summary": "La cadena estadounidense facturó 11.130 millones de dólares en el tercer trimestre. Tanto la afluencia de clientes como el gasto medio por compra aumentaron en las tiendas comparables.",
+          "body": "Dollar General, con sede en Goodlettsville, Tennessee, anunció el 3 de diciembre ventas netas de 11.130 millones de dólares estadounidenses en las trece semanas hasta el 30 de octubre. Supone un aumento interanual del 4,5 %, según su informe trimestral y The Wall Street Journal.\n\nLas ventas en tiendas comparables crecieron un 3,1 %. Según el informe presentado a la SEC, el importe medio por transacción subió un 1,6 % y la afluencia de clientes un 1,4 %, dos cifras recogidas también por Barron’s. La tienda Dollar General de Fairmont, en Virginia Occidental, ilustra su red comercial. Las cifras publicadas corresponden al conjunto de la cadena.",
+          "photoAlt": "Letrero amarillo de Dollar General sobre la entrada de la tienda de Fairmont.",
+          "photoCaption": "Foto de archivo del 23 de agosto de 2026. La tienda Dollar General de Adams Street en Fairmont, Virginia Occidental."
+        },
+        "ar": {
+          "title": "دولار جنرال تعلن من تينيسي ارتفاع مبيعاتها الفصلية بنسبة 4.5%",
+          "summary": "حققت السلسلة الأميركية مبيعات بقيمة 11.13 مليار دولار في الربع الثالث. وارتفع كل من إقبال الزبائن ومتوسط قيمة المشتريات لكل معاملة في المتاجر المشمولة بالمقارنة.",
+          "body": "أعلنت شركة دولار جنرال، ومقرها غودلتسفيل في ولاية تينيسي، في 3 ديسمبر أن صافي مبيعاتها بلغ 11.13 مليار دولار أميركي خلال الأسابيع الثلاثة عشر المنتهية في 30 أكتوبر. ويمثل ذلك زيادة سنوية قدرها 4.5%، بحسب تقريرها الفصلي وصحيفة وول ستريت جورنال.\n\nوارتفعت مبيعات المتاجر المشمولة بالمقارنة بنسبة 3.1%. وأوضح التقرير المقدم إلى هيئة الأوراق المالية والبورصات الأميركية أن متوسط قيمة المعاملة ارتفع بنسبة 1.6% وإقبال الزبائن بنسبة 1.4%، وهما رقمان أوردتهما أيضاً بارونز. ويظهر متجر دولار جنرال في فيرمونت بولاية فرجينيا الغربية مثالاً على شبكة فروعها. أما الأرقام المنشورة فتشمل السلسلة بأكملها.",
+          "photoAlt": "لافتة دولار جنرال الصفراء فوق مدخل متجر فيرمونت.",
+          "photoCaption": "صورة أرشيفية من 23 أغسطس 2026. متجر دولار جنرال في شارع آدامز بمدينة فيرمونت في فرجينيا الغربية."
+        },
+        "zh-CN": {
+          "title": "总部位于田纳西州的达乐公司季度销售额增长4.5%",
+          "summary": "这家美国零售连锁企业第三季度销售额为111.3亿美元。可比门店的客流量和每笔交易平均金额均有所上升。",
+          "body": "总部位于田纳西州古德利茨维尔的达乐公司（Dollar General）12月3日公布，在截至10月30日的13周内，公司净销售额达111.3亿美元。据其季度报告和《华尔街日报》报道，这比去年同期增长4.5%。\n\n同店销售额增长3.1%。公司提交美国证券交易委员会的报告显示，平均每笔交易金额上升1.6%，客流量增加1.4%。《巴伦周刊》也报道了这两项数据。图中位于西弗吉尼亚州费尔蒙特的门店是达乐销售网络中的一家，公布的数据涵盖整个连锁体系。",
+          "photoAlt": "费尔蒙特门店入口上方黄色的Dollar General招牌。",
+          "photoCaption": "资料照片，摄于2026年8月23日。西弗吉尼亚州费尔蒙特亚当斯街的达乐门店。"
+        },
+        "ru": {
+          "title": "Dollar General из Теннесси сообщила о росте квартальных продаж на 4,5%",
+          "summary": "Американская сеть получила 11,13 млрд долларов выручки за третий квартал. В сопоставимых магазинах выросли и посещаемость, и средняя сумма покупки.",
+          "body": "Компания Dollar General со штаб-квартирой в Гудлетсвилле, штат Теннесси, сообщила 3 декабря, что за тринадцать недель по 30 октября её чистые продажи составили 11,13 млрд долларов США. Это на 4,5% больше, чем годом ранее, согласно квартальному отчёту и данным The Wall Street Journal.\n\nПродажи в сопоставимых магазинах выросли на 3,1%. В отчёте, поданном в Комиссию по ценным бумагам и биржам США, компания указала рост среднего чека на 1,6%, а посещаемости — на 1,4%. Оба показателя также приводит Barron’s. Магазин Dollar General в Фэрмонте, штат Западная Виргиния, иллюстрирует торговую сеть. Опубликованные результаты относятся ко всей сети.",
+          "photoAlt": "Жёлтая вывеска Dollar General над входом в магазин в Фэрмонте.",
+          "photoCaption": "Архивное фото от 23 августа 2026 года. Магазин Dollar General на Адамс-стрит в Фэрмонте, штат Западная Виргиния."
+        },
+        "ko": {
+          "title": "테네시주 달러제너럴, 분기 매출 4.5% 증가",
+          "summary": "미국 유통 체인 달러제너럴이 3분기 매출 111억 3천만 달러를 기록했다. 비교 가능 매장에서는 고객 방문과 거래당 평균 구매액이 모두 늘었다.",
+          "body": "테네시주 구들레츠빌에 본사를 둔 달러제너럴은 12월 3일, 10월 30일로 끝난 13주간 순매출이 111억 3천만 미국달러였다고 발표했다. 회사 분기 보고서와 월스트리트저널에 따르면 전년 동기보다 4.5% 증가한 수치다.\n\n기존점 매출은 3.1% 늘었다. 미국 증권거래위원회에 제출한 보고서에서 회사는 거래당 평균 금액이 1.6%, 고객 방문이 1.4% 늘었다고 밝혔다. 배런스도 두 수치를 보도했다. 웨스트버지니아주 페어몬트의 달러제너럴 매장은 이 회사의 영업망을 보여 주며, 발표된 수치는 체인 전체의 실적이다.",
+          "photoAlt": "페어몬트 매장 입구 위에 달린 달러제너럴의 노란 간판.",
+          "photoCaption": "2026년 8월 23일 자료사진. 웨스트버지니아주 페어몬트 애덤스 스트리트의 달러제너럴 매장."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
