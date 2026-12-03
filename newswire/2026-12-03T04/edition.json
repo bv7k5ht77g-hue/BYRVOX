@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-03T04",
+  "articles": [
+    {
+      "eventKey": "new-york-sapin-rockefeller-center-ceremonie-2026",
+      "title": "À New York, le sapin du Rockefeller Center s’illumine",
+      "category": "États-Unis",
+      "summary": "À Manhattan, la cérémonie du 2 décembre a marqué le premier allumage de la saison pour un épicéa de 23 mètres venu de l’État de New York.",
+      "body": "Le sapin du Rockefeller Center s’est illuminé mercredi soir à Manhattan à l’issue d’une série de prestations musicales, rapporte Associated Press. L’actrice et chanteuse Cynthia Erivo a animé la cérémonie retransmise par NBC. Le public qui se rend désormais sur la place peut y voir l’arbre éclairé.\n\nL’épicéa de Norvège provient de West Edmeston, dans l’État de New York. Il mesure 76 pieds, soit environ 23 mètres, selon le Rockefeller Center. Quelque 50 000 lumières multicolores habillent ses branches et une étoile Swarovski en couronne le sommet.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4",
+          "publishedAt": "2026-12-03T03:19:26Z"
+        },
+        {
+          "name": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/nbcs-annual-christmas-rockefeller-center-lights-holiday-season-dec-2",
+          "publishedAt": "2026-11-17"
+        }
+      ],
+      "photo": {
+        "subject": "sapin",
+        "context": "Rockefeller Center",
+        "capturedOn": "2025-12-30",
+        "download": "media/sapin.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_December_2025.jpg",
+        "credit": "Caiatbra22 / Wikimedia Commons · WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Un sapin décoré entre les immeubles du Rockefeller Center à Manhattan.",
+        "caption": "Archive du 30 décembre 2025. Le sapin de la saison précédente au Rockefeller Center, à New York. Photo de Caiatbra22."
+      },
+      "translations": {
+        "en": {
+          "title": "New York lights its Rockefeller Center Christmas tree",
+          "summary": "The December 2 ceremony in Manhattan marked the season’s first lighting of a 76-foot spruce from New York State.",
+          "body": "The Rockefeller Center Christmas tree lit up Wednesday evening in Manhattan after a series of musical performances, the Associated Press reported. Actor and singer Cynthia Erivo hosted the ceremony, which aired on NBC. Visitors to the plaza can now see the tree illuminated.\n\nThe Norway spruce comes from West Edmeston in New York State. It stands 76 feet, or about 23 metres, according to Rockefeller Center. Some 50,000 multicoloured lights cover its branches, and a Swarovski star crowns the tree.",
+          "photoAlt": "A decorated tree between the buildings at Rockefeller Center in Manhattan.",
+          "photoCaption": "Archive photo taken December 30, 2025. The previous season’s Christmas tree at Rockefeller Center in New York. Photo by Caiatbra22."
+        },
+        "es": {
+          "title": "Nueva York enciende el árbol de Navidad del Rockefeller Center",
+          "summary": "La ceremonia del 2 de diciembre en Manhattan marcó el primer encendido de la temporada de una pícea de 23 metros procedente del estado de Nueva York.",
+          "body": "El árbol de Navidad del Rockefeller Center se iluminó el miércoles por la noche en Manhattan tras una serie de actuaciones musicales, según Associated Press. La actriz y cantante Cynthia Erivo presentó la ceremonia, transmitida por NBC. Quienes visiten la plaza ya pueden ver el árbol iluminado.\n\nLa pícea de Noruega procede de West Edmeston, en el estado de Nueva York. Mide 76 pies, unos 23 metros, según el Rockefeller Center. Unas 50.000 luces multicolores adornan sus ramas y una estrella de Swarovski corona la copa.",
+          "photoAlt": "Un árbol decorado entre los edificios del Rockefeller Center en Manhattan.",
+          "photoCaption": "Foto de archivo del 30 de diciembre de 2025. Árbol de Navidad de la temporada anterior en el Rockefeller Center de Nueva York. Fotografía de Caiatbra22."
+        },
+        "ar": {
+          "title": "نيويورك تضيء شجرة عيد الميلاد في مركز روكفلر",
+          "summary": "شهدت مانهاتن في 2 ديسمبر أول إضاءة هذا الموسم لشجرة تنوب يبلغ ارتفاعها 23 متراً جاءت من ولاية نيويورك.",
+          "body": "أضيئت شجرة عيد الميلاد في مركز روكفلر بمانهاتن مساء الأربعاء بعد سلسلة من العروض الموسيقية، بحسب وكالة أسوشيتد برس. وقدمت الممثلة والمغنية سينثيا إريفو الحفل الذي نقلته شبكة إن بي سي. وبات بإمكان زوار الساحة مشاهدة الشجرة مضاءة.\n\nوجُلبت شجرة التنوب النرويجي من ويست إدمستون بولاية نيويورك. ويبلغ ارتفاعها 76 قدماً، أي نحو 23 متراً، بحسب مركز روكفلر. وتزين أغصانها نحو 50 ألف لمبة متعددة الألوان، وتتوج قمتها نجمة من سواروفسكي.",
+          "photoAlt": "شجرة مزينة بين مباني مركز روكفلر في مانهاتن.",
+          "photoCaption": "صورة أرشيفية التقطت في 30 ديسمبر 2025 لشجرة عيد الميلاد في الموسم السابق بمركز روكفلر في نيويورك. تصوير Caiatbra22."
+        },
+        "zh-CN": {
+          "title": "纽约洛克菲勒中心点亮圣诞树",
+          "summary": "12月2日，曼哈顿举行本季首次亮灯仪式，点亮了一棵来自纽约州、高约23米的云杉。",
+          "body": "据美联社报道，周三晚间，一系列音乐表演结束后，曼哈顿洛克菲勒中心的圣诞树亮起灯光。演员兼歌手辛西娅·埃里沃主持了仪式，NBC进行了转播。游客现在可以到广场观赏亮灯后的圣诞树。\n\n据洛克菲勒中心介绍，这棵欧洲云杉来自纽约州韦斯特埃德梅斯顿，高76英尺，约合23米。约5万盏彩灯装点树枝，树顶是一颗施华洛世奇星饰。",
+          "photoAlt": "曼哈顿洛克菲勒中心楼宇之间装饰一新的圣诞树。",
+          "photoCaption": "资料照片摄于2025年12月30日，图为纽约洛克菲勒中心上一季的圣诞树。摄影：Caiatbra22。"
+        },
+        "ru": {
+          "title": "В Нью-Йорке зажгли рождественскую ель у Рокфеллер-центра",
+          "summary": "На церемонии 2 декабря на Манхэттене впервые в этом сезоне зажгли огни на 23-метровой ели, привезённой из штата Нью-Йорк.",
+          "body": "В среду вечером после музыкальных выступлений на рождественской ели у Рокфеллер-центра на Манхэттене зажглись огни, сообщает Associated Press. Церемонию, которую транслировал канал NBC, провела актриса и певица Синтия Эриво. Теперь посетители площади могут увидеть ель с зажжёнными гирляндами.\n\nЕль обыкновенную привезли из Уэст-Эдместона в штате Нью-Йорк. По данным Рокфеллер-центра, её высота составляет 76 футов, или около 23 метров. Ветви украшают примерно 50 тысяч разноцветных огней, а верхушку венчает звезда Swarovski.",
+          "photoAlt": "Наряженная ель между зданиями Рокфеллер-центра на Манхэттене.",
+          "photoCaption": "Архивное фото от 30 декабря 2025 года. Ель прошлого сезона у Рокфеллер-центра в Нью-Йорке. Фото Caiatbra22."
+        },
+        "ko": {
+          "title": "뉴욕 록펠러센터 크리스마스트리에 불이 켜지다",
+          "summary": "12월 2일 맨해튼에서 뉴욕주에서 가져온 높이 약 23m의 가문비나무에 올 시즌 처음으로 불을 밝혔다.",
+          "body": "AP통신에 따르면 수요일 저녁 맨해튼에서 음악 공연이 끝난 뒤 록펠러센터 크리스마스트리에 불이 켜졌다. 배우 겸 가수 신시아 에리보가 사회를 맡았고 NBC가 행사를 중계했다. 이제 광장을 찾는 방문객들은 조명이 켜진 트리를 볼 수 있다.\n\n록펠러센터에 따르면 이 독일가문비나무는 뉴욕주 웨스트에드머스턴에서 왔으며 높이는 76피트로 약 23m다. 나뭇가지에는 약 5만 개의 색색 전구를 달았고 꼭대기에는 스와로브스키 별을 올렸다.",
+          "photoAlt": "맨해튼 록펠러센터 건물 사이에 장식된 크리스마스트리.",
+          "photoCaption": "2025년 12월 30일 촬영한 자료 사진. 뉴욕 록펠러센터의 지난 시즌 크리스마스트리. 촬영 Caiatbra22."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "quebec-montreal-tampa-bay-victoire-deux-un-decembre-2026",
+      "title": "Au Québec, Tampa Bay bat Montréal 2 à 1 derrière les 22 arrêts de Vasilevskiy",
+      "category": "LNH",
+      "summary": "Le Lightning a repris l’avantage au Centre Bell grâce à Sam O’Reilly, un peu plus de huit minutes après le but égalisateur de Juraj Slafkovský.",
+      "body": "À Montréal, le Lightning de Tampa Bay a résisté aux 23 tirs des Canadiens pour s’imposer 2 à 1 le 2 décembre. Son gardien Andrei Vasilevskiy a repoussé 22 tirs. Selon la feuille de match de la LNH et le relevé d’ESPN, Tampa Bay a marqué deux fois sur ses 19 tirs au Centre Bell.\n\nAprès une première période sans but, Lucas Mercuri a ouvert la marque pour le Lightning à 15 min 15 s de la deuxième. Juraj Slafkovský a égalisé pour Montréal à 1 min 34 s du troisième tiers. Sam O’Reilly a inscrit le but décisif à 9 min 52 s de cette même période.",
+      "sources": [
+        {
+          "name": "LNH — feuille de match",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "ESPN — statistiques du match",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892840",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Andrei Vasilevskiy",
+        "context": "Lightning de Tampa Bay",
+        "capturedOn": "2018-05-21",
+        "download": "media/vasilevskiy.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrei_Vasilevskiy_2018-05-21_1.jpg",
+        "credit": "Michael Miller / Wikimedia Commons · WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Andrei Vasilevskiy, le masque relevé, en tenue du Lightning de Tampa Bay.",
+        "caption": "Archive du 21 mai 2018. Andrei Vasilevskiy avec le Lightning de Tampa Bay contre les Capitals à Washington. Photo de Michael Miller."
+      },
+      "translations": {
+        "en": {
+          "title": "Vasilevskiy makes 22 saves as Tampa Bay beats Montreal 2–1 in Quebec",
+          "summary": "Sam O’Reilly put the Lightning back in front at the Bell Centre just over eight minutes after Juraj Slafkovský tied the game.",
+          "body": "The Tampa Bay Lightning faced 23 Canadiens shots in Montreal on December 2 and won 2–1. Goaltender Andrei Vasilevskiy stopped 22. According to the NHL game sheet and ESPN’s box score, Tampa Bay scored twice on 19 shots at the Bell Centre.\n\nAfter a scoreless first period, Lucas Mercuri opened the scoring for the Lightning at 15:15 of the second. Juraj Slafkovský tied it for Montreal at 1:34 of the third. Sam O’Reilly scored the winning goal at 9:52 of the same period.",
+          "photoAlt": "Andrei Vasilevskiy in Tampa Bay Lightning gear with his mask raised.",
+          "photoCaption": "Archive photo taken May 21, 2018. Andrei Vasilevskiy with the Tampa Bay Lightning against the Capitals in Washington. Photo by Michael Miller."
+        },
+        "es": {
+          "title": "Tampa Bay vence 2-1 a Montreal en Quebec con 22 paradas de Vasilevskiy",
+          "summary": "Sam O’Reilly devolvió la ventaja al Lightning en el Centre Bell poco más de ocho minutos después del empate de Juraj Slafkovský.",
+          "body": "El Lightning de Tampa Bay recibió 23 tiros de los Canadiens en Montreal el 2 de diciembre y ganó 2-1. Su portero Andrei Vasilevskiy detuvo 22. Según el acta de la NHL y las estadísticas de ESPN, Tampa Bay marcó dos veces en 19 tiros en el Centre Bell.\n\nTras un primer periodo sin goles, Lucas Mercuri abrió el marcador para el Lightning a los 15:15 del segundo. Juraj Slafkovský empató para Montreal a los 1:34 del tercero. Sam O’Reilly anotó el gol de la victoria a los 9:52 de ese mismo periodo.",
+          "photoAlt": "Andrei Vasilevskiy con el uniforme del Lightning de Tampa Bay y la máscara levantada.",
+          "photoCaption": "Foto de archivo del 21 de mayo de 2018. Andrei Vasilevskiy con el Lightning de Tampa Bay ante los Capitals en Washington. Fotografía de Michael Miller."
+        },
+        "ar": {
+          "title": "تامبا باي يهزم مونتريال 2-1 في كيبيك بفضل 22 تصدياً لفاسيليفسكي",
+          "summary": "أعاد سام أورايلي التقدم للايتننغ في مركز بيل بعد ما يزيد قليلاً على ثماني دقائق من هدف التعادل الذي سجله يوراي سلافكوفسكي.",
+          "body": "واجه تامبا باي لايتننغ 23 تسديدة من مونتريال كنديانز في مونتريال يوم 2 ديسمبر وفاز 2-1. وتصدى حارسه أندريه فاسيليفسكي لـ22 تسديدة. وبحسب سجل دوري الهوكي الوطني وإحصاءات إي إس بي إن، سجل تامبا باي هدفين من 19 تسديدة في مركز بيل.\n\nبعد شوط أول بلا أهداف، افتتح لوكاس ميركوري التسجيل للايتننغ بعد 15 دقيقة و15 ثانية من بداية الشوط الثاني. وعادل يوراي سلافكوفسكي لمونتريال بعد دقيقة و34 ثانية من بداية الشوط الثالث. وسجل سام أورايلي هدف الفوز بعد تسع دقائق و52 ثانية من الشوط نفسه.",
+          "photoAlt": "أندريه فاسيليفسكي بزي تامبا باي لايتننغ وقد رفع قناعه.",
+          "photoCaption": "صورة أرشيفية التقطت في 21 مايو 2018. أندريه فاسيليفسكي مع تامبا باي لايتننغ أمام كابيتالز في واشنطن. تصوير مايكل ميلر."
+        },
+        "zh-CN": {
+          "title": "瓦西列夫斯基完成22次扑救，坦帕湾在魁北克以2比1击败蒙特利尔",
+          "summary": "尤拉伊·斯拉夫科夫斯基追平比分后仅过八分多钟，萨姆·奥赖利就在贝尔中心为闪电队重新取得领先。",
+          "body": "12月2日，坦帕湾闪电队在蒙特利尔面对加拿大人队的23次射正，以2比1获胜。门将安德烈·瓦西列夫斯基完成22次扑救。根据北美冰球职业联赛的比赛记录和ESPN的统计，坦帕湾在贝尔中心共有19次射正，打进两球。\n\n首节双方均未得分。第二节进行到15分15秒时，卢卡斯·默库里为闪电队首开纪录。第三节开始1分34秒，尤拉伊·斯拉夫科夫斯基为蒙特利尔扳平比分。第三节9分52秒，萨姆·奥赖利攻入制胜球。",
+          "photoAlt": "坦帕湾闪电队门将安德烈·瓦西列夫斯基掀起面罩。",
+          "photoCaption": "资料照片摄于2018年5月21日。安德烈·瓦西列夫斯基代表坦帕湾闪电队在华盛顿迎战首都队。摄影：迈克尔·米勒。"
+        },
+        "ru": {
+          "title": "В Квебеке «Тампа-Бэй» обыграла «Монреаль» 2:1 благодаря 22 сейвам Василевского",
+          "summary": "Сэм О’Райли вновь вывел «Лайтнинг» вперёд в «Белл-центре» чуть более чем через восемь минут после того, как Юрай Слафковски сравнял счёт.",
+          "body": "2 декабря в Монреале «Тампа-Бэй Лайтнинг» выиграла у «Канадиенс» со счётом 2:1. Андрей Василевский отразил 22 из 23 бросков хозяев в створ. Согласно протоколу НХЛ и статистике ESPN, «Тампа-Бэй» в «Белл-центре» забила дважды, нанеся 19 бросков в створ.\n\nВ первом периоде команды не забили. На отметке 15:15 второго периода Лукас Меркури открыл счёт в пользу гостей. На отметке 1:34 третьего периода Юрай Слафковски сравнял счёт. Победную шайбу Сэм О’Райли забросил на отметке 9:52 того же периода.",
+          "photoAlt": "Андрей Василевский в форме «Тампа-Бэй Лайтнинг» с поднятой маской.",
+          "photoCaption": "Архивное фото от 21 мая 2018 года. Андрей Василевский в составе «Тампа-Бэй Лайтнинг» в матче против «Кэпиталз» в Вашингтоне. Фото Майкла Миллера."
+        },
+        "ko": {
+          "title": "바실렙스키 22세이브, 탬파베이 퀘벡 원정에서 몬트리올에 2대1 승리",
+          "summary": "벨 센터에서 유라이 슬라프콥스키가 동점 골을 넣은 지 8분여 만에 샘 오라일리가 라이트닝에 다시 리드를 안겼다.",
+          "body": "탬파베이 라이트닝은 12월 2일 몬트리올에서 캐네이디언스에 유효 슈팅 23개를 내주고도 2대1로 이겼다. 골리 안드레이 바실렙스키가 22개를 막았다. NHL 공식 경기 기록과 ESPN 집계에 따르면 이날 벨 센터에서 탬파베이는 유효 슈팅 19개로 두 골을 넣었다.\n\n양 팀 모두 첫 피리어드에서 득점하지 못했다. 두 번째 피리어드 15분 15초에 루커스 머큐리가 라이트닝의 선제골을 넣었다. 세 번째 피리어드 1분 34초에 유라이 슬라프콥스키가 몬트리올의 동점 골을 넣었지만, 같은 피리어드 9분 52초에 샘 오라일리가 결승 골을 기록했다.",
+          "photoAlt": "탬파베이 라이트닝 유니폼을 입고 마스크를 들어 올린 안드레이 바실렙스키.",
+          "photoCaption": "2018년 5월 21일 촬영한 자료 사진. 워싱턴에서 캐피털스를 상대로 탬파베이 라이트닝 골문을 지킨 안드레이 바실렙스키. 촬영 마이클 밀러."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
