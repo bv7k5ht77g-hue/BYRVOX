@@ -1,0 +1,177 @@
+{
+  "hour": "2026-12-03T00",
+  "articles": [
+    {
+      "eventKey": "new-york-cloture-dow-nasdaq-deux-decembre-2026",
+      "title": "À New York, le Dow Jones gagne 322 points tandis que le Nasdaq recule",
+      "category": "Économie",
+      "summary": "Aux États-Unis, le Dow Jones a gagné 0,63 % le 2 décembre. Le Nasdaq Composite a perdu 0,45 % et le S&P 500 a terminé presque au même niveau que la veille.",
+      "body": "À New York, le Dow Jones Industrial Average a clôturé mercredi à 51 257,32 points, en hausse de 321,99 points sur la séance. Ce niveau de clôture, publié par S&P Dow Jones Indices dans la base FRED, concorde avec les relevés de l’Associated Press et du Wall Street Journal.\n\nLes valeurs technologiques ont connu une séance plus difficile. Nvidia a reculé et le Nasdaq Composite a cédé 111,03 points, à 24 689,01. Le S&P 500 a perdu seulement 2,94 points pour finir à 7 401,26, soit un recul de 0,04 %.\n\nCes trois indices donnent ainsi des lectures différentes de la même journée à Wall Street. La photographie d’archives montre le fronton du New York Stock Exchange, à Manhattan.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "publishedAt": "2026-12-02T21:25:55Z"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
+          "publishedAt": "2026-12-02T21:45:00Z"
+        },
+        {
+          "name": "S&P Dow Jones Indices via FRED",
+          "url": "https://fred.stlouisfed.org/series/DJIA",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Investor’s Business Daily",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings/",
+          "publishedAt": "2026-12-02T21:32:00Z"
+        }
+      ],
+      "photo": {
+        "subject": "New York Stock Exchange",
+        "context": "Manhattan",
+        "capturedOn": "2024-06-14",
+        "credit": "Ryan Schwark / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+        "alt": "Sculptures du fronton et inscription sur la façade du New York Stock Exchange à Manhattan.",
+        "caption": "Archives du 14 juin 2024. Détail du fronton du New York Stock Exchange, à Manhattan."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Dow gains 322 points in New York as Nasdaq retreats",
+          "summary": "In the United States, the Dow rose 0.63% on December 2. The Nasdaq Composite fell 0.45%, and the S&P 500 ended close to its previous closing level.",
+          "body": "In New York, the Dow Jones Industrial Average closed Wednesday at 51,257.32, up 321.99 points for the session. The closing level reported by S&P Dow Jones Indices in the FRED database matches the figures from the Associated Press and The Wall Street Journal.\n\nTechnology shares had a tougher day. Nvidia fell, and the Nasdaq Composite lost 111.03 points to close at 24,689.01. The S&P 500 slipped just 2.94 points to 7,401.26, a decline of 0.04%.\n\nThe three indexes offer different readings of the same day on Wall Street. The archive photograph shows the pediment of the New York Stock Exchange in Manhattan.",
+          "photoAlt": "Sculptures on the pediment and lettering on the facade of the New York Stock Exchange in Manhattan.",
+          "photoCaption": "Archive photograph, June 14, 2024. Detail of the pediment of the New York Stock Exchange in Manhattan."
+        },
+        "es": {
+          "title": "El Dow Jones gana 322 puntos en Nueva York mientras retrocede el Nasdaq",
+          "summary": "En Estados Unidos, el Dow Jones subió un 0,63 % el 2 de diciembre. El Nasdaq Composite cayó un 0,45 % y el S&P 500 terminó cerca del cierre anterior.",
+          "body": "En Nueva York, el Dow Jones Industrial Average cerró el miércoles en 51.257,32 puntos, con un avance de 321,99 puntos en la sesión. El cierre que publica S&P Dow Jones Indices en la base de datos FRED coincide con las cifras de Associated Press y The Wall Street Journal.\n\nLa jornada fue más difícil para las tecnológicas. Nvidia retrocedió y el Nasdaq Composite perdió 111,03 puntos, hasta los 24.689,01. El S&P 500 cedió apenas 2,94 puntos y cerró en 7.401,26, una caída del 0,04 %.\n\nLos tres índices ofrecen así lecturas distintas de una misma jornada en Wall Street. La fotografía de archivo muestra el frontón de la Bolsa de Nueva York, en Manhattan.",
+          "photoAlt": "Esculturas del frontón y letras en la fachada de la Bolsa de Nueva York, en Manhattan.",
+          "photoCaption": "Archivo del 14 de junio de 2024. Detalle del frontón de la Bolsa de Nueva York, en Manhattan."
+        },
+        "ar": {
+          "title": "داو جونز يرتفع 322 نقطة في نيويورك وناسداك يتراجع",
+          "summary": "ارتفع داو جونز في الولايات المتحدة بنسبة 0.63% في 2 ديسمبر. وتراجع مؤشر ناسداك المركب 0.45%، فيما أنهى إس آند بي 500 التداول قريباً من إغلاق اليوم السابق.",
+          "body": "أغلق مؤشر داو جونز الصناعي في نيويورك يوم الأربعاء عند 51,257.32 نقطة، بارتفاع 321.99 نقطة خلال الجلسة. ويتطابق مستوى الإغلاق الذي نشرته «إس آند بي داو جونز إنديسز» في قاعدة بيانات «فريد» مع أرقام أسوشيتد برس وول ستريت جورنال.\n\nوكانت الجلسة أصعب على أسهم التكنولوجيا. فقد تراجع سهم إنفيديا، وخسر مؤشر ناسداك المركب 111.03 نقطة ليغلق عند 24,689.01 نقطة. وانخفض إس آند بي 500 بمقدار 2.94 نقطة فقط إلى 7,401.26 نقطة، أي بنسبة 0.04%.\n\nوتقدم المؤشرات الثلاثة بذلك قراءات مختلفة ليوم التداول نفسه في وول ستريت. وتُظهر الصورة الأرشيفية الواجهة المثلثة أعلى مبنى بورصة نيويورك في مانهاتن.",
+          "photoAlt": "منحوتات في الجزء المثلث من الواجهة وكتابة على مبنى بورصة نيويورك في مانهاتن.",
+          "photoCaption": "صورة أرشيفية تعود إلى 14 يونيو 2024. تفصيل للجزء المثلث من واجهة بورصة نيويورك في مانهاتن."
+        },
+        "zh-CN": {
+          "title": "纽约股市道指上涨322点，纳指回落",
+          "summary": "12月2日，美国道琼斯工业平均指数上涨0.63%，纳斯达克综合指数下跌0.45%，标普500指数收盘与前一天接近。",
+          "body": "周三，道琼斯工业平均指数在纽约收于51,257.32点，较前一交易日上涨321.99点。标普道琼斯指数公司通过FRED数据库发布的收盘点位，与美联社和《华尔街日报》报道的数据一致。\n\n科技股表现较弱。英伟达股价下跌，纳斯达克综合指数下跌111.03点，收于24,689.01点。标普500指数仅下跌2.94点，收于7,401.26点，跌幅为0.04%。\n\n三大指数从不同角度反映了华尔街同一天的行情。资料照片展示的是位于曼哈顿的纽约证券交易所建筑正面的三角楣饰。",
+          "photoAlt": "曼哈顿纽约证券交易所正面的三角楣饰雕像和外墙上的字样。",
+          "photoCaption": "资料照片摄于2024年6月14日，画面为曼哈顿纽约证券交易所三角楣饰的局部。"
+        },
+        "ru": {
+          "title": "В Нью-Йорке Dow Jones прибавил 322 пункта, а Nasdaq снизился",
+          "summary": "В США 2 декабря индекс Dow Jones вырос на 0,63 %. Nasdaq Composite потерял 0,45 %, а S&P 500 завершил торги вблизи уровня предыдущего закрытия.",
+          "body": "В среду в Нью-Йорке промышленный индекс Dow Jones закрылся на отметке 51 257,32 пункта, прибавив за сессию 321,99 пункта. Значение на момент закрытия, опубликованное S&P Dow Jones Indices в базе FRED, совпадает с данными Associated Press и The Wall Street Journal.\n\nДля технологических акций день сложился хуже. Акции Nvidia подешевели, а Nasdaq Composite потерял 111,03 пункта и закрылся на отметке 24 689,01. Индекс S&P 500 снизился всего на 2,94 пункта до 7 401,26, или на 0,04 %.\n\nТаким образом, три индекса по-разному отразили итоги одной торговой сессии на Уолл-стрит. На архивном снимке виден фронтон здания Нью-Йоркской фондовой биржи на Манхэттене.",
+          "photoAlt": "Скульптуры фронтона и надпись на фасаде Нью-Йоркской фондовой биржи на Манхэттене.",
+          "photoCaption": "Архивное фото от 14 июня 2024 года. Фрагмент фронтона Нью-Йоркской фондовой биржи на Манхэттене."
+        },
+        "ko": {
+          "title": "뉴욕 증시 다우지수 322포인트 상승, 나스닥은 하락",
+          "summary": "12월 2일 미국 다우지수는 0.63% 올랐다. 나스닥 종합지수는 0.45% 내렸고 S&P 500은 전날 종가와 비슷한 수준에서 마감했다.",
+          "body": "수요일 뉴욕 증시에서 다우존스 산업평균지수는 321.99포인트 오른 51,257.32에 마감했다. S&P 다우존스 인디시즈가 FRED 데이터베이스를 통해 발표한 종가는 AP통신과 월스트리트저널의 집계와 일치한다.\n\n기술주는 약세를 보였다. 엔비디아 주가가 하락했고 나스닥 종합지수는 111.03포인트 내린 24,689.01로 마감했다. S&P 500은 2.94포인트(0.04%) 하락한 7,401.26으로 거래를 마쳤다.\n\n세 지수는 이처럼 같은 날 월가의 거래를 서로 다른 각도에서 보여 준다. 자료 사진에는 맨해튼에 있는 뉴욕증권거래소 건물 정면의 삼각 박공이 보인다.",
+          "photoAlt": "맨해튼 뉴욕증권거래소 건물 정면의 박공 조각상과 외벽의 글자.",
+          "photoCaption": "2024년 6월 14일 촬영한 자료 사진. 맨해튼 뉴욕증권거래소 건물의 삼각 박공 일부."
+        }
+      }
+    },
+    {
+      "eventKey": "jamaique-runaway-bay-reouverture-hotel-bahia-principe-decembre-2026",
+      "title": "En Jamaïque, 647 chambres rouvrent à Runaway Bay après l’ouragan Melissa",
+      "category": "Jamaïque",
+      "summary": "Le Bahia Principe Explore Jamaica a rouvert le 1er décembre sur la côte nord. À l’échelle du pays, 84,2 % de la capacité hôtelière d’avant l’ouragan est de nouveau disponible, selon le ministre du Tourisme.",
+      "body": "À Runaway Bay, dans la paroisse de Saint Ann, le Bahia Principe Explore Jamaica a accueilli ses premiers clients mardi après sa rénovation. Les 647 chambres de cet établissement, auparavant appelé Bahia Principe Grand Jamaica, reviennent sur le marché avant la saison touristique d’hiver.\n\nLa remise en service du complexe s’est faite en deux temps. En avril, l’hôtel voisin du même groupe, réservé aux adultes, avait déjà rouvert. Les 647 chambres de décembre s’ajoutent donc à celles remises en service au printemps, comme le précise le quotidien jamaïcain The Gleaner.\n\nLors de la cérémonie, le ministre du Tourisme Edmund Bartlett a chiffré à 22 620 le nombre de chambres d’hôtel en service dans le pays. Selon les chiffres rapportés par The Gleaner et le Jamaica Observer, cela représente 84,2 % de la capacité dont disposait la Jamaïque avant l’ouragan Melissa.",
+      "sources": [
+        {
+          "name": "The Gleaner",
+          "url": "https://jamaica-gleaner.com/article/news/20261202/tourism-hits-us3-billion-mark-ahead-winter-season",
+          "publishedAt": "2026-12-02T01:06:15-05:00"
+        },
+        {
+          "name": "Jamaica Observer",
+          "url": "https://www.jamaicaobserver.com/2026/12/02/1300-rooms-1500-jobs/",
+          "publishedAt": "2026-12-02T05:18:00-05:00"
+        },
+        {
+          "name": "Bahia Principe, annonce rapportée par le Jamaica Observer",
+          "url": "https://www.jamaicaobserver.com/2026/11/05/bahia-principe-explore-jamaica-reopen-runaway-bay-december-1/",
+          "publishedAt": "2026-11-05"
+        },
+        {
+          "name": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/bahia-principe-reopening-signals-strong-tourism-rebound-after-hurricane-melissa/",
+          "publishedAt": "2026-04-03"
+        }
+      ],
+      "photo": {
+        "subject": "Bahia Principe Grand Jamaica",
+        "context": "Runaway Bay",
+        "capturedOn": "2024-04-04",
+        "credit": "Harry Thomas / Pexels",
+        "license": "Licence Pexels",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "download": "https://images.pexels.com/photos/20900582/pexels-photo-20900582.jpeg?w=1100",
+        "sourceUrl": "https://www.pexels.com/photo/stairs-to-the-bahia-principe-grand-jamaica-20900582/",
+        "alt": "Escalier extérieur bordé de palmiers devant la façade du Bahia Principe Grand Jamaica à Runaway Bay.",
+        "caption": "Archives du 4 avril 2024. L’escalier du Bahia Principe Grand Jamaica à Runaway Bay, avant la rénovation et le changement de nom."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "In Jamaica, 647 rooms reopen in Runaway Bay after Hurricane Melissa",
+          "summary": "Bahia Principe Explore Jamaica reopened on the north coast on December 1. Nationwide, 84.2% of pre-hurricane hotel room capacity is back in service, according to the tourism minister.",
+          "body": "In Runaway Bay, in the parish of St Ann, Bahia Principe Explore Jamaica welcomed its first guests on Tuesday after renovations. The 647 rooms at the property, formerly called Bahia Principe Grand Jamaica, are back on the market ahead of the winter tourism season.\n\nThe complex reopened in two stages. The group's neighboring adults-only hotel had already reopened in April. The 647 rooms brought back in December are therefore in addition to those that returned to service in the spring, as the Jamaican daily The Gleaner explains.\n\nAt the ceremony, Tourism Minister Edmund Bartlett put the number of hotel rooms in operation nationwide at 22,620. According to figures reported by The Gleaner and the Jamaica Observer, that represents 84.2% of Jamaica's capacity before Hurricane Melissa.",
+          "photoAlt": "Palm-lined outdoor staircase in front of the Bahia Principe Grand Jamaica in Runaway Bay.",
+          "photoCaption": "Archive photograph, April 4, 2024. The staircase at the Bahia Principe Grand Jamaica in Runaway Bay before the renovation and name change."
+        },
+        "es": {
+          "title": "En Jamaica reabren 647 habitaciones en Runaway Bay tras el huracán Melissa",
+          "summary": "El Bahia Principe Explore Jamaica reabrió el 1 de diciembre en la costa norte. Según el ministro de Turismo, el país ya dispone del 84,2 % de la capacidad hotelera que tenía antes del huracán.",
+          "body": "En Runaway Bay, en la parroquia de Saint Ann, el Bahia Principe Explore Jamaica recibió el martes a sus primeros huéspedes tras la renovación. Las 647 habitaciones del establecimiento, antes llamado Bahia Principe Grand Jamaica, vuelven al mercado antes de la temporada turística de invierno.\n\nEl complejo reabrió en dos etapas. El hotel vecino del mismo grupo, reservado para adultos, ya había vuelto a abrir en abril. Las 647 habitaciones de diciembre se suman, por tanto, a las que volvieron a funcionar en primavera, precisa el diario jamaicano The Gleaner.\n\nEn la ceremonia, el ministro de Turismo, Edmund Bartlett, cifró en 22.620 las habitaciones de hotel operativas en el país. Según los datos publicados por The Gleaner y el Jamaica Observer, equivalen al 84,2 % de la capacidad que tenía Jamaica antes del huracán Melissa.",
+          "photoAlt": "Escalera exterior flanqueada por palmeras frente al Bahia Principe Grand Jamaica en Runaway Bay.",
+          "photoCaption": "Archivo del 4 de abril de 2024. Escalera del Bahia Principe Grand Jamaica en Runaway Bay antes de la renovación y el cambio de nombre."
+        },
+        "ar": {
+          "title": "في جامايكا، عودة 647 غرفة فندقية إلى الخدمة في راناواي باي بعد إعصار ميليسا",
+          "summary": "أعيد افتتاح فندق باهيا برينسيبي إكسبلور جامايكا على الساحل الشمالي في 1 ديسمبر. وبحسب وزير السياحة، استعاد البلد 84.2% من طاقته الفندقية السابقة للإعصار.",
+          "body": "في راناواي باي بأبرشية سانت آن، استقبل فندق باهيا برينسيبي إكسبلور جامايكا أول نزلائه يوم الثلاثاء بعد تجديده. وعادت غرف الفندق البالغ عددها 647 إلى السوق قبل موسم السياحة الشتوي. وكان الفندق يُعرف سابقاً باسم باهيا برينسيبي غراند جامايكا.\n\nوأعيد تشغيل المجمع على مرحلتين. ففي أبريل أعادت المجموعة افتتاح فندقها المجاور المخصص للبالغين. وبذلك تضاف الغرف الـ647 التي عادت إلى الخدمة في ديسمبر إلى الغرف التي استأنفت العمل في الربيع، وفق ما أوضحته صحيفة ذا غلينر الجامايكية.\n\nوخلال الحفل، قال وزير السياحة إدموند بارتليت إن عدد الغرف الفندقية المتاحة في البلاد بلغ 22,620 غرفة. ووفق الأرقام التي نقلتها صحيفتا ذا غلينر وجامايكا أوبزرفر، يعادل ذلك 84.2% من الطاقة الفندقية التي كانت لدى جامايكا قبل إعصار ميليسا.",
+          "photoAlt": "درج خارجي تحف به أشجار النخيل أمام فندق باهيا برينسيبي غراند جامايكا في راناواي باي.",
+          "photoCaption": "صورة أرشيفية من 4 أبريل 2024. درج فندق باهيا برينسيبي غراند جامايكا في راناواي باي قبل تجديده وتغيير اسمه."
+        },
+        "zh-CN": {
+          "title": "牙买加拉纳韦湾在飓风“梅利莎”过后重新开放647间客房",
+          "summary": "巴伊亚普林西比探索牙买加酒店于12月1日在北海岸重新开业。旅游部长表示，全国目前可用的酒店客房数量已恢复到飓风前的84.2%。",
+          "body": "位于圣安教区拉纳韦湾的巴伊亚普林西比探索牙买加酒店周二迎来了翻新后的首批客人。该酒店原名巴伊亚普林西比牙买加大酒店，旗下647间客房赶在冬季旅游旺季前重新投入市场。\n\n这座度假村分两阶段恢复运营。同一集团旗下、仅接待成人的相邻酒店已于4月重新开业。牙买加《拾穗报》指出，12月恢复营业的647间客房是在春季重新开放的客房之外新增的供应。\n\n旅游部长埃德蒙·巴特利特在典礼上表示，全国目前共有22,620间酒店客房投入运营。据《拾穗报》和《牙买加观察家报》报道，这相当于牙买加在飓风“梅利莎”来袭前客房总量的84.2%。",
+          "photoAlt": "拉纳韦湾巴伊亚普林西比牙买加大酒店前的室外台阶，两旁长有棕榈树。",
+          "photoCaption": "资料照片摄于2024年4月4日。画面为拉纳韦湾巴伊亚普林西比牙买加大酒店的台阶，当时酒店尚未翻新和更名。"
+        },
+        "ru": {
+          "title": "На Ямайке после урагана «Мелисса» в Ранауэй-Бей вновь открылись 647 гостиничных номеров",
+          "summary": "Отель Bahia Principe Explore Jamaica на северном побережье возобновил работу 1 декабря. По словам министра туризма, по всей стране доступно уже 84,2 % номерного фонда, которым она располагала до урагана.",
+          "body": "Во вторник отель Bahia Principe Explore Jamaica в Ранауэй-Бей, в приходе Сент-Энн, принял первых гостей после ремонта. Прежде он назывался Bahia Principe Grand Jamaica. Все его 647 номеров вернулись на рынок в преддверии зимнего туристического сезона.\n\nКомплекс возобновлял работу в два этапа. В апреле уже открылся соседний отель той же группы, предназначенный только для взрослых. Как уточняет ямайская газета The Gleaner, 647 номеров, открывшихся в декабре, дополнили фонд, который вернулся в эксплуатацию весной.\n\nНа церемонии министр туризма Эдмунд Бартлетт сообщил, что в стране действуют 22 620 гостиничных номеров. По данным, которые приводят The Gleaner и Jamaica Observer, это 84,2 % номерного фонда Ямайки до урагана «Мелисса».",
+          "photoAlt": "Наружная лестница с пальмами по бокам перед фасадом отеля Bahia Principe Grand Jamaica в Ранауэй-Бей.",
+          "photoCaption": "Архивное фото от 4 апреля 2024 года. Лестница Bahia Principe Grand Jamaica в Ранауэй-Бей до ремонта и смены названия отеля."
+        },
+        "ko": {
+          "title": "허리케인 멜리사 이후 자메이카 러너웨이베이에서 객실 647개 운영 재개",
+          "summary": "자메이카 북부 해안의 바히아 프린시페 익스플로어 자메이카가 12월 1일 다시 문을 열었다. 관광부 장관에 따르면 전국에서 운영 중인 호텔 객실 수는 허리케인 이전의 84.2%까지 회복됐다.",
+          "body": "세인트앤 교구 러너웨이베이에 있는 바히아 프린시페 익스플로어 자메이카가 개보수를 마치고 화요일 첫 투숙객을 맞았다. 바히아 프린시페 그랜드 자메이카라는 이름으로 운영되던 이 호텔의 객실 647개가 겨울 관광 성수기를 앞두고 다시 손님을 받는다.\n\n단지는 두 단계에 걸쳐 영업을 재개했다. 같은 그룹이 운영하는 이웃 성인 전용 호텔은 이미 4월에 다시 문을 열었다. 자메이카 일간지 글리너에 따르면 12월에 운영을 재개한 객실 647개는 봄에 다시 문을 연 객실에 추가되는 물량이다.\n\n에드먼드 바틀릿 관광부 장관은 재개장 행사에서 전국에서 운영 중인 호텔 객실 수가 2만 2,620개라고 밝혔다. 글리너와 자메이카 옵서버가 보도한 이 수치는 허리케인 멜리사 이전 자메이카 객실 수의 84.2%에 해당한다.",
+          "photoAlt": "러너웨이베이의 바히아 프린시페 그랜드 자메이카 건물 앞 야외 계단 양옆으로 야자수가 서 있다.",
+          "photoCaption": "2024년 4월 4일 촬영한 자료 사진. 개보수와 명칭 변경 전 러너웨이베이의 바히아 프린시페 그랜드 자메이카 계단."
+        }
+      }
+    }
+  ]
+}
