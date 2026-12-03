@@ -1,0 +1,314 @@
+{
+  "hour": "2026-12-03T23",
+  "articles": [
+    {
+      "eventKey": "floride-miami-beach-courants-arrachement-decembre-2026",
+      "title": "En Floride, risque élevé de courants d’arrachement sur les plages de trois comtés",
+      "category": "États-Unis",
+      "summary": "Le service météo de Miami maintient son alerte jusqu’au vendredi 4 décembre au soir pour les plages de Palm Beach, Broward et Miami-Dade.",
+      "body": "Dans son bulletin de 15 h 01 du jeudi 3 décembre, le National Weather Service de Miami classe le risque de courants d’arrachement au niveau élevé sur les plages atlantiques de ces trois comtés. La prévision concerne notamment Fort Lauderdale et Miami Beach, où le poste de secours de Midbeach Park se trouve face à l’océan.\n\nLe risque doit persister vendredi même si le temps est en partie ensoleillé. Pour le littoral de Miami-Dade, le bulletin prévoit des vagues de 60 à 90 centimètres et un vent de sud-est. CBS Miami signale aussi un temps plus chaud que la normale et une brise qui se renforce à l’approche du week-end.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "National Weather Service Miami",
+          "url": "https://forecast.weather.gov/product.php?issuedby=MFL&product=SRF&site=NWS",
+          "publishedAt": "2026-12-03T15:01:00-05:00"
+        },
+        {
+          "name": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/south-florida-weather-near-record-heat-drier-december-2026-weekend-forecast/",
+          "publishedAt": "2026-12-03T07:31:00-05:00"
+        }
+      ],
+      "photo": {
+        "subject": "poste de secours",
+        "context": "Miami Beach",
+        "capturedOn": "2026-01-28",
+        "credit": "Dough4872",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miami_Beach_lifeguard_tower_at_Midbeach_Park.jpg",
+        "download": "media/miami.webp",
+        "alt": "Poste de secours coloré de Midbeach Park, sur le sable de Miami Beach.",
+        "caption": "Archive du 28 janvier 2026. Poste de secours de Midbeach Park à Miami Beach, en Floride."
+      },
+      "translations": {
+        "en": {
+          "title": "High rip current risk on the Atlantic beaches of three Florida counties",
+          "summary": "The Miami weather office is keeping the alert in effect through Friday evening, December 4, for Palm Beach, Broward and Miami-Dade beaches.",
+          "body": "In its 3:01 p.m. bulletin on Thursday, December 3, the National Weather Service in Miami rated the rip current risk high on the Atlantic beaches of all three counties. The forecast includes Fort Lauderdale and Miami Beach, where the Midbeach Park lifeguard tower faces the ocean.\n\nThe risk is expected to persist Friday despite partly sunny skies. Along the Miami-Dade coast, the forecast calls for two- to three-foot surf and southeast winds. CBS Miami also reports warmer-than-usual weather and a strengthening breeze heading into the weekend.",
+          "photoAlt": "Colorful Midbeach Park lifeguard tower on the sand in Miami Beach.",
+          "photoCaption": "File photo, January 28, 2026. Midbeach Park lifeguard tower in Miami Beach, Florida."
+        },
+        "es": {
+          "title": "Alto riesgo de corrientes de resaca en las playas atlánticas de tres condados de Florida",
+          "summary": "La oficina meteorológica de Miami mantiene la alerta hasta la tarde-noche del viernes 4 de diciembre en las playas de Palm Beach, Broward y Miami-Dade.",
+          "body": "En su boletín de las 15:01 del jueves 3 de diciembre, el Servicio Meteorológico Nacional en Miami calificó de alto el riesgo de corrientes de resaca en las playas atlánticas de los tres condados. El pronóstico incluye Fort Lauderdale y Miami Beach, donde la torre de socorrismo de Midbeach Park da al océano.\n\nSe prevé que el riesgo persista el viernes pese a los intervalos de sol. Para la costa de Miami-Dade, el boletín anuncia olas de entre 60 y 90 centímetros y viento del sureste. CBS Miami también señala temperaturas superiores a las habituales y una brisa que se intensifica de cara al fin de semana.",
+          "photoAlt": "Torre de socorrismo de colores en la arena de Midbeach Park, en Miami Beach.",
+          "photoCaption": "Archivo del 28 de enero de 2026. Torre de socorrismo de Midbeach Park en Miami Beach, Florida."
+        },
+        "ar": {
+          "title": "خطر مرتفع لتيارات السحب على الشواطئ الأطلسية لثلاث مقاطعات في فلوريدا",
+          "summary": "يبقي مكتب الأرصاد في ميامي التنبيه سارياً حتى مساء الجمعة 4 ديسمبر على شواطئ بالم بيتش وبروارد وميامي ديد.",
+          "body": "صنّفت هيئة الأرصاد الجوية الوطنية في ميامي خطر تيارات السحب بأنه مرتفع على شواطئ المقاطعات الثلاث المطلة على الأطلسي، في نشرتها الصادرة الساعة 3:01 بعد ظهر الخميس 3 ديسمبر. وتشمل التوقعات فورت لودرديل وميامي بيتش، حيث يطل برج الإنقاذ في متنزه ميدبيتش على المحيط.\n\nويُتوقع استمرار الخطر يوم الجمعة رغم ظهور الشمس جزئياً. وتشير النشرة إلى أمواج بارتفاع 60 إلى 90 سنتيمتراً ورياح جنوبية شرقية على ساحل ميامي ديد. وتفيد قناة سي بي إس ميامي أيضاً بأن الطقس أدفأ من المعتاد وأن النسيم يشتد مع اقتراب عطلة نهاية الأسبوع.",
+          "photoAlt": "برج الإنقاذ الملون في متنزه ميدبيتش على رمال ميامي بيتش.",
+          "photoCaption": "صورة أرشيفية من 28 يناير 2026. برج الإنقاذ في متنزه ميدبيتش بمدينة ميامي بيتش في فلوريدا."
+        },
+        "zh-CN": {
+          "title": "佛罗里达州三县的大西洋沿岸海滩离岸流风险高",
+          "summary": "迈阿密气象部门维持对棕榈滩县、布劳沃德县和迈阿密-戴德县海滩的警报，直至12月4日星期五晚间。",
+          "body": "美国国家气象局迈阿密办公室在12月3日星期四下午3时01分的公报中，将三县大西洋沿岸海滩的离岸流风险列为高。预报范围包括劳德代尔堡和迈阿密海滩市，后者的米德比奇公园救生塔面朝大海。\n\n尽管星期五部分时段有阳光，风险预计仍将持续。公报预测迈阿密-戴德县沿海浪高约60至90厘米，吹东南风。哥伦比亚广播公司迈阿密台也报道，周末临近，天气较平常温暖，风力渐强。",
+          "photoAlt": "迈阿密海滩市米德比奇公园沙滩上色彩鲜艳的救生塔。",
+          "photoCaption": "资料照片，摄于2026年1月28日。佛罗里达州迈阿密海滩市米德比奇公园的救生塔。"
+        },
+        "ru": {
+          "title": "На атлантических пляжах трёх округов Флориды высок риск отбойных течений",
+          "summary": "Метеослужба Майами сохраняет предупреждение для пляжей округов Палм-Бич, Броуард и Майами-Дейд до вечера пятницы, 4 декабря.",
+          "body": "В бюллетене, выпущенном в 15:01 в четверг, 3 декабря, отделение Национальной метеослужбы США в Майами оценило риск отбойных течений на атлантических пляжах трёх округов как высокий. Прогноз охватывает Форт-Лодердейл и Майами-Бич, где спасательная вышка парка Мидбич обращена к океану.\n\nВ пятницу риск сохранится, хотя временами будет солнечно. На побережье Майами-Дейд ожидаются волны высотой 60–90 сантиметров и юго-восточный ветер. По сообщению CBS Miami, погода теплее обычного, а к выходным бриз усиливается.",
+          "photoAlt": "Разноцветная спасательная вышка на песке в парке Мидбич в Майами-Бич.",
+          "photoCaption": "Архивное фото от 28 января 2026 года. Спасательная вышка парка Мидбич в Майами-Бич, штат Флорида."
+        },
+        "ko": {
+          "title": "플로리다주 3개 카운티 대서양 해변에 높은 이안류 위험",
+          "summary": "마이애미 기상 당국은 팜비치·브로워드·마이애미데이드 카운티 해변에 대한 경보를 12월 4일 금요일 저녁까지 유지한다.",
+          "body": "미국 국립기상청 마이애미 사무소는 12월 3일 목요일 오후 3시 1분 예보에서 세 카운티의 대서양 해변 이안류 위험을 ‘높음’으로 분류했다. 포트로더데일과 마이애미비치가 예보 대상이다. 마이애미비치에는 바다를 마주한 미드비치 공원 구조대 초소가 있다.\n\n금요일 간간이 해가 나더라도 위험은 계속될 전망이다. 마이애미데이드 해안에는 60~90cm 높이의 파도와 남동풍이 예상된다. CBS 마이애미도 주말을 앞두고 평소보다 따뜻한 날씨가 이어지고 바람이 강해진다고 전했다.",
+          "photoAlt": "마이애미비치 모래사장에 자리한 미드비치 공원의 알록달록한 구조대 초소.",
+          "photoCaption": "2026년 1월 28일 자료 사진. 플로리다주 마이애미비치 미드비치 공원 구조대 초소."
+        }
+      }
+    },
+    {
+      "eventKey": "quebec-valcourt-brp-benefice-trimestre-octobre-2026",
+      "title": "Au Québec, le bénéfice de BRP recule malgré une hausse de 9,8 % des revenus",
+      "category": "Économie",
+      "summary": "Le fabricant de véhicules récréatifs a dégagé un bénéfice net de 61,5 millions de dollars canadiens au trimestre clos le 31 octobre.",
+      "body": "BRP, dont l’usine de Valcourt est située au Québec, a annoncé le 3 décembre des revenus trimestriels de 2,47 milliards de dollars canadiens, contre 2,25 milliards un an plus tôt. La progression des ventes ne s’est pas traduite par une hausse du bénéfice net, qui a diminué de 19,6 %.\n\nUne part moins importante de chaque dollar de ventes est restée à l’entreprise après les coûts de production. La marge brute a reculé de 24,1 % à 19,6 %. BRP attribue notamment cette contraction aux droits de douane, aux frais de transport et au coût des matières premières.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "BRP / SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1748797/000119312526485845/d138346dex991.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Retail Insider",
+          "url": "https://retail-insider.com/retail-insider/2026/12/brp-reports-higher-third-quarter-revenue-as-tariffs-weigh-on-earnings/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "BRP",
+        "context": "Valcourt",
+        "capturedOn": "2024-04-01",
+        "credit": "Gabriel Picard",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BRP_Valcourt_(vue_a%C3%A9rienne).jpg",
+        "download": "media/valcourt.webp",
+        "alt": "Vue aérienne des bâtiments de l’usine de BRP à Valcourt, au Québec.",
+        "caption": "Archive du 1er avril 2024. Vue aérienne de l’usine de BRP à Valcourt, au Québec."
+      },
+      "translations": {
+        "en": {
+          "title": "Quebec’s BRP reports lower profit despite 9.8% revenue growth",
+          "summary": "The recreational vehicle maker earned C$61.5 million in net income for the quarter ended October 31.",
+          "body": "BRP, which has a factory in Valcourt, Quebec, reported on December 3 that quarterly revenue reached C$2.47 billion, up from C$2.25 billion a year earlier. Higher sales did not translate into higher net income, which fell 19.6%.\n\nThe company kept less of each sales dollar after production costs. Gross margin fell to 19.6% from 24.1%. BRP cited tariffs, freight expenses and raw material costs among the reasons for the decline.",
+          "photoAlt": "Aerial view of buildings at BRP’s factory in Valcourt, Quebec.",
+          "photoCaption": "File photo, April 1, 2024. Aerial view of BRP’s factory in Valcourt, Quebec."
+        },
+        "es": {
+          "title": "En Quebec, cae el beneficio de BRP pese a un aumento del 9,8 % de los ingresos",
+          "summary": "El fabricante de vehículos recreativos obtuvo un beneficio neto de 61,5 millones de dólares canadienses en el trimestre terminado el 31 de octubre.",
+          "body": "BRP, que tiene una fábrica en Valcourt, Quebec, anunció el 3 de diciembre ingresos trimestrales de 2.470 millones de dólares canadienses, frente a 2.250 millones un año antes. El crecimiento de las ventas no elevó el beneficio neto, que cayó un 19,6 %.\n\nA la empresa le quedó una parte menor de cada dólar de ventas después de cubrir los costes de producción. El margen bruto bajó del 24,1 % al 19,6 %. BRP atribuyó la contracción, entre otros factores, a los aranceles, los gastos de transporte y el coste de las materias primas.",
+          "photoAlt": "Vista aérea de los edificios de la fábrica de BRP en Valcourt, Quebec.",
+          "photoCaption": "Archivo del 1 de abril de 2024. Vista aérea de la fábrica de BRP en Valcourt, Quebec."
+        },
+        "ar": {
+          "title": "تراجع أرباح BRP في كيبيك رغم نمو الإيرادات 9.8%",
+          "summary": "بلغ صافي ربح الشركة المصنعة للمركبات الترفيهية 61.5 مليون دولار كندي في الربع المنتهي في 31 أكتوبر.",
+          "body": "أعلنت شركة BRP، التي لديها مصنع في فالكور بمقاطعة كيبيك، في 3 ديسمبر أن إيراداتها الفصلية بلغت 2.47 مليار دولار كندي، مقابل 2.25 مليار قبل عام. ولم ينعكس نمو المبيعات على صافي الربح، الذي انخفض 19.6%.\n\nوتبقت للشركة حصة أصغر من كل دولار مبيعات بعد تغطية تكاليف الإنتاج. وتراجع هامش الربح الإجمالي من 24.1% إلى 19.6%. وعزت الشركة هذا الانكماش خصوصاً إلى الرسوم الجمركية ونفقات الشحن وتكلفة المواد الأولية.",
+          "photoAlt": "منظر جوي لمباني مصنع BRP في فالكور بكيبيك.",
+          "photoCaption": "صورة أرشيفية من 1 أبريل 2024. مصنع BRP في فالكور بكيبيك من الجو."
+        },
+        "zh-CN": {
+          "title": "魁北克省BRP营收增长9.8%，净利润下滑",
+          "summary": "这家休闲车制造商在截至10月31日的季度实现净利润6,150万加元。",
+          "body": "在魁北克省瓦尔库尔设有工厂的BRP于12月3日公布，季度营收达24.7亿加元，高于上年同期的22.5亿加元。销售增长未带动净利润上升，净利润反而下降了19.6%。\n\n扣除生产成本后，公司每取得一加元销售收入能留下的金额减少了。毛利率从24.1%降至19.6%。BRP表示，关税、运输费用和原材料成本是毛利率下降的原因。",
+          "photoAlt": "从空中俯瞰BRP位于魁北克省瓦尔库尔的厂房。",
+          "photoCaption": "资料照片，摄于2024年4月1日。俯瞰魁北克省瓦尔库尔的BRP工厂。"
+        },
+        "ru": {
+          "title": "Прибыль квебекской BRP снизилась, несмотря на рост выручки на 9,8%",
+          "summary": "Чистая прибыль производителя техники для активного отдыха составила 61,5 млн канадских долларов за квартал, завершившийся 31 октября.",
+          "body": "Компания BRP, завод которой находится в Валькуре в провинции Квебек, 3 декабря сообщила о квартальной выручке в 2,47 млрд канадских долларов против 2,25 млрд годом ранее. Несмотря на рост продаж, чистая прибыль упала на 19,6%.\n\nПосле вычета производственных затрат у компании оставалась меньшая доля каждого доллара выручки. Валовая маржа снизилась с 24,1% до 19,6%. Среди причин BRP назвала пошлины, расходы на перевозку и стоимость сырья.",
+          "photoAlt": "Вид с воздуха на корпуса завода BRP в Валькуре, Квебек.",
+          "photoCaption": "Архивное фото от 1 апреля 2024 года. Завод BRP в Валькуре, провинция Квебек, вид с воздуха."
+        },
+        "ko": {
+          "title": "퀘벡 BRP, 매출 9.8% 증가에도 순이익 감소",
+          "summary": "레저용 차량 제조업체 BRP는 10월 31일 끝난 분기에 순이익 6,150만 캐나다달러를 기록했다.",
+          "body": "퀘벡주 발쿠르에 공장을 둔 BRP는 12월 3일 분기 매출이 전년 동기 22억5천만 캐나다달러에서 24억7천만 캐나다달러로 늘었다고 발표했다. 매출 증가에도 순이익은 19.6% 줄었다.\n\n매출 1달러당 생산비를 빼고 회사에 남는 금액이 줄었다. 매출총이익률은 24.1%에서 19.6%로 낮아졌다. BRP는 관세와 운송비, 원자재 비용을 하락 요인으로 꼽았다.",
+          "photoAlt": "퀘벡주 발쿠르의 BRP 공장 건물들을 공중에서 본 모습.",
+          "photoCaption": "2024년 4월 1일 자료 사진. 퀘벡주 발쿠르의 BRP 공장 항공 사진."
+        }
+      }
+    },
+    {
+      "eventKey": "etats-unis-freddie-mac-taux-hypothecaire-trois-decembre-2026",
+      "title": "Aux États-Unis, le taux hypothécaire fixe à 30 ans reste à 7,21 %",
+      "category": "Économie",
+      "summary": "Le taux moyen à 15 ans a légèrement baissé, tandis que le taux à 30 ans dépasse de plus d’un point son niveau d’il y a un an.",
+      "body": "Freddie Mac a annoncé le 3 décembre que le taux moyen des prêts immobiliers américains à taux fixe sur 30 ans s’établissait à 7,21 % pour la deuxième semaine consécutive. Un an plus tôt, le même indicateur se situait à 6,19 %. L’écart atteint donc 1,02 point de pourcentage.\n\nSur 15 ans, la moyenne est passée de 6,54 % à 6,50 % en une semaine, contre 5,44 % un an auparavant. Ces moyennes nationales ne donnent pas le taux proposé pour un bien précis, comme la propriété signalée par un panneau de vente à Eugene, dans l’Oregon, sur la photo d’archive.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Freddie Mac",
+          "url": "https://www.freddiemac.com/pmms",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/mortgages-housing-homebuyers-interest-rates-4e5adec8ab992437070eb32e063e3367",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "panneau de vente",
+        "context": "Eugene",
+        "capturedOn": "2025-09-03",
+        "credit": "Rick Obst",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_for_Sale_Sign_in_Eugene%2C_Oregon.jpg",
+        "download": "media/eugene.webp",
+        "alt": "Panneau de vente blanc au bord d’une allée à Eugene, dans l’Oregon.",
+        "caption": "Archive du 3 septembre 2025. Panneau de vente à Eugene, dans l’Oregon, en illustration du marché immobilier américain."
+      },
+      "translations": {
+        "en": {
+          "title": "US 30-year fixed mortgage rate holds at 7.21%",
+          "summary": "The average 15-year rate edged lower, while the 30-year rate stood more than a percentage point above its level a year ago.",
+          "body": "Freddie Mac said on December 3 that the average US rate on a 30-year fixed mortgage was 7.21% for the second consecutive week. A year earlier it stood at 6.19%, a difference of 1.02 percentage points.\n\nThe 15-year average fell from 6.54% to 6.50% in a week, compared with 5.44% a year ago. These national averages do not indicate the rate offered on a particular property, such as the one advertised by the sale sign in the file photo from Eugene, Oregon.",
+          "photoAlt": "A white for-sale sign beside a driveway in Eugene, Oregon.",
+          "photoCaption": "File photo, September 3, 2025. A for-sale sign in Eugene, Oregon, illustrates the US housing market."
+        },
+        "es": {
+          "title": "La tasa hipotecaria fija a 30 años se mantiene en el 7,21 % en Estados Unidos",
+          "summary": "El tipo medio a 15 años bajó ligeramente, mientras que el de 30 años superó en más de un punto porcentual el de hace un año.",
+          "body": "Freddie Mac informó el 3 de diciembre de que la tasa media de las hipotecas estadounidenses a tipo fijo a 30 años fue del 7,21 % por segunda semana consecutiva. Un año antes era del 6,19 %, una diferencia de 1,02 puntos porcentuales.\n\nA 15 años, la media pasó del 6,54 % al 6,50 % en una semana, frente al 5,44 % de un año antes. Estas medias nacionales no indican la tasa que se ofrece para una propiedad concreta, como la que anuncia el cartel de venta de la foto de archivo en Eugene, Oregón.",
+          "photoAlt": "Cartel blanco de venta junto a una entrada en Eugene, Oregón.",
+          "photoCaption": "Archivo del 3 de septiembre de 2025. Cartel de venta en Eugene, Oregón, como ilustración del mercado inmobiliario estadounidense."
+        },
+        "ar": {
+          "title": "استقرار فائدة الرهن العقاري الأميركي الثابتة لأجل 30 عاماً عند 7.21%",
+          "summary": "انخفض متوسط الفائدة لأجل 15 عاماً قليلاً، بينما تجاوز متوسط الثلاثين عاماً مستواه قبل عام بأكثر من نقطة مئوية.",
+          "body": "أعلنت فريدي ماك في 3 ديسمبر أن متوسط الفائدة على قروض الرهن العقاري الأميركية ذات الفائدة الثابتة لأجل 30 عاماً بلغ 7.21% للأسبوع الثاني على التوالي. وكان المتوسط 6.19% قبل عام، أي بفارق 1.02 نقطة مئوية.\n\nوانخفض متوسط الخمسة عشر عاماً من 6.54% إلى 6.50% في أسبوع، مقابل 5.44% قبل سنة. ولا تحدد هذه المتوسطات الوطنية الفائدة المعروضة لعقار بعينه، مثل العقار الذي تشير إليه لافتة البيع في الصورة الأرشيفية من يوجين بولاية أوريغون.",
+          "photoAlt": "لافتة بيع بيضاء بجوار مدخل في يوجين بولاية أوريغون.",
+          "photoCaption": "صورة أرشيفية من 3 سبتمبر 2025. لافتة بيع في يوجين بأوريغون لتوضيح سوق الإسكان الأميركية."
+        },
+        "zh-CN": {
+          "title": "美国30年期固定房贷利率持平于7.21%",
+          "summary": "15年期平均利率小幅回落，30年期利率则比一年前高出一个百分点以上。",
+          "body": "房地美12月3日公布，美国30年期固定利率住房贷款的平均利率连续第二周为7.21%。一年前这一指标为6.19%，相差1.02个百分点。\n\n15年期平均利率一周内由6.54%降至6.50%，一年前为5.44%。全国平均值并不代表某处房产实际可获的贷款利率，例如资料照片中俄勒冈州尤金市出售告示牌所指的房产。",
+          "photoAlt": "俄勒冈州尤金市一条车道旁的白色房屋出售告示牌。",
+          "photoCaption": "资料照片，摄于2025年9月3日。俄勒冈州尤金市的出售告示牌，用于说明美国住房市场。"
+        },
+        "ru": {
+          "title": "В США средняя ставка по 30-летней ипотеке осталась на уровне 7,21%",
+          "summary": "Средняя ставка по 15-летним кредитам немного снизилась, а ставка по 30-летним более чем на процентный пункт превысила прошлогоднюю.",
+          "body": "По данным Freddie Mac от 3 декабря, средняя фиксированная ставка по 30-летней ипотеке в США вторую неделю подряд составила 7,21%. Год назад она находилась на уровне 6,19%. Разница составляет 1,02 процентного пункта.\n\nСредняя ставка по 15-летней ипотеке за неделю снизилась с 6,54% до 6,50% против 5,44% год назад. Средние показатели по стране не определяют условия кредита на конкретное жильё, например на объект в Юджине, штат Орегон, о продаже которого сообщает табличка на архивном снимке.",
+          "photoAlt": "Белая табличка о продаже у подъездной дорожки в Юджине, штат Орегон.",
+          "photoCaption": "Архивное фото от 3 сентября 2025 года. Объявление о продаже в Юджине, штат Орегон, иллюстрирует рынок жилья США."
+        },
+        "ko": {
+          "title": "미국 30년 만기 고정 주택담보대출 금리 7.21% 유지",
+          "summary": "15년 만기 평균 금리는 소폭 하락했다. 30년 만기 금리는 1년 전보다 1%포인트 이상 높았다.",
+          "body": "프레디맥은 12월 3일 미국 30년 만기 고정금리 주택담보대출의 평균 금리가 2주 연속 7.21%였다고 밝혔다. 1년 전에는 6.19%로, 차이는 1.02%포인트다.\n\n15년 만기 평균 금리는 한 주 동안 6.54%에서 6.50%로 낮아졌다. 1년 전에는 5.44%였다. 전국 평균 금리는 자료 사진 속 오리건주 유진의 매물 표지판이 가리키는 집처럼 개별 부동산에 제시되는 금리를 뜻하지 않는다.",
+          "photoAlt": "오리건주 유진의 진입로 옆에 선 흰색 매물 표지판.",
+          "photoCaption": "2025년 9월 3일 자료 사진. 미국 주택시장을 보여주는 오리건주 유진의 매물 표지판."
+        }
+      }
+    },
+    {
+      "eventKey": "inde-mumbai-sensex-nifty-cloture-trois-decembre-2026",
+      "title": "À Mumbai, le Sensex et le Nifty reculent avant la décision de la banque centrale",
+      "category": "Économie",
+      "summary": "Le Sensex a perdu 263,32 points jeudi. Le Nifty 50 a cédé 21,50 points à la veille du dernier jour de réunion du comité monétaire indien.",
+      "body": "À Mumbai, le Sensex, indice du Bombay Stock Exchange, a terminé la séance du 3 décembre à 83 367,37 points, en baisse de 0,31 %. Le Nifty 50 a clôturé à 25 648,50 points, soit un recul plus limité de 0,08 %, selon Moneycontrol et le média public DD India.\n\nLes deux indices ont ainsi enregistré une troisième séance consécutive de baisse. Cette clôture précède la fin de la réunion de politique monétaire de la Banque de réserve de l’Inde, dont le calendrier fixe les travaux du comité du 2 au 4 décembre. Les cours de jeudi ont donc été arrêtés avant l’annonce de la décision.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-650-pts-from-day-s-high-nifty-below-25-650-key-reasons-behind-sharp-market-reversal-14094631.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "DD India",
+          "url": "https://ddindia.co.in/2026/12/stock-markets-remain-under-pressure-sensex-falls/",
+          "publishedAt": "2026-12-03T16:14:00+05:30"
+        },
+        {
+          "name": "Reserve Bank of India",
+          "url": "https://www.rbi.org.in/Scripts/FS_PressRelease.aspx?prid=62422",
+          "publishedAt": "2026-03-23"
+        }
+      ],
+      "photo": {
+        "subject": "Bombay Stock Exchange",
+        "context": "Mumbai",
+        "capturedOn": "2025-06-22",
+        "credit": "Jishnu12684",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombay_stock_exchange_market.jpg",
+        "download": "media/mumbai.webp",
+        "alt": "Tour du Bombay Stock Exchange à Mumbai, vue de la rue entre des arbres.",
+        "caption": "Archive du 22 juin 2025. Bâtiment du Bombay Stock Exchange à Mumbai, en Inde."
+      },
+      "translations": {
+        "en": {
+          "title": "Mumbai’s Sensex and Nifty fall ahead of central bank decision",
+          "summary": "The Sensex lost 263.32 points on Thursday. The Nifty 50 gave up 21.50 points on the eve of the Indian monetary policy committee’s final meeting day.",
+          "body": "In Mumbai, the Bombay Stock Exchange’s Sensex ended the December 3 session at 83,367.37, down 0.31%. The Nifty 50 closed at 25,648.50, a smaller decline of 0.08%, according to Moneycontrol and public broadcaster DD India.\n\nBoth indices posted their third consecutive session of losses. The close came before the end of the Reserve Bank of India’s monetary policy meeting, scheduled for December 2–4. Thursday’s prices were therefore set before the decision was announced.",
+          "photoAlt": "The Bombay Stock Exchange tower in Mumbai seen from the street between trees.",
+          "photoCaption": "File photo, June 22, 2025. The Bombay Stock Exchange building in Mumbai, India."
+        },
+        "es": {
+          "title": "El Sensex y el Nifty retroceden en Bombay antes de la decisión del banco central",
+          "summary": "El Sensex perdió 263,32 puntos el jueves. El Nifty 50 cedió 21,50 puntos en vísperas del último día de la reunión del comité monetario indio.",
+          "body": "En Bombay, el Sensex, índice de la Bombay Stock Exchange, terminó la sesión del 3 de diciembre en 83.367,37 puntos, un descenso del 0,31 %. El Nifty 50 cerró en 25.648,50, con una caída menor, del 0,08 %, según Moneycontrol y la emisora pública DD India.\n\nLos dos índices encadenaron así tres sesiones de pérdidas. El cierre precedió al final de la reunión de política monetaria del Banco de la Reserva de la India, cuyo calendario fija las deliberaciones del 2 al 4 de diciembre. Por tanto, las cotizaciones del jueves se fijaron antes del anuncio de la decisión.",
+          "photoAlt": "Torre de la Bombay Stock Exchange en Bombay, vista desde la calle entre árboles.",
+          "photoCaption": "Archivo del 22 de junio de 2025. Edificio de la Bombay Stock Exchange en Bombay, India."
+        },
+        "ar": {
+          "title": "تراجع سينسكس ونيفتي في مومباي قبل قرار البنك المركزي",
+          "summary": "خسر سينسكس 263.32 نقطة يوم الخميس، وهبط نيفتي 50 بمقدار 21.50 نقطة عشية اليوم الأخير لاجتماع لجنة السياسة النقدية الهندية.",
+          "body": "أنهى سينسكس، مؤشر بورصة بومباي في مومباي، جلسة 3 ديسمبر عند 83,367.37 نقطة بانخفاض 0.31%. وأغلق نيفتي 50 عند 25,648.50 نقطة بتراجع أقل بلغ 0.08%، بحسب موقع ماني كنترول وهيئة البث العامة دي دي إنديا.\n\nوبذلك سجل المؤشران ثالث جلسة خسائر على التوالي. وجاء الإغلاق قبل انتهاء اجتماع السياسة النقدية لبنك الاحتياطي الهندي، الذي حدد جدوله أعمال اللجنة من 2 إلى 4 ديسمبر. وبذلك تحددت أسعار الخميس قبل إعلان القرار.",
+          "photoAlt": "برج بورصة بومباي في مومباي كما يبدو من الشارع بين الأشجار.",
+          "photoCaption": "صورة أرشيفية من 22 يونيو 2025. مبنى بورصة بومباي في مومباي بالهند."
+        },
+        "zh-CN": {
+          "title": "印度央行公布决定前，孟买Sensex和Nifty指数收跌",
+          "summary": "星期四，Sensex指数下跌263.32点，Nifty 50指数下跌21.50点。印度货币政策委员会会议次日进入最后一天。",
+          "body": "在孟买，孟买证券交易所Sensex指数12月3日收于83,367.37点，跌幅0.31%。据Moneycontrol和印度公共广播机构DD India报道，Nifty 50指数收于25,648.50点，跌幅较小，为0.08%。\n\n两大指数由此连续第三个交易日下跌。印度储备银行的日程显示，货币政策委员会定于12月2日至4日开会。星期四收盘时会议尚未结束，当日收盘价形成于决定公布之前。",
+          "photoAlt": "从孟买街道的树木间仰望孟买证券交易所大楼。",
+          "photoCaption": "资料照片，摄于2025年6月22日。印度孟买的孟买证券交易所大楼。"
+        },
+        "ru": {
+          "title": "В Мумбаи индексы Sensex и Nifty снизились в преддверии решения центробанка",
+          "summary": "В четверг Sensex потерял 263,32 пункта, а Nifty 50 — 21,50 пункта. На следующий день завершается заседание индийского комитета по денежно-кредитной политике.",
+          "body": "В Мумбаи индекс Бомбейской фондовой биржи Sensex завершил торги 3 декабря на отметке 83 367,37 пункта, снизившись на 0,31%. По данным Moneycontrol и общественного телеканала DD India, индекс Nifty 50 упал меньше, на 0,08%, до 25 648,50 пункта.\n\nОба индекса снизились третью торговую сессию подряд. Торги завершились до окончания заседания комитета по денежно-кредитной политике Резервного банка Индии, которое по календарю проходит 2–4 декабря. Таким образом, цены закрытия в четверг сформировались до объявления решения.",
+          "photoAlt": "Башня Бомбейской фондовой биржи в Мумбаи, вид с улицы между деревьями.",
+          "photoCaption": "Архивное фото от 22 июня 2025 года. Здание Бомбейской фондовой биржи в Мумбаи, Индия."
+        },
+        "ko": {
+          "title": "뭄바이 센섹스·니프티 지수, 중앙은행 결정 앞두고 하락",
+          "summary": "목요일 센섹스는 263.32포인트 하락했다. 인도 통화정책위원회 회의 마지막 날을 하루 앞두고 니프티 50도 21.50포인트 내렸다.",
+          "body": "뭄바이에서 봄베이증권거래소의 센섹스 지수는 12월 3일 0.31% 하락한 83,367.37로 장을 마쳤다. 머니컨트롤과 공영방송 DD 인디아에 따르면 니프티 50은 0.08% 내린 25,648.50으로 마감해 낙폭이 더 작았다.\n\n두 지수 모두 3거래일 연속 하락했다. 인도중앙은행 일정에 따르면 통화정책위원회 회의는 12월 2일부터 4일까지 열린다. 목요일 종가는 회의가 끝나 결정을 발표하기 전에 형성됐다.",
+          "photoAlt": "뭄바이 거리의 나무 사이로 올려다본 봄베이증권거래소 건물.",
+          "photoCaption": "2025년 6월 22일 자료 사진. 인도 뭄바이의 봄베이증권거래소 건물."
+        }
+      }
+    }
+  ]
+}
