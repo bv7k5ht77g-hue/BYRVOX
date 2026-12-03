@@ -1,0 +1,35 @@
+# Édition du 3 décembre 2026 à 13 h UTC (8 h à Toronto)
+
+| Rang | Article | Pays principal |
+| --- | --- | --- |
+| 1 | [Le Parlement refuse de ratifier le vote pour l’indépendance de Bougainville](https://byrvox.today/article/papouasie-nouvelle-guinee-bougainville-vote-ratification-2026) | Papouasie-Nouvelle-Guinée, Port Moresby |
+| 2 | [Les subventions texanes pour l’eau à l’ordre du jour à Austin](https://byrvox.today/article/texas-austin-examen-subventions-eau-decembre-2026) | États-Unis, Texas |
+
+États-Unis 1 (Texas 1, autres États 0), Canada 0, autres pays 1 (Papouasie-Nouvelle-Guinée). Bougainville est la région autonome concernée par la décision du Parlement national. Aucun second pays n’est compté pour cet article. [Une](https://byrvox.today/) · [Édition](https://byrvox.today/newswire?hour=2026-12-03T13) · [Registre](https://byrvox.today/api/newswire)
+
+Les reçus `wire:2026-12-03T13:1` et `wire:2026-12-03T13:2` portent respectivement les heures 13:11:59.763 et 13:11:57.852 UTC. Les deux articles figurent sur la une et dans le RSS. Les 14 pages ont été contrôlées pour le titre, le résumé, le corps, la légende, le texte alternatif, le crédit et les liens de droits. Les photographies servies ont été décodées (3 053 × 2 060 et 3 516 × 2 344 pixels).
+
+## Fenêtre historique
+
+Du 2 décembre à 13 h inclus au 3 décembre à 13 h UTC exclu, 24 manifestes et 54 événements proposés. Les 45 reçus visibles au début du passage allaient du 2 décembre à 16:08:40 UTC au 3 décembre à 12:06:52 UTC et ont été rapprochés des rangs et des identifiants. Les bilans antérieurs de 13 à 16 h documentent les huit autres livraisons et le rang refusé à North Miami Beach. Total avant sélection, après dédoublonnage : États-Unis 28, Canada 7, autres pays 18. Californie 5, Texas 5, Floride 4, New York 4, Delaware 3. Les résultats de Scotia en Ontario et de Marvell en Californie sortent de la fenêtre, ceux d’American Eagle en Pennsylvanie et les prix en Turquie y entrent. [Bilan précédent](../2026-12-03T12/coverage.md)
+
+## Sources et photographies
+
+- **Port Moresby.** La déclaration du président de Bougainville, le reportage de Reuters et celui de NBC PNG distinguent le référendum consultatif du vote parlementaire. Le résultat et la réaction de l’exécutif autonome sont les faits retenus. La recherche du scrutin précis a fait ressortir des photos de presse sans droit de republication établi. Parmi les archives du Parlement, la vue du 17 février 2024 est plus récente que l’autre vue historique repérée. Photographe : Duraisamy manivel, CC0. [Gouvernement autonome](https://abg.gov.pg/index.php/news/read/statement-from-president-on-ratification-by-national-parliament) · [Reuters](https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/) · [NBC PNG](https://www.nbc.com.pg/post/43315/toroama-says-bougainville-independence-pursuit-will-continue)
+- **Austin.** La séance était prévue à 9 h 30 au Texas, après la livraison. L’article présente le montant soumis à autorisation et le nombre de réseaux concernés. Le dossier officiel et KSST permettent de distinguer ce montant de la demande totale de financement. La photographie de Larry D. Moore, prise le 29 avril 2023 et publiée sous CC BY 4.0, montre le bâtiment indiqué à l’ordre du jour. Les fichiers de la catégorie Wikimedia du bâtiment ont été comparés. [Ordre du jour](https://www.twdb.texas.gov/board/2026/12/board/index.asp) · [Dossier du point 12](https://www.twdb.texas.gov/board/2026/12/Board/Brd12.pdf) · [KSST](https://www.ksstradio.com/2026/12/580-million-in-water-grants-to-be-distributed/)
+
+## Veille géographique et autres pistes
+
+| Zone | Sources et résultat |
+| --- | --- |
+| Delaware | Wilmington, Dover, Kent, Sussex et New Castle. Archives de l’État, agenda de Kent, CoastTV et Spotlight Delaware. L’article sur le projet de centre de jour à Wilmington datait du 1er décembre. Aucune ouverture nouvelle confirmée. |
+| Floride | Miami-Dade, Naples et Collier, Lehigh Acres et Lee, Broward, Orlando et Tallahassee/Leon. Miami Today sur Tri-Rail et recherches sur les vols de Cap Canaveral. Le financement du train était déjà couvert et un calendrier de lancement ne confirme pas un décollage. |
+| New York et Massachusetts | État et ville de New York, Long Island, Nassau, Suffolk et Boston. Le City Record présente notamment des avis administratifs. Le match des Knicks a été vérifié auprès de la NBA et dans la couverture sportive ; il s’est joué au Wisconsin. La photo recherchée de Kyle Kuzma avec les Bucks ne présentait pas de droits de reprise établis. |
+| Texas et Californie | Houston, Dallas–Fort Worth, San Antonio et Austin, documents du comté de Harris et du conseil de l’eau. Projet texan retenu. Recherches sur Los Angeles, San Diego, Sacramento et la Bay Area. L’urgence liée aux intempéries et le dossier de logements de Menlo Park figuraient déjà au registre. |
+| Autres États-Unis | Kroger dans l’Ohio et Dollar General au Tennessee. Le Wall Street Journal donnait des résultats récents, mais certaines pages officielles retrouvées renvoyaient au trimestre antérieur ou à une annonce de conférence. |
+| Canada | Requêtes sur le Québec, l’Ontario, Wainwright et l’Alberta, la Colombie-Britannique, les Prairies et les provinces atlantiques. Les documents trimestriels de TD et de CIBC étaient repérables. Les reprises du même communiqué et les articles sur d’autres banques ne suffisaient pas pour le second recoupement. L’accès à plusieurs médias canadiens était restreint. |
+| Caraïbes et Amérique latine | Kingston et Jamaïque, Barbade, Bahamas, Trinité-et-Tobago, Martinique, Guadeloupe, Haïti, République dominicaine, Cuba et Porto Rico. Jamaica Gleaner, point presse JIS et Karibinfo. Plusieurs résultats étaient des index. Requêtes en espagnol et en portugais sur le Mexique, le Chili et le Brésil ; le PIB brésilien était déjà couvert. |
+| Afrique, Asie et Europe | Recherches groupées sur les cinq sous-régions africaines, dont Sénégal, RDC, Maroc, Kenya, Angola et Afrique du Sud, et les cinq sous-régions asiatiques. Résultats d’agendas, d’APA et de la Banque asiatique de développement. Dans la zone euro, Reuters rapportait le PMI des services mais le communiqué primaire de novembre n’a pas été confirmé dans les résultats examinés. |
+| Pacifique | Veille Australie, Nouvelle-Zélande, Fidji, Samoa et îles du Pacifique. RNZ et FBC News. Le bulletin régional de RNZ a conduit au dossier de Bougainville. La prestation de serment des recrues samoanes et l’état des classes provisoires au Vanuatu restent des pistes à documenter. |
+
+La recherche a parfois porté sur plusieurs territoires à la fois. Elle ne permet pas d’attester une vérification locale complète dans chacun. Deux sujets ont réuni les confirmations et les photographies nécessaires. Au prochain passage, vérifier l’issue de la séance texane lorsqu’un résultat officiel sera disponible, approfondir les sources locales du Delaware et de Floride, et reprendre les résultats canadiens ainsi qu’une piste caribéenne.
