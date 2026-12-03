@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-03T03",
+  "articles": [
+    {
+      "eventKey": "californie-snowflake-prevision-revenus-produits-exercice-2027",
+      "title": "En Californie, Snowflake porte à 6,23 milliards de dollars sa prévision de revenus produits",
+      "category": "Économie",
+      "summary": "L’entreprise de Menlo Park relève sa prévision pour l’exercice 2027 après un trimestre où son chiffre d’affaires total a progressé de 43 % sur un an.",
+      "body": "Snowflake table désormais sur 6,23 milliards de dollars américains de revenus tirés de ses produits pour l’ensemble de son exercice 2027, contre 6,07 milliards auparavant, selon Reuters. L’entreprise a présenté ses résultats le 2 décembre à Menlo Park, en Californie. Ces revenus dépendent de l’utilisation de sa plateforme de données par ses clients.\n\nDans son communiqué, Snowflake fait état d’un chiffre d’affaires total de 1,74 milliard de dollars pour le trimestre clos le 31 octobre, en hausse de 43 % sur un an. Le stand de Snowflake visible sur la photo d’archive illustre l’activité commerciale de l’entreprise.",
+      "sources": [
+        {
+          "name": "Snowflake — communiqué déposé auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+          "publishedAt": "2026-12-02T21:21:00Z"
+        }
+      ],
+      "photo": {
+        "subject": "Snowflake",
+        "context": "stand",
+        "capturedOn": "2023-06-14",
+        "download": "media/snowflake.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SnowflakeBooth.jpg",
+        "credit": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Des visiteurs devant un stand bleu portant le nom de Snowflake.",
+        "caption": "Archive du 14 juin 2023. Des visiteurs échangent au stand de Snowflake. Photo de Raysonho."
+      },
+      "translations": {
+        "en": {
+          "title": "California’s Snowflake raises its annual product revenue forecast to $6.23 billion",
+          "summary": "The Menlo Park company raised its fiscal 2027 forecast after total quarterly revenue rose 43% from a year earlier.",
+          "body": "Snowflake now expects US$6.23 billion in product revenue for fiscal 2027, up from US$6.07 billion, according to Reuters. The company announced its results on December 2 in Menlo Park, California. Product revenue depends on how much customers use its data platform.\n\nSnowflake reported total revenue of US$1.74 billion for the quarter ended October 31, up 43% year over year. The archive photo of a Snowflake booth illustrates the company’s commercial activity.",
+          "photoAlt": "Visitors in front of a blue booth bearing the Snowflake name.",
+          "photoCaption": "Archive photo taken June 14, 2023. Visitors talk at a Snowflake booth. Photo by Raysonho."
+        },
+        "es": {
+          "title": "La californiana Snowflake eleva a 6.230 millones de dólares su previsión anual de ingresos por productos",
+          "summary": "La empresa de Menlo Park revisó al alza su previsión para el ejercicio 2027 tras aumentar un 43 % interanual sus ingresos trimestrales totales.",
+          "body": "Snowflake prevé ahora unos ingresos por productos de 6.230 millones de dólares estadounidenses para el ejercicio 2027, frente a los 6.070 millones anteriores, según Reuters. La compañía presentó sus resultados el 2 de diciembre en Menlo Park, California. Estos ingresos dependen del uso que hagan sus clientes de su plataforma de datos.\n\nSnowflake comunicó ingresos totales de 1.740 millones de dólares en el trimestre cerrado el 31 de octubre, un 43 % más que un año antes. La foto de archivo de un estand de Snowflake ilustra la actividad comercial de la empresa.",
+          "photoAlt": "Visitantes ante un estand azul con el nombre de Snowflake.",
+          "photoCaption": "Foto de archivo del 14 de junio de 2023. Visitantes conversan en un estand de Snowflake. Fotografía de Raysonho."
+        },
+        "ar": {
+          "title": "سنوفليك ترفع توقعاتها السنوية لإيرادات المنتجات إلى 6.23 مليار دولار",
+          "summary": "رفعت الشركة التي تتخذ من مينلو بارك في كاليفورنيا مقراً لها توقعاتها للسنة المالية 2027 بعد نمو إجمالي إيراداتها الفصلية بنسبة 43% على أساس سنوي.",
+          "body": "تتوقع سنوفليك الآن أن تبلغ إيرادات منتجاتها 6.23 مليار دولار أميركي للسنة المالية 2027، ارتفاعاً من تقدير سابق بلغ 6.07 مليار، وفق رويترز. وأعلنت الشركة نتائجها في 2 ديسمبر في مينلو بارك بولاية كاليفورنيا. وتعتمد هذه الإيرادات على حجم استخدام العملاء لمنصة البيانات التابعة لها.\n\nوأفادت سنوفليك بأن إجمالي إيراداتها بلغ 1.74 مليار دولار في الربع المنتهي في 31 أكتوبر، بزيادة سنوية قدرها 43%. وتوضح الصورة الأرشيفية لجناح سنوفليك جانباً من النشاط التجاري للشركة.",
+          "photoAlt": "زوار أمام جناح أزرق يحمل اسم سنوفليك.",
+          "photoCaption": "صورة أرشيفية التقطت في 14 يونيو 2023. زوار يتحدثون في جناح سنوفليك. تصوير Raysonho."
+        },
+        "zh-CN": {
+          "title": "加州企业Snowflake将全年产品收入预期上调至62.3亿美元",
+          "summary": "这家位于门洛帕克的公司在季度总营收同比增长43%后，上调了2027财年的收入预期。",
+          "body": "据路透社报道，Snowflake目前预计2027财年产品收入为62.3亿美元，高于此前预计的60.7亿美元。公司于12月2日在加利福尼亚州门洛帕克公布业绩。这项收入取决于客户对其数据平台的使用量。\n\nSnowflake在公告中表示，截至10月31日的季度总营收为17.4亿美元，同比增长43%。配图为Snowflake展位的资料照片，展示了公司的商业活动。",
+          "photoAlt": "访客站在印有Snowflake名称的蓝色展位前。",
+          "photoCaption": "资料照片摄于2023年6月14日。访客在Snowflake展位交谈。摄影：Raysonho。"
+        },
+        "ru": {
+          "title": "Калифорнийская Snowflake подняла прогноз годовой выручки от продуктов до 6,23 млрд долларов",
+          "summary": "Компания из Менло-Парка повысила прогноз на 2027 финансовый год после роста совокупной квартальной выручки на 43% в годовом выражении.",
+          "body": "Snowflake ожидает, что выручка от продуктов за 2027 финансовый год составит 6,23 млрд долларов США против прежней оценки в 6,07 млрд, сообщает Reuters. Компания представила результаты 2 декабря в Менло-Парке, штат Калифорния. Эта выручка зависит от объёма использования платформы данных клиентами.\n\nСогласно сообщению Snowflake, совокупная выручка за квартал, завершившийся 31 октября, достигла 1,74 млрд долларов, увеличившись на 43% за год. Архивное фото стенда Snowflake иллюстрирует коммерческую деятельность компании.",
+          "photoAlt": "Посетители у синего стенда с названием Snowflake.",
+          "photoCaption": "Архивное фото от 14 июня 2023 года. Посетители беседуют у стенда Snowflake. Фото Raysonho."
+        },
+        "ko": {
+          "title": "미국 캘리포니아 스노우플레이크, 연간 제품 매출 전망 62억3000만 달러로 상향",
+          "summary": "멘로파크에 있는 이 회사는 분기 전체 매출이 전년 동기보다 43% 늘어난 뒤 2027회계연도 전망을 높였다.",
+          "body": "로이터에 따르면 스노우플레이크는 2027회계연도 제품 매출 전망을 기존 60억7000만 미국 달러에서 62억3000만 달러로 올렸다. 회사는 12월 2일 캘리포니아주 멘로파크에서 실적을 발표했다. 제품 매출은 고객이 회사의 데이터 플랫폼을 얼마나 사용하는지에 따라 달라진다.\n\n회사 발표에 따르면 10월 31일 마감한 분기의 전체 매출은 17억4000만 달러로 전년 동기보다 43% 증가했다. 자료 사진은 회사의 영업 활동을 보여 주는 스노우플레이크 전시 부스다.",
+          "photoAlt": "스노우플레이크 이름이 적힌 파란색 전시 부스 앞의 방문객들.",
+          "photoCaption": "2023년 6월 14일 촬영한 자료 사진. 스노우플레이크 부스에서 방문객들이 대화하고 있다. 촬영 Raysonho."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "australie-excedent-commercial-marchandises-octobre-2026",
+      "title": "En Australie, l’excédent du commerce de marchandises recule à 1,54 milliard de dollars",
+      "category": "Économie",
+      "summary": "En octobre, la baisse des exportations et la hausse des importations ont réduit l’excédent australien de près de moitié par rapport à septembre.",
+      "body": "L’Australie a exporté davantage de marchandises qu’elle n’en a importé en octobre, mais l’écart s’est resserré. Selon les données corrigées des variations saisonnières publiées le 3 décembre par le Bureau australien des statistiques, l’excédent est passé de 2,78 milliards de dollars australiens en septembre à 1,54 milliard en octobre, en chiffres arrondis.\n\nLes ventes de minerais ont pesé sur les exportations, tandis que les achats de carburants et de lubrifiants ont contribué à la hausse des importations. Trading Economics relève également ces deux mouvements. Le vraquier Maria, photographié à Port Hedland, illustre le transport maritime de marchandises.",
+      "sources": [
+        {
+          "name": "Australian Bureau of Statistics",
+          "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/australia/balance-of-trade",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Maria",
+        "context": "Port Hedland",
+        "capturedOn": "2023-07-26",
+        "download": "media/maria.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulk_Carrier_Maria_in_Port_Hedland_Harbour,_2023,_03.jpg",
+        "credit": "Kgbo / Wikimedia Commons · WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Le vraquier Maria et des remorqueurs dans le port de Port Hedland.",
+        "caption": "Archive du 26 juillet 2023. Le vraquier Maria à Port Hedland, en Australie-Occidentale. Photo de Kgbo."
+      },
+      "translations": {
+        "en": {
+          "title": "Australia’s goods trade surplus narrows to A$1.54 billion",
+          "summary": "Falling exports and rising imports cut Australia’s October goods trade surplus by nearly half compared with September.",
+          "body": "Australia exported more goods than it imported in October, but the gap narrowed. Seasonally adjusted figures released on December 3 by the Australian Bureau of Statistics put the surplus at A$1.54 billion in October, down from A$2.78 billion in September, in rounded terms.\n\nOre sales weighed on exports, while purchases of fuels and lubricants contributed to the rise in imports. Trading Economics also noted both movements. The photograph of the bulk carrier Maria at Port Hedland illustrates maritime freight transport.",
+          "photoAlt": "The bulk carrier Maria and tugboats in Port Hedland harbour.",
+          "photoCaption": "Archive photo taken July 26, 2023. The bulk carrier Maria at Port Hedland in Western Australia. Photo by Kgbo."
+        },
+        "es": {
+          "title": "El superávit comercial australiano de bienes cae a 1.540 millones de dólares australianos",
+          "summary": "La caída de las exportaciones y el aumento de las importaciones redujeron en octubre el superávit australiano casi a la mitad respecto a septiembre.",
+          "body": "Australia exportó más bienes de los que importó en octubre, aunque la brecha se estrechó. Según los datos desestacionalizados publicados el 3 de diciembre por la Oficina Australiana de Estadística, el superávit pasó de 2.780 millones de dólares australianos en septiembre a 1.540 millones en octubre, en cifras redondeadas.\n\nLas ventas de minerales lastraron las exportaciones, mientras que las compras de combustibles y lubricantes contribuyeron al aumento de las importaciones. Trading Economics también señaló ambos movimientos. La imagen del granelero Maria en Port Hedland ilustra el transporte marítimo de mercancías.",
+          "photoAlt": "El granelero Maria y varios remolcadores en el puerto de Port Hedland.",
+          "photoCaption": "Foto de archivo del 26 de julio de 2023. El granelero Maria en Port Hedland, Australia Occidental. Fotografía de Kgbo."
+        },
+        "ar": {
+          "title": "فائض تجارة السلع الأسترالية يتراجع إلى 1.54 مليار دولار أسترالي",
+          "summary": "أدى انخفاض الصادرات وارتفاع الواردات في أكتوبر إلى تقلص الفائض التجاري الأسترالي في السلع بنحو النصف مقارنة بسبتمبر.",
+          "body": "صدّرت أستراليا في أكتوبر سلعاً بقيمة تفوق وارداتها، لكن الفارق تقلص. وتظهر البيانات المعدلة موسمياً التي نشرها مكتب الإحصاءات الأسترالي في 3 ديسمبر أن الفائض انخفض من نحو 2.78 مليار دولار أسترالي في سبتمبر إلى نحو 1.54 مليار في أكتوبر.\n\nوأثرت مبيعات الخامات المعدنية سلباً في الصادرات، بينما أسهمت مشتريات الوقود ومواد التشحيم في زيادة الواردات. وأشارت تريدينغ إيكونوميكس أيضاً إلى هذين الاتجاهين. وتوضح صورة ناقلة البضائع السائبة ماريا في بورت هيدلاند طبيعة النقل البحري للبضائع.",
+          "photoAlt": "ناقلة البضائع السائبة ماريا وقاطرات بحرية في ميناء بورت هيدلاند.",
+          "photoCaption": "صورة أرشيفية التقطت في 26 يوليو 2023 للناقلة ماريا في بورت هيدلاند بولاية أستراليا الغربية. تصوير Kgbo."
+        },
+        "zh-CN": {
+          "title": "澳大利亚10月货物贸易顺差降至15.4亿澳元",
+          "summary": "10月出口下降、进口上升，澳大利亚货物贸易顺差比9月缩小近一半。",
+          "body": "澳大利亚10月货物出口额仍高于进口额，但两者差距收窄。澳大利亚统计局12月3日公布的经季节性调整数据显示，按四舍五入后的数值计算，货物贸易顺差从9月的27.8亿澳元降至10月的15.4亿澳元。\n\n矿石销售拖累出口，燃料和润滑油采购则推动进口上升。Trading Economics也指出了这两项变化。配图为停靠在黑德兰港的散货船Maria号，用以展示海上货运。",
+          "photoAlt": "黑德兰港内的Maria号散货船和拖轮。",
+          "photoCaption": "资料照片摄于2023年7月26日，图为西澳大利亚州黑德兰港内的Maria号散货船。摄影：Kgbo。"
+        },
+        "ru": {
+          "title": "Профицит торговли товарами в Австралии снизился до 1,54 млрд австралийских долларов",
+          "summary": "Сокращение экспорта и рост импорта в октябре почти вдвое уменьшили профицит австралийской торговли товарами по сравнению с сентябрём.",
+          "body": "В октябре стоимость австралийского экспорта товаров по-прежнему превышала стоимость импорта, но разрыв сократился. Согласно опубликованным 3 декабря сезонно скорректированным данным Австралийского бюро статистики, профицит в округлённых цифрах снизился с 2,78 млрд австралийских долларов в сентябре до 1,54 млрд в октябре.\n\nПродажи руд потянули экспорт вниз, а закупки топлива и смазочных материалов способствовали росту импорта. Оба изменения также отметило издание Trading Economics. Фотография балкера Maria в Порт-Хедленде иллюстрирует морские грузоперевозки.",
+          "photoAlt": "Балкер Maria и буксиры в гавани Порт-Хедленда.",
+          "photoCaption": "Архивное фото от 26 июля 2023 года. Балкер Maria в Порт-Хедленде, штат Западная Австралия. Фото Kgbo."
+        },
+        "ko": {
+          "title": "호주 10월 상품 무역흑자 15억4000만 호주달러로 감소",
+          "summary": "10월 호주의 상품 무역흑자가 수출 감소와 수입 증가로 9월에 비해 거의 절반으로 줄었다.",
+          "body": "호주는 10월에도 상품 수출액이 수입액을 웃돌았지만 그 격차는 줄었다. 호주 통계청이 12월 3일 발표한 계절조정 통계를 반올림하면 상품 무역흑자는 9월 27억8000만 호주달러에서 10월 15억4000만 호주달러로 감소했다.\n\n광석 판매가 수출 감소 요인으로 작용했고 연료와 윤활유 구매는 수입 증가에 기여했다. 트레이딩 이코노믹스도 이 두 가지 흐름을 짚었다. 포트헤들랜드에서 촬영한 벌크선 마리아호 사진은 해상 화물 운송을 보여 준다.",
+          "photoAlt": "포트헤들랜드 항구에 있는 벌크선 마리아호와 예인선들.",
+          "photoCaption": "2023년 7월 26일 촬영한 자료 사진. 서호주 포트헤들랜드에 있는 벌크선 마리아호. 촬영 Kgbo."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
