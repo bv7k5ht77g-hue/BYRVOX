@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-03T05",
+  "articles": [
+    {
+      "eventKey": "floride-cap-canaveral-fenetre-mda-chorus-decembre-2026",
+      "title": "En Floride, SpaceX vise vendredi matin pour lancer les satellites radar de MDA",
+      "category": "Sciences",
+      "summary": "À Cap Canaveral, la fenêtre de lancement doit s’ouvrir le 4 décembre à 7 h 55, heure locale. Le retour du premier étage pourrait se faire entendre sur la côte.",
+      "body": "À Cap Canaveral, en Floride, SpaceX prévoit de faire décoller une Falcon 9 du complexe de lancement 40 vendredi 4 décembre. La fenêtre de 29 minutes doit s’ouvrir à 7 h 55, heure de l’Est, et se refermer à 8 h 24. Florida Today rapporte que des bangs soniques pourraient être audibles sur la côte lorsque le premier étage reviendra se poser à la base.\n\nLa charge utile comprend deux satellites de l’entreprise canadienne MDA Space. L’un utilisera un radar en bande C et l’autre en bande X pour observer la Terre de jour comme de nuit, y compris sous les nuages. Pour les habitants de la côte, l’horaire demeure provisoire. SpaceX prévoit aussi une fenêtre de secours le samedi 5 décembre.",
+      "sources": [
+        {
+          "name": "SpaceX — MDA CHORUS",
+          "url": "https://www.spacex.com/launches/mdachorus",
+          "publishedAt": "2026-11-25"
+        },
+        {
+          "name": "Florida Today — Rick Neale (via AOL)",
+          "url": "https://www.aol.com/articles/spacex-rocket-launch-bring-friday-135735000.html",
+          "publishedAt": "2026-12-02T13:57:00Z"
+        },
+        {
+          "name": "The Space Coast Wire",
+          "url": "https://spacecoastwire.com/launches/falcon-9-chorus",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Falcon 9",
+        "context": "complexe de lancement 40",
+        "capturedOn": "2026-11-29",
+        "download": "media/falcon-9.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_CRS_NG-25_Launch_(KSC-20261129-PH-SPX01_0002).jpg",
+        "credit": "SpaceX / Wikimedia Commons · WebP",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Une Falcon 9 s’élève au-dessus du complexe de lancement 40, entre les tours du pas de tir.",
+        "caption": "Archive du 29 novembre 2026. Une Falcon 9 décolle du complexe de lancement 40 de Cap Canaveral pour la mission de ravitaillement NG-25. Photo de SpaceX."
+      },
+      "translations": {
+        "en": {
+          "title": "SpaceX targets Friday morning to launch MDA’s radar satellites from Florida",
+          "summary": "At Cape Canaveral, the launch window is set to open at 7:55 a.m. local time on December 4. The returning first stage could be heard along the coast.",
+          "body": "SpaceX plans to launch a Falcon 9 from Space Launch Complex 40 at Cape Canaveral, Florida, on Friday, December 4. The 29-minute window is due to open at 7:55 a.m. Eastern time and close at 8:24 a.m. Florida Today reports that people on the coast may hear sonic booms as the first stage returns to land at the base.\n\nThe payload includes two satellites built by Canada’s MDA Space. One will use C-band radar and the other X-band radar to observe Earth by day or night, even through clouds. For coastal residents, the schedule remains tentative. SpaceX also lists a backup window on Saturday, December 5.",
+          "photoAlt": "A Falcon 9 rises between the towers at Space Launch Complex 40.",
+          "photoCaption": "File photo, November 29, 2026. A Falcon 9 lifts off from Space Launch Complex 40 at Cape Canaveral on the NG-25 resupply mission. Photo by SpaceX."
+        },
+        "es": {
+          "title": "SpaceX prevé lanzar el viernes desde Florida los satélites de radar de MDA",
+          "summary": "La ventana de lanzamiento en Cabo Cañaveral se abriría el 4 de diciembre a las 7:55, hora local. El regreso de la primera etapa podría oírse en la costa.",
+          "body": "SpaceX prevé lanzar un Falcon 9 desde el complejo de lanzamiento 40 de Cabo Cañaveral, en Florida, el viernes 4 de diciembre. La ventana de 29 minutos está prevista entre las 7:55 y las 8:24 de la mañana, hora del este. Según Florida Today, en la costa podrían oírse estampidos sónicos cuando la primera etapa regrese a la base para aterrizar.\n\nLa carga incluye dos satélites de la empresa canadiense MDA Space. Uno usará un radar de banda C y el otro uno de banda X para observar la Tierra de día y de noche, incluso a través de las nubes. Para los habitantes de la costa, el horario sigue siendo provisional. SpaceX también contempla una ventana de reserva el sábado 5 de diciembre.",
+          "photoAlt": "Un Falcon 9 asciende entre las torres del complejo de lanzamiento 40.",
+          "photoCaption": "Foto de archivo del 29 de noviembre de 2026. Un Falcon 9 despega del complejo de lanzamiento 40 de Cabo Cañaveral en la misión de reabastecimiento NG-25. Foto de SpaceX."
+        },
+        "ar": {
+          "title": "سبيس إكس تعتزم إطلاق قمري «إم دي إيه» الراداريين من فلوريدا صباح الجمعة",
+          "summary": "من المقرر أن تبدأ نافذة الإطلاق في كيب كانافيرال يوم 4 ديسمبر الساعة 7:55 صباحاً بالتوقيت المحلي. وقد يسمع سكان الساحل صوت عودة المرحلة الأولى.",
+          "body": "تعتزم سبيس إكس إطلاق صاروخ فالكون 9 من مجمّع الإطلاق 40 في كيب كانافيرال بولاية فلوريدا يوم الجمعة 4 ديسمبر. ومن المقرر أن تمتد نافذة الإطلاق 29 دقيقة، من الساعة 7:55 حتى 8:24 صباحاً بتوقيت شرق الولايات المتحدة. وأفادت صحيفة «فلوريدا توداي» بأن سكان الساحل قد يسمعون دوي اختراق حاجز الصوت عند عودة المرحلة الأولى للهبوط في القاعدة.\n\nتشمل الحمولة قمرين اصطناعيين لشركة «إم دي إيه سبيس» الكندية. سيستخدم أحدهما راداراً في النطاق C والآخر راداراً في النطاق X لرصد الأرض ليلاً ونهاراً حتى عبر السحب. ولا يزال الموعد مبدئياً بالنسبة إلى سكان الساحل. وحددت سبيس إكس نافذة احتياطية يوم السبت 5 ديسمبر.",
+          "photoAlt": "صاروخ فالكون 9 يرتفع بين أبراج مجمّع الإطلاق 40.",
+          "photoCaption": "صورة أرشيفية من 29 نوفمبر 2026، يظهر فيها صاروخ فالكون 9 لدى إقلاعه من مجمّع الإطلاق 40 في كيب كانافيرال ضمن مهمة الإمداد NG-25. تصوير سبيس إكس."
+        },
+        "zh-CN": {
+          "title": "SpaceX拟于周五上午在佛罗里达州发射MDA雷达卫星",
+          "summary": "卡纳维拉尔角的发射窗口预计于当地时间12月4日上午7时55分开启。沿海居民可能听到火箭一级返回时产生的音爆。",
+          "body": "SpaceX计划于12月4日星期五从佛罗里达州卡纳维拉尔角的40号发射场发射猎鹰9号火箭。按计划，发射窗口为美国东部时间上午7时55分至8时24分，共29分钟。据《今日佛罗里达报》报道，火箭一级返回基地着陆时，沿海居民可能听到音爆。\n\n载荷包括加拿大MDA Space公司的两颗卫星。一颗将使用C波段雷达，另一颗将使用X波段雷达，昼夜均可穿透云层观测地球。沿海居民留意的发射时间仍有可能调整。SpaceX还安排了12月5日星期六的备用发射窗口。",
+          "photoAlt": "猎鹰9号火箭从40号发射场的塔架之间升空。",
+          "photoCaption": "资料照片摄于2026年11月29日。一枚猎鹰9号火箭从卡纳维拉尔角40号发射场升空，执行NG-25补给任务。摄影：SpaceX。"
+        },
+        "ru": {
+          "title": "SpaceX планирует запустить радиолокационные спутники MDA из Флориды в пятницу утром",
+          "summary": "Стартовое окно на мысе Канаверал должно открыться 4 декабря в 7:55 по местному времени. На побережье могут услышать звуковые удары при возвращении первой ступени.",
+          "body": "SpaceX планирует запустить Falcon 9 со стартового комплекса № 40 на мысе Канаверал во Флориде в пятницу, 4 декабря. Окно продолжительностью 29 минут должно открыться в 7:55 и закрыться в 8:24 утра по времени восточного побережья США. По данным Florida Today, жители побережья могут услышать звуковые удары, когда первая ступень вернётся на базу для посадки.\n\nСреди полезной нагрузки — два спутника канадской компании MDA Space. Один будет использовать радар C-диапазона, другой — X-диапазона. Это позволит наблюдать Землю днём и ночью даже сквозь облака. Время старта, на которое ориентируются жители побережья, пока предварительное. SpaceX также предусмотрела резервное окно на субботу, 5 декабря.",
+          "photoAlt": "Falcon 9 поднимается между башнями стартового комплекса № 40.",
+          "photoCaption": "Архивный снимок от 29 ноября 2026 года. Falcon 9 стартует с комплекса № 40 на мысе Канаверал в рамках миссии снабжения NG-25. Фото SpaceX."
+        },
+        "ko": {
+          "title": "스페이스X, 금요일 오전 플로리다에서 MDA 레이더 위성 발사 추진",
+          "summary": "케이프커내버럴의 발사 가능 시간은 현지 시각 12월 4일 오전 7시 55분에 시작될 예정이다. 해안에서는 1단 로켓이 돌아올 때 나는 소리가 들릴 수 있다.",
+          "body": "스페이스X는 12월 4일 금요일 플로리다주 케이프커내버럴의 40번 발사장에서 팰컨 9을 발사할 계획이다. 발사 가능 시간은 미 동부 시각 오전 7시 55분부터 8시 24분까지 29분이다. 현지 매체 플로리다 투데이에 따르면 1단 로켓이 기지로 돌아와 착륙할 때 해안에서는 소닉붐이 들릴 수 있다.\n\n탑재체에는 캐나다 기업 MDA 스페이스의 위성 두 기가 포함된다. 한 기는 C대역, 다른 한 기는 X대역 레이더를 사용해 밤낮으로 구름을 뚫고 지구를 관측한다. 해안 주민들이 참고할 발사 시각은 아직 잠정적이다. 스페이스X는 12월 5일 토요일에도 예비 발사 시간을 확보했다.",
+          "photoAlt": "팰컨 9 로켓이 40번 발사장의 타워 사이로 솟아오른다.",
+          "photoCaption": "2026년 11월 29일 자료 사진. 팰컨 9이 NG-25 보급 임무를 위해 케이프커내버럴의 40번 발사장에서 이륙하고 있다. 사진 제공 스페이스X."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "quebec-discours-ouverture-cout-vie-decembre-2026",
+      "title": "Au Québec, Paul St-Pierre Plamondon veut abolir la TVQ sur les biens usagés",
+      "category": "Québec",
+      "summary": "Dans son discours d’ouverture, le premier ministre a aussi promis une baisse de sept cents par litre d’essence et trois semaines de vacances payées.",
+      "body": "Au Québec, Paul St-Pierre Plamondon a placé deux achats du quotidien au centre de son discours du 2 décembre à l’Assemblée nationale. Le premier ministre veut supprimer la taxe de vente du Québec sur les biens usagés et réduire de sept cents le prix du litre d’essence. Dans le Journal des débats, il présente la baisse à la pompe comme un moyen de rapprocher les prix québécois de ceux des provinces voisines, dont l’Ontario.\n\nLe chef du Parti québécois a également promis de porter à trois semaines le minimum de vacances payées. Comme le rapporte le bureau parlementaire du Journal de Québec, le chef du gouvernement minoritaire a invité les oppositions à travailler avec lui. Les mesures présentées dans le discours restent des engagements.",
+      "sources": [
+        {
+          "name": "Assemblée nationale du Québec — Journal des débats, séance du 2 décembre",
+          "url": "https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/journal-debats/20261202/450035.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Le Journal de Québec — Nicolas Lachance",
+          "url": "https://www.journaldequebec.com/2026/12/02/avant-le-referendum-paul-st-pierre-plamondon-veut-sattaquer-au-cout-de-la-vie-et-au-modele-quebecois",
+          "publishedAt": "2026-12-02T17:48:00-05:00"
+        },
+        {
+          "name": "Radio-Canada Info — Zone Info",
+          "url": "https://www.youtube.com/watch?v=KyC4gnT6qMU",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "Paul St-Pierre Plamondon",
+        "context": "Parti québécois",
+        "capturedOn": "2021-08-12",
+        "download": "media/paul-st-pierre-plamondon.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul.St-Pierre.Plamondon.jpg",
+        "credit": "UnPingouin / Wikimedia Commons · WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Paul St-Pierre Plamondon, chef du Parti québécois, en chemise foncée, à l’extérieur.",
+        "caption": "Portrait d’archive de Paul St-Pierre Plamondon, alors chef du Parti québécois, le 12 août 2021. Photo d’UnPingouin."
+      },
+      "translations": {
+        "en": {
+          "title": "Quebec premier wants to scrap the provincial sales tax on used goods",
+          "summary": "In his opening address, the premier also pledged to lower the price of gasoline by seven cents a litre and give workers at least three weeks of paid vacation.",
+          "body": "Quebec Premier Paul St-Pierre Plamondon put two everyday purchases at the centre of his December 2 address to the National Assembly. He wants to remove the Quebec sales tax from used goods and cut the price of gasoline by seven cents a litre. According to the parliamentary record, he said the cut would bring pump prices in Quebec closer to those in neighbouring provinces, including Ontario.\n\nThe Parti Québécois leader also pledged to raise the minimum paid vacation entitlement to three weeks. As the Journal de Québec’s parliamentary bureau reported, the head of the minority government invited opposition parties to work with him. The measures he outlined remain pledges.",
+          "photoAlt": "Parti Québécois leader Paul St-Pierre Plamondon outdoors in a dark shirt.",
+          "photoCaption": "File portrait of Paul St-Pierre Plamondon, then leader of the Parti Québécois, on August 12, 2021. Photo by UnPingouin."
+        },
+        "es": {
+          "title": "El primer ministro de Quebec quiere eliminar el impuesto provincial sobre las ventas de bienes usados",
+          "summary": "En su discurso de apertura también prometió rebajar la gasolina siete centavos por litro y garantizar al menos tres semanas de vacaciones pagadas.",
+          "body": "El primer ministro de Quebec, Paul St-Pierre Plamondon, centró su discurso del 2 de diciembre ante la Asamblea Nacional en dos compras cotidianas. Quiere eliminar el impuesto provincial sobre las ventas de bienes usados y rebajar siete centavos el precio del litro de gasolina. Según el diario de debates parlamentarios, explicó que la rebaja acercaría los precios en los surtidores a los de provincias vecinas como Ontario.\n\nEl líder del Parti Québécois también prometió elevar a tres semanas el mínimo de vacaciones pagadas. Según la corresponsalía parlamentaria de Le Journal de Québec, el jefe del gobierno minoritario invitó a los partidos de oposición a colaborar. Las medidas que presentó en su discurso siguen siendo compromisos.",
+          "photoAlt": "Paul St-Pierre Plamondon, líder del Parti Québécois, al aire libre con camisa oscura.",
+          "photoCaption": "Retrato de archivo de Paul St-Pierre Plamondon, entonces líder del Parti Québécois, el 12 de agosto de 2021. Foto de UnPingouin."
+        },
+        "ar": {
+          "title": "رئيس حكومة كيبيك يريد إلغاء ضريبة المبيعات الإقليمية على السلع المستعملة",
+          "summary": "تعهّد رئيس الحكومة في خطابه الافتتاحي أيضاً بخفض سعر البنزين سبعة سنتات للتر ورفع الحد الأدنى للإجازة المدفوعة إلى ثلاثة أسابيع.",
+          "body": "ركّز رئيس حكومة كيبيك بول سان بيير بلاموندون في خطابه أمام الجمعية الوطنية يوم 2 ديسمبر على سلعتين يشتريهما الناس في حياتهم اليومية. فهو يريد إلغاء ضريبة المبيعات التي تفرضها المقاطعة على السلع المستعملة وخفض سعر لتر البنزين سبعة سنتات. ووفقاً لسجل المناقشات البرلمانية، قال إن خفض سعر الوقود في المحطات سيقرّب أسعار كيبيك من مثيلاتها في المقاطعات المجاورة، ومنها أونتاريو.\n\nوتعهّد زعيم حزب كيبيك أيضاً برفع الحد الأدنى للإجازة المدفوعة إلى ثلاثة أسابيع. وذكر المكتب البرلماني لصحيفة «لو جورنال دو كيبيك» أن رئيس حكومة الأقلية دعا أحزاب المعارضة إلى العمل معه. ولا تزال الإجراءات التي عرضها في الخطاب تعهدات.",
+          "photoAlt": "بول سان بيير بلاموندون، زعيم حزب كيبيك، يرتدي قميصاً داكناً في الهواء الطلق.",
+          "photoCaption": "صورة أرشيفية لبول سان بيير بلاموندون عندما كان زعيماً لحزب كيبيك، في 12 أغسطس 2021. تصوير UnPingouin."
+        },
+        "zh-CN": {
+          "title": "魁北克省长拟取消对二手商品征收的省销售税",
+          "summary": "省长在开幕演说中还承诺，将汽油价格每升下调7加分，并把最低带薪休假延长至三周。",
+          "body": "魁北克省长保罗·圣皮埃尔·普拉蒙东在12月2日向省议会发表的演说中，谈到了两项日常开支。他希望取消对二手商品征收的魁北克省销售税，并将每升汽油的价格下调7加分。根据议会辩论记录，他表示，此举可使魁北克加油站的油价更接近安大略等邻省。\n\n这位魁北克人党领袖还承诺，将最低带薪休假延长至三周。据《魁北克日报》驻议会记者报道，这位领导少数政府的省长邀请反对党与他合作。演说中提出的措施目前仍是承诺。",
+          "photoAlt": "魁北克人党领袖保罗·圣皮埃尔·普拉蒙东身着深色衬衫，站在户外。",
+          "photoCaption": "资料照片摄于2021年8月12日，图为时任魁北克人党领袖保罗·圣皮埃尔·普拉蒙东。摄影：UnPingouin。"
+        },
+        "ru": {
+          "title": "Премьер Квебека хочет отменить провинциальный налог с продаж подержанных товаров",
+          "summary": "В речи на открытии сессии премьер также пообещал снизить цену бензина на семь центов за литр и увеличить минимальный оплачиваемый отпуск до трёх недель.",
+          "body": "Премьер Квебека Поль Сен-Пьер Пламондон в выступлении перед Национальным собранием 2 декабря выделил две статьи повседневных расходов. Он намерен отменить квебекский налог с продаж подержанных товаров и снизить цену бензина на семь центов за литр. Как следует из парламентской стенограммы, он объяснил, что снижение приблизит цены на заправках Квебека к ценам в соседних провинциях, в том числе в Онтарио.\n\nЛидер Квебекской партии также пообещал увеличить минимальный оплачиваемый отпуск до трёх недель. Как сообщило парламентское бюро издания Le Journal de Québec, глава правительства меньшинства пригласил оппозиционные партии к сотрудничеству. Озвученные меры пока остаются обещаниями.",
+          "photoAlt": "Лидер Квебекской партии Поль Сен-Пьер Пламондон в тёмной рубашке на открытом воздухе.",
+          "photoCaption": "Архивный портрет Поля Сен-Пьера Пламондона, на тот момент лидера Квебекской партии, 12 августа 2021 года. Фото UnPingouin."
+        },
+        "ko": {
+          "title": "퀘벡주 총리, 중고품에 부과하는 주 판매세 폐지 추진",
+          "summary": "주 총리는 개회 연설에서 휘발유 가격을 리터당 7센트 낮추고 최소 유급휴가를 3주로 늘리겠다고 약속했다.",
+          "body": "폴 생피에르 플라몽동 퀘벡주 총리는 12월 2일 주의회 연설에서 두 가지 일상적인 지출에 초점을 맞췄다. 그는 중고품에 부과하는 퀘벡주 판매세를 없애고 휘발유 가격을 리터당 7센트 낮추겠다고 밝혔다. 주의회 회의록에 따르면 그는 이를 통해 퀘벡의 주유소 가격을 온타리오 등 이웃 주와 비슷한 수준으로 맞출 수 있다고 설명했다.\n\n퀘벡당 대표인 그는 최소 유급휴가를 3주로 늘리겠다고도 약속했다. 르 주르날 드 퀘벡의 의회 취재진에 따르면 소수 정부를 이끄는 그는 야당에 협력을 요청했다. 연설에서 제시한 조치는 아직 공약 단계다.",
+          "photoAlt": "짙은 색 셔츠를 입고 야외에 서 있는 폴 생피에르 플라몽동 퀘벡당 대표.",
+          "photoCaption": "2021년 8월 12일 당시 퀘벡당 대표였던 폴 생피에르 플라몽동의 자료 사진. 촬영 UnPingouin."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
