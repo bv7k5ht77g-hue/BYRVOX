@@ -1,0 +1,309 @@
+{
+  "hour": "2026-12-03T21",
+  "articles": [
+    {
+      "eventKey": "senat-etats-unis-huang-nvidia-controles-exportations-decembre-2026",
+      "title": "Au Sénat américain, Jensen Huang défend le suivi des exportations de Nvidia",
+      "category": "États-Unis",
+      "summary": "À Washington, les sénateurs ont interrogé le dirigeant sur le parcours de ses puces après leur vente et sur les vérifications effectuées auprès de la société Megaspeed.",
+      "body": "Le 3 décembre, la commission bancaire du Sénat américain a entendu en séance publique Jensen Huang, dirigeant de Nvidia, sur le contrôle des exportations de puces d’intelligence artificielle. Dans sa déclaration écrite, il affirme que son entreprise n’a vendu aucune puce soumise à restriction à un client qu’elle pensait susceptible de la détourner vers la Chine.\n\nLa difficulté porte notamment sur les reventes. Selon l’Associated Press, Huang a déclaré aux sénateurs que Nvidia examinait la possibilité d’un détournement par Megaspeed ou ses sociétés affiliées. Il a dit que l’entreprise n’avait trouvé aucune preuve que Megaspeed avait introduit ces puces en Chine en contrebande.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Commission bancaire du Sénat américain",
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Jensen Huang",
+        "context": "Nvidia",
+        "capturedOn": "2026-12-02",
+        "download": "media/huang.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_NVIDIA_GTC_in_Washington%2C_DC._On_2_December_2026_4.jpg",
+        "credit": "Cjantsch / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Jensen Huang debout parmi les intervenants sur une scène portant le logo de Nvidia.",
+        "caption": "Archive du 2 décembre 2026. Jensen Huang à la conférence Nvidia GTC à Washington, la veille de l’audition. Photo de Cjantsch."
+      },
+      "translations": {
+        "en": {
+          "title": "Jensen Huang defends Nvidia’s export checks before the US Senate",
+          "summary": "In Washington, senators questioned the executive about where chips went after sale and the checks Nvidia carried out on Megaspeed.",
+          "body": "On December 3 the US Senate Banking Committee heard public testimony from Nvidia chief Jensen Huang on export controls for artificial intelligence chips. In his written statement, he said the company had sold no restricted chips to a customer it believed might divert them to China.\n\nResales are a particular challenge. According to the Associated Press, Huang told senators that Nvidia was looking into possible diversion by Megaspeed or its affiliates. He said the company had found no proof that Megaspeed had smuggled the chips into China.",
+          "photoAlt": "Jensen Huang stands among panellists on a stage bearing Nvidia’s logo.",
+          "photoCaption": "Archive photo, December 2, 2026. Jensen Huang at Nvidia GTC in Washington the day before the hearing. Photo by Cjantsch."
+        },
+        "es": {
+          "title": "Jensen Huang defiende los controles de exportación de Nvidia ante el Senado estadounidense",
+          "summary": "En Washington, los senadores preguntaron al directivo por el destino de los chips tras la venta y las comprobaciones realizadas sobre Megaspeed.",
+          "body": "El 3 de diciembre, el Comité Bancario del Senado estadounidense escuchó en sesión pública al director de Nvidia, Jensen Huang, sobre los controles de exportación de chips de inteligencia artificial. En su declaración escrita sostuvo que la empresa no había vendido chips restringidos a ningún cliente del que sospechara que pudiera desviarlos a China.\n\nLas reventas son una dificultad particular. Según Associated Press, Huang dijo a los senadores que Nvidia investigaba un posible desvío por parte de Megaspeed o sus filiales. Afirmó que la empresa no había encontrado pruebas de que Megaspeed hubiera introducido esos chips de contrabando en China.",
+          "photoAlt": "Jensen Huang de pie entre los participantes en un escenario con el logotipo de Nvidia.",
+          "photoCaption": "Archivo del 2 de diciembre de 2026. Jensen Huang en la conferencia Nvidia GTC en Washington la víspera de la audiencia. Foto de Cjantsch."
+        },
+        "ar": {
+          "title": "جنسن هوانغ يدافع أمام مجلس الشيوخ الأميركي عن آليات إنفيديا لمراقبة الصادرات",
+          "summary": "استفسر أعضاء المجلس في واشنطن عن وجهة الرقائق بعد بيعها وعن عمليات التحقق التي أجرتها الشركة بشأن ميغاسبيد.",
+          "body": "استمعت اللجنة المصرفية بمجلس الشيوخ الأميركي في جلسة علنية يوم 3 ديسمبر إلى جنسن هوانغ، رئيس إنفيديا، بشأن ضوابط تصدير رقائق الذكاء الاصطناعي. وقال في إفادته المكتوبة إن الشركة لم تبع أي رقائق خاضعة للقيود لعميل اعتقدت أنه قد يحوّل مسارها إلى الصين.\n\nوتشكل إعادة البيع تحدياً خاصاً. وبحسب وكالة أسوشيتد برس، قال هوانغ لأعضاء المجلس إن إنفيديا تبحث احتمال تحويل مسار الرقائق على يد ميغاسبيد أو شركات تابعة لها. وأضاف أن الشركة لم تجد دليلاً على أن ميغاسبيد هرّبت هذه الرقائق إلى الصين.",
+          "photoAlt": "جنسن هوانغ يقف بين المتحدثين على منصة تحمل شعار إنفيديا.",
+          "photoCaption": "صورة أرشيفية من 2 ديسمبر 2026. جنسن هوانغ في مؤتمر إنفيديا GTC بواشنطن عشية الجلسة. تصوير Cjantsch."
+        },
+        "zh-CN": {
+          "title": "黄仁勋在美国参议院为英伟达的出口核查措施作辩护",
+          "summary": "参议员在华盛顿询问这位企业负责人芯片售出后的流向，以及英伟达对Megaspeed所做的核查。",
+          "body": "12月3日，美国参议院银行委员会就人工智能芯片出口管制举行公开听证会，听取了英伟达负责人黄仁勋的证词。他在书面陈述中表示，英伟达没有向任何它认为可能将芯片转运至中国的客户出售受限制芯片。\n\n芯片转售是核查难点之一。据美联社报道，黄仁勋告诉参议员，英伟达正在调查Megaspeed或其关联公司是否转运了芯片。他说，公司尚未发现Megaspeed将这些芯片走私至中国的证据。",
+          "photoAlt": "黄仁勋站在印有英伟达标志的舞台上，身旁是其他讨论嘉宾。",
+          "photoCaption": "资料照片，摄于2026年12月2日。听证会前一天，黄仁勋在华盛顿出席英伟达GTC大会。摄影：Cjantsch。"
+        },
+        "ru": {
+          "title": "Дженсен Хуанг выступил в Сенате США в защиту экспортных проверок Nvidia",
+          "summary": "В Вашингтоне сенаторы спросили руководителя о судьбе чипов после продажи и о проверках компании Megaspeed.",
+          "body": "3 декабря банковский комитет Сената США на открытом заседании заслушал главу Nvidia Дженсена Хуанга по вопросу контроля за экспортом чипов для искусственного интеллекта. В письменных показаниях он заявил, что компания не продавала подпадающие под ограничения чипы клиентам, которых подозревала в возможном перенаправлении поставок в Китай.\n\nОсобую трудность представляет перепродажа. По сообщению Associated Press, Хуанг сказал сенаторам, что Nvidia изучает возможность такого перенаправления со стороны Megaspeed или связанных с ней компаний. По его словам, Nvidia не нашла доказательств того, что Megaspeed ввезла эти чипы в Китай контрабандой.",
+          "photoAlt": "Дженсен Хуанг стоит среди участников дискуссии на сцене с логотипом Nvidia.",
+          "photoCaption": "Архивный снимок от 2 декабря 2026 года. Дженсен Хуанг на конференции Nvidia GTC в Вашингтоне накануне слушаний. Фото Cjantsch."
+        },
+        "ko": {
+          "title": "젠슨 황, 미국 상원에서 엔비디아의 수출 점검 절차 설명",
+          "summary": "워싱턴에서 상원의원들은 판매 이후 반도체의 이동 경로와 메가스피드에 대한 점검 내용을 물었다.",
+          "body": "미국 상원 은행위원회는 12월 3일 인공지능 반도체 수출 통제를 주제로 공개 청문회를 열고 젠슨 황 엔비디아 최고경영자의 증언을 들었다. 황은 서면 증언에서 중국으로 반도체를 우회 공급할 가능성이 있다고 회사가 판단한 고객에게 규제 대상 반도체를 판매한 적이 없다고 밝혔다.\n\n특히 재판매 과정이 점검의 난점이다. AP통신에 따르면 황은 엔비디아가 메가스피드나 그 관계사의 우회 공급 가능성을 조사하고 있다고 의원들에게 말했다. 그는 메가스피드가 해당 반도체를 중국으로 밀수했다는 증거는 발견하지 못했다고 밝혔다.",
+          "photoAlt": "엔비디아 로고가 있는 무대에서 토론자들 사이에 서 있는 젠슨 황.",
+          "photoCaption": "2026년 12월 2일 자료 사진. 청문회 전날 워싱턴에서 열린 엔비디아 GTC 행사에 참석한 젠슨 황. 사진 Cjantsch."
+        }
+      }
+    },
+    {
+      "eventKey": "ontario-toronto-cibc-benefice-dividende-decembre-2026",
+      "title": "À Toronto, la Banque CIBC porte son dividende trimestriel à 1,27 dollar",
+      "category": "Économie",
+      "summary": "La banque canadienne ajoute 20 cents à son dividende par action ordinaire après un trimestre où ses revenus ont progressé de 8 % sur un an.",
+      "body": "À Toronto, en Ontario, la Banque CIBC a annoncé le 3 décembre qu’elle verserait 1,27 dollar canadien par action ordinaire pour le trimestre qui se termine le 31 janvier 2027, contre 1,07 dollar auparavant. La banque a présenté cette hausse en même temps que les comptes de son exercice clos le 31 octobre. Ses bureaux torontois se trouvent notamment au CIBC Square.\n\nAu quatrième trimestre, les revenus ont atteint 8,18 milliards de dollars canadiens, contre 7,58 milliards un an plus tôt. Le bénéfice dilué publié est passé de 2,20 à 2,41 dollars par action. Selon les comptes de CIBC, également examinés par Investing.com, le bénéfice net de l’exercice entier est passé de 8,5 à 10,3 milliards de dollars.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Banque CIBC",
+          "url": "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q426newsrelease-en.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://ca.investing.com/news/stock-market-news/cibc-fourthquarter-adjusted-eps-beats-estimates-revenue-misses-93CH-4992742",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "CIBC Square",
+        "context": "Toronto",
+        "capturedOn": "2026-06-20",
+        "download": "media/cibc.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIBC_Square_in_Toronto%2C_June_20_2026_(01).jpg",
+        "credit": "Dillan Payne / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Tour vitrée de CIBC Square vue depuis la rue Harbour à Toronto.",
+        "caption": "Archive du 20 juin 2026. CIBC Square, au centre-ville de Toronto, vu depuis la rue Harbour. Photo de Dillan Payne."
+      },
+      "translations": {
+        "en": {
+          "title": "Toronto-based CIBC raises its quarterly dividend to C$1.27",
+          "summary": "The Canadian bank is adding 20 cents to its dividend per common share after a quarter in which revenue rose 8% year over year.",
+          "body": "In Toronto, Ontario, CIBC announced on December 3 that it would pay C$1.27 per common share for the quarter ending January 31, 2027, up from C$1.07. The bank announced the increase alongside results for its fiscal year ended October 31. Its Toronto offices include premises at CIBC Square.\n\nFourth-quarter revenue reached C$8.18 billion, compared with C$7.58 billion a year earlier. Reported diluted earnings rose from C$2.20 to C$2.41 per share. According to CIBC’s accounts, also reviewed by Investing.com, full-year net income rose from C$8.5 billion to C$10.3 billion.",
+          "photoAlt": "A glass tower at CIBC Square seen from Harbour Street in Toronto.",
+          "photoCaption": "Archive photo, June 20, 2026. CIBC Square in downtown Toronto seen from Harbour Street. Photo by Dillan Payne."
+        },
+        "es": {
+          "title": "En Toronto, CIBC eleva su dividendo trimestral a 1,27 dólares canadienses",
+          "summary": "El banco canadiense añade 20 centavos al dividendo por acción ordinaria tras un trimestre en el que sus ingresos crecieron un 8 % interanual.",
+          "body": "En Toronto, Ontario, CIBC anunció el 3 de diciembre que pagará 1,27 dólares canadienses por acción ordinaria para el trimestre que termina el 31 de enero de 2027, frente a los 1,07 anteriores. El banco comunicó el aumento junto con los resultados del ejercicio cerrado el 31 de octubre. Parte de sus oficinas en Toronto se encuentra en CIBC Square.\n\nLos ingresos del cuarto trimestre alcanzaron los 8.180 millones de dólares canadienses, frente a los 7.580 millones de un año antes. El beneficio diluido declarado subió de 2,20 a 2,41 dólares por acción. Según las cuentas de CIBC, examinadas también por Investing.com, el beneficio neto anual pasó de 8.500 a 10.300 millones de dólares canadienses.",
+          "photoAlt": "Torre acristalada de CIBC Square vista desde Harbour Street en Toronto.",
+          "photoCaption": "Archivo del 20 de junio de 2026. CIBC Square en el centro de Toronto, visto desde Harbour Street. Foto de Dillan Payne."
+        },
+        "ar": {
+          "title": "بنك CIBC في تورونتو يرفع توزيعاته الفصلية إلى 1.27 دولار كندي للسهم",
+          "summary": "زاد البنك الكندي توزيعاته بمقدار 20 سنتاً للسهم العادي بعد فصل ارتفعت فيه إيراداته 8% على أساس سنوي.",
+          "body": "أعلن بنك CIBC في تورونتو بأونتاريو في 3 ديسمبر أنه سيدفع 1.27 دولار كندي للسهم العادي عن الفصل المنتهي في 31 يناير 2027، مقارنة بـ1.07 دولار سابقاً. وأعلن البنك الزيادة مع نتائج سنته المالية المنتهية في 31 أكتوبر. ويضم مجمع CIBC Square بعض مكاتبه في تورونتو.\n\nبلغت إيرادات الفصل الرابع 8.18 مليار دولار كندي، مقابل 7.58 مليار قبل عام. وارتفعت ربحية السهم المخففة المعلنة من 2.20 إلى 2.41 دولار. وبحسب حسابات البنك التي تناولها أيضاً موقع Investing.com، ارتفع صافي الربح السنوي من 8.5 إلى 10.3 مليار دولار كندي.",
+          "photoAlt": "برج زجاجي في مجمع CIBC Square كما يُرى من شارع هاربر في تورونتو.",
+          "photoCaption": "صورة أرشيفية من 20 يونيو 2026. مجمع CIBC Square في وسط تورونتو من شارع هاربر. تصوير ديلان باين."
+        },
+        "zh-CN": {
+          "title": "加拿大帝国商业银行在多伦多宣布将季度股息提高至每股1.27加元",
+          "summary": "继季度营收同比增长8%之后，这家加拿大银行将每股普通股股息提高了20加分。",
+          "body": "12月3日，加拿大帝国商业银行（CIBC）在安大略省多伦多宣布，截至2027年1月31日的季度将派发每股普通股1.27加元股息，此前为1.07加元。银行在公布截至10月31日的全年业绩时宣布了这一调整。其在多伦多的办公地点包括CIBC Square。\n\n第四季度营收为81.8亿加元，上年同期为75.8亿加元。公布的摊薄每股收益由2.20加元升至2.41加元。根据银行财报及Investing.com的报道，全年净利润从85亿加元增至103亿加元。",
+          "photoAlt": "从多伦多港湾街望向CIBC Square的一座玻璃幕墙大厦。",
+          "photoCaption": "资料照片，摄于2026年6月20日。从港湾街望向多伦多市中心的CIBC Square。摄影：Dillan Payne。"
+        },
+        "ru": {
+          "title": "Канадский банк CIBC повысил квартальный дивиденд до 1,27 канадского доллара",
+          "summary": "Банк увеличил дивиденд на обыкновенную акцию на 20 центов после квартала, за который выручка выросла на 8% в годовом выражении.",
+          "body": "3 декабря в Торонто, провинция Онтарио, CIBC объявил, что за квартал, заканчивающийся 31 января 2027 года, выплатит 1,27 канадского доллара на обыкновенную акцию вместо прежних 1,07. Банк сообщил о повышении вместе с результатами финансового года, завершившегося 31 октября. Часть его офисов в Торонто находится в комплексе CIBC Square.\n\nВ четвёртом квартале выручка достигла 8,18 млрд канадских долларов против 7,58 млрд годом ранее. Разводнённая прибыль на акцию по отчётности выросла с 2,20 до 2,41 доллара. Согласно отчётности CIBC, которую также анализировал Investing.com, годовая чистая прибыль выросла с 8,5 до 10,3 млрд канадских долларов.",
+          "photoAlt": "Вид с Харбор-стрит на стеклянную башню комплекса CIBC Square в Торонто.",
+          "photoCaption": "Архивный снимок от 20 июня 2026 года. Комплекс CIBC Square в центре Торонто, вид с Харбор-стрит. Фото Диллана Пейна."
+        },
+        "ko": {
+          "title": "토론토 CIBC, 분기 배당금 주당 1.27캐나다달러로 인상",
+          "summary": "분기 매출이 전년 동기보다 8% 증가한 캐나다 은행 CIBC가 보통주 배당금을 주당 20센트 올렸다.",
+          "body": "CIBC는 12월 3일 온타리오주 토론토에서 2027년 1월 31일 끝나는 분기의 보통주 배당금을 종전 1.07캐나다달러에서 1.27캐나다달러로 올린다고 발표했다. 은행은 10월 31일 마감한 회계연도 실적과 함께 인상안을 공개했다. 토론토 사무실 일부는 CIBC 스퀘어에 있다.\n\n4분기 매출은 전년 동기 75억 8천만 캐나다달러에서 81억 8천만 캐나다달러로 늘었다. 공시 희석주당이익은 2.20달러에서 2.41달러로 올랐다. 인베스팅닷컴도 분석한 CIBC 재무제표에 따르면 연간 순이익은 85억 캐나다달러에서 103억 캐나다달러로 증가했다.",
+          "photoAlt": "토론토 하버 스트리트에서 바라본 CIBC 스퀘어의 유리 외벽 건물.",
+          "photoCaption": "2026년 6월 20일 자료 사진. 하버 스트리트에서 바라본 토론토 도심 CIBC 스퀘어. 사진 딜런 페인."
+        }
+      }
+    },
+    {
+      "eventKey": "japon-adjudication-titres-dix-ans-decembre-2026",
+      "title": "Au Japon, les offres représentent 3,30 fois le montant retenu à l’adjudication à dix ans",
+      "category": "Économie",
+      "summary": "À Tokyo, le ministère des Finances a retenu près de 2 000 milliards de yens d’offres concurrentielles. Le nouveau titre porte un coupon annuel de 2,8 %.",
+      "body": "Le ministère des Finances du Japon a publié le 3 décembre à Tokyo les résultats de l’adjudication de sa 385e émission d’obligations à dix ans. Les offres concurrentielles ont totalisé 6 606 milliards de yens. Le ministère en a retenu 1 999,8 milliards, soit environ un yen accepté pour 3,30 yens proposés.\n\nCe rapport était de 3,21 lors de l’adjudication précédente, selon MINKABU Press. Le coupon annuel est passé de 3,1 % pour l’émission précédente à 2,8 % pour celle-ci. Le prix moyen accepté, 100,16 yens pour 100 yens de valeur nominale, correspond à un rendement de 2,779 %, précise le ministère.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Ministère des Finances du Japon",
+          "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "MINKABU Press via Livedoor",
+          "url": "https://news.livedoor.com/article/detail/32969116/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "ministère des Finances du Japon",
+        "context": "Tokyo",
+        "capturedOn": "2025-10-07",
+        "download": "media/tokyo.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_Building%2C_Tokyo_-_Oct_7%2C_2025.jpg",
+        "credit": "Nori Norisa / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Façade du ministère des Finances du Japon à Tokyo, avec des arbres en bord de rue.",
+        "caption": "Archive du 7 octobre 2025. Le ministère des Finances du Japon dans le quartier de Kasumigaseki à Tokyo. Photo de Nori Norisa."
+      },
+      "translations": {
+        "en": {
+          "title": "Bids reach 3.30 times the amount accepted at Japan’s ten-year bond auction",
+          "summary": "In Tokyo the finance ministry accepted nearly 2 trillion yen in competitive bids. The new bond carries an annual coupon of 2.8%.",
+          "body": "Japan’s Ministry of Finance published the results of the auction of its 385th ten-year government bond issue in Tokyo on December 3. Competitive bids totalled 6.606 trillion yen. The ministry accepted 1.9998 trillion yen, or about one yen for every 3.30 yen bid.\n\nThe ratio was 3.21 at the previous auction, according to MINKABU Press. The annual coupon fell from 3.1% on the preceding issue to 2.8% on this one. The average accepted price of 100.16 yen per 100 yen of face value corresponded to a yield of 2.779%, the ministry said.",
+          "photoAlt": "Street-side trees and the façade of Japan’s Ministry of Finance in Tokyo.",
+          "photoCaption": "Archive photo, October 7, 2025. Japan’s Ministry of Finance in Tokyo’s Kasumigaseki district. Photo by Nori Norisa."
+        },
+        "es": {
+          "title": "Las ofertas multiplican por 3,30 el importe aceptado en la subasta japonesa a diez años",
+          "summary": "En Tokio, el Ministerio de Finanzas aceptó cerca de dos billones de yenes en pujas competitivas. El nuevo título tiene un cupón anual del 2,8 %.",
+          "body": "El Ministerio de Finanzas de Japón publicó el 3 de diciembre en Tokio los resultados de la subasta de su emisión número 385 de bonos a diez años. Las pujas competitivas sumaron 6,606 billones de yenes. El ministerio aceptó 1,9998 billones, aproximadamente un yen por cada 3,30 ofrecidos.\n\nLa relación fue de 3,21 en la subasta anterior, según MINKABU Press. El cupón anual bajó del 3,1 % de la emisión anterior al 2,8 % de la actual. Según el ministerio, el precio medio aceptado de 100,16 yenes por cada 100 de valor nominal corresponde a un rendimiento del 2,779 %.",
+          "photoAlt": "Fachada del Ministerio de Finanzas de Japón en Tokio y árboles junto a la calle.",
+          "photoCaption": "Archivo del 7 de octubre de 2025. Ministerio de Finanzas de Japón en el barrio de Kasumigaseki, Tokio. Foto de Nori Norisa."
+        },
+        "ar": {
+          "title": "العروض تبلغ 3.30 أمثال المبلغ المقبول في مزاد السندات اليابانية لأجل عشر سنوات",
+          "summary": "قبلت وزارة المالية في طوكيو عروضاً تنافسية بنحو تريليوني ين. ويحمل السند الجديد قسيمة سنوية قدرها 2.8%.",
+          "body": "نشرت وزارة المالية اليابانية في طوكيو يوم 3 ديسمبر نتائج مزاد الإصدار رقم 385 من سندات الحكومة لأجل عشر سنوات. وبلغت العروض التنافسية 6.606 تريليون ين. وقبلت الوزارة منها 1.9998 تريليون ين، أي نحو ين واحد مقابل كل 3.30 ين معروضة.\n\nكانت النسبة 3.21 في المزاد السابق وفقاً لوكالة مينكابو برس. وانخفضت القسيمة السنوية من 3.1% للإصدار السابق إلى 2.8% لهذا الإصدار. وقالت الوزارة إن متوسط السعر المقبول، وهو 100.16 ين لكل 100 ين من القيمة الاسمية، يعادل عائداً قدره 2.779%.",
+          "photoAlt": "واجهة وزارة المالية اليابانية في طوكيو وأشجار على جانب الشارع.",
+          "photoCaption": "صورة أرشيفية من 7 أكتوبر 2025. وزارة المالية اليابانية في حي كاسوميغاسيكي بطوكيو. تصوير نوري نوريسا."
+        },
+        "zh-CN": {
+          "title": "日本十年期国债拍卖投标额为中标额的3.30倍",
+          "summary": "日本财务省在东京接受了近2万亿日元的竞争性投标。新债年票面利率为2.8%。",
+          "body": "12月3日，日本财务省在东京公布了第385期十年期国债的拍卖结果。竞争性投标总额达6.606万亿日元，其中1.9998万亿日元中标，相当于每投标3.30日元就有约1日元获接受。\n\n据MINKABU Press报道，上次拍卖的投标倍数为3.21倍。本期年票面利率为2.8%，低于上期的3.1%。财务省表示，每100日元面值的平均中标价格为100.16日元，对应收益率为2.779%。",
+          "photoAlt": "东京日本财务省大楼的外墙和路旁树木。",
+          "photoCaption": "资料照片，摄于2025年10月7日。日本财务省位于东京霞关。摄影：Nori Norisa。"
+        },
+        "ru": {
+          "title": "Спрос на десятилетние облигации Японии в 3,30 раза превысил объём принятых заявок",
+          "summary": "В Токио министерство финансов приняло конкурентные заявки почти на 2 трлн иен. Годовой купон нового выпуска составляет 2,8%.",
+          "body": "3 декабря в Токио министерство финансов Японии опубликовало результаты аукциона по 385-му выпуску десятилетних гособлигаций. Объём конкурентных заявок составил 6,606 трлн иен. Ведомство приняло заявки на 1,9998 трлн иен — примерно на одну иену из каждых предложенных 3,30.\n\nНа предыдущем аукционе это соотношение составляло 3,21, сообщает MINKABU Press. Годовой купон снизился с 3,1% по предыдущему выпуску до 2,8% по нынешнему. По данным министерства, средняя цена принятых заявок составила 100,16 иены на 100 иен номинала, что соответствует доходности 2,779%.",
+          "photoAlt": "Фасад министерства финансов Японии в Токио и деревья вдоль улицы.",
+          "photoCaption": "Архивный снимок от 7 октября 2025 года. Министерство финансов Японии в токийском районе Касумигасэки. Фото Нори Норисы."
+        },
+        "ko": {
+          "title": "일본 10년물 국채 입찰, 응찰액이 낙찰액의 3.30배",
+          "summary": "도쿄에서 일본 재무성이 경쟁 입찰을 통해 약 2조 엔어치를 낙찰했다. 신규 국채의 연 표면금리는 2.8%다.",
+          "body": "일본 재무성은 12월 3일 도쿄에서 제385회 10년 만기 국채 입찰 결과를 발표했다. 경쟁 입찰에 총 6조 6,060억 엔이 들어왔고 이 가운데 1조 9,998억 엔이 낙찰됐다. 3.30엔의 응찰액당 약 1엔이 받아들여진 셈이다.\n\n민카부 프레스에 따르면 직전 입찰의 응찰률은 3.21배였다. 연 표면금리는 직전 발행분의 3.1%에서 이번에 2.8%로 낮아졌다. 재무성은 액면 100엔당 평균 낙찰가가 100.16엔이며 이에 해당하는 수익률은 2.779%라고 밝혔다.",
+          "photoAlt": "도쿄의 일본 재무성 건물 외벽과 도로변의 나무들.",
+          "photoCaption": "2025년 10월 7일 자료 사진. 도쿄 가스미가세키에 있는 일본 재무성. 사진 노리 노리사."
+        }
+      }
+    },
+    {
+      "eventKey": "texas-houston-bush-intercontinental-orages-retards-decembre-2026",
+      "title": "Au Texas, des orages ont retardé les arrivées à l’aéroport de Houston",
+      "category": "États-Unis",
+      "summary": "À l’aéroport George Bush Intercontinental, les contrôleurs ont placé des avions en attente jeudi matin. Les retards atteignaient environ une demi-heure à la mi-journée, selon le Houston Chronicle.",
+      "body": "Le 3 décembre au matin, les orages ont perturbé les arrivées à l’aéroport George Bush Intercontinental de Houston, au Texas. Dans son bulletin de 9 h, heure locale, l’Administration fédérale de l’aviation (FAA) signalait des mises en attente sur toutes les voies d’arrivée et indiquait avoir déjà adapté certains itinéraires.\n\nÀ la mi-journée, le Houston Chronicle faisait état d’environ 30 minutes de retard d’après la FAA. Il s’agit d’un relevé ponctuel. Le bulletin du matin envisageait aussi la possibilité de retenir au sol des vols à destination de Houston si la météo l’exigeait. Il ne faisait pas état d’une suspension générale des arrivées.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Federal Aviation Administration",
+          "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=36&adv_date=12032026&facId=DCC&title=ATCSCC%20ADVZY%20036%20DCC%2012/03/2026%20OPERATIONS%20PLAN",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-texas/trending/article/weather-iah-delays-flights-22562788.php",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "George Bush Intercontinental",
+        "context": "Houston",
+        "capturedOn": "2026-09-28",
+        "download": "media/houston.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_operaciones_y_torre_del_control_del_IAH.jpg",
+        "credit": "Oficial K / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Avion à une porte de l’aéroport George Bush Intercontinental de Houston, avec la tour de contrôle à l’arrière-plan.",
+        "caption": "Archive du 28 septembre 2026. Aire de stationnement et tour de contrôle de l’aéroport George Bush Intercontinental de Houston. Photo d’Oficial K."
+      },
+      "translations": {
+        "en": {
+          "title": "Thunderstorms delayed arrivals at Houston’s Bush Intercontinental Airport",
+          "summary": "Controllers held arriving aircraft on Thursday morning. Flights were running about half an hour late around midday, according to the Houston Chronicle.",
+          "body": "On the morning of December 3, thunderstorms disrupted arrivals at George Bush Intercontinental Airport in Houston, Texas. In its 9 a.m. local time bulletin, the Federal Aviation Administration (FAA) reported holding aircraft on all arrival approaches and said some routes had already been adjusted.\n\nAround midday, the Houston Chronicle reported delays of about 30 minutes, citing the FAA. That figure was a snapshot. The morning bulletin also raised the possibility of holding Houston-bound flights on the ground if the weather required it. It did not report a general suspension of arrivals.",
+          "photoAlt": "Aircraft at a gate at George Bush Intercontinental Airport in Houston, with the control tower in the background.",
+          "photoCaption": "Archive photo, September 28, 2026. Apron and control tower at George Bush Intercontinental Airport in Houston. Photo by Oficial K."
+        },
+        "es": {
+          "title": "Las tormentas retrasaron las llegadas al aeropuerto de Houston, Texas",
+          "summary": "En el aeropuerto George Bush Intercontinental, los controladores pusieron aviones en espera el jueves por la mañana. Hacia el mediodía, los retrasos rondaban la media hora, según el Houston Chronicle.",
+          "body": "La mañana del 3 de diciembre, las tormentas afectaron las llegadas al aeropuerto George Bush Intercontinental de Houston, Texas. En su boletín de las 9 de la mañana, hora local, la Administración Federal de Aviación (FAA) informó de esperas en todas las rutas de llegada y señaló que ya había ajustado algunos itinerarios.\n\nHacia el mediodía, el Houston Chronicle informó de unos 30 minutos de retraso, según la FAA. Esa cifra correspondía a ese momento. El boletín matutino también contemplaba mantener en tierra vuelos con destino a Houston si el tiempo lo exigía. No informó de una suspensión general de las llegadas.",
+          "photoAlt": "Avión en una puerta del aeropuerto George Bush Intercontinental de Houston, con la torre de control al fondo.",
+          "photoCaption": "Archivo del 28 de septiembre de 2026. Plataforma y torre de control del aeropuerto George Bush Intercontinental de Houston. Foto de Oficial K."
+        },
+        "ar": {
+          "title": "عواصف رعدية أخّرت وصول الرحلات إلى مطار هيوستن في تكساس",
+          "summary": "وجّه المراقبون طائرات قادمة إلى مطار جورج بوش إنتركونتيننتال إلى الانتظار صباح الخميس. ونقلت هيوستن كرونيكل أن التأخير بلغ نحو نصف ساعة قرابة الظهر.",
+          "body": "عطلت العواصف الرعدية صباح 3 ديسمبر وصول الرحلات إلى مطار جورج بوش إنتركونتيننتال في هيوستن بولاية تكساس. وأفادت إدارة الطيران الفدرالية في نشرتها عند التاسعة صباحاً بالتوقيت المحلي بأنها وضعت الطائرات في الانتظار على جميع مسارات الوصول وعدّلت بعض المسارات بالفعل.\n\nوقرابة الظهر أفادت هيوستن كرونيكل بتأخير ناهز 30 دقيقة نقلاً عن الإدارة. وهذا الرقم يعكس الوضع في ذلك الوقت. كما طرحت نشرة الصباح احتمال إبقاء رحلات متجهة إلى هيوستن على الأرض إذا اقتضى الطقس ذلك. ولم تذكر تعليقاً عاماً لوصول الرحلات.",
+          "photoAlt": "طائرة عند بوابة في مطار جورج بوش إنتركونتيننتال بهيوستن ويظهر برج المراقبة في الخلفية.",
+          "photoCaption": "صورة أرشيفية من 28 سبتمبر 2026. ساحة وقوف الطائرات وبرج المراقبة في مطار جورج بوش إنتركونتيننتال بهيوستن. تصوير Oficial K."
+        },
+        "zh-CN": {
+          "title": "雷暴导致美国得克萨斯州休斯敦机场进港航班延误",
+          "summary": "周四上午，空管人员要求飞往乔治·布什洲际机场的飞机等待。据《休斯敦纪事报》报道，中午前后航班延误约半小时。",
+          "body": "12月3日上午，雷暴影响了得克萨斯州休斯敦乔治·布什洲际机场的进港航班。美国联邦航空管理局（FAA）在当地时间上午9时发布的通报中表示，所有进场方向的飞机均需等待，部分航线已作调整。\n\n《休斯敦纪事报》中午前后援引FAA的数据称，航班延误约30分钟。这一数字反映的是当时的情况。早间通报还提到，若天气需要，可能要求部分飞往休斯敦的飞机在地面等待。通报没有宣布全面暂停进港。",
+          "photoAlt": "休斯敦乔治·布什洲际机场登机口停着一架飞机，背景中可见塔台。",
+          "photoCaption": "资料照片，摄于2026年9月28日。休斯敦乔治·布什洲际机场的停机坪和塔台。摄影：Oficial K。"
+        },
+        "ru": {
+          "title": "Грозы задержали прибытие рейсов в аэропорту Хьюстона в Техасе",
+          "summary": "Утром в четверг диспетчеры направляли самолёты в зону ожидания у аэропорта имени Джорджа Буша. К полудню задержки составляли около получаса, сообщает Houston Chronicle.",
+          "body": "Утром 3 декабря грозы нарушили прибытие рейсов в межконтинентальном аэропорту имени Джорджа Буша в Хьюстоне, штат Техас. В бюллетене на 9 часов утра по местному времени Федеральное управление гражданской авиации США (FAA) сообщило об ожидании на всех направлениях захода и об изменении ряда маршрутов.\n\nОколо полудня Houston Chronicle со ссылкой на FAA сообщила о задержках примерно на 30 минут. Это была оценка на тот момент. Утренний бюллетень также допускал, что при необходимости рейсы в Хьюстон будут задержаны на земле. О всеобщей приостановке прибытия рейсов в нём не сообщалось.",
+          "photoAlt": "Самолёт у выхода на посадку в аэропорту имени Джорджа Буша в Хьюстоне, вдали видна диспетчерская вышка.",
+          "photoCaption": "Архивный снимок от 28 сентября 2026 года. Перрон и диспетчерская вышка аэропорта имени Джорджа Буша в Хьюстоне. Фото Oficial K."
+        },
+        "ko": {
+          "title": "미 텍사스주 휴스턴 공항, 뇌우로 도착 항공편 지연",
+          "summary": "목요일 오전 조지 부시 인터콘티넨털 공항 관제사들은 도착 항공기에 대기를 지시했다. 정오 무렵 지연 시간은 약 30분이었다고 휴스턴 크로니클이 전했다.",
+          "body": "12월 3일 오전 뇌우로 텍사스주 휴스턴 조지 부시 인터콘티넨털 공항의 도착 항공편 운항에 차질이 생겼다. 미 연방항공청(FAA)은 현지 시각 오전 9시 공지에서 모든 진입 방향에서 항공기가 대기 중이며 일부 비행 경로는 이미 조정했다고 밝혔다.\n\n휴스턴 크로니클은 정오 무렵 FAA를 인용해 항공편이 약 30분 지연됐다고 보도했다. 이는 그 시점의 수치다. 오전 공지에는 기상 상황에 따라 휴스턴행 항공기의 출발지 지상 대기를 검토할 수 있다는 내용도 담겼다. 도착 항공편의 전면 중단을 알리지는 않았다.",
+          "photoAlt": "휴스턴 조지 부시 인터콘티넨털 공항 탑승구에 항공기가 있고 뒤로 관제탑이 보인다.",
+          "photoCaption": "2026년 9월 28일 자료 사진. 휴스턴 조지 부시 인터콘티넨털 공항의 계류장과 관제탑. 사진 Oficial K."
+        }
+      }
+    }
+  ]
+}
