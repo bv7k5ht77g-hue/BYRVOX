@@ -1,0 +1,238 @@
+{
+  "hour": "2026-12-03T09",
+  "articles": [
+    {
+      "eventKey": "californie-urgence-los-angeles-ventura-tempete-2026-12-02",
+      "title": "En Californie, l’état d’urgence ouvre la voie aux aides dans les comtés de Los Angeles et de Ventura",
+      "category": "États-Unis",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "California emergency declaration opens access to aid for Los Angeles and Ventura counties",
+          "summary": "After the December 1 floods, local governments in both counties can receive state support for repairs. California can also seek federal aid for damaged roads.",
+          "body": "California Governor Gavin Newsom declared a state of emergency in Los Angeles and Ventura counties on December 2. Heavy rain the previous day triggered flash floods and mudflows. In Newbury Park, in Ventura County, CBS Los Angeles reported that water had flooded homes and businesses.\n\nThe proclamation authorizes state emergency officials to help local governments pay to restore infrastructure. The California Department of Transportation can apply to the federal government for funding to repair or rebuild eligible roads. The amount of any federal aid has yet to be determined.",
+          "photoAlt": "California Governor Gavin Newsom speaks into a microphone at COP31.",
+          "photoCaption": "File photo, November 12, 2026. California Governor Gavin Newsom answers a question at COP31."
+        },
+        "es": {
+          "title": "California declara la emergencia y abre la vía a las ayudas en los condados de Los Ángeles y Ventura",
+          "summary": "Tras las inundaciones del 1 de diciembre, las autoridades locales de ambos condados pueden recibir apoyo estatal para las reparaciones. California también puede solicitar ayuda federal para las carreteras dañadas.",
+          "body": "El gobernador de California, Gavin Newsom, declaró el 2 de diciembre el estado de emergencia en los condados de Los Ángeles y Ventura. Las intensas lluvias de la víspera provocaron inundaciones repentinas y flujos de lodo. En Newbury Park, en el condado de Ventura, el agua entró en viviendas y comercios, según CBS Los Angeles.\n\nLa proclamación autoriza a los servicios de emergencia del estado a ayudar a las autoridades locales a costear la recuperación de la infraestructura. El Departamento de Transporte de California podrá solicitar fondos federales para reparar o reconstruir las carreteras que cumplan los requisitos. Aún no se ha determinado el monto de esa posible ayuda federal.",
+          "photoAlt": "El gobernador de California, Gavin Newsom, ante un micrófono en la COP31.",
+          "photoCaption": "Archivo del 12 de noviembre de 2026. Gavin Newsom, gobernador de California, responde a una pregunta en la COP31."
+        },
+        "ar": {
+          "title": "إعلان الطوارئ في كاليفورنيا يتيح المساعدات لمقاطعتي لوس أنجلوس وفنتورا",
+          "summary": "بعد فيضانات الأول من ديسمبر، أصبح بإمكان السلطات المحلية في المقاطعتين الحصول على دعم الولاية لأعمال الإصلاح. ويمكن للولاية أيضاً طلب مساعدة اتحادية للطرق المتضررة.",
+          "body": "أعلن حاكم كاليفورنيا غافين نيوسوم في 2 ديسمبر حالة الطوارئ في مقاطعتي لوس أنجلوس وفنتورا. وكانت الأمطار الغزيرة في اليوم السابق قد تسببت في سيول وتدفقات طينية. وأفادت قناة «سي بي إس لوس أنجلوس» بأن المياه غمرت منازل ومتاجر في نيوبري بارك بمقاطعة فنتورا.\n\nيجيز الإعلان لأجهزة الطوارئ في الولاية مساعدة السلطات المحلية في تمويل إعادة تأهيل البنية التحتية. ويمكن لوزارة النقل في كاليفورنيا أن تطلب تمويلاً اتحادياً لإصلاح الطرق المستوفية للشروط أو إعادة بنائها. ولم تتحدد بعد قيمة أي مساعدة اتحادية محتملة.",
+          "photoAlt": "حاكم كاليفورنيا غافين نيوسوم يتحدث أمام ميكروفون في مؤتمر المناخ كوب 31.",
+          "photoCaption": "صورة أرشيفية من 12 نوفمبر 2026. حاكم كاليفورنيا غافين نيوسوم يجيب عن سؤال في مؤتمر المناخ كوب 31."
+        },
+        "zh-CN": {
+          "title": "加州宣布洛杉矶县和文图拉县进入紧急状态，为灾后援助开路",
+          "summary": "12月1日洪灾过后，两县的地方政府可获得州政府支持，修复受损设施。加州还可为受损道路申请联邦援助。",
+          "body": "加利福尼亚州州长加文·纽森12月2日宣布洛杉矶县和文图拉县进入紧急状态。前一天的强降雨引发山洪和泥流。据哥伦比亚广播公司洛杉矶频道报道，在文图拉县纽伯里帕克，洪水涌入住宅和商铺。\n\n这项公告授权州应急部门协助地方政府支付基础设施修复费用。加州交通部门可向联邦政府申请资金，用于修复或重建符合条件的道路。可能获得的联邦援助金额尚未确定。",
+          "photoAlt": "加州州长加文·纽森在第31届联合国气候变化大会上面对麦克风讲话。",
+          "photoCaption": "资料照片，摄于2026年11月12日。加州州长加文·纽森在第31届联合国气候变化大会上回答提问。"
+        },
+        "ru": {
+          "title": "Калифорния объявила чрезвычайное положение в округах Лос-Анджелес и Вентура, открыв доступ к помощи",
+          "summary": "После наводнений 1 декабря местные власти в обоих округах могут получить поддержку штата для ремонта инфраструктуры. Калифорния также может запросить федеральную помощь для восстановления дорог.",
+          "body": "Губернатор Калифорнии Гэвин Ньюсом 2 декабря объявил чрезвычайное положение в округах Лос-Анджелес и Вентура. Накануне ливни вызвали внезапные паводки и грязевые потоки. По сообщению CBS Los Angeles, в Ньюбери-Парке в округе Вентура вода затопила жилые дома и магазины.\n\nРешение губернатора позволяет службам штата по чрезвычайным ситуациям помогать местным властям оплачивать восстановление инфраструктуры. Департамент транспорта Калифорнии может запросить федеральные средства на ремонт или реконструкцию дорог, подпадающих под условия программы. Размер возможной федеральной помощи пока не определён.",
+          "photoAlt": "Губернатор Калифорнии Гэвин Ньюсом перед микрофоном на конференции COP31.",
+          "photoCaption": "Архивное фото от 12 ноября 2026 года. Губернатор Калифорнии Гэвин Ньюсом отвечает на вопрос на конференции COP31."
+        },
+        "ko": {
+          "title": "캘리포니아, 로스앤젤레스·벤투라 카운티에 비상사태 선포하고 복구 지원 근거 마련",
+          "summary": "12월 1일 홍수로 피해를 본 두 카운티의 지방정부는 복구에 필요한 주정부 지원을 받을 수 있게 됐다. 캘리포니아주는 파손된 도로에 대해 연방 지원도 신청할 수 있다.",
+          "body": "개빈 뉴섬 캘리포니아 주지사는 12월 2일 로스앤젤레스와 벤투라 카운티에 비상사태를 선포했다. 전날 내린 폭우로 돌발 홍수가 발생하고 토사가 흘러내렸다. CBS 로스앤젤레스에 따르면 벤투라 카운티 뉴베리파크에서는 주택과 상가가 침수됐다.\n\n이번 선포로 주 비상관리 당국은 지방정부의 기반시설 복구 비용을 지원할 수 있다. 캘리포니아주 교통부는 요건을 충족하는 도로의 보수와 재건에 필요한 자금을 연방정부에 신청할 수 있다. 연방 지원이 이뤄질 경우 그 규모는 아직 정해지지 않았다.",
+          "photoAlt": "제31차 유엔기후변화협약 당사국총회에서 마이크 앞에 선 개빈 뉴섬 캘리포니아 주지사.",
+          "photoCaption": "2026년 11월 12일 자료 사진. 개빈 뉴섬 캘리포니아 주지사가 제31차 유엔기후변화협약 당사국총회에서 질문에 답하고 있다."
+        }
+      },
+      "summary": "Après les inondations du 1er décembre, les collectivités des deux comtés peuvent obtenir un soutien de la Californie pour les réparations. L’État peut aussi solliciter une aide fédérale pour les routes endommagées.",
+      "body": "Le gouverneur de Californie Gavin Newsom a proclamé le 2 décembre l’état d’urgence dans les comtés de Los Angeles et de Ventura. Les fortes pluies de la veille ont provoqué des crues soudaines et des coulées de boue. À Newbury Park, dans le comté de Ventura, CBS Los Angeles a rapporté que l’eau avait envahi des maisons et des commerces.\n\nLa proclamation autorise les services d’urgence de l’État à aider les collectivités locales à financer le rétablissement des infrastructures. Pour les routes, le ministère californien des Transports pourra présenter à l’administration fédérale des demandes de financement pour les réparations ou les reconstructions admissibles. Le montant de cette éventuelle aide fédérale reste à déterminer.",
+      "sources": [
+        {
+          "name": "Bureau du gouverneur de Californie",
+          "url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/newsom-state-of-emergency-la-ventura-storm/",
+          "publishedAt": "2026-12-02T17:41:00-08:00"
+        }
+      ],
+      "photo": {
+        "subject": "Gavin Newsom",
+        "context": "gouverneur de Californie",
+        "capturedOn": "2026-11-12",
+        "download": "media/newsom-cop31.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COP31_-_Gavin_Newsom_12.jpg",
+        "credit": "Xuthoria / Wikimedia Commons · WebP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Gavin Newsom, gouverneur de Californie, devant un micro à la COP31.",
+        "caption": "Archive du 12 novembre 2026. Gavin Newsom, gouverneur de Californie, répond à une question à la COP31."
+      }
+    },
+    {
+      "eventKey": "jamaique-autobus-scolaires-ruraux-reparations-decembre-2026",
+      "title": "En Jamaïque, le ministre des Transports veut remettre en service des autobus scolaires ruraux pour janvier",
+      "category": "Jamaïque",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Jamaica’s transport minister sets January target for returning rural school buses to service",
+          "summary": "Minister Daryl Vaz plans to seek cabinet approval on December 7 for funding for parts and maintenance. He expects 25 to 30 buses to be back on the road by the end of January.",
+          "body": "Jamaica’s fleet of 113 rural school buses is operating at about half capacity, according to Transport Minister Daryl Vaz. At a December 1 briefing in New Kingston, he attributed the difficulties to protracted maintenance negotiations after the previous contract expired in March.\n\nThe minister plans to put an agreement before cabinet on December 7 that would allow the Jamaica Urban Transit Company to pay for parts and repairs. According to the government information service and the Jamaica Observer, the parts are expected in mid-December. The buses would return in stages in January 2027. For the longer term, the public transport company and Elhydro have agreed on a maintenance contract covering April 2027 to March 2030.",
+          "photoAlt": "Jamaican Transport Minister Daryl Vaz, right, during a visit to London.",
+          "photoCaption": "File photo, November 30, 2023. Jamaican Transport Minister Daryl Vaz, right, visits the headquarters of the International Maritime Organization in London."
+        },
+        "es": {
+          "title": "El ministro de Transporte de Jamaica espera reincorporar autobuses escolares rurales en enero",
+          "summary": "Daryl Vaz prevé solicitar el 7 de diciembre la aprobación del gabinete para financiar repuestos y mantenimiento. Espera que entre 25 y 30 autobuses vuelvan a circular para finales de enero.",
+          "body": "La flota jamaicana de 113 autobuses escolares rurales funciona aproximadamente a la mitad de su capacidad, según el ministro de Transporte, Daryl Vaz. En una rueda de prensa en New Kingston el 1 de diciembre, atribuyó las dificultades a la prolongación de las negociaciones sobre mantenimiento después de que el contrato anterior venciera en marzo.\n\nEl ministro prevé presentar al gabinete el 7 de diciembre un acuerdo que permitiría a la Jamaica Urban Transit Company pagar los repuestos y las reparaciones. Según el servicio de información del Gobierno y el Jamaica Observer, las piezas se esperan para mediados de diciembre. Los vehículos volverían a circular por etapas en enero de 2027. A más largo plazo, la empresa pública y Elhydro han acordado un contrato de mantenimiento de abril de 2027 a marzo de 2030.",
+          "photoAlt": "Daryl Vaz, ministro de Transporte de Jamaica, a la derecha, durante una visita a Londres.",
+          "photoCaption": "Archivo del 30 de noviembre de 2023. Daryl Vaz, ministro de Transporte de Jamaica, a la derecha, visita la sede de la Organización Marítima Internacional en Londres."
+        },
+        "ar": {
+          "title": "وزير النقل الجامايكي يتوقع إعادة حافلات مدرسية ريفية إلى الخدمة في يناير",
+          "summary": "يعتزم الوزير داريل فاز طلب موافقة مجلس الوزراء في 7 ديسمبر على تمويل قطع الغيار والصيانة. ويتوقع عودة ما بين 25 و30 حافلة إلى الطرق بحلول نهاية يناير.",
+          "body": "يعمل أسطول الحافلات المدرسية الريفية في جامايكا، المؤلف من 113 حافلة، بنحو نصف طاقته، وفقاً لوزير النقل داريل فاز. وعزا الوزير الصعوبات، خلال مؤتمر صحفي في نيو كينغستون في الأول من ديسمبر، إلى طول المفاوضات بشأن الصيانة بعد انتهاء العقد السابق في مارس.\n\nيعتزم الوزير أن يعرض على مجلس الوزراء في 7 ديسمبر اتفاقاً يتيح لشركة النقل الحضري الجامايكية دفع تكاليف القطع والإصلاحات. وبحسب دائرة المعلومات الحكومية وصحيفة «جامايكا أوبزرفر»، يُنتظر وصول القطع في منتصف ديسمبر، على أن تعود الحافلات إلى الخدمة تدريجياً في يناير 2027. وعلى المدى الأطول، اتفقت شركة النقل العامة وشركة إلهيدرو على عقد صيانة يمتد من أبريل 2027 إلى مارس 2030.",
+          "photoAlt": "وزير النقل الجامايكي داريل فاز، إلى اليمين، خلال زيارة إلى لندن.",
+          "photoCaption": "صورة أرشيفية من 30 نوفمبر 2023. وزير النقل الجامايكي داريل فاز، إلى اليمين، خلال زيارة إلى مقر المنظمة البحرية الدولية في لندن."
+        },
+        "zh-CN": {
+          "title": "牙买加交通部长计划明年1月让一批乡村校车恢复运营",
+          "summary": "部长达里尔·瓦兹计划于12月7日提请内阁批准零件及维修经费安排。他预计，到1月底将有25至30辆校车重新上路。",
+          "body": "牙买加交通部长达里尔·瓦兹表示，全国乡村校车车队共有113辆车，目前运力约为正常水平的一半。他12月1日在新金斯敦举行的新闻发布会上说，上一份合同于3月到期，此后维修谈判耗时较长，影响了车队运营。\n\n部长计划于12月7日向内阁提交一项协议，使牙买加城市公交公司能够支付零件和维修费用。据牙买加政府新闻机构及《牙买加观察家报》报道，零件预计12月中旬抵达，校车有望于2027年1月分批恢复运营。就长期安排而言，这家公共交通公司已与埃尔海德罗公司商定一份从2027年4月至2030年3月的维修合同。",
+          "photoAlt": "牙买加交通部长达里尔·瓦兹（右）在伦敦访问。",
+          "photoCaption": "资料照片，摄于2023年11月30日。牙买加交通部长达里尔·瓦兹（右）访问国际海事组织伦敦总部。"
+        },
+        "ru": {
+          "title": "Министр транспорта Ямайки рассчитывает в январе вернуть на маршруты сельские школьные автобусы",
+          "summary": "Дэрил Ваз намерен 7 декабря обратиться в кабинет министров за одобрением схемы оплаты запчастей и обслуживания. По его оценке, к концу января на маршруты вернутся от 25 до 30 автобусов.",
+          "body": "Парк из 113 сельских школьных автобусов на Ямайке работает примерно вполовину своей мощности, сообщил министр транспорта Дэрил Ваз. На брифинге в Нью-Кингстоне 1 декабря он объяснил трудности затянувшимися переговорами по обслуживанию машин. Срок предыдущего контракта истёк в марте.\n\nМинистр намерен 7 декабря внести в кабинет соглашение, которое позволит компании Jamaica Urban Transit Company оплачивать запчасти и ремонт. По данным правительственной информационной службы и газеты Jamaica Observer, детали ожидаются в середине декабря. Автобусы планируют возвращать на линии поэтапно в январе 2027 года. На более длительный срок государственная компания и Elhydro согласовали контракт на обслуживание с апреля 2027 года по март 2030 года.",
+          "photoAlt": "Министр транспорта Ямайки Дэрил Ваз, справа, во время визита в Лондон.",
+          "photoCaption": "Архивное фото от 30 ноября 2023 года. Министр транспорта Ямайки Дэрил Ваз, справа, посещает штаб-квартиру Международной морской организации в Лондоне."
+        },
+        "ko": {
+          "title": "자메이카 교통장관, 농촌 통학버스 내년 1월부터 운행 재개 추진",
+          "summary": "대릴 바즈 장관은 12월 7일 부품 구매와 정비 비용 조달 방안을 내각에 제출할 예정이다. 그는 1월 말까지 버스 25~30대가 다시 운행할 것으로 내다봤다.",
+          "body": "대릴 바즈 자메이카 교통장관에 따르면 농촌 통학버스 113대로 구성된 차량단의 운행 능력은 평소의 절반 수준이다. 바즈 장관은 12월 1일 뉴킹스턴에서 열린 기자회견에서 기존 계약이 3월에 만료된 뒤 정비 협상이 길어지면서 차질이 빚어졌다고 설명했다.\n\n장관은 자메이카 도시교통공사가 부품과 수리 비용을 지불할 수 있도록 하는 협약을 12월 7일 내각에 제출할 계획이다. 정부 공보 기관과 자메이카 옵서버에 따르면 부품은 12월 중순 도착할 예정이며, 2027년 1월에 버스 운행이 단계적으로 재개될 전망이다. 장기적으로는 도시교통공사와 엘하이드로가 2027년 4월부터 2030년 3월까지의 정비 계약에 합의했다.",
+          "photoAlt": "런던을 방문한 대릴 바즈 자메이카 교통장관(오른쪽).",
+          "photoCaption": "2023년 11월 30일 자료 사진. 대릴 바즈 자메이카 교통장관(오른쪽)이 런던 국제해사기구 본부를 방문했다."
+        }
+      },
+      "summary": "Le ministre Daryl Vaz compte demander le 7 décembre l’accord du cabinet pour financer les pièces et l’entretien. Il prévoit que 25 à 30 autobus auront repris la route à la fin de janvier.",
+      "body": "En Jamaïque, le parc de 113 autobus scolaires ruraux fonctionne à environ la moitié de sa capacité, selon le ministre des Transports Daryl Vaz. Lors d’un point de presse à New Kingston le 1er décembre, il a attribué ces difficultés à la durée des négociations sur l’entretien, après l’expiration du précédent contrat en mars.\n\nLe ministre prévoit de soumettre au cabinet, le 7 décembre, un accord qui permettrait à la Jamaica Urban Transit Company de payer les pièces et les réparations. Selon le service d’information du gouvernement et le Jamaica Observer, les pièces sont attendues à la mi-décembre. La remise en circulation se ferait par étapes en janvier 2027. À plus long terme, la compagnie publique et Elhydro ont convenu d’un contrat d’entretien couvrant la période d’avril 2027 à mars 2030.",
+      "sources": [
+        {
+          "name": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/new-framework-agreement-to-accelerate-rural-school-bus-repairs/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Jamaica Observer",
+          "url": "https://www.jamaicaobserver.com/2026/12/02/i-will-fix-this/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "The Gleaner",
+          "url": "https://web5.jamaica-gleaner.com/article/news/20261202/jutc-and-elhydro-agree-three-year-rural-school-bus-maintenance-contract",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "photo": {
+        "subject": "Daryl Vaz",
+        "context": "ministre des Transports",
+        "capturedOn": "2023-11-30",
+        "download": "media/daryl-vaz-omi.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daryl_Vaz,_Minister_of_Science,_Energy,_Telecommunications_and_Transport_of_Jamaica_visits_International_Maritime_Organization_at_IMO_Headquarters,_London,_England_on_30_November_2023.jpg",
+        "credit": "imo.un / Organisation maritime internationale · Wikimedia Commons · WebP",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Daryl Vaz, ministre des Transports de la Jamaïque, à droite, lors d’une visite à Londres.",
+        "caption": "Archive du 30 novembre 2023. Daryl Vaz, ministre des Transports de la Jamaïque, à droite, lors d’une visite au siège de l’Organisation maritime internationale à Londres."
+      }
+    },
+    {
+      "eventKey": "nouveau-brunswick-budget-routes-ponts-2027-2028",
+      "title": "Le Nouveau-Brunswick prévoit 486,4 millions de dollars pour ses routes et ses ponts",
+      "category": "Nouveau-Brunswick",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "New Brunswick budgets $486.4 million for roads and bridges",
+          "summary": "The province’s 2027–28 capital budget earmarks $364.5 million for roads and $121.9 million for the bridge program. A separate allocation covers projects undertaken with Ottawa.",
+          "body": "New Brunswick plans to spend C$486.4 million on roads and its bridge program in 2027–28. On December 2, the Department of Transportation and Infrastructure detailed its C$748.5-million capital budget. The bridge program would receive C$28 million more than in the previous fiscal year.\n\nA separate C$82 million is earmarked for joint projects with the federal government. According to the department and the trade publication Truck News, this allocation will help fund continuing repairs to the Centennial Bridge in Miramichi. It will also fund planning and design for the reconstruction of the Simms Corner intersection in Saint John and for the Chignecto Isthmus project.",
+          "photoAlt": "The Centennial Bridge crosses the river in Miramichi, beyond the town’s buildings.",
+          "photoCaption": "File photo, August 15, 2026. The Centennial Bridge over the Miramichi River in New Brunswick, seen from the city."
+        },
+        "es": {
+          "title": "Nuevo Brunswick prevé destinar 486,4 millones de dólares a carreteras y puentes",
+          "summary": "En su presupuesto de inversiones para 2027-2028, la provincia asigna 364,5 millones de dólares a las carreteras y 121,9 millones al programa de puentes. Otra partida cubre los proyectos conjuntos con Ottawa.",
+          "body": "Nuevo Brunswick prevé destinar 486,4 millones de dólares canadienses a sus carreteras y a su programa de puentes en 2027-2028. El 2 de diciembre, el Ministerio de Transporte e Infraestructura detalló su presupuesto de inversiones, de 748,5 millones de dólares. El programa de puentes recibiría 28 millones más que en el ejercicio anterior.\n\nUna partida separada de 82 millones de dólares se destinará a proyectos con el Gobierno federal. Según el ministerio y el medio especializado Truck News, servirá, entre otras cosas, para continuar las reparaciones del puente Centennial en Miramichi. También financiará los estudios y diseños para remodelar el cruce de Simms Corner, en Saint John, y para el proyecto del istmo de Chignecto.",
+          "photoAlt": "El puente Centennial cruza el río en Miramichi, más allá de los edificios de la ciudad.",
+          "photoCaption": "Archivo del 15 de agosto de 2026. El puente Centennial sobre el río Miramichi, en Nuevo Brunswick, visto desde la ciudad."
+        },
+        "ar": {
+          "title": "نيو برونزويك تعتزم تخصيص 486.4 مليون دولار للطرق والجسور",
+          "summary": "تخصص المقاطعة في ميزانيتها الاستثمارية لعام 2027-2028 مبلغ 364.5 مليون دولار للطرق و121.9 مليوناً لبرنامج الجسور. ويغطي بند مستقل مشاريع مشتركة مع أوتاوا.",
+          "body": "تعتزم مقاطعة نيو برونزويك تخصيص 486.4 مليون دولار كندي للطرق وبرنامج الجسور في السنة المالية 2027-2028. وفي 2 ديسمبر عرضت وزارة النقل والبنية التحتية تفاصيل ميزانيتها الاستثمارية البالغة 748.5 مليون دولار. ومن المقرر أن يحصل برنامج الجسور على زيادة قدرها 28 مليون دولار عن السنة المالية السابقة.\n\nورُصد مبلغ مستقل قدره 82 مليون دولار لمشاريع مشتركة مع الحكومة الاتحادية. وبحسب الوزارة وموقع «تراك نيوز» المتخصص، سيُستخدم جزء من هذا المبلغ لمواصلة إصلاح جسر سنتينيال في ميراميتشي. كما سيُموّل أعمال التخطيط والتصميم لإعادة تهيئة تقاطع سيمز كورنر في سانت جون ولمشروع برزخ تشيغنيكتو.",
+          "photoAlt": "جسر سنتينيال يعبر النهر في ميراميتشي خلف مباني المدينة.",
+          "photoCaption": "صورة أرشيفية من 15 أغسطس 2026. جسر سنتينيال على نهر ميراميتشي في نيو برونزويك كما يبدو من المدينة."
+        },
+        "zh-CN": {
+          "title": "新不伦瑞克省计划拨款4.864亿加元，用于道路和桥梁",
+          "summary": "该省2027至2028财年资本预算为道路安排3.645亿加元，为桥梁计划安排1.219亿加元。与联邦政府合作的项目另设拨款。",
+          "body": "加拿大新不伦瑞克省计划在2027至2028财年为道路和桥梁计划投入4.864亿加元。省交通与基础设施部门12月2日公布了总额为7.485亿加元的资本预算明细。桥梁计划的拨款预计较上一财年增加2800万加元。\n\n预算另列8200万加元，用于和联邦政府合作的项目。据省交通与基础设施部门和行业媒体《卡车新闻》介绍，这笔款项将用于继续维修米拉米奇市的百年大桥等工程。资金也将用于圣约翰市西姆斯角交叉路口改建项目以及奇格内克托地峡项目的规划和设计。",
+          "photoAlt": "在米拉米奇市建筑群后方，百年大桥横跨河面。",
+          "photoCaption": "资料照片，摄于2026年8月15日。从新不伦瑞克省米拉米奇市望去，百年大桥横跨米拉米奇河。"
+        },
+        "ru": {
+          "title": "Нью-Брансуик планирует выделить 486,4 млн долларов на дороги и мосты",
+          "summary": "В бюджете капитальных расходов на 2027–2028 год провинция отводит 364,5 млн долларов на дороги и 121,9 млн на мостовую программу. Для совместных с Оттавой проектов предусмотрены отдельные средства.",
+          "body": "Канадская провинция Нью-Брансуик планирует направить 486,4 млн канадских долларов на дороги и мостовую программу в 2027–2028 финансовом году. Министерство транспорта и инфраструктуры 2 декабря представило структуру своего бюджета капитальных расходов объёмом 748,5 млн долларов. Финансирование мостовой программы должно вырасти на 28 млн по сравнению с предыдущим финансовым годом.\n\nЕщё 82 млн долларов предусмотрено на совместные проекты с федеральным правительством. По данным министерства и отраслевого издания Truck News, часть этих средств пойдёт на продолжение ремонта моста Сентенниал в Мирамиши. Деньги также пойдут на планирование и проектирование реконструкции перекрёстка Симмс-Корнер в Сент-Джоне и работ на перешейке Шигнекто.",
+          "photoAlt": "Мост Сентенниал над рекой в Мирамиши виден за городской застройкой.",
+          "photoCaption": "Архивное фото от 15 августа 2026 года. Вид из города на мост Сентенниал через реку Мирамиши в провинции Нью-Брансуик."
+        },
+        "ko": {
+          "title": "뉴브런즈윅주, 도로와 교량에 4억 8,640만 캐나다달러 배정 계획",
+          "summary": "주정부는 2027~2028 회계연도 자본예산에서 도로에 3억 6,450만 달러, 교량 사업에 1억 2,190만 달러를 배정했다. 연방정부와의 공동 사업에는 별도 예산을 편성했다.",
+          "body": "캐나다 뉴브런즈윅주는 2027~2028 회계연도에 도로와 교량 사업에 4억 8,640만 캐나다달러를 투입할 계획이다. 주 교통인프라부는 12월 2일 총 7억 4,850만 달러의 자본예산 내역을 공개했다. 교량 사업 예산은 이전 회계연도보다 2,800만 달러 늘어날 전망이다.\n\n연방정부와 함께 추진하는 사업에는 8,200만 달러가 별도로 배정됐다. 주 교통인프라부와 전문 매체 트럭 뉴스에 따르면 이 예산의 일부는 미러미시의 센테니얼교 보수를 이어가는 데 쓰인다. 세인트존의 심스 코너 교차로 재정비 사업과 시그넥토 지협 사업의 기획·설계 비용도 여기서 충당한다.",
+          "photoAlt": "미러미시 시가지 건물 너머로 강을 가로지르는 센테니얼교가 보인다.",
+          "photoCaption": "2026년 8월 15일 자료 사진. 뉴브런즈윅주 미러미시 시내에서 바라본 미러미시강의 센테니얼교."
+        }
+      },
+      "summary": "Dans son budget d’immobilisations de 2027-2028, la province destine 364,5 millions de dollars aux routes et 121,9 millions au programme des ponts. Une enveloppe distincte couvre des projets menés avec Ottawa.",
+      "body": "Le Nouveau-Brunswick prévoit de consacrer 486,4 millions de dollars canadiens à ses routes et à son programme de ponts en 2027-2028. Le ministère des Transports et de l’Infrastructure a détaillé le 2 décembre son budget d’immobilisations de 748,5 millions de dollars. Le programme des ponts recevrait 28 millions de plus qu’au cours de l’exercice précédent.\n\nUne enveloppe distincte de 82 millions de dollars est prévue pour des projets réalisés avec le gouvernement fédéral. Selon le ministère et le média spécialisé Truck News, elle servira notamment à poursuivre les réparations du pont Centennial à Miramichi. Elle financera aussi des études et des plans pour réaménager l’intersection de Simms Corner, à Saint John, et pour le projet de l’isthme de Chignecto.",
+      "sources": [
+        {
+          "name": "Gouvernement du Nouveau-Brunswick",
+          "url": "https://www.gnb.ca/fr/nouvelles/n-b.2026.12.budget-dimmobilisations-investissements-pour-relier-les-communautes-faire-croitre-leconomie.html",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Truck News",
+          "url": "https://www.trucknews.com/infrastructure/new-brunswick-earmarks-486-4-million-for-roads-bridges/1003225623/",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "photo": {
+        "subject": "pont Centennial",
+        "context": "Miramichi",
+        "capturedOn": "2026-08-15",
+        "download": "media/pont-centennial-miramichi.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miramichi,_New_Brunswick.jpg",
+        "credit": "Hayden Soloviev / Wikimedia Commons · recadrage, WebP",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Le pont Centennial enjambe la rivière à Miramichi, au-delà des bâtiments de la ville.",
+        "caption": "Archive du 15 août 2026. Le pont Centennial sur la rivière Miramichi, au Nouveau-Brunswick, vu depuis la ville."
+      }
+    }
+  ]
+}
