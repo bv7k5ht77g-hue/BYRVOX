@@ -1,0 +1,390 @@
+{
+  "hour": "2026-12-03T22",
+  "articles": [
+    {
+      "eventKey": "new-york-conseil-adoption-interdiction-velos-classe-trois-decembre-2026",
+      "category": "États-Unis",
+      "title": "À New York, le conseil municipal vote l’interdiction progressive des vélos électriques de classe III",
+      "summary": "Le vote du 3 décembre vise la vente et la circulation des modèles dont le moteur peut propulser seul le cycliste à environ 40 km/h.",
+      "body": "Le conseil municipal de New York, qui siège à l’hôtel de ville à Manhattan, a adopté le 3 décembre les restrictions sur les vélos électriques de classe III annoncées la veille. Selon le New York Post, le texte qui vise leur circulation a recueilli 47 voix contre 3. Il concerne les rues, les parcs et les autres espaces publics de la ville.\n\nLes élus ont prévu une transition. Le texte sur le commerce vise la vente et la location de ces modèles. Une autre mesure prévoit, sous réserve de financement, des bons d’échange pour les livreurs qui souhaitent passer à un vélo de classe I ou II. Les vélos de ces deux classes restent autorisés.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "New York City Council",
+          "url": "https://council.nyc.gov/press/2026/12/03/3402/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2026/12/03/us-news/nyc-council-bans-some-high-powered-ebikes-with-more-bills-set-for-cycle-crackdown/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "hôtel de ville",
+        "context": "Manhattan",
+        "capturedOn": "2025-09-01",
+        "download": "media/new-york.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_Hall_-_September_2025.jpg",
+        "credit": "Nielsoncaetanosalmeron",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "L’hôtel de ville de New York derrière les grilles du parc à Manhattan.",
+        "caption": "Archive du 1er septembre 2025. L’hôtel de ville de New York vu depuis le parc à Manhattan."
+      },
+      "translations": {
+        "en": {
+          "title": "New York City Council votes to phase out Class III e-bikes",
+          "summary": "The December 3 vote covers the sale and use of models whose motors alone can propel a rider at about 25 mph.",
+          "body": "The New York City Council, which meets at City Hall in Manhattan, voted on December 3 to adopt the Class III e-bike restrictions it had announced the day before. The New York Post reported that the measure regulating where the bikes can be ridden passed 47–3. It covers city streets, parks and other public spaces.\n\nThe council provided for a transition. The retail measure covers sales and rentals of these models. A separate measure would, subject to funding, provide trade-in vouchers for delivery workers who want to switch to a Class I or II bike. Bikes in those two classes remain permitted.",
+          "photoAlt": "New York City Hall behind the park railings in Manhattan.",
+          "photoCaption": "File photo, September 1, 2025. New York City Hall seen from the park in Manhattan."
+        },
+        "es": {
+          "title": "El Concejo de Nueva York aprueba retirar de forma gradual las bicicletas eléctricas de clase III",
+          "summary": "La votación del 3 de diciembre afecta a la venta y circulación de modelos cuyo motor puede impulsar por sí solo al ciclista hasta unos 40 km/h.",
+          "body": "El Concejo de Nueva York, que se reúne en el ayuntamiento de Manhattan, aprobó el 3 de diciembre las restricciones a las bicicletas eléctricas de clase III anunciadas el día anterior. Según el New York Post, el texto sobre su circulación recibió 47 votos a favor y 3 en contra. Abarca calles, parques y otros espacios públicos de la ciudad.\n\nEl Concejo prevé un período de transición. La medida comercial abarca la venta y el alquiler de estos modelos. Otro texto contempla, si hay financiación, vales de canje para los repartidores que quieran cambiar su bicicleta por una de clase I o II. Ambas clases siguen permitidas.",
+          "photoAlt": "El ayuntamiento de Nueva York detrás de la verja del parque en Manhattan.",
+          "photoCaption": "Archivo del 1 de septiembre de 2025. El ayuntamiento de Nueva York visto desde el parque en Manhattan."
+        },
+        "ar": {
+          "title": "مجلس مدينة نيويورك يصوّت على حظر تدريجي للدراجات الكهربائية من الفئة الثالثة",
+          "summary": "يشمل تصويت 3 ديسمبر بيع الدراجات التي يستطيع محركها وحده دفع الراكب بسرعة تقارب 40 كيلومتراً في الساعة، واستخدامها.",
+          "body": "أقر مجلس مدينة نيويورك، الذي يجتمع في مبنى البلدية في مانهاتن، في 3 ديسمبر القيود على الدراجات الكهربائية من الفئة الثالثة التي أعلنها في اليوم السابق. وأفادت صحيفة نيويورك بوست بأن النص الخاص باستخدامها نال 47 صوتاً مقابل ثلاثة. ويشمل شوارع المدينة وحدائقها وسائر أماكنها العامة.\n\nوأقر المجلس فترة انتقالية. ويشمل النص المتعلق بالتجارة بيع هذه الدراجات وتأجيرها. وينص تدبير منفصل، رهناً بتوافر التمويل، على قسائم استبدال لعمال التوصيل الراغبين في التحول إلى دراجة من الفئة الأولى أو الثانية. ويظل استخدام الدراجات من هاتين الفئتين مسموحاً.",
+          "photoAlt": "مبنى بلدية نيويورك خلف سياج الحديقة في مانهاتن.",
+          "photoCaption": "صورة أرشيفية من 1 سبتمبر 2025. مبنى بلدية نيويورك كما يبدو من الحديقة في مانهاتن."
+        },
+        "zh-CN": {
+          "title": "纽约市议会表决通过分阶段禁用三类电动自行车的措施",
+          "summary": "12月3日的表决涉及一类仅靠电机就能让骑行者以约每小时40公里行驶的车型，涵盖其销售与上路使用。",
+          "body": "在曼哈顿市政厅开会的纽约市议会于12月3日通过了前一天公布的三类电动自行车限制措施。据《纽约邮报》报道，关于骑行限制的议案以47票赞成、3票反对获得通过。适用范围包括市内街道、公园和其他公共场所。\n\n议会为实施新规设置了过渡期。针对商家的议案涉及这些车型的销售和出租。另一项措施规定，在资金到位的前提下，向希望换用一类或二类电动自行车的配送员提供换购券。这两类自行车仍可使用。",
+          "photoAlt": "从曼哈顿公园的栏杆外可见纽约市政厅。",
+          "photoCaption": "资料照片，摄于2025年9月1日。从曼哈顿的公园望向纽约市政厅。"
+        },
+        "ru": {
+          "title": "Горсовет Нью-Йорка одобрил поэтапный запрет электровелосипедов III класса",
+          "summary": "Голосование 3 декабря касалось продажи и использования моделей, двигатель которых способен без помощи педалей разогнать велосипедиста примерно до 40 км/ч.",
+          "body": "Городской совет Нью-Йорка, который заседает в ратуше на Манхэттене, 3 декабря одобрил объявленные накануне ограничения для электровелосипедов III класса. По данным New York Post, проект об их использовании получил 47 голосов за и три против. Он распространяется на городские улицы, парки и другие общественные места.\n\nСовет предусмотрел переходный период. Меры для торговли касаются продажи и сдачи таких моделей в аренду. Отдельный проект предусматривает при наличии финансирования выдачу курьерам ваучеров для обмена их велосипедов на модели I или II класса. Электровелосипеды этих двух классов остаются разрешёнными.",
+          "photoAlt": "Ратуша Нью-Йорка за оградой парка на Манхэттене.",
+          "photoCaption": "Архивное фото от 1 сентября 2025 года. Вид на ратушу Нью-Йорка из парка на Манхэттене."
+        },
+        "ko": {
+          "title": "뉴욕시의회, 3종 전기자전거 단계적 금지안 가결",
+          "summary": "12월 3일 표결 대상은 모터만으로 시속 약 40km까지 달릴 수 있는 자전거의 판매와 운행에 관한 조례안이다.",
+          "body": "맨해튼 시청에서 회의를 여는 뉴욕시의회는 12월 3일 전날 예고한 3종 전기자전거 제한안을 가결했다. 뉴욕포스트에 따르면 운행을 제한하는 안은 찬성 47표, 반대 3표로 통과됐다. 시내 도로와 공원, 그 밖의 공공장소가 적용 대상이다.\n\n시의회는 전환 기간을 두기로 했다. 유통에 관한 안은 해당 모델의 판매와 대여에 적용된다. 별도 조례안에는 예산이 확보될 경우 1종이나 2종 자전거로 바꾸려는 배달 노동자에게 교환 바우처를 지급하는 내용이 담겼다. 이 두 종류의 자전거는 계속 이용할 수 있다.",
+          "photoAlt": "맨해튼 공원 철책 너머로 보이는 뉴욕시청.",
+          "photoCaption": "2025년 9월 1일 자료 사진. 맨해튼 공원에서 바라본 뉴욕시청."
+        }
+      }
+    },
+    {
+      "eventKey": "san-francisco-fermeture-bretelle-central-freeway-decembre-2026",
+      "category": "États-Unis",
+      "title": "À San Francisco, la bretelle de la US 101 vers la Central Freeway doit fermer pendant 55 heures",
+      "summary": "La fermeture prévue du vendredi 4 décembre à 23 h au lundi 7 décembre à 6 h, heure locale, concerne aussi la sortie de la 9e Rue.",
+      "body": "À San Francisco, en Californie, les automobilistes qui remontent la US 101 depuis le sud ne pourront pas emprunter la liaison vers la Central Freeway ce week-end. Caltrans prévoit de fermer aussi la sortie de la 9e Rue pour permettre aux équipes de réparer les joints du viaduc.\n\nPour les conducteurs qui arrivent de la South Bay, la déviation signalée se poursuit sur l’Interstate 80 jusqu’à la sortie de la 7e Rue, rapporte le San Francisco Chronicle. Caltrans conseille de prévoir des retards. La réouverture est programmée pour lundi à 6 h, avant les déplacements du matin.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Caltrans",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-4/d4-news/2026-12-02-us101-full-weekend-closures-nb-connector-central-freeway",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "San Francisco Chronicle",
+          "url": "https://www.sfchronicle.com/sf/article/crucial-highway-101-connector-shut-s-f-here-s-22562782.php",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Central Freeway",
+        "context": "San Francisco",
+        "capturedOn": "2006-02-05",
+        "download": "media/san-francisco.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Freeway%2C_San_Francisco.jpg",
+        "credit": "Kitchen",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Vue aérienne de la Central Freeway, qui traverse plusieurs îlots de San Francisco.",
+        "caption": "Archive du 5 février 2006. La Central Freeway à San Francisco, vue du ciel."
+      },
+      "translations": {
+        "en": {
+          "title": "San Francisco’s northbound US 101 connector to the Central Freeway set to close for 55 hours",
+          "summary": "The closure, scheduled from 11 p.m. Friday, December 4, to 6 a.m. Monday, December 7, local time, also affects the Ninth Street exit.",
+          "body": "In San Francisco, California, drivers heading north on US 101 from the south will lose access to the Central Freeway connector this weekend. Caltrans also plans to close the Ninth Street off-ramp so crews can repair joints in the viaduct.\n\nFor drivers coming from the South Bay, the posted detour continues along Interstate 80 to the Seventh Street exit, the San Francisco Chronicle reports. Caltrans advises drivers to expect delays. The connector is scheduled to reopen at 6 a.m. Monday, ahead of the morning commute.",
+          "photoAlt": "Aerial view of the Central Freeway crossing several city blocks in San Francisco.",
+          "photoCaption": "File photo, February 5, 2006. The Central Freeway in San Francisco viewed from the air."
+        },
+        "es": {
+          "title": "San Francisco prevé cerrar durante 55 horas el enlace de la US 101 con la Central Freeway",
+          "summary": "El cierre, previsto desde las 23:00 del viernes 4 de diciembre hasta las 6:00 del lunes 7, hora local, también afecta a la salida de la calle 9.",
+          "body": "En San Francisco, California, quienes lleguen desde el sur por la US 101 en dirección norte no podrán tomar el enlace con la Central Freeway este fin de semana. Caltrans tiene previsto cerrar también la salida de la calle 9 para que las cuadrillas reparen las juntas del viaducto.\n\nPara los conductores procedentes de South Bay, el desvío señalizado continúa por la interestatal 80 hasta la salida de la calle 7, según el San Francisco Chronicle. Caltrans aconseja contar con demoras. La reapertura está prevista para el lunes a las 6:00, antes de los desplazamientos matinales.",
+          "photoAlt": "Vista aérea de la Central Freeway a su paso por varias manzanas de San Francisco.",
+          "photoCaption": "Archivo del 5 de febrero de 2006. Vista aérea de la Central Freeway en San Francisco."
+        },
+        "ar": {
+          "title": "سان فرانسيسكو تعتزم إغلاق الوصلة بين طريق US 101 وسنترال فريواي لمدة 55 ساعة",
+          "summary": "يشمل الإغلاق المقرر من الساعة 11 مساء الجمعة 4 ديسمبر حتى السادسة صباح الاثنين 7 ديسمبر بالتوقيت المحلي مخرج الشارع التاسع أيضاً.",
+          "body": "لن يتمكن السائقون القادمون من الجنوب باتجاه الشمال على طريق US 101 في سان فرانسيسكو بولاية كاليفورنيا من سلوك الوصلة المؤدية إلى سنترال فريواي خلال عطلة نهاية الأسبوع. وتعتزم إدارة النقل في كاليفورنيا إغلاق مخرج الشارع التاسع أيضاً لإتاحة إصلاح فواصل الجسر.\n\nوبحسب صحيفة سان فرانسيسكو كرونيكل، تقود لافتات التحويلة السائقين القادمين من منطقة ساوث باي على الطريق السريع بين الولايات 80 إلى مخرج الشارع السابع. وتدعو إدارة النقل إلى توقع تأخيرات. ومن المقرر إعادة فتح الوصلة الاثنين في السادسة صباحاً قبل تنقلات الصباح.",
+          "photoAlt": "مشهد جوي لطريق سنترال فريواي عبر عدة مربعات سكنية في سان فرانسيسكو.",
+          "photoCaption": "صورة أرشيفية من 5 فبراير 2006. طريق سنترال فريواي في سان فرانسيسكو من الجو."
+        },
+        "zh-CN": {
+          "title": "旧金山计划关闭101号公路通往中央高速公路的匝道55小时",
+          "summary": "封闭时间定于当地时间12月4日星期五23时至12月7日星期一6时，第九街出口也将关闭。",
+          "body": "本周末，在加利福尼亚州旧金山，从南面沿美国101号公路北行的车辆将无法使用通往中央高速公路的连接匝道。加州交通局还计划关闭第九街出口，以便施工人员维修高架桥的接缝。\n\n据《旧金山纪事报》报道，从南湾前来的车辆可按绕行标志沿80号州际公路继续行驶至第七街出口。加州交通局提醒驾驶人预留延误时间。匝道计划于星期一早上6时、早间通勤前重新开放。",
+          "photoAlt": "从空中俯瞰穿过旧金山多个街区的中央高速公路。",
+          "photoCaption": "资料照片，摄于2006年2月5日。空中俯瞰旧金山中央高速公路。"
+        },
+        "ru": {
+          "title": "В Сан-Франциско съезд с US 101 на Central Freeway планируют закрыть на 55 часов",
+          "summary": "Ограничение с 23:00 пятницы, 4 декабря, до 6:00 понедельника, 7 декабря, по местному времени затронет и съезд на Девятую улицу.",
+          "body": "В Сан-Франциско, штат Калифорния, водители, которые едут с юга по северному направлению US 101, в эти выходные не смогут воспользоваться съездом на Central Freeway. Департамент транспорта Калифорнии также планирует закрыть съезд на Девятую улицу, чтобы рабочие могли отремонтировать швы эстакады.\n\nКак сообщает San Francisco Chronicle, водителям из района Саут-Бей указатели объезда предложат продолжить движение по межштатной автомагистрали I-80 до съезда на Седьмую улицу. Департамент транспорта советует учитывать возможные задержки. Открытие запланировано на 6:00 понедельника, до начала утренних поездок на работу.",
+          "photoAlt": "Вид с воздуха на Central Freeway, пересекающую несколько кварталов Сан-Франциско.",
+          "photoCaption": "Архивное фото от 5 февраля 2006 года. Вид с воздуха на Central Freeway в Сан-Франциско."
+        },
+        "ko": {
+          "title": "샌프란시스코, US 101에서 센트럴 프리웨이로 이어지는 연결로 55시간 폐쇄 예정",
+          "summary": "현지 시각 12월 4일 금요일 오후 11시부터 7일 월요일 오전 6시까지 예정된 통제에는 9번가 출구도 포함된다.",
+          "body": "이번 주말 미국 캘리포니아주 샌프란시스코에서 남쪽으로부터 US 101을 따라 북상하는 운전자는 센트럴 프리웨이 연결로를 이용할 수 없다. 캘리포니아 교통국은 고가도로의 이음부를 보수하기 위해 9번가 출구도 막을 계획이다.\n\n샌프란시스코 크로니클에 따르면 사우스베이에서 오는 운전자는 우회 표지판을 따라 주간고속도로 80호선을 계속 달려 7번가 출구로 나가면 된다. 교통국은 지체에 대비해 달라고 당부했다. 재개통은 월요일 아침 출근 시간 전인 오전 6시로 예정돼 있다.",
+          "photoAlt": "샌프란시스코 여러 시가지 블록을 지나는 센트럴 프리웨이의 항공 사진.",
+          "photoCaption": "2006년 2월 5일 자료 사진. 하늘에서 본 샌프란시스코의 센트럴 프리웨이."
+        }
+      }
+    },
+    {
+      "eventKey": "ontario-grand-toronto-ventes-logements-novembre-2026",
+      "category": "Économie",
+      "title": "En Ontario, les ventes de logements reculent de 9,9 % sur un an dans le Grand Toronto",
+      "summary": "En novembre, 4 471 logements ont changé de mains sur le réseau immobilier régional. Le prix de vente moyen est passé sous le million de dollars canadiens.",
+      "body": "Dans le Grand Toronto, le réseau MLS du Toronto Regional Real Estate Board a enregistré 4 471 ventes en novembre, soit 9,9 % de moins qu’un an auparavant. Dans son bilan du 3 décembre, l’organisme dénombre aussi 10 207 nouvelles inscriptions, en baisse de 8,4 % sur un an.\n\nLes chiffres couvrent l’ensemble des types de logements, des maisons, comme celles de la rue Shaw à Toronto, aux appartements en copropriété. Le prix de vente moyen dans la région s’est établi à 991 853 dollars canadiens, en recul de 4,6 % sur un an. L’indice composite, qui suit le prix d’un logement type, a baissé de 4,4 %.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Toronto Regional Real Estate Board",
+          "url": "https://trreb.ca/wp-content/files/news_releases/news2026/nr_market_watch_1126.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "La Presse canadienne / CityNews Toronto",
+          "url": "https://toronto.citynews.ca/2026/12/03/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "maisons",
+        "context": "rue Shaw",
+        "capturedOn": "2026-08-26",
+        "download": "media/toronto.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homes_along_Shaw_Street_in_Toronto%2C_August_26_2026_(02).jpg",
+        "credit": "Dillan Payne",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Façades mitoyennes en brique, avec perrons et pignons, dans la rue Shaw à Toronto.",
+        "caption": "Archive du 26 août 2026. Maisons victoriennes de la rue Shaw à Toronto, en Ontario."
+      },
+      "translations": {
+        "en": {
+          "title": "Greater Toronto home sales fall 9.9% year over year in Ontario",
+          "summary": "In November, 4,471 homes changed hands through the regional listing system. The average selling price fell below one million Canadian dollars.",
+          "body": "The Toronto Regional Real Estate Board’s MLS system recorded 4,471 home sales in the Greater Toronto Area in November, down 9.9% from a year earlier. In its December 3 report, the board also counted 10,207 new listings, down 8.4% year over year.\n\nThe figures cover all housing types, from houses such as those on Shaw Street in Toronto to condominium apartments. The average selling price across the region was C$991,853, down 4.6% year over year. The composite index, which tracks the price of a typical home, fell 4.4%.",
+          "photoAlt": "Adjoining brick homes with porches and gables on Shaw Street in Toronto.",
+          "photoCaption": "File photo, August 26, 2026. Victorian houses on Shaw Street in Toronto, Ontario."
+        },
+        "es": {
+          "title": "Las ventas de viviendas caen un 9,9 % interanual en el Gran Toronto, en Ontario",
+          "summary": "En noviembre cambiaron de manos 4.471 viviendas a través del sistema inmobiliario regional. El precio medio de venta bajó del millón de dólares canadienses.",
+          "body": "El sistema MLS de la junta inmobiliaria regional de Toronto registró 4.471 ventas de viviendas en el Gran Toronto en noviembre, un 9,9 % menos que un año antes. En su informe del 3 de diciembre, la entidad también contabilizó 10.207 nuevos anuncios, un 8,4 % menos interanual.\n\nLos datos abarcan todo tipo de viviendas, desde casas como las de la calle Shaw en Toronto hasta apartamentos en régimen de condominio. El precio medio de venta en la región fue de 991.853 dólares canadienses, un 4,6 % menos que un año antes. El índice compuesto, que sigue el precio de una vivienda típica, cayó un 4,4 %.",
+          "photoAlt": "Fachadas contiguas de ladrillo con porches y frontones en la calle Shaw de Toronto.",
+          "photoCaption": "Archivo del 26 de agosto de 2026. Casas victorianas de la calle Shaw en Toronto, Ontario."
+        },
+        "ar": {
+          "title": "تراجع مبيعات المساكن في منطقة تورونتو الكبرى بأونتاريو 9.9% على أساس سنوي",
+          "summary": "بيعت في نوفمبر 4,471 وحدة سكنية عبر نظام القوائم العقارية الإقليمي، ونزل متوسط سعر البيع عن مليون دولار كندي.",
+          "body": "سجل نظام القوائم العقارية المتعددة التابع لمجلس عقارات منطقة تورونتو 4,471 عملية بيع في تورونتو الكبرى خلال نوفمبر، بانخفاض 9.9% عن العام السابق. وفي تقريره الصادر في 3 ديسمبر، أحصى المجلس أيضاً 10,207 عقارات عُرضت حديثاً للبيع، بانخفاض سنوي بلغ 8.4%.\n\nتشمل الأرقام كل أنواع المساكن، من البيوت مثل تلك الواقعة في شارع شو في تورونتو إلى الشقق ذات الملكية المشتركة. وبلغ متوسط سعر البيع في المنطقة 991,853 دولاراً كندياً، بتراجع سنوي قدره 4.6%. وانخفض المؤشر المركب الذي يتتبع سعر المسكن النموذجي بنسبة 4.4%.",
+          "photoAlt": "واجهات بيوت متلاصقة من الآجر لها شرفات أمامية وجملونات في شارع شو في تورونتو.",
+          "photoCaption": "صورة أرشيفية من 26 أغسطس 2026. بيوت فيكتورية في شارع شو بتورونتو في مقاطعة أونتاريو."
+        },
+        "zh-CN": {
+          "title": "安大略省大多伦多地区住宅销量同比下降9.9%",
+          "summary": "11月，该地区通过区域房地产挂牌系统成交4,471套住宅，平均售价降至100万加元以下。",
+          "body": "多伦多地区地产局的多重挂牌系统记录显示，11月大多伦多地区共有4,471套住宅成交，比上年同期减少9.9%。地产局在12月3日发布的报告中还指出，当月有10,207套住宅新挂牌，同比减少8.4%。\n\n数据涵盖各类住宅，包括多伦多肖街那样的房屋，也包括共管公寓。该地区住宅平均售价为991,853加元，同比下降4.6%。追踪典型住宅价格的综合基准指数下跌4.4%。",
+          "photoAlt": "多伦多肖街相连的砖房，正面有门廊和山墙。",
+          "photoCaption": "资料照片，摄于2026年8月26日。安大略省多伦多肖街的维多利亚式住宅。"
+        },
+        "ru": {
+          "title": "В агломерации Торонто в Онтарио продажи жилья упали на 9,9% за год",
+          "summary": "В ноябре через региональную систему объявлений продали 4 471 объект жилья. Средняя цена продажи опустилась ниже миллиона канадских долларов.",
+          "body": "В ноябре система MLS регионального совета по недвижимости Торонто зарегистрировала в агломерации 4 471 продажу жилья, на 9,9% меньше, чем годом ранее. В отчёте от 3 декабря совет также насчитал 10 207 новых объявлений о продаже, на 8,4% меньше в годовом выражении.\n\nСтатистика охватывает разные типы жилья, от домов вроде тех, что стоят на Шоу-стрит в Торонто, до квартир в кондоминиумах. Средняя цена продажи в регионе составила 991 853 канадских доллара, снизившись на 4,6% за год. Сводный индекс, который отражает стоимость типичного жилья, упал на 4,4%.",
+          "photoAlt": "Примыкающие друг к другу кирпичные дома с крыльцами и фронтонами на Шоу-стрит в Торонто.",
+          "photoCaption": "Архивное фото от 26 августа 2026 года. Дома викторианской эпохи на Шоу-стрит в Торонто, провинция Онтарио."
+        },
+        "ko": {
+          "title": "온타리오주 광역 토론토 주택 매매, 전년 동월 대비 9.9% 감소",
+          "summary": "11월 지역 부동산 매물망에서 주택 4,471채가 거래됐다. 평균 매매가는 100만 캐나다달러 아래로 내려갔다.",
+          "body": "토론토 지역부동산위원회의 공동 매물망 MLS에 따르면 11월 광역 토론토 주택 거래는 4,471건으로 전년 동월보다 9.9% 줄었다. 위원회는 12월 3일 보고서에서 신규 매물도 10,207건으로 1년 전보다 8.4% 감소했다고 밝혔다.\n\n통계에는 토론토 쇼 스트리트에서 볼 수 있는 주택부터 콘도 아파트까지 모든 주거 유형이 포함된다. 지역 평균 매매가는 99만1,853캐나다달러로 전년 동월보다 4.6% 낮아졌다. 전형적인 주택의 가격을 추적하는 종합지수는 4.4% 하락했다.",
+          "photoAlt": "토론토 쇼 스트리트에 현관과 박공지붕이 있는 벽돌집들이 나란히 서 있다.",
+          "photoCaption": "2026년 8월 26일 자료 사진. 온타리오주 토론토 쇼 스트리트의 빅토리아 시대 주택들."
+        }
+      }
+    },
+    {
+      "eventKey": "allemagne-immatriculations-voitures-electriques-novembre-2026",
+      "category": "Économie",
+      "title": "En Allemagne, près de 100 000 voitures électriques neuves immatriculées en novembre",
+      "summary": "Les modèles entièrement électriques ont représenté 38 % des immatriculations neuves, contre 22,2 % un an plus tôt.",
+      "body": "En novembre, l’Allemagne a immatriculé 99 389 voitures particulières neuves roulant exclusivement sur batterie. C’est une hausse de 78,3 % par rapport à novembre 2025, selon les chiffres de l’Office fédéral des véhicules automobiles rapportés le 3 décembre par Tagesschau. Toutes motorisations confondues, le total atteint 261 709 voitures.\n\nLes voitures à batterie ont ainsi dépassé les hybrides, rechargeables ou non, qui représentent ensemble 37,2 % des immatriculations du mois. La Volkswagen ID.3 Neo photographiée à Gerlingen illustre la première catégorie. Ces parts décrivent les voitures immatriculées pour la première fois en novembre, et non l’ensemble du parc allemand.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Kraftfahrt-Bundesamt",
+          "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm48_2026_n_11_26_pm_komplett.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Tagesschau",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Volkswagen ID.3 Neo",
+        "context": "Gerlingen",
+        "capturedOn": "2026-09-13",
+        "download": "media/allemagne.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.3_Neo_IMG_8792.jpg",
+        "credit": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Une Volkswagen ID.3 Neo blanche stationnée à Gerlingen, vue de trois quarts arrière.",
+        "caption": "Archive du 13 septembre 2026. Une Volkswagen ID.3 Neo à Gerlingen, en Allemagne."
+      },
+      "translations": {
+        "en": {
+          "title": "Germany registered nearly 100,000 new battery-electric cars in November",
+          "summary": "All-electric models accounted for 38% of new registrations, up from 22.2% a year earlier.",
+          "body": "Germany registered 99,389 new battery-electric passenger cars in November. That was a 78.3% increase from November 2025, according to Federal Motor Transport Authority figures reported by Tagesschau on December 3. Registrations across all powertrains totaled 261,709 cars.\n\nBattery-electric cars thus overtook hybrids, including plug-in hybrids, which together accounted for 37.2% of registrations that month. The Volkswagen ID.3 Neo photographed in Gerlingen is an example of a battery-electric car. The shares refer to cars first registered in November, not to Germany’s entire fleet.",
+          "photoAlt": "A white Volkswagen ID.3 Neo parked in Gerlingen, seen from a rear three-quarter angle.",
+          "photoCaption": "File photo, September 13, 2026. A Volkswagen ID.3 Neo in Gerlingen, Germany."
+        },
+        "es": {
+          "title": "Alemania matriculó casi 100.000 coches eléctricos nuevos en noviembre",
+          "summary": "Los modelos totalmente eléctricos representaron el 38 % de las nuevas matriculaciones, frente al 22,2 % de un año antes.",
+          "body": "En noviembre, Alemania matriculó 99.389 turismos nuevos propulsados exclusivamente por batería, un 78,3 % más que en noviembre de 2025, según las cifras de la Oficina Federal de Transporte Motorizado que recogió Tagesschau el 3 de diciembre. Las matriculaciones de todas las motorizaciones sumaron 261.709 coches.\n\nLos eléctricos de batería superaron así a los híbridos, enchufables o no, que en conjunto representaron el 37,2 % de las matriculaciones del mes. El Volkswagen ID.3 Neo fotografiado en Gerlingen es un ejemplo de la primera categoría. Las cuotas se refieren a coches matriculados por primera vez en noviembre, no a todo el parque alemán.",
+          "photoAlt": "Un Volkswagen ID.3 Neo blanco estacionado en Gerlingen, visto desde atrás y de lado.",
+          "photoCaption": "Archivo del 13 de septiembre de 2026. Un Volkswagen ID.3 Neo en Gerlingen, Alemania."
+        },
+        "ar": {
+          "title": "ألمانيا تسجّل نحو 100 ألف سيارة كهربائية جديدة في نوفمبر",
+          "summary": "شكّلت السيارات الكهربائية بالكامل 38% من التسجيلات الجديدة، مقابل 22.2% قبل عام.",
+          "body": "سجّلت ألمانيا في نوفمبر 99,389 سيارة ركاب جديدة تعمل بالبطارية وحدها، بزيادة 78.3% عن نوفمبر 2025، وفق أرقام الهيئة الاتحادية الألمانية للنقل بالمركبات التي أوردتها تاغسشاو في 3 ديسمبر. وبلغ إجمالي التسجيلات لجميع أنواع المحركات 261,709 سيارات.\n\nوبذلك تجاوزت السيارات العاملة بالبطارية نظيرتها الهجينة، بما فيها القابلة للشحن من مقبس، التي بلغت حصتها مجتمعة 37.2% من تسجيلات الشهر. وسيارة فولكسفاغن ID.3 Neo المصوّرة في غيرلينغن مثال على الفئة الأولى. وتخص هذه النسب السيارات المسجّلة للمرة الأولى في نوفمبر ولا تشمل جميع السيارات التي تسير في ألمانيا.",
+          "photoAlt": "سيارة فولكسفاغن ID.3 Neo بيضاء متوقفة في غيرلينغن، تظهر من الخلف والجانب.",
+          "photoCaption": "صورة أرشيفية من 13 سبتمبر 2026. سيارة فولكسفاغن ID.3 Neo في غيرلينغن بألمانيا."
+        },
+        "zh-CN": {
+          "title": "德国11月新登记纯电动乘用车近10万辆",
+          "summary": "纯电动车型占新登记车辆的38%，一年前为22.2%。",
+          "body": "德国11月新登记了99,389辆纯电动乘用车。据德国《每日新闻》12月3日报道，联邦机动车运输管理局的数据显示，这一数字较2025年11月增长78.3%。各种动力类型的新登记乘用车共计261,709辆。\n\n纯电动车的登记量由此超过混合动力车。插电式与非插电式混合动力车合计占当月新增登记量的37.2%。在格尔林根拍摄的大众ID.3 Neo就是纯电动车的一个例子。这些比例仅反映11月首次登记的车辆，并非德国全部在用车辆的构成。",
+          "photoAlt": "从斜后方可见一辆停在格尔林根的白色大众ID.3 Neo。",
+          "photoCaption": "资料照片，摄于2026年9月13日。德国格尔林根的一辆大众ID.3 Neo。"
+        },
+        "ru": {
+          "title": "В Германии за ноябрь зарегистрировали почти 100 тысяч новых электромобилей",
+          "summary": "На полностью электрические модели пришлось 38% новых регистраций против 22,2% годом ранее.",
+          "body": "В ноябре в Германии зарегистрировали 99 389 новых легковых автомобилей, работающих исключительно от аккумулятора. Это на 78,3% больше, чем в ноябре 2025 года, следует из данных Федерального автотранспортного ведомства, о которых 3 декабря сообщила Tagesschau. Всего зарегистрировали 261 709 новых легковых автомобилей со всеми типами двигателей.\n\nЭлектромобили обошли гибриды, в том числе подзаряжаемые от сети, на которые в совокупности пришлось 37,2% новых регистраций за месяц. Снятый в Герлингене Volkswagen ID.3 Neo — пример полностью электрической модели. Доли рассчитаны для машин, впервые зарегистрированных в ноябре, а не для всего автопарка Германии.",
+          "photoAlt": "Белый Volkswagen ID.3 Neo, припаркованный в Герлингене, вид сзади и сбоку.",
+          "photoCaption": "Архивное фото от 13 сентября 2026 года. Volkswagen ID.3 Neo в Герлингене, Германия."
+        },
+        "ko": {
+          "title": "독일, 11월 순수 전기 승용차 신규 등록 10만 대 육박",
+          "summary": "전체 신규 등록 중 순수 전기차의 비중은 전년 동월 22.2%에서 38%로 높아졌다.",
+          "body": "독일에서 11월 배터리만으로 달리는 승용차 9만9,389대가 신규 등록됐다. 독일 연방자동차청 통계를 인용한 타게스샤우의 12월 3일 보도에 따르면 2025년 11월보다 78.3% 늘었다. 모든 동력원을 합친 신규 등록 승용차는 26만1,709대였다.\n\n순수 전기차는 플러그인 방식을 포함한 하이브리드차 전체를 앞질렀다. 하이브리드차의 11월 신규 등록 비중은 37.2%였다. 게를링겐에서 촬영된 폭스바겐 ID.3 네오는 순수 전기차의 한 예다. 이 비율은 독일의 전체 운행 차량이 아니라 11월에 처음 등록한 차량을 기준으로 한다.",
+          "photoAlt": "게를링겐에 주차된 흰색 폭스바겐 ID.3 네오를 뒤쪽 사선에서 본 모습.",
+          "photoCaption": "2026년 9월 13일 자료 사진. 독일 게를링겐의 폭스바겐 ID.3 네오."
+        }
+      }
+    },
+    {
+      "eventKey": "washington-signature-loi-permis-energie-infrastructures-decembre-2026",
+      "category": "États-Unis",
+      "title": "À Washington, Donald Trump signe la réforme des permis pour les projets énergétiques",
+      "summary": "La loi modifie les examens environnementaux fédéraux et encadre les délais de recours contre des projets d’infrastructure.",
+      "body": "Le président Donald Trump a signé le 3 décembre à Washington une loi adoptée avec l’appui d’élus des deux partis pour accélérer les autorisations fédérales de projets énergétiques et d’infrastructure. La réforme touche notamment les examens environnementaux auxquels peuvent être soumis les pipelines et les lignes de transport d’électricité.\n\nLe texte raccourcit le délai pour contester certains projets devant les tribunaux, rapporte l’Associated Press. Il traite aussi du coût de l’alimentation électrique des nouveaux centres de données. Selon la Maison-Blanche, leurs promoteurs devront assumer les coûts de production et de transport d’électricité nécessaires à leurs installations.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "La Maison-Blanche",
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "name": "FOX 5 DC",
+          "url": "https://www.fox5dc.com/news/trump-signs-energy-permitting-bill-data-center-concerns-virginia",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Donald Trump",
+        "context": "Washington",
+        "capturedOn": "2026-12-02",
+        "download": "media/washington.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:P20261202JB-0561_(55687073155).jpg",
+        "credit": "Joyce N. Boghosian / The White House",
+        "license": "Domaine public (États-Unis)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov",
+        "alt": "Donald Trump devant une maquette de la Maison-Blanche lors d’une visite à Washington.",
+        "caption": "Archive du 2 décembre 2026. Donald Trump visite le musée The People’s House à Washington, la veille de la signature."
+      },
+      "translations": {
+        "en": {
+          "title": "In Washington, Donald Trump signs overhaul of permitting for energy projects",
+          "summary": "The law changes federal environmental reviews and sets time limits for legal challenges to infrastructure projects.",
+          "body": "President Donald Trump signed a law in Washington on December 3, passed with support from lawmakers in both parties, to speed up federal approvals for energy and infrastructure projects. The changes affect environmental reviews that can apply to pipelines and electric transmission lines, among other projects.\n\nThe law shortens the time available to challenge certain projects in court, the Associated Press reports. It also addresses the cost of supplying electricity to new data centers. The White House says developers will have to cover the cost of generating and transmitting the power their facilities need.",
+          "photoAlt": "Donald Trump in front of a model of the White House during a visit in Washington.",
+          "photoCaption": "File photo, December 2, 2026. Donald Trump visits The People’s House museum in Washington the day before the signing."
+        },
+        "es": {
+          "title": "Donald Trump firma en Washington la reforma de los permisos para proyectos energéticos",
+          "summary": "La ley modifica las revisiones ambientales federales y regula los plazos para impugnar proyectos de infraestructura.",
+          "body": "El presidente Donald Trump firmó el 3 de diciembre en Washington una ley aprobada con el apoyo de legisladores de ambos partidos para agilizar los permisos federales de proyectos energéticos y de infraestructura. La reforma afecta, entre otras cosas, a las revisiones ambientales a las que pueden someterse los oleoductos, gasoductos y líneas de transmisión eléctrica.\n\nLa ley acorta el plazo para impugnar ciertos proyectos ante los tribunales, según Associated Press. También aborda el coste del suministro eléctrico a los nuevos centros de datos. Según la Casa Blanca, sus promotores deberán asumir el coste de generar y transportar la electricidad que necesitan sus instalaciones.",
+          "photoAlt": "Donald Trump ante una maqueta de la Casa Blanca durante una visita en Washington.",
+          "photoCaption": "Archivo del 2 de diciembre de 2026. Donald Trump visita el museo The People’s House en Washington la víspera de la firma."
+        },
+        "ar": {
+          "title": "دونالد ترامب يوقّع في واشنطن قانون إصلاح تراخيص مشاريع الطاقة",
+          "summary": "يعدّل القانون المراجعات البيئية الاتحادية ويضبط مهل الطعن في مشاريع البنية التحتية.",
+          "body": "وقّع الرئيس دونالد ترامب في 3 ديسمبر بواشنطن قانوناً أقرّه مشرّعون من الحزبين لتسريع الموافقات الاتحادية على مشاريع الطاقة والبنية التحتية. ويشمل الإصلاح المراجعات البيئية التي قد تخضع لها خطوط الأنابيب وخطوط نقل الكهرباء، ضمن مشاريع أخرى.\n\nويقصّر النص المهلة المتاحة للطعن في بعض المشاريع أمام القضاء، بحسب وكالة أسوشيتد برس. ويتناول أيضاً كلفة إمداد مراكز البيانات الجديدة بالكهرباء. وبحسب البيت الأبيض، سيتعيّن على مطوّري هذه المراكز تحمّل تكاليف توليد الكهرباء اللازمة لمنشآتهم ونقلها.",
+          "photoAlt": "دونالد ترامب أمام مجسّم للبيت الأبيض خلال زيارة في واشنطن.",
+          "photoCaption": "صورة أرشيفية من 2 ديسمبر 2026. دونالد ترامب يزور متحف «ذا بيبلز هاوس» في واشنطن عشية التوقيع."
+        },
+        "zh-CN": {
+          "title": "特朗普在华盛顿签署能源项目许可改革法",
+          "summary": "这项法律调整了联邦环境审查程序，并规定了对基础设施项目提出诉讼的时限。",
+          "body": "美国总统唐纳德·特朗普12月3日在华盛顿签署了一项获得两党议员支持的法律，旨在加快联邦政府对能源和基础设施项目的审批。改革涉及管道和输电线路等项目可能需要接受的环境审查。\n\n据美联社报道，这项法律缩短了在法庭上对某些项目提出异议的期限。法律也涉及为新建数据中心供电的成本。白宫表示，开发商将须承担其设施所需电力的发电和输电费用。",
+          "photoAlt": "特朗普在华盛顿参观时站在白宫模型前。",
+          "photoCaption": "资料照片，摄于2026年12月2日。签署法律的前一天，特朗普在华盛顿参观“人民之家”博物馆。"
+        },
+        "ru": {
+          "title": "В Вашингтоне Дональд Трамп подписал закон о реформе разрешений на энергетические проекты",
+          "summary": "Закон меняет порядок федеральной экологической экспертизы и устанавливает сроки обжалования инфраструктурных проектов.",
+          "body": "Президент Дональд Трамп 3 декабря подписал в Вашингтоне закон, принятый при поддержке представителей обеих партий и призванный ускорить выдачу федеральных разрешений на энергетические и инфраструктурные проекты. Реформа касается в том числе экологической экспертизы, которая может потребоваться при строительстве трубопроводов и линий электропередачи.\n\nНовый закон сокращает срок для оспаривания некоторых проектов в судах, сообщает Associated Press. Он также затрагивает расходы на электроснабжение новых центров обработки данных. По заявлению Белого дома, застройщики должны будут оплачивать производство и передачу электроэнергии, необходимой для их объектов.",
+          "photoAlt": "Дональд Трамп перед макетом Белого дома во время посещения музея в Вашингтоне.",
+          "photoCaption": "Архивное фото от 2 декабря 2026 года. Дональд Трамп в музее The People’s House в Вашингтоне накануне подписания закона."
+        },
+        "ko": {
+          "title": "트럼프, 워싱턴에서 에너지 사업 인허가 개편법에 서명",
+          "summary": "새 법은 연방 환경심사 절차를 바꾸고 기반시설 사업에 이의를 제기할 수 있는 기한을 정한다.",
+          "body": "도널드 트럼프 미국 대통령은 12월 3일 워싱턴에서 양당 의원들의 지지로 의회를 통과한 법안에 서명했다. 에너지·기반시설 사업의 연방 인허가를 앞당기는 것이 목적이다. 송유관과 가스관, 송전선 등의 사업에 적용될 수 있는 환경심사 절차가 바뀐다.\n\nAP통신에 따르면 이 법은 일부 사업에 대해 법원에 이의를 제기할 수 있는 기간을 단축한다. 신규 데이터센터에 전력을 공급하는 비용도 다룬다. 백악관은 개발 사업자가 시설에 필요한 전력의 발전 및 송전 비용을 부담해야 한다고 설명했다.",
+          "photoAlt": "워싱턴 방문 중 백악관 모형 앞에 선 도널드 트럼프.",
+          "photoCaption": "2026년 12월 2일 자료 사진. 서명 전날 워싱턴의 ‘더 피플스 하우스’ 박물관을 방문한 도널드 트럼프."
+        }
+      }
+    }
+  ]
+}
