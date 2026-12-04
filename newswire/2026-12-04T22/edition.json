@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-04T22",
+  "articles": [
+    {
+      "eventKey": "new-york-wall-street-repli-cloture-quatre-decembre-2026",
+      "title": "À New York, le S&P 500 clôture sous 7 300 points et le Dow Jones recule de 396 points",
+      "category": "Économie",
+      "summary": "Le S&P 500 a terminé la séance du vendredi 4 décembre à 7 297,07 points, en baisse de 1,47 %. Le Dow Jones a perdu 0,77 % pour finir à 50 760,79 points.",
+      "body": "À New York, les deux indices ont terminé vendredi sous leurs niveaux de la veille. Le S&P 500 a cédé 108,91 points et le Dow Jones Industrial Average, 396,08 points, selon les chiffres de clôture publiés par Associated Press. MarketWatch confirme les niveaux de fin de séance.\n\nJeudi, le S&P 500 avait clôturé à 7 405,98 points et le Dow Jones à 51 156,87, d’après les séries de S&P Dow Jones Indices diffusées par la Réserve fédérale de Saint-Louis. En pourcentage, le recul du S&P 500 vendredi a été presque deux fois plus prononcé que celui du Dow Jones.\n\nLa photographie d’archives montre la façade du New York Stock Exchange sur Broad Street, à Manhattan, en mai 2025.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+          "publishedAt": "2026-12-04T21:18:29Z"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/data-news/synopsys-inc-stock-outperforms-competitors-despite-losses-on-the-day-d5690410-d9d286db7519",
+          "publishedAt": "2026-12-04T21:44:00Z"
+        },
+        {
+          "name": "Federal Reserve Bank of St. Louis – FRED (S&P Dow Jones Indices et Nasdaq)",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA,NASDAQCOM&cosd=2026-12-03&coed=2026-12-04",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/2/22/Wall_St_May_2025_43.jpg",
+        "subject": "New York Stock Exchange",
+        "context": "Manhattan",
+        "capturedOn": "2025-05-13",
+        "credit": "Epicgenius / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_St_May_2025_43.jpg",
+        "alt": "Façade en pierre du New York Stock Exchange vue depuis Broad Street à Manhattan.",
+        "caption": "Archive du 13 mai 2025. La façade du New York Stock Exchange sur Broad Street, à Manhattan. Photo d’Epicgenius."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "S&P 500 closes below 7,300 in New York as Dow drops 396 points",
+          "summary": "The S&P 500 ended Friday, December 4, down 1.47% at 7,297.07. The Dow Jones fell 0.77% to 50,760.79.",
+          "body": "Both indexes finished Friday below their previous closes in New York. The S&P 500 lost 108.91 points and the Dow Jones Industrial Average shed 396.08 points, according to closing figures published by the Associated Press. MarketWatch reported the same closing levels.\n\nOn Thursday, the S&P 500 had closed at 7,405.98 and the Dow at 51,156.87, according to S&P Dow Jones Indices data distributed by the Federal Reserve Bank of St. Louis. In percentage terms, the S&P 500’s Friday decline was nearly twice as steep as the Dow’s.\n\nThe archive photograph shows the Broad Street facade of the New York Stock Exchange in Manhattan in May 2025.",
+          "photoAlt": "Stone facade of the New York Stock Exchange seen from Broad Street in Manhattan.",
+          "photoCaption": "Archive photo, May 13, 2025. The Broad Street facade of the New York Stock Exchange in Manhattan. Photograph by Epicgenius."
+        },
+        "es": {
+          "title": "El S&P 500 cierra por debajo de los 7.300 puntos en Nueva York y el Dow Jones pierde 396 puntos",
+          "summary": "El S&P 500 terminó la sesión del viernes 4 de diciembre en 7.297,07 puntos, con una caída del 1,47 %. El Dow Jones retrocedió un 0,77 % y cerró en 50.760,79 puntos.",
+          "body": "En Nueva York, ambos índices terminaron el viernes por debajo del cierre anterior. El S&P 500 perdió 108,91 puntos y el Dow Jones Industrial Average cedió 396,08 puntos, según las cifras de cierre publicadas por Associated Press. MarketWatch confirmó los niveles finales.\n\nEl jueves, el S&P 500 había cerrado en 7.405,98 puntos y el Dow Jones en 51.156,87, según las series de S&P Dow Jones Indices difundidas por el Banco de la Reserva Federal de San Luis. En términos porcentuales, la caída del S&P 500 el viernes fue casi el doble de la del Dow Jones.\n\nLa fotografía de archivo muestra la fachada de la Bolsa de Nueva York en Broad Street, en Manhattan, en mayo de 2025.",
+          "photoAlt": "Fachada de piedra de la Bolsa de Nueva York vista desde Broad Street, en Manhattan.",
+          "photoCaption": "Archivo del 13 de mayo de 2025. Fachada de la Bolsa de Nueva York en Broad Street, Manhattan. Fotografía de Epicgenius."
+        },
+        "ar": {
+          "title": "في نيويورك، ستاندرد آند بورز 500 يغلق دون 7300 نقطة وداو جونز يخسر 396 نقطة",
+          "summary": "أنهى مؤشر ستاندرد آند بورز 500 جلسة الجمعة 4 ديسمبر عند 7297.07 نقطة بانخفاض 1.47%. وتراجع داو جونز 0.77% ليغلق عند 50760.79 نقطة.",
+          "body": "أنهى المؤشران تداولات الجمعة في نيويورك دون مستويي إغلاق اليوم السابق. وفقد ستاندرد آند بورز 500 ما قدره 108.91 نقطة، فيما خسر مؤشر داو جونز الصناعي 396.08 نقطة وفق أرقام الإغلاق التي نشرتها وكالة أسوشيتد برس. وأورد موقع ماركت ووتش مستويي الإغلاق نفسيهما.\n\nكان ستاندرد آند بورز 500 قد أغلق الخميس عند 7405.98 نقطة وداو جونز عند 51156.87 نقطة، بحسب بيانات إس آند بي داو جونز إنديسز التي ينشرها بنك الاحتياطي الفدرالي في سانت لويس. وكان تراجع ستاندرد آند بورز 500 يوم الجمعة من حيث النسبة المئوية يقارب ضعفي تراجع داو جونز.\n\nتُظهر الصورة الأرشيفية واجهة بورصة نيويورك المطلة على شارع برود في مانهاتن في مايو 2025.",
+          "photoAlt": "الواجهة الحجرية لبورصة نيويورك كما تبدو من شارع برود في مانهاتن.",
+          "photoCaption": "صورة أرشيفية في 13 مايو 2025. واجهة بورصة نيويورك على شارع برود في مانهاتن. تصوير Epicgenius."
+        },
+        "zh-CN": {
+          "title": "纽约股市标普500指数收于7300点下方，道指下跌396点",
+          "summary": "12月4日星期五，标普500指数下跌1.47%，收于7297.07点。道琼斯工业平均指数下跌0.77%，收于50760.79点。",
+          "body": "周五纽约股市收盘时，两项指数均低于前一交易日的收盘水平。据美联社公布的收盘数据，标普500指数下跌108.91点，道琼斯工业平均指数下跌396.08点。财经媒体MarketWatch公布的收盘点位与之相符。\n\n圣路易斯联邦储备银行发布的标普道琼斯指数公司数据显示，周四标普500指数收于7405.98点，道指收于51156.87点。按百分比计算，周五标普500指数的跌幅接近道指的两倍。\n\n资料照片摄于2025年5月，画面为纽约证券交易所在曼哈顿布罗德街一侧的外立面。",
+          "photoAlt": "从曼哈顿布罗德街看到的纽约证券交易所石质外立面。",
+          "photoCaption": "资料照片，摄于2025年5月13日。纽约证券交易所在曼哈顿布罗德街一侧的外立面。摄影：Epicgenius。"
+        },
+        "ru": {
+          "title": "В Нью-Йорке S&P 500 закрылся ниже 7300 пунктов, а Dow Jones потерял 396 пунктов",
+          "summary": "В пятницу, 4 декабря, индекс S&P 500 снизился на 1,47% и завершил торги на уровне 7297,07 пункта. Dow Jones опустился на 0,77%, до 50 760,79 пункта.",
+          "body": "По итогам пятничных торгов в Нью-Йорке оба индекса оказались ниже уровней предыдущего закрытия. Согласно данным Associated Press, S&P 500 потерял 108,91 пункта, а промышленный индекс Dow Jones — 396,08 пункта. Те же значения на закрытии приводит MarketWatch.\n\nВ четверг S&P 500 закрылся на уровне 7405,98 пункта, а Dow Jones — 51 156,87 пункта, согласно данным S&P Dow Jones Indices, опубликованным Федеральным резервным банком Сент-Луиса. В процентном выражении S&P 500 в пятницу снизился почти вдвое сильнее, чем Dow Jones.\n\nНа архивной фотографии, сделанной в мае 2025 года, виден фасад Нью-Йоркской фондовой биржи со стороны Брод-стрит на Манхэттене.",
+          "photoAlt": "Каменный фасад Нью-Йоркской фондовой биржи со стороны Брод-стрит на Манхэттене.",
+          "photoCaption": "Архивное фото от 13 мая 2025 года. Фасад Нью-Йоркской фондовой биржи на Брод-стрит, Манхэттен. Фото Epicgenius."
+        },
+        "ko": {
+          "title": "뉴욕 증시 S&P 500, 7,300선 아래 마감…다우지수 396포인트 하락",
+          "summary": "12월 4일 금요일 S&P 500 지수는 1.47% 내린 7,297.07로 장을 마쳤다. 다우지수는 0.77% 하락한 50,760.79로 마감했다.",
+          "body": "금요일 뉴욕 증시에서 두 지수 모두 전날 종가를 밑돌았다. AP통신이 보도한 마감 수치에 따르면 S&P 500은 108.91포인트, 다우존스 산업평균지수는 396.08포인트 하락했다. 마켓워치도 같은 종가를 보도했다.\n\n세인트루이스 연방준비은행이 제공하는 S&P 다우존스 인디시즈 자료에 따르면 목요일 종가는 S&P 500이 7,405.98, 다우지수가 51,156.87이었다. 금요일 S&P 500의 하락률은 다우지수 하락률의 거의 두 배였다.\n\n자료 사진은 2025년 5월 맨해튼 브로드 스트리트에서 본 뉴욕증권거래소 건물 정면이다.",
+          "photoAlt": "맨해튼 브로드 스트리트에서 바라본 뉴욕증권거래소 건물의 석조 외벽.",
+          "photoCaption": "2025년 5월 13일 자료 사진. 맨해튼 브로드 스트리트에 면한 뉴욕증권거래소 건물 정면. 촬영 Epicgenius."
+        }
+      }
+    }
+  ]
+}
