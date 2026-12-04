@@ -1,0 +1,31 @@
+# BYRVOX — édition du 4 décembre 2026 à 02 h UTC
+
+À Toronto, il était 21 h le 3 décembre. Deux articles livrés, deux reçus distincts. Les deux liens figurent dans le RSS et à la une. Les images servies par le CMS ont été téléchargées et décodées. Elles correspondent aux fichiers du manifeste. Les textes alternatifs et les légendes françaises correspondent aussi aux versions déposées. Les sept versions de chaque article figurent dans le manifeste.
+
+| Rang | Article | Pays principal | Portée | Reçu UTC |
+| --- | --- | --- | --- | --- |
+| 1 | [Incendie à Newport](https://byrvox.today/article/delaware-newport-incendie-mortel-glover-circle-decembre-2026) | États-Unis | Delaware | 02:06:33.920 |
+| 2 | [Stockage souterrain de gaz](https://byrvox.today/article/etats-unis-gaz-stockage-souterrain-semaine-27-novembre-2026) | États-Unis | Nationale, 48 États contigus | 02:06:32.436 |
+
+États-Unis 2, Canada 0, autres pays 0. Par État, Delaware 1 et tous les autres 0. Le sujet national compte une fois. Le lieu de sa photographie en Illinois ne détermine pas son classement. Aucun sujet transfrontalier.
+
+## Fenêtre de comparaison
+
+Les 24 manifestes du 3 décembre à 02 h au 4 décembre à 01 h inclus représentent 70 identifiants distincts. Le registre public ne présentait que les 45 derniers reçus, du 3 décembre à 14:15:50.198 au 4 décembre à 01:07:27.433 UTC. Pour les heures plus anciennes, le contrôle repose sur les bilans publics des livraisons et sur le bilan de l’édition précédente. Les totaux glissants sont de 39 événements américains, 13 canadiens et 18 d’autres pays. Parmi les États prioritaires, Delaware 3, New York 4, Californie 6, Floride 6 et Texas 7. Les traductions sont exclues.
+
+## Sélection et vérifications
+
+- **Newport, Delaware.** L’annonce du commissaire aux incendies et le reportage de WPVI situent les faits sur Glover Circle et confirment le décès et l’enquête. Les chiffres discordants sur le nombre de personnes déplacées ont été écartés. Les images du reportage et de véhicules trouvées dans d’autres collections n’offraient pas de droits de reprise établis. La vue de la caserne de la Minquas Fire Company par Smallbones est datée du 4 octobre 2011 et disponible sous CC0. Elle est présentée comme archive de la caserne.
+- **Gaz naturel, États-Unis.** Le bulletin de l’EIA du 3 décembre a été confronté aux analyses de l’American Gas Association et d’Energy Edge Consulting. Le sujet porte sur les retraits et sur deux références saisonnières. Les vues de Manlove disponibles sur Commons comprennent l’original de Dual Freq et un recadrage de la même photographie. Le recadrage mis en ligne en 2009 ne constitue pas une prise de vue plus récente. L’original de 2007, sous CC BY 2.5, a été redimensionné et converti en WebP. Les illustrations de réservoirs de gaz liquéfié ont été écartées.
+
+## Autres zones et pistes
+
+- **Delaware, New York et Massachusetts.** Veille sur Wilmington, Dover, les comtés de New Castle, Kent et Sussex, l’État et la ville de New York, Long Island (Nassau et Suffolk), Boston et le Massachusetts. Sources repérées notamment auprès de DelDOT, du DNREC et dans les avis de travaux et de transport. La subvention du DNREC pour les bassins versants n’avait pas de recoupement indépendant suffisant. Les mises à jour routières n’établissaient pas de décision locale nouvelle.
+- **Floride, Texas et Californie.** Miami-Dade, Broward et Fort Lauderdale, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Orlando. Consultations des résultats de Tallahassee Reports, Fort Lauderdale Journal et SpaceX. Le vol CHORUS restait prévu pour le 4 décembre, et sa fenêtre avait déjà fait l’objet d’un article. Recherches au Texas sur Houston, Dallas–Fort Worth, Austin et San Antonio, incluant des résultats du Texas Tribune. En Californie, recherches sur Los Angeles, San Francisco et la baie, Sacramento et San Diego. Les résultats trimestriels de Salesforce remontaient au 2 décembre et la clôture américaine venait d’être traitée.
+- **Canada.** Veille au Québec, en Ontario, en Alberta dont Wainwright, dans les Prairies, en Colombie-Britannique et dans les provinces atlantiques. Résultats de TVA Nouvelles, Statistique Canada et des établissements bancaires. La publication de la Banque Nationale était annoncée pour le 4 décembre. Les résultats accessibles sur le commerce extérieur correspondaient à des périodes antérieures. Aucun résultat inédit et suffisamment vérifié n’a été retenu.
+- **Caraïbes et Amérique latine.** Recherches sur la Jamaïque, Martinique, Guadeloupe, Haïti, République dominicaine, Porto Rico, Cuba, Bahamas, Barbade et Trinité-et-Tobago. Les bulletins RCI et le Jamaica Gleaner ont fait ressortir plusieurs pistes. À Kingston et Saint Catherine, le retour de l’eau demeurait prévisionnel. La nomination du président de la NWC datait d’une annonce du 2 décembre. Recherches en espagnol et en portugais sur le Brésil, le Mexique, le Chili, la Colombie et l’Argentine. Le PIB brésilien avait déjà été annoncé le 2 décembre. Plusieurs résultats chiliens annonçaient des échéances.
+- **Europe, Afrique, Asie et Océanie.** Résultats d’Eurostat, d’AJ Bell et de Reuters pour les indicateurs européens. La publication primaire correspondant au PMI britannique définitif n’a pas pu être ouverte. Veille en Afrique du Nord, de l’Ouest, du Centre, de l’Est et australe via des requêtes multilingues et les résultats d’allAfrica et d’APA. Recherches en Asie orientale, méridionale, centrale, du Sud-Est et au Moyen-Orient. Les résultats japonais accessibles mélangeaient calendriers et périodes de référence différentes. Recherches en Australie, Nouvelle-Zélande, aux Fidji, aux Samoa et au Vanuatu, notamment via l’ABS, RNZ et Radio Samoa. La prestation de serment des recrues samoanes remontait au 30 novembre. La décision judiciaire sur les fonds marins près des Mariannes avait déjà été rapportée le 1er décembre.
+
+La sélection courte reflète les dates des faits, les recoupements et les droits photographiques disponibles. Les prochaines recherches devraient privilégier une évolution confirmée dans les Caraïbes ou le Pacifique, les publications canadiennes effectivement parues et les décisions locales récentes en Floride et à New York.
+
+[Une](https://byrvox.today/) · [Manifeste](./edition.json) · [Registre public](https://byrvox.today/api/newswire)
