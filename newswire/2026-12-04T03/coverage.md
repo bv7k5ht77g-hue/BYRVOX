@@ -1,0 +1,36 @@
+# Édition du 4 décembre 2026 à 03 h UTC
+
+Le 3 décembre à 22 h à Toronto. Trois événements distincts ont été livrés. Chaque rang figure dans le registre public, à la une et dans le flux RSS.
+
+| Rang | Article | Pays principal | Reçu UTC |
+| --- | --- | --- | --- |
+| 1 | [Les Rangers marquent dix buts à New York](https://byrvox.today/article/rangers-new-york-sharks-dix-buts-miller-2026-12-03) | États-Unis, État de New York | 03:10:23.857 |
+| 2 | [Seth Jones départage les Panthers et les Maple Leafs à Toronto](https://byrvox.today/article/panthers-toronto-maple-leafs-seth-jones-2026-12-03) | Canada, Ontario | 03:10:22.074 |
+| 3 | [Prix industriels en Irlande](https://byrvox.today/article/irlande-prix-production-industrielle-octobre-eurostat-2026) | Irlande | 03:10:20.113 |
+
+États-Unis 1, Canada 1, autres pays 1. Par État américain, New York 1 et les autres États 0. Les Sharks de Californie jouaient à New York. Les Panthers de la Floride jouaient au Canada. Les comparaisons européennes de l’article irlandais ne créent aucun événement supplémentaire.
+
+## Historique examiné
+
+Les 24 manifestes du 3 décembre à 03 h au 4 décembre à 02 h inclus contenaient 70 événements distincts. Avant sélection, le registre exposait 45 reçus, du 3 décembre à 15:09:37.532 au 4 décembre à 02:06:33.920 UTC. Pour le début de la fenêtre, le décompte s’appuie sur les bilans de livraison disponibles et le décompte glissant de l’édition précédente. Le bilan de 13 h du 3 décembre n’a pas pu être relu directement. La fenêtre compte 40 événements américains, 13 canadiens et 17 d’autres pays. Pour les États prioritaires, New York 4, Delaware 4, Floride 6, Texas 6 et Californie 6. Les traductions ne sont comptées qu’avec l’article d’origine.
+
+## Sujets retenus et images
+
+- **New York.** Le résultat final, les buteurs et les périodes ont été vérifiés dans les données de la LNH et le suivi d’ESPN. Le compte rendu diffusé par ESPN confirme les cinq points de Miller et de Lafrenière. Les clichés récents repérés en agence n’avaient pas de droits de reprise acquis. Le fonds de la saison 2025-2026 consulté sur Commons montrait un autre joueur. Le cliché de Lisa Gansky, sous CC BY-SA 2.0, montre Miller dans le maillot des Rangers à Newark le 4 octobre 2014. La légende identifie le match d’archive.
+- **Toronto.** Le résultat final et la chronologie ont été recoupés entre la LNH et ESPN. Les galeries d’équipe et les vues d’agence repérées ne fournissaient pas d’autorisation de republication établie. Le fichier de Gatorfan252525 sous CC BY-SA 4.0 montre Jones en maillot rouge numéro 3 avec la Floride contre Vancouver. La fiche et la datation locale de la rencontre divergent d’un jour. La précision commune de novembre 2025 figure dans les sept légendes.
+- **Irlande.** Le classement annuel publié le 3 décembre par Eurostat a été comparé à la couverture d’Anadolu. Le Central Statistics Office irlandais fournit une série distincte pour les prix de gros de l’électricité. Le classement de l’Irlande dans l’UE apporte un fait différent de la variation mensuelle déjà traitée pour la Grèce. Deux vues datées des cheminées de Poolbeg, par Marathon le 10 août et par Meirion le 7 septembre 2026, ont été ouvertes. La photographie de septembre, sous CC BY-SA 2.0, illustre le paysage industriel de Dublin.
+
+Après livraison, les trois pages françaises affichaient le texte alternatif et la légende attendus. Les trois images servies par le site ont été téléchargées, décodées et comparées aux WebP déposés. Le manifeste contient les sept versions intégrales de chaque article. Les 18 requêtes de vérification des pages traduites ont reçu un refus HTTP 403 depuis cet environnement. Leur affichage individuel reste à confirmer.
+
+## Veille et pistes écartées
+
+- **Delaware et New York.** Recherches à Wilmington, Dover et dans les comtés de New Castle, Kent et Sussex, ainsi qu’à New York, sur Long Island, à Nassau et à Suffolk. Les avis du DNREC et les résultats municipaux du Delaware ne fournissaient pas de nouveau fait recoupé. La datation des annonces de logement repérées sur LongIsland.com et dans Newsday ne permettait pas de retenir une deuxième nouvelle new-yorkaise. Boston et le Massachusetts étaient inclus dans la recherche du Nord-Est.
+- **Floride.** Recherches sur Miami-Dade, Broward et Fort Lauderdale, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Orlando et le centre de l’État. CBS Miami annonçait une chaleur proche des records. Les résultats sur les inondations de Miami-Dade et de Broward renvoyaient notamment à la période précédant Thanksgiving. Aucun nouveau bilan suffisamment recoupé.
+- **Texas, Californie et niveau fédéral.** Houston, Dallas–Fort Worth, Austin et San Antonio ont été recherchés. L’ordre du jour d’Austin ne suffisait pas à établir l’issue d’un vote. Le dossier de San Antonio avait déjà été traité. Les résultats californiens couvraient Los Angeles, la baie de San Francisco, Sacramento et San Diego, notamment les avis du BART et du National Weather Service. Aucun développement distinct suffisamment confirmé. La proposition de l’USDA et du HHS sur les repas scolaires remontait au 2 décembre.
+- **Canada.** Recherche au Québec et dans les neuf autres provinces, dont l’Alberta et Wainwright, avec des résultats de TVA Nouvelles et des feuilles de match. Le résultat final à Toronto a été retenu. Les autres résultats n’ont pas fourni d’événement supplémentaire ayant satisfait l’ensemble des contrôles.
+- **Caraïbes et Amérique latine.** Recherche visant notamment Kingston et la Jamaïque, la Martinique, la Guadeloupe, Haïti, la République dominicaine, Porto Rico, Cuba, les Bahamas, Trinidad-et-Tobago et la Barbade. Les synthèses de Caribbean Daily News, d’Antigua News et des Bahamas n’ont pas fourni de piste suffisamment recoupée pour cette édition. Pour le Mexique, le Brésil, l’Argentine, le Chili et la Colombie, plusieurs résultats étaient des calendriers de publications économiques.
+- **Afrique.** Recherche dans les cinq sous-régions, notamment sur le Maroc, le Sénégal, le Cameroun, le Kenya, l’Afrique du Sud, l’Angola, le Mozambique et l’Égypte. Résultats d’AllAfrica et de l’Agence de presse africaine. Le dossier sud-africain sur l’électricité n’a pas obtenu de deuxième confirmation exploitable.
+- **Asie et Océanie.** Recherches sur l’Asie de l’Est, du Sud-Est, du Sud, centrale et occidentale, puis sur l’Australie, la Nouvelle-Zélande et les îles du Pacifique. Les résultats de la Philippine Statistics Authority portaient notamment sur octobre. La cible thaïlandaise repérée ne confirmait pas l’année recherchée. Les résultats d’ABC Pacific et les brèves régionales n’ont pas confirmé de nouveau développement suffisamment documenté aux Samoa.
+- **Europe.** Les comptes rendus de séance français n’établissaient pas à eux seuls le résultat d’un vote récent. Le bulletin européen de prix industriels fournissait un classement daté et recoupé.
+
+L’édition réunit trois pays. Les autres pistes américaines, canadiennes et internationales n’ont pas satisfait tous les contrôles de nouveauté, de recoupement ou d’illustration. Pour le prochain passage, approfondir le Delaware et la Floride hors sport, puis les sources locales des Caraïbes, d’Afrique et du Pacifique.
