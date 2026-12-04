@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-04T14",
+  "articles": [
+    {
+      "eventKey": "nouvelle-zelande-whanganui-restrictions-eau-decembre-2026",
+      "category": "Nouvelle-Zélande",
+      "verified": true,
+      "title": "En Nouvelle-Zélande, Whanganui restreint l’arrosage pour préserver ses réserves d’eau",
+      "summary": "Le district produit environ 27 millions de litres par jour, alors que sa consommation estivale moyenne dépasse 28 millions. Les horaires d’arrosage dépendent désormais du numéro de chaque maison.",
+      "body": "À Whanganui, les habitants qui souhaitent arroser leur jardin doivent désormais regarder à la fois l’heure et le calendrier. Depuis le 3 décembre, le conseil de district autorise l’arrosage manuel de 6 h à 8 h et de 19 h à 21 h. Les maisons aux numéros pairs peuvent arroser les jours pairs, les autres les jours impairs. Il faut utiliser un arrosoir ou un tuyau muni d’un pistolet à gâchette.\n\nLe problème vient en partie de Kai Iwi. Selon les explications du conseil reprises par 1News et RNZ, le forage numéro trois, qui renforçait habituellement l’approvisionnement en été, ne peut reprendre du service avant que les exigences de traitement de l’eau soient satisfaites. La production quotidienne est déjà inférieure à la demande estivale habituelle.\n\nLa municipalité applique les restrictions de niveau deux pour préserver l’alimentation en eau potable et les réserves nécessaires aux pompiers. Leur durée dépendra de la consommation et du niveau des réservoirs. Le château d’eau de Bastia Hill, photographié en archive à Whanganui, illustre l’histoire du réseau local. Construit en 1927, il desservait Bastia Hill et Durie Hill.",
+      "sources": [
+        {
+          "name": "Whanganui District Council",
+          "url": "https://www.whanganui.govt.nz/Services/Water-Services/Water-restrictions-every-drop-counts",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "1News",
+          "url": "https://www.1news.co.nz/2026/12/03/every-drop-counts-whanganui-imposes-immediate-water-restrictions/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "RNZ via Infrastructure News",
+          "url": "https://infrastructurenews.co.nz/story/whanganui-residents-asked-to-urgently-save-water",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "media/bastia-hill.webp",
+        "sourceUrl": "https://manawatuheritage.pncc.govt.nz/item/7b9a2571-a9a1-4548-9108-2a4aaa449ae4",
+        "credit": "John Wheeler / Ian Matheson City Archives, Manawatū Heritage",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "château d’eau de Bastia Hill",
+        "context": "Whanganui",
+        "capturedOn": "2000-03",
+        "alt": "À Whanganui, le château d’eau de Bastia Hill se dresse derrière une rangée de sapins.",
+        "caption": "Archive de mars 2000. Le château d’eau de Bastia Hill à Whanganui, en Nouvelle-Zélande. Photo de John Wheeler, Manawatū Heritage."
+      },
+      "translations": {
+        "en": {
+          "title": "Whanganui restricts garden watering to protect water reserves in New Zealand",
+          "summary": "The district produces about 27 million litres a day, while average summer use exceeds 28 million. Watering times now depend on house numbers.",
+          "body": "In Whanganui, residents who want to water their gardens must now check both the clock and the calendar. Since December 3, the district council has allowed hand watering from 6 to 8 a.m. and 7 to 9 p.m. Even-numbered houses can water on even dates and odd-numbered houses on odd dates. Residents must use a watering can or a hose with a trigger nozzle.\n\nPart of the problem lies at Kai Iwi. According to the council, as reported by 1News and RNZ, bore number three, which normally supplemented summer supplies, cannot return to service until water treatment requirements are met. Daily production is already below typical summer demand.\n\nThe council has introduced level two restrictions to protect drinking water supplies and firefighting reserves. How long they last will depend on consumption and reservoir levels. An archive photograph of the Bastia Hill water tower in Whanganui illustrates the history of the local network. Built in 1927, it served Bastia Hill and Durie Hill.",
+          "photoAlt": "The Bastia Hill water tower rises behind a row of conifers in Whanganui.",
+          "photoCaption": "Archive photograph, March 2000. The Bastia Hill water tower in Whanganui, New Zealand. Photo by John Wheeler, Manawatū Heritage."
+        },
+        "es": {
+          "title": "Whanganui limita el riego para proteger sus reservas de agua en Nueva Zelanda",
+          "summary": "El distrito produce unos 27 millones de litros diarios, frente a un consumo medio estival superior a 28 millones. El horario de riego depende ahora del número de cada casa.",
+          "body": "Los habitantes de Whanganui que quieran regar su jardín deben consultar tanto el reloj como el calendario. Desde el 3 de diciembre, el consejo del distrito permite el riego manual de 6 a 8 y de 19 a 21 horas. Las casas con número par pueden regar en fechas pares y las demás en fechas impares. Hay que utilizar una regadera o una manguera con pistola de gatillo.\n\nParte del problema se encuentra en Kai Iwi. Según explicó el consejo a 1News y RNZ, el pozo número tres, que habitualmente reforzaba el suministro en verano, no podrá volver a funcionar hasta que se cumplan los requisitos de tratamiento del agua. La producción diaria ya es inferior a la demanda habitual del verano.\n\nEl municipio aplica restricciones de nivel dos para proteger el suministro de agua potable y las reservas para los bomberos. Su duración dependerá del consumo y del nivel de los depósitos. La imagen de archivo de la torre de agua de Bastia Hill, en Whanganui, ilustra la historia de la red local. Construida en 1927, abastecía a Bastia Hill y Durie Hill.",
+          "photoAlt": "La torre de agua de Bastia Hill se alza detrás de una hilera de coníferas en Whanganui.",
+          "photoCaption": "Archivo de marzo de 2000. Torre de agua de Bastia Hill en Whanganui, Nueva Zelanda. Fotografía de John Wheeler, Manawatū Heritage."
+        },
+        "ar": {
+          "title": "وانغانوي في نيوزيلندا تقيّد ري الحدائق لحماية احتياطيات المياه",
+          "summary": "تنتج المنطقة نحو 27 مليون لتر يومياً، بينما يتجاوز متوسط الاستهلاك صيفاً 28 مليون لتر. وتتحدد مواعيد الري الآن بحسب رقم المنزل.",
+          "body": "على سكان وانغانوي الراغبين في ري حدائقهم مراعاة الساعة وتاريخ اليوم معاً. فمنذ 3 ديسمبر يسمح مجلس المنطقة بالري اليدوي بين السادسة والثامنة صباحاً وبين السابعة والتاسعة مساءً. ويحق للمنازل ذات الأرقام الزوجية الري في الأيام الزوجية، وللمنازل ذات الأرقام الفردية في الأيام الفردية. ويجب استخدام مرشّة يدوية أو خرطوم مزوّد بفوهة تعمل بالضغط على زناد.\n\nيعود جزء من المشكلة إلى منطقة كاي إيوي. فبحسب توضيحات المجلس التي نقلتها 1News وRNZ، لا يمكن إعادة البئر رقم ثلاثة، التي كانت تدعم الإمدادات صيفاً، إلى الخدمة قبل استيفاء متطلبات معالجة المياه. والإنتاج اليومي أقل بالفعل من الطلب الصيفي المعتاد.\n\nويطبق المجلس قيود المستوى الثاني لحماية إمدادات مياه الشرب والاحتياطيات اللازمة لإطفاء الحرائق. وستعتمد مدتها على الاستهلاك ومستويات الخزانات. وتوضح صورة أرشيفية لبرج مياه باستيا هيل في وانغانوي جانباً من تاريخ الشبكة المحلية. وقد شُيّد البرج عام 1927 وكان يزوّد باستيا هيل ودوري هيل بالمياه.",
+          "photoAlt": "برج مياه باستيا هيل خلف صف من الأشجار الصنوبرية في وانغانوي.",
+          "photoCaption": "صورة أرشيفية من مارس 2000 لبرج مياه باستيا هيل في وانغانوي بنيوزيلندا. تصوير جون ويلر، Manawatū Heritage."
+        },
+        "zh-CN": {
+          "title": "新西兰旺格努伊限制花园浇水，以保障供水储备",
+          "summary": "当地每天产水约2700万升，而夏季日均用水量超过2800万升。居民现在须按门牌号安排浇水日期。",
+          "body": "旺格努伊居民给花园浇水前，既要看钟，也要看日历。自12月3日起，区议会只允许在早上6时至8时和晚上7时至9时人工浇水。双号门牌在双号日浇水，单号门牌在单号日浇水，且必须使用浇水壶或配有扳机式喷头的水管。\n\n部分问题出在凯伊维。据1News和新西兰广播电台报道，区议会解释说，以往在夏季补充供水的三号井，必须满足水处理要求才能恢复使用。目前的日产水量已经低于夏季通常的需求量。\n\n区议会实施二级限水措施，以保障饮用水供应和消防储备用水。限制将持续多久，取决于用水量和蓄水池水位。旺格努伊巴斯蒂亚山水塔的档案照片记录了当地供水网的历史。这座水塔建于1927年，曾为巴斯蒂亚山和杜里山供水。",
+          "photoAlt": "旺格努伊的巴斯蒂亚山水塔矗立在一排针叶树后方。",
+          "photoCaption": "档案照片，摄于2000年3月。新西兰旺格努伊的巴斯蒂亚山水塔。摄影：约翰·惠勒，Manawatū Heritage。"
+        },
+        "ru": {
+          "title": "В новозеландском Уонгануи ограничили полив садов, чтобы сохранить запасы воды",
+          "summary": "Округ производит около 27 млн литров в сутки при среднем летнем потреблении свыше 28 млн. Теперь дни полива зависят от номера дома.",
+          "body": "Жителям Уонгануи, собирающимся полить сад, теперь надо сверяться и с часами, и с календарём. С 3 декабря окружной совет разрешает ручной полив с 6 до 8 утра и с 19 до 21 часа. Владельцы домов с чётными номерами могут поливать по чётным числам, с нечётными — по нечётным. Разрешены лейки и шланги с насадкой, которая подаёт воду при нажатии на курок.\n\nОдна из причин нехватки воды связана с водозабором в Каи-Иви. Как сообщили 1News и RNZ со ссылкой на совет, скважину номер три, которая обычно пополняла запасы летом, нельзя вернуть в эксплуатацию до выполнения требований к очистке воды. Суточная выработка уже ниже обычного летнего спроса.\n\nСовет ввёл ограничения второго уровня для защиты питьевого водоснабжения и запасов воды для тушения пожаров. Их продолжительность будет зависеть от потребления и уровня воды в резервуарах. Архивный снимок водонапорной башни Бастиа-Хилл в Уонгануи напоминает об истории местной сети. Башня, построенная в 1927 году, снабжала водой районы Бастиа-Хилл и Дьюри-Хилл.",
+          "photoAlt": "Водонапорная башня Бастиа-Хилл в Уонгануи возвышается за рядом хвойных деревьев.",
+          "photoCaption": "Архивный снимок, март 2000 года. Водонапорная башня Бастиа-Хилл в Уонгануи, Новая Зеландия. Фото Джона Уилера, Manawatū Heritage."
+        },
+        "ko": {
+          "title": "뉴질랜드 황거누이, 용수 비축 위해 정원 물주기 제한",
+          "summary": "이 지역의 하루 물 생산량은 약 2,700만 리터인 반면 여름철 하루 평균 사용량은 2,800만 리터를 넘는다. 이제 집 번호에 따라 물을 줄 수 있는 날이 달라진다.",
+          "body": "황거누이 주민들은 정원에 물을 주기 전에 시계와 달력을 모두 확인해야 한다. 지구의회는 12월 3일부터 오전 6~8시와 오후 7~9시에만 손으로 물을 주도록 했다. 짝수 번지 주택은 짝수 날짜에, 홀수 번지 주택은 홀수 날짜에 물을 줄 수 있다. 물뿌리개나 손잡이를 눌러야 물이 나오는 노즐이 달린 호스를 사용해야 한다.\n\n원인 중 하나는 카이이위의 취수정이다. 1News와 뉴질랜드 라디오(RNZ)가 전한 의회 설명에 따르면, 여름마다 부족한 공급량을 보충하던 3호 취수정은 물 처리 기준을 충족해야 다시 가동할 수 있다. 현재 하루 생산량은 이미 평년 여름철 수요보다 적다.\n\n의회는 식수 공급과 소방용수 비축량을 확보하기 위해 2단계 제한을 시행하고 있다. 해제 시점은 사용량과 저수지 수위에 달려 있다. 황거누이의 바스티아힐 급수탑을 담은 기록 사진은 지역 상수도망의 역사를 보여 준다. 1927년에 지은 이 탑은 바스티아힐과 듀리힐에 물을 공급했다.",
+          "photoAlt": "황거누이에서 침엽수가 늘어선 줄 뒤로 바스티아힐 급수탑이 솟아 있다.",
+          "photoCaption": "2000년 3월 기록 사진. 뉴질랜드 황거누이의 바스티아힐 급수탑. 사진 존 휠러, Manawatū Heritage."
+        }
+      }
+    }
+  ]
+}
