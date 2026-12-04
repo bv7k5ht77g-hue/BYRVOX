@@ -1,0 +1,500 @@
+{
+  "hour": "2026-12-04T01",
+  "status": "completed",
+  "requestedArticles": 5,
+  "startedAt": "2026-12-04T02:13:32.463371+00:00",
+  "completedAt": "2026-12-04T02:17:33.496237+00:00",
+  "publicationDateToronto": "2026-12-03",
+  "regionsConsulted": [
+    "International",
+    "États-Unis",
+    "Thaïlande",
+    "Royaume-Uni"
+  ],
+  "topicsRetained": [
+    {
+      "rank": 1,
+      "eventKey": "star-wars-starfighter-ryan-gosling-teaser-record-vues",
+      "title": "Star Wars : Ryan Gosling fait décoller Starfighter, avec 126 millions de vues annoncées",
+      "category": "cine-series",
+      "sources": [
+        {
+          "title": "Disney, bilan du teaser",
+          "publisher": "The Walt Disney Company",
+          "url": "https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "StarWars.com, présentation du teaser",
+          "publisher": "StarWars.com / Lucasfilm",
+          "url": "https://www.starwars.com/news/star-wars-starfighter-trailer",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "title": "Disney, annonce du film",
+          "publisher": "The Walt Disney Company",
+          "url": "https://thewaltdisneycompany.com/news/star-wars-starfighter/",
+          "publishedAt": "2025-04-17"
+        },
+        {
+          "title": "Disney, programme du cinquantième anniversaire",
+          "publisher": "The Walt Disney Company",
+          "url": "https://thewaltdisneycompany.com/news/star-wars-50th-anniversary-celebration/",
+          "publishedAt": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "eventKey": "spotify-wrapped-2026-bad-bunny-record-recap-musical",
+      "title": "Spotify Wrapped 2026 est là : Bad Bunny garde la couronne, vos écoutes livrent leurs secrets",
+      "category": "musique",
+      "sources": [
+        {
+          "title": "Spotify, classements mondiaux 2026",
+          "publisher": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Spotify, nouveautés du Wrapped 2026",
+          "publisher": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Spotify, méthode et Listening Receipts",
+          "publisher": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Why can’t I see my Wrapped? — mise à jour du 2 décembre 2026",
+          "publisher": "Spotify Support",
+          "url": "https://support.spotify.com/ca-en/article/spotify-wrapped-eligibility/",
+          "publishedAt": "2026-12-02T12:42:22Z"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "eventKey": "instagram-facebook-images-ia-etiquettes-recommandations",
+      "title": "Instagram et Facebook : les images IA sans étiquette risquent de perdre en visibilité",
+      "category": "buzz",
+      "sources": [
+        {
+          "title": "Our Approach to Labeling AI-Generated Content and Manipulated Media — mise à jour du 2 décembre 2026",
+          "publisher": "Meta",
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Meta, identification des images créées par IA",
+          "publisher": "Meta",
+          "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/",
+          "publishedAt": "2024-02-06"
+        },
+        {
+          "title": "C2PA and Content Credentials Explainer — édition datée du 11 décembre 2025",
+          "publisher": "Coalition for Content Provenance and Authenticity (C2PA)",
+          "url": "https://spec.c2pa.org/specifications/specifications/2.3/explainer/_attachments/Explainer.pdf",
+          "publishedAt": "2025-12-11"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "eventKey": "araignee-boue-fantome-japonais-cryptothele-dorotabo",
+      "title": "Elle porte un manteau de boue : cette araignée doit son nom à un fantôme japonais",
+      "category": "insolite",
+      "sources": [
+        {
+          "title": "Rivera-Quiroz et al., étude dans ZooKeys",
+          "publisher": "ZooKeys / Naturalis",
+          "url": "https://repository.naturalis.nl/pub/802516/Rivera-Quiroz-2026-First-record-and-a-new-species.pdf",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "title": "Pensoft, présentation de la découverte",
+          "publisher": "Pensoft",
+          "url": "https://blog.pensoft.net/2026/11/30/muddy-spider-named-after-a-one-eyed-japanese-ghost-discovered-in-thailand/",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "title": "World Spider Catalog, fiche de l’espèce",
+          "publisher": "World Spider Catalog / Natural History Museum Bern",
+          "url": "https://wsc.nmbe.ch/spec-data/74396",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "Naturalis, notice de publication",
+          "publisher": "Naturalis Biodiversity Center",
+          "url": "https://repository.naturalis.nl/pub/802516/",
+          "publishedAt": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "eventKey": "premier-sms-34-ans-merry-christmas-3-decembre-1992",
+      "title": "Le premier SMS fête ses 34 ans : il disait simplement « Merry Christmas »",
+      "category": "pop-culture",
+      "sources": [
+        {
+          "title": "Neil Papworth — témoignage sur le premier SMS, site mis à jour le 21 novembre 2012",
+          "publisher": "Neil Papworth",
+          "url": "https://www.neilpapworth.com/",
+          "publishedAt": "2012-11-21"
+        },
+        {
+          "title": "30 Years of Texting Thanks to the Orbitel 901",
+          "publisher": "Mobile Phone Museum",
+          "url": "https://www.mobilephonemuseum.com/blog-detail/30-years-of-texting",
+          "publishedAt": "2022-12-03"
+        },
+        {
+          "title": "25 years since the world’s first text message",
+          "publisher": "Vodafone",
+          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+          "publishedAt": "2017-12-04"
+        },
+        {
+          "title": "Merry Christmas: The 30th anniversary of the first text message",
+          "publisher": "Vodafone UK",
+          "url": "https://www.vodafone.co.uk/newscentre/our-network/merry-christmas-the-30th-anniversary-of-the-first-text-message/",
+          "publishedAt": "2022-12-03T12:10:01+00:00"
+        }
+      ]
+    }
+  ],
+  "topicsDiscarded": [],
+  "preparation": {
+    "articleCount": 5,
+    "languageCount": 8,
+    "languages": [
+      "fr",
+      "en",
+      "es",
+      "it",
+      "zh",
+      "ko",
+      "ru",
+      "ar"
+    ],
+    "realPhotographs": 5,
+    "publicReferencesAndPhotoResourcesChecked": 36,
+    "duplicatesBeforeDelivery": 0
+  },
+  "approval": {
+    "initialCommit": "0490de8362303e4793c1607d73a7d1c00c04c6e9",
+    "finalManifestCommit": "6a4c6da11c4da720a0d78568a3e44ce5a7adc439",
+    "manifestBlob": "b485888b322775e9306a9b32e682d17b550127b9"
+  },
+  "delivery": {
+    "hour": "2026-12-04T01",
+    "startedAt": "2026-12-04T02:13:32.463371+00:00",
+    "results": [
+      {
+        "rank": 5,
+        "status": "published",
+        "id": "premier-sms-34-ans-merry-christmas-3-decembre-1992",
+        "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=fr",
+        "verified": true,
+        "title": "Le premier SMS fête ses 34 ans : il disait simplement « Merry Christmas »",
+        "image": "https://byrvox.noventra.ca/api/buzzeur/media/3c68790f80592654900d5a4a0900895d79c1878998d2b73077edd7c2506f3ecd.jpg",
+        "languages": 8,
+        "languageChecks": {
+          "fr": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=fr",
+            "readback": "id",
+            "verified": true
+          },
+          "en": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=en",
+            "readback": "id",
+            "verified": true
+          },
+          "es": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=es",
+            "readback": "id",
+            "verified": true
+          },
+          "it": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=it",
+            "readback": "id",
+            "verified": true
+          },
+          "zh": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=zh",
+            "readback": "id",
+            "verified": true
+          },
+          "ko": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=ko",
+            "readback": "id",
+            "verified": true
+          },
+          "ru": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=ru",
+            "readback": "id",
+            "verified": true
+          },
+          "ar": {
+            "url": "https://buzzeur.byrvox.today/article/?id=premier-sms-34-ans-merry-christmas-3-decembre-1992&lang=ar",
+            "readback": "id",
+            "verified": true
+          }
+        },
+        "imageVerified": true,
+        "verificationErrors": []
+      },
+      {
+        "rank": 4,
+        "status": "published",
+        "id": "araignee-boue-fantome-japonais-cryptothele-dorotabo",
+        "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=fr",
+        "verified": true,
+        "title": "Elle porte un manteau de boue : cette araignée doit son nom à un fantôme japonais",
+        "image": "https://byrvox.noventra.ca/api/buzzeur/media/ddfe8672ecce26720981129a1939a41e427365e4d310f21a6c004c1901424cba.jpg",
+        "languages": 8,
+        "languageChecks": {
+          "fr": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=fr",
+            "readback": "id",
+            "verified": true
+          },
+          "en": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=en",
+            "readback": "id",
+            "verified": true
+          },
+          "es": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=es",
+            "readback": "id",
+            "verified": true
+          },
+          "it": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=it",
+            "readback": "id",
+            "verified": true
+          },
+          "zh": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=zh",
+            "readback": "id",
+            "verified": true
+          },
+          "ko": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=ko",
+            "readback": "id",
+            "verified": true
+          },
+          "ru": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=ru",
+            "readback": "id",
+            "verified": true
+          },
+          "ar": {
+            "url": "https://buzzeur.byrvox.today/article/?id=araignee-boue-fantome-japonais-cryptothele-dorotabo&lang=ar",
+            "readback": "id",
+            "verified": true
+          }
+        },
+        "imageVerified": true,
+        "verificationErrors": []
+      },
+      {
+        "rank": 3,
+        "status": "published",
+        "id": "instagram-facebook-images-ia-etiquettes-recommandations",
+        "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=fr",
+        "verified": true,
+        "title": "Instagram et Facebook : les images IA sans étiquette risquent de perdre en visibilité",
+        "image": "https://byrvox.noventra.ca/api/buzzeur/media/7e4c07537395ca1be194aa45b36f1d46574740411eb566280bc93bf2837074b6.jpg",
+        "languages": 8,
+        "languageChecks": {
+          "fr": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=fr",
+            "readback": "id",
+            "verified": true
+          },
+          "en": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=en",
+            "readback": "id",
+            "verified": true
+          },
+          "es": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=es",
+            "readback": "id",
+            "verified": true
+          },
+          "it": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=it",
+            "readback": "id",
+            "verified": true
+          },
+          "zh": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=zh",
+            "readback": "id",
+            "verified": true
+          },
+          "ko": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=ko",
+            "readback": "id",
+            "verified": true
+          },
+          "ru": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=ru",
+            "readback": "id",
+            "verified": true
+          },
+          "ar": {
+            "url": "https://buzzeur.byrvox.today/article/?id=instagram-facebook-images-ia-etiquettes-recommandations&lang=ar",
+            "readback": "id",
+            "verified": true
+          }
+        },
+        "imageVerified": true,
+        "verificationErrors": []
+      },
+      {
+        "rank": 2,
+        "status": "published",
+        "id": "spotify-wrapped-2026-bad-bunny-record-recap-musical",
+        "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=fr",
+        "verified": true,
+        "title": "Spotify Wrapped 2026 est là : Bad Bunny garde la couronne, vos écoutes livrent leurs secrets",
+        "image": "https://byrvox.noventra.ca/api/buzzeur/media/d70e1555b894a964ee270db33e7d88aafb1014232c959508534ba487f68c2a44.jpg",
+        "languages": 8,
+        "languageChecks": {
+          "fr": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=fr",
+            "readback": "id",
+            "verified": true
+          },
+          "en": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=en",
+            "readback": "id",
+            "verified": true
+          },
+          "es": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=es",
+            "readback": "id",
+            "verified": true
+          },
+          "it": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=it",
+            "readback": "id",
+            "verified": true
+          },
+          "zh": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=zh",
+            "readback": "id",
+            "verified": true
+          },
+          "ko": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=ko",
+            "readback": "id",
+            "verified": true
+          },
+          "ru": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=ru",
+            "readback": "id",
+            "verified": true
+          },
+          "ar": {
+            "url": "https://buzzeur.byrvox.today/article/?id=spotify-wrapped-2026-bad-bunny-record-recap-musical&lang=ar",
+            "readback": "id",
+            "verified": true
+          }
+        },
+        "imageVerified": true,
+        "verificationErrors": []
+      },
+      {
+        "rank": 1,
+        "status": "published",
+        "id": "star-wars-starfighter-ryan-gosling-teaser-record-vues",
+        "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=fr",
+        "verified": true,
+        "title": "Star Wars : Ryan Gosling fait décoller Starfighter, avec 126 millions de vues annoncées",
+        "image": "https://byrvox.noventra.ca/api/buzzeur/media/672b40bd604dcad037726784b4a573ceccef2b4fa59ab599779ce352d855f2e8.jpg",
+        "languages": 8,
+        "languageChecks": {
+          "fr": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=fr",
+            "readback": "id",
+            "verified": true
+          },
+          "en": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=en",
+            "readback": "id",
+            "verified": true
+          },
+          "es": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=es",
+            "readback": "id",
+            "verified": true
+          },
+          "it": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=it",
+            "readback": "id",
+            "verified": true
+          },
+          "zh": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=zh",
+            "readback": "id",
+            "verified": true
+          },
+          "ko": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=ko",
+            "readback": "id",
+            "verified": true
+          },
+          "ru": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=ru",
+            "readback": "id",
+            "verified": true
+          },
+          "ar": {
+            "url": "https://buzzeur.byrvox.today/article/?id=star-wars-starfighter-ryan-gosling-teaser-record-vues&lang=ar",
+            "readback": "id",
+            "verified": true
+          }
+        },
+        "imageVerified": true,
+        "verificationErrors": []
+      }
+    ],
+    "errors": [],
+    "paused": false,
+    "pausedCount": 0,
+    "noEntry": 0,
+    "completedAt": "2026-12-04T02:17:33.496237+00:00",
+    "accessDenied": false,
+    "newlyPublished": 5,
+    "publishedReceipts": 5,
+    "previousWithoutPublicReadback": 0,
+    "recorded": 0,
+    "duplicates": 0,
+    "verifiedPublic": 5
+  },
+  "resolvedObstacles": [
+    {
+      "type": "executor_interruption",
+      "resolution": "Session reprise avec une nouvelle preuve d’accès pour le même créneau. Les fichiers ont été conservés."
+    },
+    {
+      "type": "manifest_format_422",
+      "resolution": "Étiquettes converties en rubriques autorisées et sept intertitres chinois ou coréens reformulés pour atteindre la longueur minimale. Manifeste validé avec le schéma du CMS, puis livré avec les mêmes heure et rangs."
+    }
+  ],
+  "remainingObstacles": [],
+  "additionalDiagnostics": [
+    {
+      "check": "Additional generic HTTP request after official publisher verification",
+      "articleId": "star-wars-starfighter-ryan-gosling-teaser-record-vues",
+      "status": 403,
+      "outcome": "Request refused; no retry. The official BUZZEUR publisher had already verified all 40 localized pages and the five photographs successfully."
+    }
+  ]
+}
