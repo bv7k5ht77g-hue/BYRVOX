@@ -1,0 +1,233 @@
+{
+  "hour": "2026-12-04T01",
+  "articles": [
+    {
+      "eventKey": "new-york-cloture-indices-nasdaq-dow-trois-decembre-2026",
+      "title": "À New York, le Dow Jones cède 100 points tandis que le Nasdaq progresse",
+      "category": "Économie",
+      "summary": "Les grands indices américains ont terminé la séance du 3 décembre en ordre dispersé. Le S&P 500 a légèrement progressé, tandis que le Dow Jones a perdu 0,2 %.",
+      "body": "Le Dow Jones Industrial Average a clôturé jeudi à 51 156,87 points, contre 51 257,32 la veille, selon les données de clôture diffusées par la Réserve fédérale de Saint-Louis. Cette baisse de 100,45 points tranche avec la progression du Nasdaq Composite au cours de la même séance.\n\nLe bilan de l’Associated Press fait aussi état d’une légère hausse du S&P 500. La baisse du Dow Jones donne ainsi une image partielle de la journée à Wall Street. La photographie d’archives montre la façade du New York Stock Exchange sur Broad Street, à Manhattan.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407",
+          "publishedAt": "2026-12-03T21:20:00Z"
+        },
+        {
+          "name": "Federal Reserve Bank of St. Louis – FRED (S&P Dow Jones Indices et Nasdaq)",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500,DJIA,NASDAQCOM&cosd=2026-12-02&coed=2026-12-03",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "media/bourse-new-york.webp",
+        "subject": "New York Stock Exchange",
+        "context": "Manhattan",
+        "capturedOn": "2025-05-13",
+        "credit": "Epicgenius / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_St_May_2025_43.jpg",
+        "alt": "Façade en pierre du New York Stock Exchange vue depuis Broad Street à Manhattan.",
+        "caption": "Archive du 13 mai 2025. La façade du New York Stock Exchange sur Broad Street, à Manhattan. Photo d’Epicgenius."
+      },
+      "translations": {
+        "en": {
+          "title": "In New York, the Dow falls 100 points as the Nasdaq advances",
+          "summary": "Major US indexes ended the December 3 session mixed. The S&P 500 edged higher, while the Dow Jones fell 0.2%.",
+          "body": "The Dow Jones Industrial Average closed Thursday at 51,156.87, down from 51,257.32 the day before, according to closing figures distributed by the Federal Reserve Bank of St. Louis. That 100.45-point decline contrasted with a gain for the Nasdaq Composite in the same session.\n\nThe Associated Press also reported a slight rise in the S&P 500. The Dow’s decline thus tells only part of the story of the day on Wall Street. The archive photograph shows the Broad Street façade of the New York Stock Exchange in Manhattan.",
+          "photoAlt": "Stone façade of the New York Stock Exchange seen from Broad Street in Manhattan.",
+          "photoCaption": "Archive photograph taken May 13, 2025. The Broad Street façade of the New York Stock Exchange in Manhattan. Photo by Epicgenius."
+        },
+        "es": {
+          "title": "El Dow Jones pierde 100 puntos en Nueva York mientras avanza el Nasdaq",
+          "summary": "Los principales índices estadounidenses cerraron la sesión del 3 de diciembre con resultados dispares. El S&P 500 subió ligeramente y el Dow Jones perdió un 0,2 %.",
+          "body": "El Dow Jones Industrial Average cerró el jueves en 51.156,87 puntos, frente a los 51.257,32 del día anterior, según los datos de cierre difundidos por la Reserva Federal de San Luis. La caída de 100,45 puntos contrastó con el avance del Nasdaq Composite durante la misma sesión.\n\nAssociated Press también registró un ligero avance del S&P 500. La caída del Dow Jones ofrece así una imagen parcial de la jornada en Wall Street. La fotografía de archivo muestra la fachada de la Bolsa de Nueva York que da a Broad Street, en Manhattan.",
+          "photoAlt": "Fachada de piedra de la Bolsa de Nueva York vista desde Broad Street, en Manhattan.",
+          "photoCaption": "Imagen de archivo del 13 de mayo de 2025. Fachada de la Bolsa de Nueva York en Broad Street, Manhattan. Foto de Epicgenius."
+        },
+        "ar": {
+          "title": "داو جونز يفقد 100 نقطة في نيويورك وناسداك يرتفع",
+          "summary": "أنهت مؤشرات الأسهم الأميركية الرئيسية جلسة 3 ديسمبر على تباين. وارتفع مؤشر ستاندرد آند بورز 500 قليلاً، بينما خسر داو جونز 0.2%.",
+          "body": "أغلق مؤشر داو جونز الصناعي الخميس عند 51,156.87 نقطة، مقارنة مع 51,257.32 نقطة في اليوم السابق، وفق بيانات الإغلاق التي ينشرها بنك الاحتياطي الفيدرالي في سانت لويس. وفي حين تراجع المؤشر 100.45 نقطة، حقق مؤشر ناسداك المركب مكاسب في الجلسة نفسها.\n\nوأشارت وكالة أسوشيتد برس أيضاً إلى ارتفاع طفيف في مؤشر ستاندرد آند بورز 500. لذا فإن خسائر داو جونز تعكس جانباً واحداً من تداولات اليوم في وول ستريت. وتُظهر الصورة الأرشيفية واجهة بورصة نيويورك المطلة على شارع برود في مانهاتن.",
+          "photoAlt": "الواجهة الحجرية لبورصة نيويورك كما تبدو من شارع برود في مانهاتن.",
+          "photoCaption": "صورة أرشيفية التُقطت في 13 مايو 2025. واجهة بورصة نيويورك المطلة على شارع برود في مانهاتن. تصوير Epicgenius."
+        },
+        "zh-CN": {
+          "title": "纽约股市收盘涨跌互现，道指下跌100点，纳指上涨",
+          "summary": "美国主要股指12月3日收盘走势分化。标普500指数小幅上涨，道琼斯工业平均指数下跌0.2%。",
+          "body": "据圣路易斯联邦储备银行发布的收盘数据，道琼斯工业平均指数周四报51,156.87点，前一日收于51,257.32点。道指下跌100.45点，纳斯达克综合指数当天则收涨。\n\n美联社的收盘报道也显示，标普500指数小幅上涨。因此，道指下跌只反映了当天华尔街行情的一部分。档案照片展示了纽约证券交易所在曼哈顿布罗德街一侧的外墙。",
+          "photoAlt": "从曼哈顿布罗德街望去的纽约证券交易所石质外墙。",
+          "photoCaption": "档案照片摄于2025年5月13日。纽约证券交易所位于曼哈顿布罗德街一侧的外墙。摄影：Epicgenius。"
+        },
+        "ru": {
+          "title": "В Нью-Йорке индекс Dow Jones потерял 100 пунктов, а Nasdaq вырос",
+          "summary": "Основные фондовые индексы США завершили торги 3 декабря разнонаправленно. S&P 500 немного вырос, а Dow Jones снизился на 0,2%.",
+          "body": "В четверг промышленный индекс Dow Jones закрылся на отметке 51 156,87 пункта против 51 257,32 накануне. Такие данные публикует Федеральный резервный банк Сент-Луиса. За ту же сессию, когда Dow Jones потерял 100,45 пункта, индекс Nasdaq Composite вырос.\n\nAssociated Press также отмечает небольшой рост S&P 500. Поэтому снижение Dow Jones отражает лишь часть картины торгов на Уолл-стрит. На архивной фотографии виден фасад Нью-Йоркской фондовой биржи со стороны Брод-стрит на Манхэттене.",
+          "photoAlt": "Каменный фасад Нью-Йоркской фондовой биржи со стороны Брод-стрит на Манхэттене.",
+          "photoCaption": "Архивный снимок от 13 мая 2025 года. Фасад Нью-Йоркской фондовой биржи на Брод-стрит, Манхэттен. Фото Epicgenius."
+        },
+        "ko": {
+          "title": "뉴욕 증시에서 다우지수 100포인트 하락, 나스닥은 상승",
+          "summary": "12월 3일 미국 주요 주가지수는 엇갈린 흐름으로 장을 마쳤다. S&P 500 지수는 소폭 올랐고 다우지수는 0.2% 내렸다.",
+          "body": "세인트루이스 연방준비은행이 제공하는 종가 자료에 따르면 목요일 다우존스 산업평균지수는 전날 51,257.32에서 51,156.87로 내려 마감했다. 다우지수가 100.45포인트 하락한 이날 나스닥 종합지수는 상승했다.\n\nAP통신의 마감 집계에서도 S&P 500 지수는 소폭 올랐다. 다우지수의 하락만으로는 이날 월가의 흐름을 모두 설명하기 어렵다. 자료 사진은 맨해튼 브로드스트리트에서 본 뉴욕증권거래소의 외벽을 담았다.",
+          "photoAlt": "맨해튼 브로드스트리트에서 바라본 뉴욕증권거래소의 석조 외벽.",
+          "photoCaption": "2025년 5월 13일 촬영한 자료 사진. 맨해튼 브로드스트리트 쪽에서 본 뉴욕증권거래소 외벽. 촬영 Epicgenius."
+        }
+      }
+    },
+    {
+      "eventKey": "etats-unis-ism-services-commandes-novembre-2026",
+      "title": "Aux États-Unis, les commandes de services accélèrent mais l’emploi recule",
+      "category": "Économie",
+      "summary": "L’indice des nouvelles commandes a atteint en novembre son plus haut niveau depuis décembre 2021. Celui de l’emploi est repassé sous le seuil de 50.",
+      "body": "Les entreprises de services américaines interrogées par l’Institute for Supply Management (ISM) ont signalé en novembre une accélération des commandes. Leur indice est passé de 55,9 à 61,9, alors que l’indice global des services est monté de 54,5 à 55,8, selon l’enquête publiée jeudi.\n\nL’emploi a suivi une autre trajectoire. Son indice a glissé de 51,4 à 48,9, sous le seuil de 50 qui sépare expansion et contraction dans l’enquête, comme le relève Reuters. Le transport figure parmi les activités sondées à l’échelle nationale. L’image du port de Los Angeles, en Californie, illustre cette activité.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Institute for Supply Management",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+          "publishedAt": "2026-12-03T15:00:00Z"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.streetinsider.com/Reuters/US%2Bservices%2Bsector%2Bactivity%2Brises%2Bin%2BNovember%2Bas%2Borders%2Bjump%2Bto%2Bnear%2Bfive-year%2Bhigh/27432677.html",
+          "publishedAt": "2026-12-03T15:05:00Z"
+        }
+      ],
+      "photo": {
+        "download": "media/port-los-angeles.webp",
+        "subject": "port de Los Angeles",
+        "context": "Californie",
+        "capturedOn": "2021-09-18",
+        "credit": "Downtowngal / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Port_of_Los_Angeles_with_container_ships.jpg",
+        "alt": "Porte-conteneurs à quai sous les grues du port de Los Angeles, en Californie.",
+        "caption": "Archive du 18 septembre 2021. Des grues surplombent des porte-conteneurs au port de Los Angeles, en Californie. Photo de Downtowngal."
+      },
+      "translations": {
+        "en": {
+          "title": "US services orders pick up while employment contracts",
+          "summary": "The new orders index reached its highest level since December 2021 in November. The employment index fell back below 50.",
+          "body": "US service businesses surveyed by the Institute for Supply Management (ISM) reported faster growth in orders in November. The new orders index rose from 55.9 to 61.9, while the overall services index climbed from 54.5 to 55.8, according to the survey released Thursday.\n\nEmployment took a different course. Its index slipped from 51.4 to 48.9, below the survey’s dividing line of 50 between expansion and contraction, as Reuters reported. Transportation is among the industries surveyed nationwide. The photograph of the Port of Los Angeles in California illustrates that activity.",
+          "photoAlt": "Container ships alongside the dock beneath cranes at the Port of Los Angeles, California.",
+          "photoCaption": "Archive photograph taken September 18, 2021. Cranes tower over container ships at the Port of Los Angeles, California. Photo by Downtowngal."
+        },
+        "es": {
+          "title": "Los pedidos de servicios se aceleran en Estados Unidos mientras cae el empleo",
+          "summary": "El índice de nuevos pedidos alcanzó en noviembre su nivel más alto desde diciembre de 2021. El de empleo volvió a situarse por debajo de 50.",
+          "body": "Las empresas estadounidenses de servicios encuestadas por el Institute for Supply Management (ISM) señalaron que los pedidos crecieron más deprisa en noviembre. El índice de nuevos pedidos pasó de 55,9 a 61,9 y el índice general de servicios subió de 54,5 a 55,8, según la encuesta publicada el jueves.\n\nEl empleo siguió otra trayectoria. Su índice bajó de 51,4 a 48,9, por debajo del umbral de 50 que separa la expansión de la contracción en la encuesta, según recogió Reuters. El transporte figura entre las actividades estudiadas en todo el país. La imagen del puerto de Los Ángeles, en California, ilustra esa actividad.",
+          "photoAlt": "Portacontenedores atracados bajo las grúas del puerto de Los Ángeles, California.",
+          "photoCaption": "Imagen de archivo del 18 de septiembre de 2021. Grúas sobre los portacontenedores en el puerto de Los Ángeles, California. Foto de Downtowngal."
+        },
+        "ar": {
+          "title": "تسارع نمو طلبات الخدمات الأميركية وتراجع التوظيف",
+          "summary": "بلغ مؤشر الطلبات الجديدة في نوفمبر أعلى مستوى له منذ ديسمبر 2021. وعاد مؤشر التوظيف إلى ما دون عتبة 50 نقطة.",
+          "body": "أفادت شركات الخدمات الأميركية المشاركة في مسح معهد إدارة التوريد (ISM) بأن نمو الطلبات تسارع في نوفمبر. وارتفع مؤشر الطلبات الجديدة من 55.9 إلى 61.9، فيما صعد المؤشر العام للخدمات من 54.5 إلى 55.8، وفق المسح المنشور الخميس.\n\nواتخذ التوظيف مساراً مختلفاً. فقد انخفض مؤشره من 51.4 إلى 48.9، دون عتبة 50 التي تفصل بين التوسع والانكماش في المسح، حسبما أوردت رويترز. والنقل من بين الأنشطة التي يغطيها المسح على مستوى البلاد. وتوضح صورة ميناء لوس أنجلوس في كاليفورنيا جانباً من هذا النشاط.",
+          "photoAlt": "سفن حاويات راسية تحت رافعات ميناء لوس أنجلوس في كاليفورنيا.",
+          "photoCaption": "صورة أرشيفية التُقطت في 18 سبتمبر 2021. رافعات تعلو سفن حاويات في ميناء لوس أنجلوس بولاية كاليفورنيا. تصوير Downtowngal."
+        },
+        "zh-CN": {
+          "title": "美国服务业新订单加速增长，就业转入收缩",
+          "summary": "11月，美国服务业新订单指数升至2021年12月以来的最高水平，就业指数则重新跌破50。",
+          "body": "美国供应管理协会（ISM）周四公布的调查显示，受访的美国服务业企业11月订单增速加快。新订单指数从55.9升至61.9，服务业总体指数从54.5升至55.8。\n\n就业走势有所不同。据路透社报道，就业指数从51.4降至48.9，低于调查中区分扩张与收缩的50这一分界线。交通运输是这项全国性调查覆盖的行业之一。加利福尼亚州洛杉矶港的照片展示了这一行业的作业场景。",
+          "photoAlt": "集装箱船停泊在加利福尼亚州洛杉矶港的岸边起重机下。",
+          "photoCaption": "档案照片摄于2021年9月18日。加利福尼亚州洛杉矶港，起重机耸立在集装箱船上方。摄影：Downtowngal。"
+        },
+        "ru": {
+          "title": "В сфере услуг США ускорился рост заказов, но занятость снизилась",
+          "summary": "В ноябре индекс новых заказов достиг максимума с декабря 2021 года. Индекс занятости вновь опустился ниже отметки 50.",
+          "body": "Американские предприятия сферы услуг, опрошенные Институтом управления поставками (ISM), сообщили об ускорении роста заказов в ноябре. По данным опубликованного в четверг опроса, индекс новых заказов вырос с 55,9 до 61,9, а общий индекс сферы услуг — с 54,5 до 55,8.\n\nДинамика занятости была иной. Как отмечает Reuters, соответствующий индекс снизился с 51,4 до 48,9, опустившись ниже границы в 50 пунктов, которая в этом опросе отделяет рост от сокращения. В общенациональный опрос входит и транспортная отрасль. Фотография порта Лос-Анджелеса в Калифорнии иллюстрирует её работу.",
+          "photoAlt": "Контейнеровозы у причала под кранами в порту Лос-Анджелеса, Калифорния.",
+          "photoCaption": "Архивный снимок от 18 сентября 2021 года. Краны над контейнеровозами в порту Лос-Анджелеса, Калифорния. Фото Downtowngal."
+        },
+        "ko": {
+          "title": "미국 서비스업 신규 주문 증가세 빨라졌지만 고용은 위축",
+          "summary": "11월 신규 주문 지수는 2021년 12월 이후 최고치를 기록했다. 고용 지수는 다시 기준선인 50 아래로 떨어졌다.",
+          "body": "미국 공급관리협회(ISM) 조사에 참여한 서비스업체들은 11월 주문 증가세가 빨라졌다고 응답했다. 목요일 발표된 조사에서 신규 주문 지수는 55.9에서 61.9로, 종합 서비스업 지수는 54.5에서 55.8로 올랐다.\n\n고용은 다른 흐름을 보였다. 로이터에 따르면 고용 지수는 51.4에서 48.9로 내려가 이 조사에서 확장과 위축을 가르는 기준선인 50을 밑돌았다. 운송업도 이 전국 조사에 포함된다. 캘리포니아주 로스앤젤레스항 사진은 이 업종의 현장을 보여준다.",
+          "photoAlt": "캘리포니아주 로스앤젤레스항에서 부두 크레인 아래 정박해 있는 컨테이너선들.",
+          "photoCaption": "2021년 9월 18일 촬영한 자료 사진. 캘리포니아주 로스앤젤레스항의 컨테이너선 위로 부두 크레인이 솟아 있다. 촬영 Downtowngal."
+        }
+      }
+    },
+    {
+      "eventKey": "canada-productivite-entreprises-troisieme-trimestre-2026",
+      "title": "Au Canada, les heures travaillées augmentent deux fois plus vite que la production",
+      "category": "Économie",
+      "summary": "La productivité des entreprises canadiennes a reculé de 0,6 % au troisième trimestre, après une hausse de 1,2 % au trimestre précédent.",
+      "body": "Les entreprises canadiennes ont produit davantage entre juillet et septembre, mais chaque heure travaillée a généré en moyenne moins de valeur. Selon les chiffres publiés jeudi par Statistique Canada, leur production réelle a augmenté de 0,6 % et leurs heures travaillées de 1,2 % par rapport au deuxième trimestre.\n\nLe recul de la productivité a touché 14 des 16 grands secteurs. Il a été plus marqué dans les services (−0,9 %) que dans la production de biens (−0,4 %), selon Statistique Canada et Trading Economics. La photo montre l’immeuble R.-H.-Coats à Ottawa, en Ontario. Les données portent sur l’ensemble du Canada.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Statistique Canada",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/canada/productivity/news/606735",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "media/immeuble-coats.webp",
+        "subject": "immeuble R.-H.-Coats",
+        "context": "Ottawa",
+        "capturedOn": "2022-09-12",
+        "credit": "Harleyd613 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RH_Coats_Building_092022.jpg",
+        "alt": "L’immeuble R.-H.-Coats à Ottawa, une tour rectangulaire aux rangées de fenêtres régulières.",
+        "caption": "Archive du 12 septembre 2022. L’immeuble R.-H.-Coats à Ottawa, en Ontario. Photo de Harleyd613."
+      },
+      "translations": {
+        "en": {
+          "title": "In Canada, hours worked rise twice as fast as business output",
+          "summary": "Canadian business productivity fell 0.6% in the third quarter after rising 1.2% the previous quarter.",
+          "body": "Canadian businesses produced more between July and September, but each hour worked generated less value on average. Figures released Thursday by Statistics Canada show that real business output rose 0.6% and hours worked rose 1.2% from the second quarter.\n\nProductivity fell in 14 of the 16 major industries. The decline was steeper in services (−0.9%) than in goods production (−0.4%), according to Statistics Canada and Trading Economics. The photograph shows the R.H. Coats Building in Ottawa, Ontario. The figures cover all of Canada.",
+          "photoAlt": "The R.H. Coats Building in Ottawa, a rectangular tower with even rows of windows.",
+          "photoCaption": "Archive photograph taken September 12, 2022. The R.H. Coats Building in Ottawa, Ontario. Photo by Harleyd613."
+        },
+        "es": {
+          "title": "En Canadá, las horas trabajadas crecen al doble del ritmo de la producción",
+          "summary": "La productividad de las empresas canadienses cayó un 0,6 % en el tercer trimestre, tras subir un 1,2 % en el trimestre anterior.",
+          "body": "Las empresas canadienses produjeron más entre julio y septiembre, pero cada hora trabajada generó menos valor en promedio. Según los datos publicados el jueves por el organismo estadístico canadiense, la producción real creció un 0,6 % y las horas trabajadas un 1,2 % respecto al segundo trimestre.\n\nLa productividad cayó en 14 de los 16 grandes sectores. El descenso fue mayor en los servicios (−0,9 %) que en la producción de bienes (−0,4 %), según Statistics Canada y Trading Economics. La fotografía muestra el edificio R. H. Coats en Ottawa, Ontario. Los datos abarcan todo Canadá.",
+          "photoAlt": "El edificio R. H. Coats en Ottawa, una torre rectangular con hileras uniformes de ventanas.",
+          "photoCaption": "Imagen de archivo del 12 de septiembre de 2022. El edificio R. H. Coats en Ottawa, Ontario. Foto de Harleyd613."
+        },
+        "ar": {
+          "title": "ساعات العمل في كندا تنمو بضعف وتيرة نمو الإنتاج",
+          "summary": "تراجعت إنتاجية الشركات الكندية بنسبة 0.6% في الربع الثالث بعد ارتفاعها 1.2% في الربع السابق.",
+          "body": "زاد إنتاج الشركات الكندية بين يوليو وسبتمبر، لكن متوسط القيمة التي ولّدتها كل ساعة عمل تراجع. وأظهرت بيانات نشرتها هيئة الإحصاء الكندية الخميس أن الإنتاج الحقيقي ارتفع 0.6% وزادت ساعات العمل 1.2% مقارنة بالربع الثاني.\n\nوتراجعت الإنتاجية في 14 من القطاعات الرئيسية الستة عشر. وكان الانخفاض أشد في الخدمات (0.9%) منه في إنتاج السلع (0.4%)، وفق هيئة الإحصاء الكندية وتريدينغ إيكونوميكس. وتُظهر الصورة مبنى آر إتش كوتس في أوتاوا بمقاطعة أونتاريو، فيما تغطي البيانات كندا بأكملها.",
+          "photoAlt": "مبنى آر إتش كوتس في أوتاوا، وهو برج مستطيل تنتظم نوافذه في صفوف.",
+          "photoCaption": "صورة أرشيفية التُقطت في 12 سبتمبر 2022. مبنى آر إتش كوتس في أوتاوا بمقاطعة أونتاريو. تصوير Harleyd613."
+        },
+        "zh-CN": {
+          "title": "加拿大企业工时增速为产出增速的两倍",
+          "summary": "加拿大企业第三季度劳动生产率下降0.6%，此前第二季度增长1.2%。",
+          "body": "7月至9月，加拿大企业产出增加，但平均每小时工作创造的价值减少。加拿大统计局周四发布的数据显示，与第二季度相比，企业实际产出增长0.6%，工时增加1.2%。\n\n在16个主要行业中，有14个行业的劳动生产率下降。据加拿大统计局和Trading Economics的数据，服务业的降幅为0.9%，大于商品生产行业的0.4%。照片展示了安大略省渥太华的R.H.科茨大楼，统计数据涵盖加拿大全国。",
+          "photoAlt": "渥太华的R.H.科茨大楼是一座长方形高楼，窗户排列整齐。",
+          "photoCaption": "档案照片摄于2022年9月12日。位于安大略省渥太华的R.H.科茨大楼。摄影：Harleyd613。"
+        },
+        "ru": {
+          "title": "В Канаде число отработанных часов росло вдвое быстрее выпуска",
+          "summary": "Производительность труда в канадских компаниях снизилась в третьем квартале на 0,6% после роста на 1,2% в предыдущем квартале.",
+          "body": "С июля по сентябрь канадские предприятия увеличили выпуск, но в среднем за час работы создавали меньше стоимости. По опубликованным в четверг данным Статистического управления Канады, реальный выпуск вырос на 0,6%, а число отработанных часов — на 1,2% относительно второго квартала.\n\nПроизводительность снизилась в 14 из 16 основных отраслей. По данным Статистического управления Канады и Trading Economics, спад был глубже в сфере услуг (−0,9%), чем в производстве товаров (−0,4%). На фото — здание имени Р. Х. Коутса в Оттаве, провинция Онтарио. Статистика охватывает всю Канаду.",
+          "photoAlt": "Здание имени Р. Х. Коутса в Оттаве — прямоугольная башня с ровными рядами окон.",
+          "photoCaption": "Архивный снимок от 12 сентября 2022 года. Здание имени Р. Х. Коутса в Оттаве, Онтарио. Фото Harleyd613."
+        },
+        "ko": {
+          "title": "캐나다 기업 근로시간 증가율, 생산 증가율의 두 배",
+          "summary": "캐나다 기업의 노동생산성은 전 분기에 1.2% 오른 뒤 3분기에 0.6% 하락했다.",
+          "body": "7월부터 9월까지 캐나다 기업의 생산은 늘었지만 근로시간당 창출한 가치는 평균적으로 감소했다. 캐나다 통계청이 목요일 발표한 수치에 따르면 전 분기 대비 기업의 실질 생산은 0.6%, 근로시간은 1.2% 증가했다.\n\n16개 주요 업종 가운데 14개에서 생산성이 떨어졌다. 캐나다 통계청과 트레이딩 이코노믹스에 따르면 서비스업의 하락 폭(0.9%)은 재화 생산 부문(0.4%)보다 컸다. 사진은 온타리오주 오타와의 R.H. 코츠 빌딩을 보여준다. 통계는 캐나다 전체를 대상으로 한다.",
+          "photoAlt": "오타와의 R.H. 코츠 빌딩. 직사각형 고층 건물에 창문이 일정한 간격으로 줄지어 있다.",
+          "photoCaption": "2022년 9월 12일 촬영한 자료 사진. 온타리오주 오타와의 R.H. 코츠 빌딩. 촬영 Harleyd613."
+        }
+      }
+    }
+  ]
+}
