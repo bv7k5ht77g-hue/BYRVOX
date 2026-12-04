@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-04T02",
+  "articles": [
+    {
+      "eventKey": "delaware-newport-incendie-mortel-glover-circle-decembre-2026",
+      "title": "Delaware : une femme retrouvée morte après un incendie à Newport",
+      "summary": "Les pompiers ont découvert la victime au rez-de-chaussée d’une maison de Glover Circle. Le service du commissaire aux incendies du Delaware enquête sur l’origine du feu.",
+      "body": "À Newport, dans le Delaware, les secours ont été appelés mercredi 2 décembre vers 18 h pour un incendie dans une maison de Glover Circle. Les pompiers de la Minquas Fire Company et les équipes venues en renfort ont trouvé le rez-de-chaussée en feu, selon le communiqué publié jeudi par le service du commissaire aux incendies de l’État.\n\nLes pompiers ont découvert une femme dans une chambre à l’arrière du rez-de-chaussée. Les ambulanciers du comté de New Castle ont constaté son décès sur place. La chaîne locale WPVI confirme le décès et rapporte que la cause de l’incendie reste à déterminer.",
+      "category": "États-Unis",
+      "verified": true,
+      "photo": {
+        "subject": "Minquas Fire Company",
+        "context": "Newport",
+        "capturedOn": "2011-10-04",
+        "credit": "Smallbones / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "download": "media/caserne-newport.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minquas_FD_Newport_DE.jpg",
+        "alt": "Façade en briques et portes de garage de la caserne de la Minquas Fire Company à Newport.",
+        "caption": "Archive du 4 octobre 2011. La caserne de la Minquas Fire Company à Newport, dans le Delaware. Photo de Smallbones."
+      },
+      "sources": [
+        {
+          "name": "Delaware State Fire Marshal",
+          "url": "https://news.delaware.gov/2026/12/03/fatal-fire-in-newport/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "WPVI – 6abc Philadelphia",
+          "url": "https://6abc.com/post/woman-dead-2-displaced-house-fire-newport-delaware/20113106/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Woman found dead after house fire in Newport, Delaware",
+          "summary": "Firefighters found the woman on the ground floor of a Glover Circle home. The Delaware State Fire Marshal’s Office is investigating the cause of the fire.",
+          "body": "Emergency crews in Newport, Delaware, were called to a house fire on Glover Circle around 6 p.m. on Wednesday, December 2. Firefighters from the Minquas Fire Company and crews assisting them found the ground floor on fire, according to a statement released Thursday by the state fire marshal’s office.\n\nFirefighters found a woman in a bedroom at the rear of the ground floor. New Castle County paramedics pronounced her dead at the scene. Local station WPVI confirmed the death and reported that the cause of the fire remained undetermined.",
+          "photoAlt": "Brick façade and garage doors of the Minquas Fire Company station in Newport.",
+          "photoCaption": "Archive photograph taken October 4, 2011. The Minquas Fire Company station in Newport, Delaware. Photo by Smallbones."
+        },
+        "es": {
+          "title": "Hallan a una mujer muerta tras un incendio en una casa de Newport, Delaware",
+          "summary": "Los bomberos encontraron a la víctima en la planta baja de una casa de Glover Circle. La oficina estatal que investiga los incendios en Delaware trata de determinar el origen del fuego.",
+          "body": "Los servicios de emergencia de Newport, en Delaware, recibieron el aviso de un incendio en una vivienda de Glover Circle hacia las seis de la tarde del miércoles 2 de diciembre. Al llegar, los bomberos de la Minquas Fire Company y las unidades de refuerzo encontraron la planta baja en llamas, según el comunicado difundido el jueves por la oficina estatal de investigación de incendios.\n\nLos bomberos encontraron a una mujer en un dormitorio de la parte trasera de la planta baja. Los paramédicos del condado de New Castle certificaron su muerte en el lugar. La cadena local WPVI confirmó el fallecimiento e informó de que la causa del incendio seguía sin determinarse.",
+          "photoAlt": "Fachada de ladrillo y puertas de garaje del parque de bomberos de la Minquas Fire Company en Newport.",
+          "photoCaption": "Imagen de archivo del 4 de octubre de 2011. Parque de bomberos de la Minquas Fire Company en Newport, Delaware. Foto de Smallbones."
+        },
+        "ar": {
+          "title": "العثور على امرأة متوفاة بعد حريق منزل في نيوبورت بولاية ديلاوير",
+          "summary": "عثر رجال الإطفاء على المرأة في الطابق الأرضي لمنزل في شارع غلوفر سيركل. ويحقق مكتب مفوض الإطفاء في ديلاوير في سبب الحريق.",
+          "body": "تلقى أفراد الطوارئ في نيوبورت بولاية ديلاوير بلاغاً عن حريق منزل في شارع غلوفر سيركل نحو السادسة من مساء الأربعاء 2 ديسمبر. ووجد رجال إطفاء فرقة مينكواس والفرق المساندة أن النيران مشتعلة في الطابق الأرضي، وفق بيان نشره مكتب مفوض الإطفاء في الولاية يوم الخميس.\n\nوعثر رجال الإطفاء على امرأة في غرفة نوم في الجزء الخلفي من الطابق الأرضي. وأعلن مسعفو مقاطعة نيو كاسل وفاتها في الموقع. وأكدت قناة WPVI المحلية الوفاة، وأفادت بأن سبب الحريق لم يُحدَّد بعد.",
+          "photoAlt": "واجهة من الطوب وأبواب مرآب مركز إطفاء فرقة مينكواس في نيوبورت.",
+          "photoCaption": "صورة أرشيفية التُقطت في 4 أكتوبر 2011. مركز إطفاء فرقة مينكواس في نيوبورت بولاية ديلاوير. تصوير Smallbones."
+        },
+        "zh-CN": {
+          "title": "美国特拉华州纽波特一处住宅起火，一名女子被发现死亡",
+          "summary": "消防员在格洛弗环路一栋住宅的一楼发现了这名女子。特拉华州消防调查部门正在调查起火原因。",
+          "body": "12月2日星期三下午6时左右，特拉华州纽波特的救援人员接到格洛弗环路一栋住宅起火的报警。根据州消防调查部门周四发布的通报，明夸斯消防队及增援人员抵达时，住宅一楼正在燃烧。\n\n消防员在一楼后部的一间卧室发现了一名女子。纽卡斯尔县急救人员在现场宣布她死亡。当地电视台WPVI证实了这起死亡事件，并报道说，起火原因仍待查明。",
+          "photoAlt": "纽波特明夸斯消防站的砖砌外墙和车库大门。",
+          "photoCaption": "档案照片摄于2011年10月4日，图为特拉华州纽波特的明夸斯消防站。摄影：Smallbones。"
+        },
+        "ru": {
+          "title": "В Ньюпорте, штат Делавэр, после пожара в доме нашли погибшую женщину",
+          "summary": "Пожарные нашли женщину на первом этаже дома на Гловер-Сёркл. Управление пожарного надзора Делавэра выясняет причину пожара.",
+          "body": "В среду, 2 декабря, около шести часов вечера экстренные службы Ньюпорта в штате Делавэр получили сообщение о пожаре в жилом доме на Гловер-Сёркл. Когда пожарные подразделения Minquas Fire Company и прибывшие им на помощь расчёты добрались до места, горел первый этаж, сообщило в четверг управление пожарного надзора штата.\n\nПожарные обнаружили женщину в спальне в задней части первого этажа. Парамедики округа Нью-Касл констатировали её смерть на месте. Местный телеканал WPVI подтвердил гибель женщины и сообщил, что причина пожара пока не установлена.",
+          "photoAlt": "Кирпичный фасад и гаражные ворота пожарной части Minquas Fire Company в Ньюпорте.",
+          "photoCaption": "Архивный снимок от 4 октября 2011 года. Пожарная часть Minquas Fire Company в Ньюпорте, штат Делавэр. Фото Smallbones."
+        },
+        "ko": {
+          "title": "미국 델라웨어주 뉴포트 주택 화재 현장에서 여성 한 명 숨진 채 발견",
+          "summary": "소방대원들이 글로버 서클에 있는 주택 1층에서 여성을 발견했다. 델라웨어주 소방 조사 당국이 화재 원인을 조사하고 있다.",
+          "body": "12월 2일 수요일 오후 6시께 델라웨어주 뉴포트의 글로버 서클에 있는 주택에서 화재 신고가 접수됐다. 주 소방 조사 당국이 목요일 발표한 자료에 따르면 민콰스 소방대와 지원 대원들이 도착했을 때 주택 1층에서 불길이 일고 있었다.\n\n소방대원들은 1층 뒤편 침실에서 여성 한 명을 발견했다. 뉴캐슬 카운티 구급대원들이 현장에서 사망을 확인했다. 지역 방송 WPVI도 사망 사실을 확인했으며 화재 원인은 아직 밝혀지지 않았다고 전했다.",
+          "photoAlt": "뉴포트 민콰스 소방서의 벽돌 외벽과 차고 출입문.",
+          "photoCaption": "2011년 10월 4일 촬영한 자료 사진. 델라웨어주 뉴포트에 있는 민콰스 소방서. 촬영 Smallbones."
+        }
+      }
+    },
+    {
+      "eventKey": "etats-unis-gaz-stockage-souterrain-semaine-27-novembre-2026",
+      "title": "États-Unis : les stocks de gaz diminuent mais restent supérieurs à leur moyenne saisonnière",
+      "summary": "Le volume de gaz disponible dans les réservoirs souterrains des 48 États contigus a baissé de 24 milliards de pieds cubes en une semaine. Plus de la moitié de ce retrait net vient du Midwest.",
+      "body": "Au 27 novembre, les stocks souterrains de gaz naturel disponible aux États-Unis atteignaient 3 834 milliards de pieds cubes dans les 48 États contigus, selon le bulletin publié jeudi par l’Energy Information Administration. Le Midwest représente 13 des 24 milliards de pieds cubes retirés en une semaine.\n\nLa comparaison dépend du point de repère. Les réserves dépassaient de 96 milliards de pieds cubes la moyenne des cinq dernières années pour cette semaine, mais restaient inférieures de 91 milliards au niveau d’un an plus tôt. Le site de stockage de Manlove, dans l’Illinois, illustre les installations du Midwest. Ces chiffres portent sur l’ensemble des 48 États.",
+      "category": "Économie",
+      "verified": true,
+      "photo": {
+        "subject": "site de stockage de Manlove",
+        "context": "Illinois",
+        "capturedOn": "2007",
+        "credit": "Dual Freq / Wikimedia Commons",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "download": "media/stockage-manlove.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manlove_gas_storage_facility.jpg",
+        "alt": "Installations de surface du site de stockage de Manlove, dans l’Illinois, vues depuis une route.",
+        "caption": "Archive de 2007. Installations de surface du site de stockage de Manlove, dans l’Illinois. Photo de Dual Freq."
+      },
+      "sources": [
+        {
+          "name": "U.S. Energy Information Administration",
+          "url": "https://ir.eia.gov/ngs/ngs.html",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "American Gas Association",
+          "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-3-2026/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Energy Edge Consulting",
+          "url": "https://energyedge.com/natural-gas-weekly-storage-report-12-3-2026/",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "US gas stocks decline but remain above their seasonal average",
+          "summary": "Working gas in underground storage across the contiguous 48 states fell by 24 billion cubic feet in one week. The Midwest accounted for more than half of that net withdrawal.",
+          "body": "As of November 27, underground working natural gas stocks in the contiguous 48 states totaled 3,834 billion cubic feet, according to the Energy Information Administration’s report released Thursday. The Midwest accounted for 13 billion of the 24 billion cubic feet withdrawn over the week.\n\nThe comparison depends on the benchmark. Stocks were 96 billion cubic feet above the five-year average for that week, but 91 billion below their level a year earlier. The Manlove storage field in Illinois illustrates the kind of facility found in the Midwest. The stock comparisons cover all 48 states.",
+          "photoAlt": "Surface facilities at the Manlove gas storage field in Illinois, seen from a road.",
+          "photoCaption": "Archive photograph from 2007. Surface facilities at the Manlove gas storage field in Illinois. Photo by Dual Freq."
+        },
+        "es": {
+          "title": "Las reservas de gas de Estados Unidos bajan, pero superan su media estacional",
+          "summary": "El volumen de gas disponible en depósitos subterráneos de los 48 estados contiguos disminuyó en 24.000 millones de pies cúbicos en una semana. Más de la mitad de esa retirada neta correspondió al Medio Oeste.",
+          "body": "Al 27 de noviembre, los depósitos subterráneos de los 48 estados contiguos de Estados Unidos contenían 3,834 billones de pies cúbicos de gas natural disponible, según el informe publicado el jueves por la Administración de Información Energética. De los 24.000 millones de pies cúbicos retirados en la semana, 13.000 millones correspondieron al Medio Oeste.\n\nLa comparación depende de la referencia. Las reservas superaban en 96.000 millones de pies cúbicos el promedio de los últimos cinco años para esa semana, pero quedaban 91.000 millones por debajo del nivel de un año antes. El campo de almacenamiento de Manlove, en Illinois, ilustra las instalaciones del Medio Oeste. Las comparaciones de reservas abarcan los 48 estados.",
+          "photoAlt": "Instalaciones de superficie del campo de almacenamiento de gas de Manlove, en Illinois, vistas desde una carretera.",
+          "photoCaption": "Imagen de archivo de 2007. Instalaciones de superficie del campo de almacenamiento de gas de Manlove, en Illinois. Foto de Dual Freq."
+        },
+        "ar": {
+          "title": "مخزونات الغاز الأميركية تنخفض لكنها تبقى فوق متوسطها الموسمي",
+          "summary": "انخفض حجم الغاز المتاح في مرافق التخزين تحت الأرض في الولايات الأميركية الثماني والأربعين المتجاورة بمقدار 24 مليار قدم مكعبة في أسبوع. وجاء أكثر من نصف صافي السحب من منطقة الغرب الأوسط.",
+          "body": "بلغ مخزون الغاز الطبيعي المتاح تحت الأرض في الولايات الثماني والأربعين المتجاورة 3834 مليار قدم مكعبة في 27 نوفمبر، بحسب تقرير إدارة معلومات الطاقة الصادر الخميس. وبلغت حصة الغرب الأوسط 13 ملياراً من أصل 24 مليار قدم مكعبة سُحبت خلال الأسبوع.\n\nتختلف المقارنة بحسب الفترة المرجعية. فقد فاقت المخزونات متوسط السنوات الخمس الماضية لهذا الأسبوع بمقدار 96 مليار قدم مكعبة، لكنها كانت أقل بمقدار 91 ملياراً من مستواها قبل عام. ويُعدّ حقل مانلوف لتخزين الغاز في إلينوي مثالاً على منشآت الغرب الأوسط. وتشمل المقارنات الولايات الثماني والأربعين مجتمعة.",
+          "photoAlt": "المنشآت السطحية لحقل مانلوف لتخزين الغاز في إلينوي كما تبدو من الطريق.",
+          "photoCaption": "صورة أرشيفية من عام 2007. المنشآت السطحية لحقل مانلوف لتخزين الغاز في إلينوي. تصوير Dual Freq."
+        },
+        "zh-CN": {
+          "title": "美国天然气库存下降，仍高于同期五年平均水平",
+          "summary": "美国本土相连的48个州地下储气设施中的可用天然气一周减少240亿立方英尺，其中超过一半的净提取量来自中西部。",
+          "body": "美国能源信息署周四公布的报告显示，截至11月27日，本土相连的48个州地下可用天然气库存为3.834万亿立方英尺。全周净提取的240亿立方英尺中，中西部占130亿。\n\n不同的比较基准呈现出不同情况。库存比过去五年同一周的平均值高960亿立方英尺，但比上年同期低910亿。伊利诺伊州的曼洛夫储气场是中西部这类设施的一个例子。上述库存比较涵盖全部48个州。",
+          "photoAlt": "从路边望去的伊利诺伊州曼洛夫储气场地面设施。",
+          "photoCaption": "2007年档案照片，图为伊利诺伊州曼洛夫储气场的地面设施。摄影：Dual Freq。"
+        },
+        "ru": {
+          "title": "Запасы газа в США сократились, но остались выше сезонного среднего уровня",
+          "summary": "За неделю объём активного газа в подземных хранилищах 48 смежных штатов уменьшился на 24 млрд кубических футов. Более половины чистого отбора пришлось на Средний Запад.",
+          "body": "На 27 ноября запасы активного природного газа в подземных хранилищах 48 смежных штатов США составляли 3 834 млрд кубических футов, говорится в опубликованном в четверг отчёте Управления энергетической информации США. Из 24 млрд кубических футов чистого отбора за неделю 13 млрд пришлось на Средний Запад.\n\nКартина зависит от базы сравнения. Запасы превышали среднее значение за эту неделю за последние пять лет на 96 млрд кубических футов, но были на 91 млрд ниже уровня годичной давности. Газохранилище Манлав в Иллинойсе — пример такого объекта на Среднем Западе. Сравнительные данные о запасах охватывают все 48 штатов.",
+          "photoAlt": "Наземное оборудование газохранилища Манлав в Иллинойсе, вид с дороги.",
+          "photoCaption": "Архивный снимок 2007 года. Наземное оборудование газохранилища Манлав в Иллинойсе. Фото Dual Freq."
+        },
+        "ko": {
+          "title": "미국 천연가스 재고 감소에도 예년 같은 시기 평균 웃돌아",
+          "summary": "서로 맞닿은 미국 본토 48개 주의 지하 저장시설에서 인출 가능한 천연가스가 일주일 새 240억 입방피트 줄었다. 순인출량의 절반 이상이 중서부에서 나왔다.",
+          "body": "미국 에너지정보청이 목요일 발표한 보고서에 따르면 11월 27일 기준 미국 본토 48개 주의 인출 가능한 지하 천연가스 재고는 3조 8,340억 입방피트였다. 일주일 동안 순인출된 240억 입방피트 중 중서부가 130억 입방피트를 차지했다.\n\n비교 기준에 따라 재고 수준은 다르게 나타난다. 지난 5년간 같은 주의 평균보다는 960억 입방피트 많았지만, 1년 전보다는 910억 입방피트 적었다. 일리노이주의 맨러브 가스 저장시설은 중서부에 있는 시설의 한 예다. 재고 비교 수치는 본토 48개 주 전체를 대상으로 한다.",
+          "photoAlt": "도로에서 바라본 일리노이주 맨러브 가스 저장시설의 지상 설비.",
+          "photoCaption": "2007년 촬영한 자료 사진. 일리노이주 맨러브 가스 저장시설의 지상 설비. 촬영 Dual Freq."
+        }
+      }
+    }
+  ]
+}
