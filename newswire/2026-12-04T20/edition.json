@@ -1,0 +1,81 @@
+{
+  "hour": "2026-12-04T20",
+  "articles": [
+    {
+      "eventKey": "delaware-chesapeake-subventions-qualite-eau-cycle-2027",
+      "title": "Au Delaware, 450 000 dollars pour améliorer la qualité de l’eau du bassin de Chesapeake",
+      "category": "États-Unis",
+      "summary": "Les municipalités et les organismes de conservation pourront déposer leurs projets du 7 décembre au 8 février. L’appel vise la pollution qui atteint les cours d’eau du Delaware puis la baie de Chesapeake.",
+      "body": "Le Delaware consacrera 450 000 dollars américains à des projets de protection de l’eau pour le cycle 2027. Son ministère des Ressources naturelles et du Contrôle de l’environnement a annoncé l’appel vendredi 4 décembre. La rivière Nanticoke, que le bac Tina Fallon traverse près de Seaford, compte parmi les cours d’eau de l’État qui alimentent la baie de Chesapeake.\n\nLes projets doivent réduire les apports de nutriments ou de sédiments dans la partie du bassin située au Delaware. La pollution peut provenir d’un rejet d’eaux usées localisé ou du ruissellement qui entraîne des matières depuis les champs et les routes. Le financement provient du programme pour la baie de Chesapeake de l’Agence américaine de protection de l’environnement.\n\nLes municipalités, les districts de conservation, les organisations non gouvernementales et les groupes de conservation peuvent présenter un dossier. Selon le ministère et la chaîne locale CoastTV, les propositions seront reçues par courriel du 7 décembre 2026 au 8 février 2027.",
+      "sources": [
+        {
+          "name": "Delaware Department of Natural Resources and Environmental Control",
+          "publishedAt": "2026-12-04",
+          "url": "https://news.delaware.gov/2026/12/04/dnrec-soliciting-chesapeake-bay-implementation-grant-water-quality-improvement-project-proposals/"
+        },
+        {
+          "name": "CoastTV — Rianna Moses",
+          "publishedAt": "2026-12-04",
+          "url": "https://www.coasttv.com/news/dnrec-announces-450-000-in-chesapeake-bay-environmental-grants-for-2027/article_3df7c9af-9e8e-42b0-b95e-cdf460775c8d.html"
+        }
+      ],
+      "photo": {
+        "subject": "rivière Nanticoke",
+        "context": "Seaford",
+        "capturedOn": "2009-05-02",
+        "alt": "Le bac Tina Fallon transporte des voitures sur la rivière Nanticoke près de Seaford.",
+        "caption": "Archive du 2 mai 2009. Le bac Tina Fallon sur la rivière Nanticoke près de Seaford, au Delaware. Photo de Bwave.",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WoodlandFerry_TinaFallon.png",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:WoodlandFerry_TinaFallon.png",
+        "credit": "Bwave",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "translations": {
+        "en": {
+          "title": "Delaware offers $450,000 to improve water quality in the Chesapeake Bay watershed",
+          "summary": "Municipalities and conservation organisations can submit projects from December 7 to February 8. The grants target pollution that reaches Delaware waterways and flows into Chesapeake Bay.",
+          "body": "Delaware will make US$450,000 available for water protection projects in the 2027 funding cycle. Its Department of Natural Resources and Environmental Control announced the call for proposals on Friday, December 4. The Nanticoke River, which the Tina Fallon ferry crosses near Seaford, is among the state’s waterways that drain into Chesapeake Bay.\n\nProjects must reduce the amount of nutrients or sediment entering the Delaware portion of the watershed. Pollution can come from a wastewater discharge at a single point or from runoff carrying material off fields and roads. The funding comes from the US Environmental Protection Agency’s Chesapeake Bay Program.\n\nMunicipalities, conservation districts, non-governmental organisations and conservation groups can apply. According to the department and local broadcaster CoastTV, proposals will be accepted by email from December 7, 2026, through February 8, 2027.",
+          "photoAlt": "The Tina Fallon ferry carries cars on the Nanticoke River near Seaford.",
+          "photoCaption": "Archive photograph taken May 2, 2009. The Tina Fallon ferry on the Nanticoke River near Seaford, Delaware. Photo by Bwave."
+        },
+        "es": {
+          "title": "Delaware ofrece 450.000 dólares para mejorar la calidad del agua en la cuenca de la bahía de Chesapeake",
+          "summary": "Los municipios y las organizaciones de conservación podrán presentar proyectos del 7 de diciembre al 8 de febrero. La convocatoria busca reducir la contaminación que llega a los ríos de Delaware y desemboca en la bahía de Chesapeake.",
+          "body": "Delaware destinará 450.000 dólares estadounidenses a proyectos de protección del agua en el ciclo de 2027. El Departamento de Recursos Naturales y Control Ambiental del estado anunció la convocatoria el viernes 4 de diciembre. El río Nanticoke, que cruza el transbordador Tina Fallon cerca de Seaford, es uno de los cursos de agua del estado que desembocan en la bahía de Chesapeake.\n\nLos proyectos deben reducir la entrada de nutrientes o sedimentos en la parte de la cuenca situada en Delaware. La contaminación puede proceder de un vertido puntual de aguas residuales o de la escorrentía que arrastra materiales de campos y carreteras. Los fondos proceden del programa para la bahía de Chesapeake de la Agencia de Protección Ambiental de Estados Unidos.\n\nPueden participar municipios, distritos de conservación, organizaciones no gubernamentales y grupos conservacionistas. Según el departamento y la cadena local CoastTV, las propuestas se recibirán por correo electrónico del 7 de diciembre de 2026 al 8 de febrero de 2027.",
+          "photoAlt": "El transbordador Tina Fallon transporta vehículos por el río Nanticoke cerca de Seaford.",
+          "photoCaption": "Fotografía de archivo del 2 de mayo de 2009. El transbordador Tina Fallon en el río Nanticoke cerca de Seaford, Delaware. Foto de Bwave."
+        },
+        "ar": {
+          "title": "ديلاوير تخصص 450 ألف دولار لتحسين نوعية المياه في حوض خليج تشيسابيك",
+          "summary": "يمكن للبلديات ومنظمات حماية البيئة تقديم مشاريعها من 7 ديسمبر إلى 8 فبراير. وتستهدف المنح التلوث الذي يصل إلى مجاري المياه في ديلاوير ومنها إلى خليج تشيسابيك.",
+          "body": "ستخصص ولاية ديلاوير 450 ألف دولار أميركي لمشاريع حماية المياه ضمن دورة التمويل لعام 2027. وأعلنت إدارة الموارد الطبيعية والرقابة البيئية في الولاية فتح باب تقديم المقترحات يوم الجمعة 4 ديسمبر. ونهر نانتيكوك، الذي تعبره العبّارة تينا فالون قرب سيفورد، أحد المجاري المائية التي تصب في خليج تشيسابيك.\n\nيجب أن تحدّ المشاريع من كمية المغذيات أو الرواسب التي تدخل الجزء الواقع في ديلاوير من الحوض. وقد يأتي التلوث من نقطة تصريف لمياه الصرف أو من مياه الجريان السطحي التي تجرف مواد من الحقول والطرق. ويوفر التمويل برنامج خليج تشيسابيك التابع لوكالة حماية البيئة الأميركية.\n\nيحق للبلديات ومناطق حفظ الموارد والمنظمات غير الحكومية ومجموعات حماية البيئة تقديم الطلبات. وبحسب الإدارة وقناة CoastTV المحلية، تُقبل المقترحات بالبريد الإلكتروني من 7 ديسمبر 2026 حتى 8 فبراير 2027.",
+          "photoAlt": "العبّارة تينا فالون تنقل سيارات على نهر نانتيكوك قرب سيفورد.",
+          "photoCaption": "صورة أرشيفية من 2 مايو 2009 للعبّارة تينا فالون على نهر نانتيكوك قرب سيفورد في ديلاوير. تصوير Bwave."
+        },
+        "zh-CN": {
+          "title": "特拉华州拨出45万美元改善切萨皮克湾流域水质",
+          "summary": "市镇和环保组织可于12月7日至次年2月8日提交项目申请。这项资助旨在减少经特拉华州河流进入切萨皮克湾的污染物。",
+          "body": "特拉华州将在2027年度资助计划中为水资源保护项目提供45万美元。该州自然资源与环境管理部门于12月4日星期五公布了征集方案。南蒂科克河是州内流入切萨皮克湾的河流之一，蒂娜·法伦号渡轮在锡福德附近横渡该河。\n\n项目须减少进入该流域特拉华州境内水域的营养物质或泥沙。污染既可能来自固定排放口排出的废水，也可能来自冲走农田和道路上物质的地表径流。资金来自美国环境保护署的切萨皮克湾计划。\n\n市镇政府、水土保持区、非政府组织和自然保护团体均可申请。据州主管部门和当地电视台CoastTV报道，项目提案可在2026年12月7日至2027年2月8日期间通过电子邮件提交。",
+          "photoAlt": "蒂娜·法伦号渡轮在锡福德附近的南蒂科克河上运送汽车。",
+          "photoCaption": "资料照片摄于2009年5月2日。蒂娜·法伦号渡轮行驶在特拉华州锡福德附近的南蒂科克河上。摄影：Bwave。"
+        },
+        "ru": {
+          "title": "Делавэр выделит 450 тысяч долларов на улучшение качества воды в бассейне Чесапикского залива",
+          "summary": "Муниципалитеты и природоохранные организации смогут подать проекты с 7 декабря по 8 февраля. Цель программы — сократить загрязнение рек Делавэра, по которым вода попадает в Чесапикский залив.",
+          "body": "В рамках программы на 2027 год штат Делавэр выделит 450 тысяч долларов США на охрану водных ресурсов. Департамент природных ресурсов и экологического контроля штата объявил о конкурсе в пятницу, 4 декабря. Среди рек штата, впадающих в Чесапикский залив, — Нантикок, через которую близ Сифорда ходит паром «Тина Фэллон».\n\nПроекты должны сократить поступление питательных веществ или наносов в ту часть бассейна, которая находится в Делавэре. Источником загрязнения может быть как отдельный выпуск сточных вод, так и поверхностный сток, смывающий вещества с полей и дорог. Средства выделяются через программу Чесапикского залива Агентства по охране окружающей среды США.\n\nУчаствовать могут муниципалитеты, природоохранные округа, неправительственные организации и природоохранные объединения. По данным департамента и местного телеканала CoastTV, заявки принимаются по электронной почте с 7 декабря 2026 года по 8 февраля 2027 года.",
+          "photoAlt": "Паром «Тина Фэллон» перевозит автомобили по реке Нантикок близ Сифорда.",
+          "photoCaption": "Архивный снимок от 2 мая 2009 года. Паром «Тина Фэллон» на реке Нантикок близ Сифорда, штат Делавэр. Фото Bwave."
+        },
+        "ko": {
+          "title": "델라웨어주, 체서피크만 유역 수질 개선에 45만 달러 지원",
+          "summary": "지방자치단체와 환경보전 단체는 12월 7일부터 이듬해 2월 8일까지 사업을 신청할 수 있다. 델라웨어주 하천을 거쳐 체서피크만으로 흘러드는 오염물질을 줄이는 것이 목표다.",
+          "body": "델라웨어주는 2027년도 수질 보호 사업에 미화 45만 달러를 지원한다. 주 천연자원환경관리부는 12월 4일 금요일 사업 공모를 발표했다. 시퍼드 인근에서 티나 팰런호가 건너는 낸티코크강은 체서피크만으로 흘러드는 주내 하천 중 하나다.\n\n지원 대상 사업은 델라웨어주에 속하는 유역으로 유입되는 영양물질이나 퇴적물을 줄여야 한다. 오염물질은 특정 지점에서 배출되는 폐수에서 나올 수도 있고, 농지와 도로의 물질을 씻어 내리는 지표 유출수를 통해 들어올 수도 있다. 재원은 미국 환경보호청의 체서피크만 프로그램에서 나온다.\n\n지방자치단체, 보전 지구, 비정부기구 및 환경보전 단체가 신청할 수 있다. 주 당국과 지역 방송 CoastTV에 따르면 2026년 12월 7일부터 2027년 2월 8일까지 이메일로 제안서를 접수한다.",
+          "photoAlt": "시퍼드 인근 낸티코크강에서 자동차를 나르는 티나 팰런호.",
+          "photoCaption": "2009년 5월 2일 촬영한 자료 사진. 델라웨어주 시퍼드 인근 낸티코크강의 티나 팰런호. 사진 Bwave."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
