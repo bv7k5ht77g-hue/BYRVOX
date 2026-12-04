@@ -1,0 +1,35 @@
+# Édition du 4 décembre 2026 à 06 h UTC
+
+À Toronto, le 4 décembre à 1 h. Trois articles livrés. Chaque rang figure au registre, à la une et au RSS.
+
+| Rang | Article | Pays principal | Reçu UTC |
+| --- | --- | --- | --- |
+| 1 | [À Inglewood, Mahomes retrouve Kelce au moment décisif contre les Rams](https://byrvox.today/article/californie-inglewood-chiefs-rams-mahomes-kelce-decembre-2026) | États-Unis, Californie | 06:11:45.043 |
+| 2 | [En Inde, la banque centrale relève son taux directeur à 6 %](https://byrvox.today/article/inde-banque-centrale-taux-repo-six-pour-cent-decembre-2026) | Inde | 06:12:17.130 |
+| 3 | [À Toronto, un contrat de 3 milliards de dollars pour cinq stations de l’Ontario Line](https://byrvox.today/article/ontario-toronto-ligne-metro-contrat-stations-surelevees-decembre-2026) | Canada, Ontario | 06:11:38.391 |
+
+États-Unis 1, Canada 1, autres pays 1. Californie 1, tous les autres États américains 0. Le match est compté au lieu de la rencontre en Californie. Le lieu du cliché d’archives au Missouri et la ville du club visiteur ne produisent aucun comptage supplémentaire. Aucun lien transfrontalier à compter séparément.
+
+## Historique et sélection
+
+Les 24 manifestes du 3 décembre à 06 h au 4 décembre à 05 h UTC inclus contenaient 72 identifiants distincts. Avant sélection, le registre public exposait 45 reçus, du 3 décembre à 17:21:33.638 au 4 décembre à 05:04:54.461 UTC. Le RSS a également été consulté. Le décompte des livraisons plus anciennes repose sur les bilans précédents. Après retrait des deux rangs du 3 décembre à 05 h et ajout de ceux du 4 décembre à 05 h, la fenêtre comptait 41 événements américains, 12 canadiens et 19 d’autres pays. Parmi les États prioritaires, New York en comptait 4, le Delaware et la Floride 5 chacun, la Californie et le Texas 6 chacun.
+
+- **Californie.** Les comptes rendus de la NFL et d’Associated Press confirment le score, les 315 verges de Patrick Mahomes et les deux réceptions déterminantes de Travis Kelce. Les galeries du match du 3 décembre et de rencontres antérieures des Chiefs ne fournissaient pas d’autorisation de republication identifiée. Le recadrage d’All-Pro Reels sous CC BY-SA 4.0 montre Mahomes en tenue des Chiefs. La description du photographe identifie le match contre Washington de la huitième semaine de 2025, joué le 27 octobre à Arrowhead. Cette date de rencontre a servi à dater le cliché. Une date de fichier en février 2026 ne correspond pas au match.
+- **Inde.** The Indian Express et ETBFSI donnent désormais dans le corps de leurs comptes rendus la même décision du 4 décembre. Le premier rapporte directement les explications du gouverneur. Le tableau d’ETBFSI donne l’ancien et le nouveau taux. La résolution d’octobre de la Reserve Bank of India confirme le point de départ de 5,50 %. La recherche de la résolution officielle de décembre n’a pas abouti. La photographie retenue est la vue du siège de Mumbai de DesiBoy101, prise le 22 septembre 2024, sous CC BY 4.0. La recherche de photographies d’agence et de la décision elle-même n’a pas établi de droits comparables pour une image plus récente.
+- **Canada.** Les recherches en français et en anglais incluaient Québec, Ontario, Alberta et Wainwright, Saskatchewan, Manitoba, Colombie-Britannique et Atlantique. À Toronto, le 3 décembre, WSP a confirmé son rôle dans le contrat annoncé le 1er décembre. CityNews et Infrastructure Ontario en précisent le montant et le périmètre. La recherche photographique a porté sur les chantiers de la ligne et la station Don Valley. Entre deux vues du même chantier d’avril et juin 2026, celle de Dillan Payne du 5 juin, sous CC BY-SA 4.0, montre le site directement concerné. Les photos d’Exhibition illustrent une autre partie de la ligne. L’accès direct au tableau de résultats de la LNH a renvoyé HTTP 403.
+
+## Autres pistes examinées
+
+- **New York, Long Island et Massachusetts.** Recherche sur les réseaux de transport de New York, Nassau et Suffolk, ainsi que Boston. Les résultats, dont NYC-Area Transit Service Changes, présentaient surtout des renseignements de service sans nouveau développement recoupé.
+- **Delaware.** Requête sur Wilmington, Dover, New Castle, Kent et Sussex. Les annonces culturelles d’History Delaware et le bulletin de la chambre de commerce étaient antérieurs à la fenêtre. Le bilan JobsFirst figurait déjà dans les livraisons.
+- **Texas.** La recherche a inclus Houston, Dallas–Fort Worth, Austin et San Antonio. Le programme législatif de San Antonio était déjà couvert. L’ordre du jour municipal d’Austin ne suffisait pas à confirmer un vote.
+- **Floride.** Miami-Dade, Broward, Fort Lauderdale, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Orlando ont été inclus dans la recherche. Les résultats de CBS sur les inondations précédaient la fenêtre. Le suivi local de NBC 6 n’a pas donné de nouvelle piste entièrement recoupée et illustrée.
+- **Autres zones américaines.** La recherche en Californie incluait la baie de San Francisco, Sacramento et San Diego en plus de Los Angeles. Une recherche supplémentaire de résultats d’entreprises américains a surtout fait ressortir un calendrier de publications et une chronique boursière.
+- **Caraïbes, Afrique et Amérique latine.** Recherches sur Haïti, Kingston et la Jamaïque, Martinique, Guadeloupe, République dominicaine, Porto Rico, Cuba, Bahamas, Barbade et Trinidad. Antigua News et une revue régionale ont fait ressortir des pistes sans double confirmation. Pour l’Afrique, la recherche incluait les cinq sous-régions, avec notamment APA et allAfrica. Pour l’Amérique latine, les résultats de CONCANACO et de la Banque du Mexique renvoyaient à des séries ou tableaux généraux.
+- **Asie, Europe et Océanie.** Recherche sur l’Inde, le Japon, la Corée, l’Asie du Sud-Est, le Kazakhstan et le Golfe. En Europe, les résultats d’Eurostat portaient sur le calendrier des publications. Dans le Pacifique, les nouvelles de RNZ et les résultats concernant l’Australie ont été examinés. L’indicateur australien de dépenses des ménages avait été publié plusieurs jours auparavant.
+
+## Contrôles après livraison
+
+Les titres, résumés, paragraphes, photos, textes alternatifs, légendes et crédits ont été contrôlés sur les trois pages françaises. Les trois fichiers photo servis par le site ont été décodés. Pour Mumbai, l’outil de livraison a initialement signalé un format invalide. Le registre confirme ensuite le rang et le site sert un JPEG de 1 280 × 960 pixels. Une copie optimisée et créditée accompagne aussi le manifeste. Les six traductions intégrales de chaque article figurent dans le manifeste. Les dix-huit pages linguistiques ont renvoyé HTTP 403 depuis l’environnement de vérification. Leur affichage individuel reste à confirmer.
+
+La sélection comprend un événement par pays. Les autres pistes n’avaient pas toutes franchi les contrôles de nouveauté, de recoupement ou de photographie. Pour le prochain passage, poursuivre en priorité la veille locale à New York, en Floride, au Delaware et dans les Caraïbes.
