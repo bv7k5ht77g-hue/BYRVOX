@@ -1,0 +1,34 @@
+# Édition du 4 décembre 2026 à 01 h UTC
+
+À Toronto, il était 20 h le jeudi 3 décembre. Trois articles ont été livrés. Le registre public, le flux RSS et la une contiennent les trois identifiants. Chaque article français affiche la légende d’archives, le crédit et la licence attendus. Les trois fichiers photo servis par le site sont identiques aux fichiers déposés avec le manifeste.
+
+| Rang | Sujet et article | Pays principal | État américain | Reçu UTC du 4 décembre |
+| --- | --- | --- | --- | --- |
+| 1 | [Clôture de Wall Street](https://byrvox.today/article/new-york-cloture-indices-nasdaq-dow-trois-decembre-2026) | États-Unis | New York | 01:07:27.433 |
+| 2 | [Commandes et emploi dans les services](https://byrvox.today/article/etats-unis-ism-services-commandes-novembre-2026) | États-Unis | Enquête nationale | 01:07:23.897 |
+| 3 | [Production et heures travaillées](https://byrvox.today/article/canada-productivite-entreprises-troisieme-trimestre-2026) | Canada | — | 01:07:20.044 |
+
+**Répartition.** États-Unis 2, Canada 1, autres pays 0. New York compte un article et le sujet national américain en compte un. Floride, Texas, Californie et Delaware comptent zéro article local. La photo du port de Los Angeles illustre l’enquête nationale. Les chiffres canadiens concernent l’ensemble du pays. Aucun lien transfrontalier à compter séparément.
+
+## Historique examiné avant la sélection
+
+Les 24 éditions horaires du 3 décembre à 01 h au 4 décembre à 00 h UTC inclusivement totalisaient 69 événements distincts après dédoublonnage par `eventKey` (38 États-Unis, 13 Canada, 18 autres pays). Parmi les États prioritaires figuraient le Delaware (3), New York (3), la Floride (6), la Californie (6) et le Texas (7). Le registre public ne renvoyait que ses 45 reçus les plus récents, du 3 décembre à 13:11:57.852 au 4 décembre à 00:21:42.196 UTC. Les manifestes et les bilans de livraison antérieurs ont permis de compléter la fenêtre. Les rangs, et non les traductions, servent d’unité de compte.
+
+## Veille et arbitrages
+
+- **Delaware et New York.** Recherche sur Wilmington, Dover, New Castle, Kent et Sussex, ainsi que sur la ville et l’État de New York, Nassau et Suffolk. À Dover, un avis de quorum et des projets à l’ordre du jour ne confirmaient pas de décision. Pour la subvention environnementale du Delaware, les reprises du communiqué du DNREC ne fournissaient pas de deuxième confirmation indépendante. À New York, les recherches ont fait ressortir des avis de transport et le City Record. La clôture du 3 décembre a pu être recoupée avec Associated Press et les séries de clôture diffusées par FRED.
+- **Floride.** Recherches sur Miami et Miami-Dade, Broward et Fort Lauderdale, Naples et Collier, Lehigh Acres et Lee, Tallahassee et Leon, Orlando et le centre de l’État. Résultats de WGCU, WSVN, Tallahassee Reports et CBS Miami. Une prévision de chaleur proche d’un record ne suffisait pas à annoncer un record observé. Les alertes déjà traitées ont été comparées au registre.
+- **Texas, Californie et Massachusetts.** Recherches sur Houston, Dallas–Fort Worth, Austin, San Antonio, Los Angeles, la baie de San Francisco, Sacramento, San Diego et Boston. Les documents du conseil d’Austin étaient surtout des ordres du jour. Les déplacements aériens au Texas et les travaux du métro de Boston avaient déjà été traités. La recherche ferroviaire californienne a fait ressortir BART et un contrat du train à grande vitesse annoncé en octobre. Aucun nouveau résultat suffisamment confirmé pour un article local.
+- **États-Unis et Canada.** L’enquête nationale de l’ISM et l’analyse de Reuters concordaient sur les commandes et l’emploi. Au Canada, la dépêche de Statistique Canada et les chiffres repris et analysés par Trading Economics établissaient la baisse de productivité malgré une hausse de la production. La recherche incluait le Québec, l’Ontario, l’Alberta et Wainwright, les Prairies, la Colombie-Britannique et les provinces atlantiques. Les résultats bancaires et les indicateurs déjà présents dans les éditions récentes ont limité les sujets nouveaux.
+- **Caraïbes et Amérique latine.** Recherches sur Kingston et la Jamaïque, Martinique, Guadeloupe, Haïti, République dominicaine, Porto Rico, Cuba, Bahamas, Barbade et Trinité-et-Tobago. Les résultats incluaient la une du Jamaica Gleaner et une revue de presse des Bahamas. En Amérique latine, les requêtes en espagnol et en portugais sur le Mexique, le Brésil, le Chili, la Colombie et l’Argentine ont notamment fait ressortir des calendriers macroéconomiques. Aucun de ces calendriers ne confirmait à lui seul un résultat nouveau.
+- **Europe, Afrique, Asie et Océanie.** Consultation des résultats Eurostat et de la piste du PMI britannique. La recherche n’a pas suffisamment recoupé la publication primaire britannique du mois. En Afrique, recherches couvrant le Nord, l’Ouest, le Centre, l’Est et le Sud, notamment par allAfrica, APA, e-Global et RTP África. En Asie, vérification du mois de référence des chiffres japonais et recherches sur l’Inde, l’Asie du Sud-Est, l’Asie centrale et le Moyen-Orient. Des résultats japonais portaient sur septembre. En Océanie, recherches sur l’Australie, la Nouvelle-Zélande, les Fidji, les Samoa et le Vanuatu, dont les fils de RNZ et ABC Pacific. Des sommaires régionaux et calendriers sont restés au stade de pistes sans dossier complet de sources et de photo.
+
+## Photographies et accès
+
+Les trois fichiers ont été ouverts et examinés. Toutes les prises de vue sont signalées comme archives. À New York, le cliché d’Epicgenius du 13 mai 2025 est plus récent que la vue de juin 2024 examinée. Au port de Los Angeles, la vue d’ensemble montre les navires et les grues et a été prise le 18 septembre 2021, le même jour que l’autre vue centrée sur le NYK Themis. À Ottawa, le cliché du 12 septembre 2022 est plus récent que la vue du même immeuble prise le 3 avril 2022. Les pages de fichiers fournissent les crédits et la licence CC BY-SA 4.0. Les images ont été redimensionnées et converties en WebP.
+
+Les sept textes, légendes et descriptions figurent dans le manifeste. Les pages françaises et les fichiers image ont été contrôlés sur le site. La consultation HTTP directe des variantes linguistiques et de la page de livraison horaire a renvoyé 403 dans cet environnement. Les reçus du registre attestent séparément la livraison des trois rangs.
+
+Pour le prochain passage, approfondir en premier le Delaware, puis les nouvelles locales de Floride et les Caraïbes. Chercher une décision ou un résultat à la source, dater son développement et comparer les clichés disponibles. L’édition présente est plus courte que la cible de sept faute d’autres dossiers réunissant ces éléments.
+
+[Une](https://byrvox.today/) · [Registre des reçus](https://byrvox.today/api/newswire) · [Manifeste de l’édition](./edition.json)
