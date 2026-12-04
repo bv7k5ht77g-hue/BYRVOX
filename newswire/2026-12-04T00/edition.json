@@ -1,0 +1,314 @@
+{
+  "hour": "2026-12-04T00",
+  "articles": [
+    {
+      "eventKey": "texas-san-antonio-programme-legislatif-decembre-2026",
+      "title": "Au Texas, San Antonio vote pour défendre un accès élargi à Medicaid",
+      "category": "États-Unis",
+      "summary": "Par huit voix contre une, le conseil municipal a révisé les priorités que ses représentants défendront à Austin. Elles portent aussi sur l’aide alimentaire et le droit de vote.",
+      "body": "À San Antonio, au Texas, le conseil municipal a approuvé le 3 décembre une modification de son programme pour la 90e session de la législature de l’État. Selon le San Antonio Express-News, huit élus ont voté pour et une conseillère, Misty Spears, a voté contre. Le texte donne aux représentants de la Ville un mandat pour leurs démarches à Austin.\n\nLa Ville défendra notamment un accès élargi à Medicaid et au programme fédéral d’aide alimentaire SNAP, ainsi que des mesures qui facilitent l’inscription sur les listes électorales. Pour les habitants, les conditions d’accès à ces programmes restent les mêmes à l’issue du vote municipal. La photo d’archives montre l’hôtel de ville de San Antonio, au Texas.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Ville de San Antonio — séance du 3 décembre",
+          "url": "https://input.li/RS20061",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "San Antonio Express-News",
+          "url": "https://www.expressnews.com/politics/article/san-antonio-texas-legislature-bill-filing-22558842.php",
+          "publishedAt": "2026-12-03T18:46:14Z"
+        }
+      ],
+      "photo": {
+        "subject": "hôtel de ville de San Antonio",
+        "context": "Texas",
+        "capturedOn": "2017-07-05",
+        "credit": "Michael Barera",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Antonio_July_2017_07_(City_Hall).jpg",
+        "download": "media/san-antonio.webp",
+        "alt": "Façade de l’hôtel de ville de San Antonio, au Texas, derrière des arbres.",
+        "caption": "Archives du 5 juillet 2017. L’hôtel de ville de San Antonio, au Texas, vu de la rue. Photo de Michael Barera."
+      },
+      "translations": {
+        "en": {
+          "title": "San Antonio votes to advocate for broader Medicaid access in Texas",
+          "summary": "In an 8–1 vote, the City Council revised the priorities its representatives will pursue in Austin. Food assistance and voting rights are also on the list.",
+          "body": "The San Antonio City Council approved changes on December 3 to its program for the 90th session of the Texas Legislature. The San Antonio Express-News reported that eight members voted in favor and Councilwoman Misty Spears cast the lone dissenting vote. The measure gives city representatives a mandate for their work in Austin.\n\nThe city will advocate for broader access to Medicaid and SNAP, the federal food assistance program, as well as measures that make it easier to register to vote. Eligibility for residents remains the same following the municipal vote. The archive photograph shows San Antonio City Hall in Texas.",
+          "photoAlt": "Trees frame the facade of San Antonio City Hall in Texas.",
+          "photoCaption": "Archive photo, July 5, 2017. San Antonio City Hall in Texas, seen from the street. Photograph by Michael Barera."
+        },
+        "es": {
+          "title": "San Antonio vota a favor de defender un mayor acceso a Medicaid en Texas",
+          "summary": "Por ocho votos a uno, el concejo municipal revisó las prioridades que sus representantes defenderán en Austin. También incluyen la ayuda alimentaria y el derecho al voto.",
+          "body": "El concejo municipal de San Antonio, en Texas, aprobó el 3 de diciembre un cambio en su programa para el 90.º período de sesiones de la legislatura estatal. Según el San Antonio Express-News, ocho miembros votaron a favor y la concejala Misty Spears emitió el único voto en contra. La medida fija el mandato de los representantes municipales en Austin.\n\nLa ciudad defenderá, entre otras cosas, un acceso más amplio a Medicaid y al programa federal de ayuda alimentaria SNAP, así como medidas que faciliten la inscripción en el padrón electoral. Las condiciones de acceso para los habitantes siguen siendo las mismas tras la votación municipal. La foto de archivo muestra el ayuntamiento de San Antonio, en Texas.",
+          "photoAlt": "Árboles frente a la fachada del ayuntamiento de San Antonio, en Texas.",
+          "photoCaption": "Foto de archivo del 5 de julio de 2017. El ayuntamiento de San Antonio, en Texas, visto desde la calle. Fotografía de Michael Barera."
+        },
+        "ar": {
+          "title": "سان أنطونيو تصوّت لصالح المطالبة بتوسيع الاستفادة من «ميديكيد» في تكساس",
+          "summary": "عدّل المجلس البلدي بأغلبية ثمانية أصوات مقابل صوت واحد الأولويات التي سيدافع عنها ممثلو المدينة في أوستن. وتشمل أيضاً المساعدات الغذائية وحق التصويت.",
+          "body": "أقرّ مجلس مدينة سان أنطونيو في تكساس في 3 ديسمبر تعديلاً لبرنامجه الخاص بالدورة التسعين للهيئة التشريعية في الولاية. وأفادت صحيفة «سان أنطونيو إكسبرس نيوز» بأن ثمانية أعضاء أيّدوا التعديل، بينما كانت عضوة المجلس ميستي سبيرز الوحيدة التي صوّتت ضده. ويحدد القرار ما سيطالب به ممثلو المدينة في أوستن.\n\nستدعو المدينة إلى توسيع الاستفادة من «ميديكيد» ومن برنامج المساعدات الغذائية الفيدرالي «سناب»، وإلى إجراءات تيسّر التسجيل في قوائم الناخبين. وتظل شروط استفادة السكان من البرنامجين على حالها بعد التصويت البلدي. وتظهر صورة الأرشيف مبنى بلدية سان أنطونيو في تكساس.",
+          "photoAlt": "واجهة مبنى بلدية سان أنطونيو في تكساس خلف صف من الأشجار.",
+          "photoCaption": "صورة أرشيفية من 5 يوليو 2017 لمبنى بلدية سان أنطونيو في تكساس كما يبدو من الشارع. تصوير مايكل باريرا."
+        },
+        "zh-CN": {
+          "title": "得克萨斯州圣安东尼奥市表决支持扩大医疗补助计划覆盖范围",
+          "summary": "市议会以八票赞成、一票反对，调整了市政府代表将在奥斯汀争取的政策目标，其中也包括食品援助和投票权。",
+          "body": "12月3日，得克萨斯州圣安东尼奥市议会批准调整该市针对州议会第90届会议的政策主张。据《圣安东尼奥快报》报道，八名议员投赞成票，议员米斯蒂·斯皮尔斯投下唯一的反对票。这项决定明确了市政府代表前往州府奥斯汀开展游说时的任务。\n\n市政府将争取扩大医疗补助计划和联邦补充营养援助计划（SNAP）的覆盖范围，并支持简化选民登记程序。此次市级表决后，居民申请上述福利的资格条件维持原样。资料照片中是得克萨斯州圣安东尼奥市政厅。",
+          "photoAlt": "绿树掩映下的得克萨斯州圣安东尼奥市政厅正面。",
+          "photoCaption": "资料照片，摄于2017年7月5日。从街道望向得克萨斯州圣安东尼奥市政厅。摄影：Michael Barera。"
+        },
+        "ru": {
+          "title": "Сан-Антонио поддержал расширение доступа к Medicaid в Техасе",
+          "summary": "Восемью голосами против одного городской совет пересмотрел приоритеты, которые его представители будут отстаивать в Остине. В список также вошли продовольственная помощь и избирательные права.",
+          "body": "3 декабря городской совет Сан-Антонио в Техасе утвердил изменения в программу города на 90-ю сессию законодательного собрания штата. По данным San Antonio Express-News, восемь членов совета проголосовали за, а единственный голос против подала Мисти Спирс. Решение определяет, какие предложения представители города будут продвигать в Остине.\n\nГород выступит за расширение доступа к Medicaid и федеральной программе продовольственной помощи SNAP, а также за упрощение регистрации избирателей. После муниципального голосования условия получения помощи для жителей остаются прежними. На архивном снимке — здание мэрии Сан-Антонио в Техасе.",
+          "photoAlt": "Фасад мэрии Сан-Антонио в Техасе за деревьями.",
+          "photoCaption": "Архивное фото от 5 июля 2017 года. Вид с улицы на мэрию Сан-Антонио в Техасе. Фотограф Майкл Барера."
+        },
+        "ko": {
+          "title": "미국 텍사스주 샌안토니오, 메디케이드 대상 확대 요구하기로",
+          "summary": "샌안토니오 시의회가 찬성 8표, 반대 1표로 주도 오스틴에서 시 대표들이 추진할 정책 과제를 수정했다. 식품 지원과 투표권도 과제에 포함됐다.",
+          "body": "텍사스주 샌안토니오 시의회는 12월 3일 제90차 주의회 회기에 대비한 시의 정책안 수정을 승인했다. 샌안토니오 익스프레스뉴스에 따르면 8명이 찬성했고 미스티 스피어스 시의원이 유일하게 반대표를 던졌다. 이번 표결로 시 대표들이 오스틴에서 주의회에 요구할 사항이 정해졌다.\n\n시는 메디케이드와 연방 영양보충지원프로그램(SNAP)을 더 많은 주민이 이용할 수 있도록 하고 유권자 등록을 쉽게 하는 방안을 요구할 예정이다. 이번 시의회 표결로 주민의 지원 자격이 달라지지는 않는다. 자료 사진은 텍사스주 샌안토니오 시청을 보여준다.",
+          "photoAlt": "나무 사이로 보이는 텍사스주 샌안토니오 시청 정면.",
+          "photoCaption": "2017년 7월 5일 자료 사진. 거리에서 바라본 텍사스주 샌안토니오 시청. 촬영 마이클 바레라."
+        }
+      }
+    },
+    {
+      "eventKey": "floride-bethune-cookman-desean-jackson-2026-12-03",
+      "title": "En Floride, Bethune-Cookman confie son équipe de football à DeSean Jackson",
+      "category": "Sports",
+      "summary": "À Daytona Beach, l’ancien receveur des Eagles de Philadelphie devient le 17e entraîneur-chef des Wildcats après deux saisons à Delaware State.",
+      "body": "Bethune-Cookman University a annoncé le 3 décembre que DeSean Jackson prendra la tête de son équipe de football américain à Daytona Beach, en Floride. L’ancien receveur de la NFL passe des Hornets de Delaware State aux Wildcats, qui viennent de terminer la saison avec cinq victoires en douze matchs, selon Fox Sports.\n\nAu Delaware, Jackson avait hérité d’une équipe qui n’avait gagné qu’une fois en 2024. Dès sa première saison, les Hornets avaient remporté huit matchs et en avaient perdu quatre. Il arrive désormais sur le campus de Bethune-Cookman University comme 17e entraîneur-chef de l’histoire du programme.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Bethune-Cookman University Athletics",
+          "url": "https://bcuathletics.com/news/2026/12/2/bethune-cookman-university-names-desean-jackson-head-football-coach.aspx",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "Fox Sports",
+          "url": "https://www.foxsports.com/stories/college-football/bethune-cookman-hires-desean-jackson-nfl-coaching-stats",
+          "publishedAt": "2026-12-03T13:45:12-05:00"
+        }
+      ],
+      "photo": {
+        "subject": "Bethune-Cookman University",
+        "context": "Daytona Beach",
+        "capturedOn": "2022-07-27",
+        "credit": "2C2KPhotography",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BethuneCookmanU-10_-_52273606709.jpg",
+        "download": "media/daytona-beach.webp",
+        "alt": "Panneau de Bethune-Cookman University devant un bâtiment de briques sur le campus de Daytona Beach.",
+        "caption": "Archives du 27 juillet 2022. L’entrée du campus de Bethune-Cookman University à Daytona Beach, en Floride. Photo de 2C2KPhotography."
+      },
+      "translations": {
+        "en": {
+          "title": "Florida’s Bethune-Cookman names DeSean Jackson head football coach",
+          "summary": "The former Philadelphia Eagles receiver becomes the Wildcats’ 17th head coach in Daytona Beach after two seasons at Delaware State.",
+          "body": "Bethune-Cookman University announced on December 3 that DeSean Jackson will lead its football team in Daytona Beach, Florida. The former NFL receiver moves from the Delaware State Hornets to the Wildcats, who just finished the season with five wins in 12 games, according to Fox Sports.\n\nIn Delaware, Jackson inherited a team that had won just once in 2024. In his first season, the Hornets won eight games and lost four. He now comes to the Bethune-Cookman University campus as the 17th head coach in the program’s history.",
+          "photoAlt": "Bethune-Cookman University sign in front of a brick building on the Daytona Beach campus.",
+          "photoCaption": "Archive photo, July 27, 2022. The entrance to the Bethune-Cookman University campus in Daytona Beach, Florida. Photograph by 2C2KPhotography."
+        },
+        "es": {
+          "title": "Bethune-Cookman nombra a DeSean Jackson entrenador de su equipo de fútbol americano en Florida",
+          "summary": "El exreceptor de los Eagles de Filadelfia se convierte en el 17.º entrenador principal de los Wildcats en Daytona Beach tras dos temporadas en Delaware State.",
+          "body": "Bethune-Cookman University anunció el 3 de diciembre que DeSean Jackson dirigirá su equipo de fútbol americano en Daytona Beach, Florida. El exreceptor de la NFL pasa de los Hornets de Delaware State a los Wildcats, que acaban de cerrar la temporada con cinco victorias en doce partidos, según Fox Sports.\n\nEn Delaware, Jackson había heredado un equipo que apenas ganó un partido en 2024. En su primera temporada, los Hornets lograron ocho victorias y cuatro derrotas. Ahora llega al campus de Bethune-Cookman University como el 17.º entrenador principal en la historia del programa.",
+          "photoAlt": "Letrero de Bethune-Cookman University delante de un edificio de ladrillo en el campus de Daytona Beach.",
+          "photoCaption": "Foto de archivo del 27 de julio de 2022. Entrada al campus de Bethune-Cookman University en Daytona Beach, Florida. Fotografía de 2C2KPhotography."
+        },
+        "ar": {
+          "title": "جامعة بيثون كوكمان في فلوريدا تعيّن ديشون جاكسون مدرباً لفريق كرة القدم الأمريكية",
+          "summary": "يصبح لاعب الاستقبال السابق في فيلادلفيا إيغلز المدرب الرئيسي السابع عشر لفريق وايلدكاتس في دايتونا بيتش بعد موسمين مع ديلاوير ستيت.",
+          "body": "أعلنت جامعة بيثون كوكمان في 3 ديسمبر أن ديشون جاكسون سيتولى تدريب فريقها لكرة القدم الأمريكية في دايتونا بيتش بولاية فلوريدا. وينتقل لاعب الاستقبال السابق في دوري المحترفين من هورنتس، فريق جامعة ديلاوير ستيت، إلى وايلدكاتس الذي أنهى موسمه بخمسة انتصارات في 12 مباراة، وفق فوكس سبورتس.\n\nفي ديلاوير، تسلّم جاكسون فريقاً لم يفز سوى مرة واحدة عام 2024. وفي موسمه الأول حقق هورنتس ثمانية انتصارات مقابل أربع هزائم. ويصل الآن إلى حرم جامعة بيثون كوكمان بصفته المدرب الرئيسي السابع عشر في تاريخ فريقها.",
+          "photoAlt": "لافتة جامعة بيثون كوكمان أمام مبنى من الطوب في حرمها بدايتونا بيتش.",
+          "photoCaption": "صورة أرشيفية من 27 يوليو 2022 لمدخل حرم جامعة بيثون كوكمان في دايتونا بيتش بولاية فلوريدا. تصوير 2C2KPhotography."
+        },
+        "zh-CN": {
+          "title": "佛罗里达州贝休恩-库克曼大学任命德肖恩·杰克逊执教橄榄球队",
+          "summary": "这位前费城老鹰队外接手在特拉华州立大学执教两个赛季后，将前往代托纳比奇，成为野猫队第17任主教练。",
+          "body": "贝休恩-库克曼大学12月3日宣布，德肖恩·杰克逊将出任该校位于佛罗里达州代托纳比奇的美式橄榄球队主教练。这位前美国职业橄榄球大联盟外接手将离开特拉华州立大学黄蜂队，转投野猫队。据福克斯体育报道，野猫队刚结束的赛季共打了12场比赛，赢了5场。\n\n杰克逊在特拉华州接手的是一支在2024年仅赢过一场比赛的球队。他上任首季，黄蜂队就拿下8胜4负。如今他将走进贝休恩-库克曼大学校园，成为校队历史上第17任主教练。",
+          "photoAlt": "代托纳比奇校区一栋砖楼前的贝休恩-库克曼大学校牌。",
+          "photoCaption": "资料照片，摄于2022年7月27日。佛罗里达州代托纳比奇的贝休恩-库克曼大学校园入口。摄影：2C2KPhotography。"
+        },
+        "ru": {
+          "title": "Университет Бетьюн-Кукман во Флориде назначил Дешона Джексона тренером по американскому футболу",
+          "summary": "Бывший принимающий «Филадельфия Иглз» стал 17-м главным тренером «Уайлдкэтс» в Дейтона-Бич после двух сезонов в Университете штата Делавэр.",
+          "body": "3 декабря Университет Бетьюн-Кукман объявил, что Дешон Джексон возглавит его команду по американскому футболу в Дейтона-Бич, штат Флорида. Бывший принимающий НФЛ переходит из «Хорнетс» Университета штата Делавэр в «Уайлдкэтс», которые, по данным Fox Sports, завершили сезон с пятью победами в двенадцати матчах.\n\nВ Делавэре Джексон принял команду, одержавшую в 2024 году всего одну победу. В первом же сезоне под его руководством «Хорнетс» выиграли восемь матчей и проиграли четыре. Теперь он приезжает в кампус Университета Бетьюн-Кукман как 17-й главный тренер в истории команды.",
+          "photoAlt": "Вывеска Университета Бетьюн-Кукман перед кирпичным зданием в кампусе Дейтона-Бич.",
+          "photoCaption": "Архивное фото от 27 июля 2022 года. Вход в кампус Университета Бетьюн-Кукман в Дейтона-Бич, штат Флорида. Фото 2C2KPhotography."
+        },
+        "ko": {
+          "title": "미국 플로리다주 베순쿠크먼대, 미식축구 감독에 디션 잭슨 선임",
+          "summary": "필라델피아 이글스의 와이드 리시버 출신인 잭슨은 델라웨어주립대에서 두 시즌을 보낸 뒤 데이토나비치 와일드캐츠의 제17대 감독이 된다.",
+          "body": "베순쿠크먼대는 12월 3일 디션 잭슨이 플로리다주 데이토나비치에 있는 이 대학 미식축구팀을 맡는다고 발표했다. 미국프로풋볼(NFL) 리시버 출신인 그는 델라웨어주립대 호니츠에서 와일드캐츠로 자리를 옮긴다. 폭스스포츠에 따르면 와일드캐츠는 이번 시즌 12경기에서 5승을 거뒀다.\n\n잭슨이 델라웨어에서 맡은 팀은 2024년 단 1승에 그쳤다. 그가 지휘한 첫 시즌에 호니츠는 8승 4패를 기록했다. 이제 그는 베순쿠크먼대 미식축구팀 역사상 17번째 감독으로 이 대학 캠퍼스에 부임한다.",
+          "photoAlt": "데이토나비치 캠퍼스의 벽돌 건물 앞에 선 베순쿠크먼대 표지판.",
+          "photoCaption": "2022년 7월 27일 자료 사진. 플로리다주 데이토나비치에 있는 베순쿠크먼대 캠퍼스 입구. 촬영 2C2KPhotography."
+        }
+      }
+    },
+    {
+      "eventKey": "canada-services-pmi-novembre-2026",
+      "title": "Au Canada, l’activité dans les services recule pour un sixième mois",
+      "category": "Économie",
+      "summary": "L’indice de S&P Global est passé de 48,1 en octobre à 47,7 en novembre. La finance et l’immobilier ont enregistré le recul le plus marqué.",
+      "body": "Les entreprises de services sondées par S&P Global au Canada ont signalé en novembre la plus forte baisse de leur activité depuis août. L’indice national est descendu à 47,7, contre 48,1 en octobre, selon les résultats publiés le 3 décembre et rapportés par Reuters et le Wall Street Journal. Sous le seuil de 50 pour un sixième mois consécutif, il indique une contraction par rapport au mois précédent.\n\nLa demande a continué de fléchir. L’indice des nouvelles affaires est passé de 48 à 46,7. D’après S&P Global, la finance et l’immobilier ont essuyé le recul d’activité le plus marqué, tandis que les logiciels et les communications ont mieux résisté. Les tours du Toronto-Dominion Centre, dans le quartier financier de Toronto, en Ontario, illustrent l’un des secteurs couverts par cette enquête nationale.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Reuters — enquête et déclaration de S&P Global",
+          "url": "https://new.streetinsider.com/Reuters/Canada%27s%2Bservices%2BPMI%2Bhits%2Bthree-month%2Blow%2Bon%2Buncertain%2Bbusiness%2Benvironment/27432481.html",
+          "publishedAt": "2026-12-03T09:39:00-05:00"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f",
+          "publishedAt": "2026-12-03T15:24:00Z"
+        },
+        {
+          "name": "S&P Global — méthodologie de l’enquête canadienne",
+          "url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/47c2f7e6881e4748a8d29f24a5396e5d#page=3",
+          "publishedAt": "2026-03-04"
+        }
+      ],
+      "photo": {
+        "subject": "Toronto-Dominion Centre",
+        "context": "quartier financier de Toronto",
+        "capturedOn": "2025-04-04",
+        "credit": "Dillan Payne",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto-Dominion_Centre,_April_4_2025_(01).jpg",
+        "download": "media/toronto.webp",
+        "alt": "Les tours du Toronto-Dominion Centre au-dessus de Bay Street, dans le quartier financier de Toronto.",
+        "caption": "Archives du 4 avril 2025. Le Toronto-Dominion Centre vu du carrefour de King et Bay, dans le quartier financier de Toronto, en Ontario. Photo de Dillan Payne."
+      },
+      "translations": {
+        "en": {
+          "title": "Canadian services activity contracts for a sixth month",
+          "summary": "S&P Global’s index fell to 47.7 in November from 48.1 in October. Finance and real estate recorded the sharpest decline.",
+          "body": "Canadian service companies surveyed by S&P Global reported their steepest drop in activity since August. The national index slipped to 47.7 in November from 48.1 in October, according to results released on December 3 and reported by Reuters and The Wall Street Journal. The reading was below 50 for a sixth consecutive month, indicating a contraction from the previous month.\n\nDemand continued to weaken. The new business index fell to 46.7 from 48. According to S&P Global, finance and real estate recorded the largest drop in activity, while software and communications fared better. The Toronto-Dominion Centre towers in Toronto’s financial district, Ontario, illustrate one of the sectors covered by this national survey.",
+          "photoAlt": "Toronto-Dominion Centre towers above Bay Street in Toronto’s financial district.",
+          "photoCaption": "Archive photo, April 4, 2025. The Toronto-Dominion Centre seen from King and Bay in the financial district of Toronto, Ontario. Photograph by Dillan Payne."
+        },
+        "es": {
+          "title": "La actividad de los servicios en Canadá cae por sexto mes consecutivo",
+          "summary": "El índice de S&P Global pasó de 48,1 en octubre a 47,7 en noviembre. Las finanzas y el sector inmobiliario registraron el mayor retroceso.",
+          "body": "Las empresas de servicios encuestadas por S&P Global en Canadá señalaron en noviembre la mayor caída de actividad desde agosto. El índice nacional bajó a 47,7, frente a 48,1 en octubre, según los resultados publicados el 3 de diciembre y recogidos por Reuters y The Wall Street Journal. El indicador quedó por debajo de 50 por sexto mes consecutivo, señal de contracción respecto al mes anterior.\n\nLa demanda siguió debilitándose. El índice de nuevos negocios bajó de 48 a 46,7. Según S&P Global, las finanzas y el sector inmobiliario sufrieron el mayor descenso de actividad, mientras que el software y las comunicaciones resistieron mejor. Las torres del Toronto-Dominion Centre, en el distrito financiero de Toronto, Ontario, ilustran uno de los sectores de esta encuesta nacional.",
+          "photoAlt": "Torres del Toronto-Dominion Centre sobre la calle Bay, en el distrito financiero de Toronto.",
+          "photoCaption": "Foto de archivo del 4 de abril de 2025. El Toronto-Dominion Centre visto desde el cruce de King y Bay, en el distrito financiero de Toronto, Ontario. Fotografía de Dillan Payne."
+        },
+        "ar": {
+          "title": "نشاط الخدمات في كندا ينكمش للشهر السادس على التوالي",
+          "summary": "انخفض مؤشر «إس آند بي غلوبال» من 48.1 في أكتوبر إلى 47.7 في نوفمبر. وسجلت الخدمات المالية والعقارية أشد تراجع.",
+          "body": "أفادت شركات الخدمات التي شملها استطلاع «إس آند بي غلوبال» في كندا بأن نشاطها سجل في نوفمبر أكبر تراجع منذ أغسطس. وهبط المؤشر الوطني إلى 47.7 بعدما بلغ 48.1 في أكتوبر، وفق نتائج صدرت في 3 ديسمبر ونقلتها رويترز و«وول ستريت جورنال». وبقي المؤشر دون عتبة 50 للشهر السادس على التوالي، ما يشير إلى انكماش النشاط مقارنة بالشهر السابق.\n\nواصل الطلب تراجعه، وهبط مؤشر الأعمال الجديدة من 48 إلى 46.7. وبحسب «إس آند بي غلوبال»، سجلت الخدمات المالية والعقارية أكبر انخفاض في النشاط، فيما أبدت البرمجيات والاتصالات صموداً أكبر. وتُظهر أبراج مركز تورونتو دومينيون في الحي المالي بمدينة تورونتو في مقاطعة أونتاريو أحد القطاعات التي يشملها الاستطلاع الوطني.",
+          "photoAlt": "أبراج مركز تورونتو دومينيون فوق شارع باي في الحي المالي بتورونتو.",
+          "photoCaption": "صورة أرشيفية من 4 أبريل 2025 لمركز تورونتو دومينيون من تقاطع شارعي كينغ وباي في الحي المالي بتورونتو، أونتاريو. تصوير ديلان باين."
+        },
+        "zh-CN": {
+          "title": "加拿大服务业活动连续第六个月收缩",
+          "summary": "标普全球的指数从10月的48.1降至11月的47.7，其中金融与房地产业的活动降幅最大。",
+          "body": "参加标普全球调查的加拿大服务企业报告，11月的业务活动创下8月以来最大降幅。据路透社和《华尔街日报》报道，12月3日公布的全国指数由10月的48.1降至11月的47.7。该指数连续第六个月低于50，表示当月服务业活动较上月收缩。\n\n需求继续减弱，新业务指数从48降至46.7。标普全球称，金融与房地产业的活动降幅最大，软件与通信服务则表现相对较好。安大略省多伦多金融区的道明中心大楼，展示了这项全国调查所涵盖的一个行业。",
+          "photoAlt": "多伦多金融区贝街上方的道明中心大楼。",
+          "photoCaption": "资料照片，摄于2025年4月4日。从安大略省多伦多金融区国王街与贝街的交叉口望向道明中心。摄影：Dillan Payne。"
+        },
+        "ru": {
+          "title": "Деловая активность в сфере услуг Канады снижается шестой месяц подряд",
+          "summary": "Индекс S&P Global упал с 48,1 в октябре до 47,7 в ноябре. Сильнее всего активность снизилась в сфере финансов и недвижимости.",
+          "body": "Канадские компании сферы услуг, опрошенные S&P Global, сообщили о самом сильном с августа сокращении активности в ноябре. По результатам, опубликованным 3 декабря и освещённым Reuters и The Wall Street Journal, общенациональный индекс опустился с 48,1 в октябре до 47,7. Он шестой месяц подряд остаётся ниже 50, что указывает на спад по сравнению с предыдущим месяцем.\n\nСпрос продолжил ослабевать. Индекс новых заказов снизился с 48 до 46,7. По данным S&P Global, самый сильный спад наблюдался в сфере финансов и недвижимости, а разработка программного обеспечения и связь показали лучшие результаты. Башни Торонто-Доминион-центра в финансовом квартале Торонто, провинция Онтарио, иллюстрируют одну из отраслей, охваченных общенациональным опросом.",
+          "photoAlt": "Башни Торонто-Доминион-центра над Бей-стрит в финансовом квартале Торонто.",
+          "photoCaption": "Архивное фото от 4 апреля 2025 года. Вид на Торонто-Доминион-центр с перекрёстка Кинг-стрит и Бей-стрит в финансовом квартале Торонто, Онтарио. Фотограф Диллан Пейн."
+        },
+        "ko": {
+          "title": "캐나다 서비스업 활동, 6개월 연속 위축",
+          "summary": "S&P 글로벌의 지수는 10월 48.1에서 11월 47.7로 내려갔다. 금융·부동산 부문의 하락 폭이 가장 컸다.",
+          "body": "S&P 글로벌의 조사에 응한 캐나다 서비스 기업들은 11월 영업활동이 8월 이후 가장 큰 폭으로 줄었다고 답했다. 로이터와 월스트리트저널이 보도한 12월 3일 발표 결과에 따르면 전국 지수는 10월 48.1에서 11월 47.7로 하락했다. 6개월 연속 기준선인 50을 밑돌았으며 이는 전월보다 활동이 위축됐음을 뜻한다.\n\n수요도 계속 약해졌다. 신규 사업 지수는 48에서 46.7로 내렸다. S&P 글로벌에 따르면 금융·부동산 부문의 활동이 가장 큰 폭으로 줄었고 소프트웨어·통신 서비스는 상대적으로 선방했다. 온타리오주 토론토 금융가의 토론토도미니언센터 빌딩은 이번 전국 조사에 포함된 업종 중 하나를 보여준다.",
+          "photoAlt": "토론토 금융가 베이 스트리트 위로 솟은 토론토도미니언센터 빌딩.",
+          "photoCaption": "2025년 4월 4일 자료 사진. 온타리오주 토론토 금융가의 킹 스트리트와 베이 스트리트 교차로에서 본 토론토도미니언센터. 촬영 딜런 페인."
+        }
+      }
+    },
+    {
+      "eventKey": "coree-sud-reserves-change-novembre-2026",
+      "title": "En Corée du Sud, les réserves de change atteignent leur plus haut niveau depuis avril 2022",
+      "category": "Économie",
+      "summary": "Fin novembre, la banque centrale détenait 449,3 milliards de dollars américains de réserves officielles, en hausse de 6,1 milliards sur un mois.",
+      "body": "Les réserves de change de la Corée du Sud ont augmenté pour le deuxième mois consécutif. Selon le relevé publié le 3 décembre à Séoul par la Banque de Corée, elles sont passées de 443,2 milliards de dollars américains fin octobre à 449,3 milliards fin novembre. L’agence Yonhap situe leur précédent sommet comparable en avril 2022.\n\nLa banque centrale attribue notamment cette progression à la hausse des dépôts en devises des établissements financiers et aux revenus de ses placements. Les titres représentaient 384,8 milliards de dollars, soit 85,6 % des réserves, et les dépôts 40,1 milliards. La photo d’archives montre le musée de la Banque de Corée à Séoul.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Banque de Corée — relevé officiel des réserves",
+          "url": "https://www.bok.or.kr/fileSrc/eng/e8863d06307846a2bd437d68c365c1e6/2/1e0ff933feab4772aa4b67b82ac50921.pdf",
+          "publishedAt": "2026-12-03T06:00:00+09:00"
+        },
+        {
+          "name": "Yonhap",
+          "url": "https://www.yna.co.kr/view/AKR20261202151000002?section=market-plus%2Fexchange-price",
+          "publishedAt": "2026-12-03T06:00:00+09:00"
+        }
+      ],
+      "photo": {
+        "subject": "musée de la Banque de Corée",
+        "context": "Séoul",
+        "capturedOn": "2024-02-19",
+        "credit": "Sean Young (@assanges)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Korea_Museum_20240219.jpg",
+        "download": "media/seoul.webp",
+        "alt": "Façade en pierre du musée de la Banque de Corée à Séoul, devant des bâtiments plus élevés.",
+        "caption": "Archives du 19 février 2024. Le musée de la Banque de Corée à Séoul, vu depuis la rue. Photo de Sean Young (@assanges)."
+      },
+      "translations": {
+        "en": {
+          "title": "South Korea’s foreign reserves reach their highest level since April 2022",
+          "summary": "The central bank held US$449.3 billion in official reserves at the end of November, up $6.1 billion in a month.",
+          "body": "South Korea’s foreign reserves rose for a second consecutive month. A statement released in Seoul by the Bank of Korea on December 3 put reserves at US$449.3 billion at the end of November, up from $443.2 billion at the end of October. The Yonhap news agency said reserves had last been this high in April 2022.\n\nThe central bank attributed the increase in part to a rise in financial institutions’ foreign-currency deposits and to investment income. Securities accounted for $384.8 billion, or 85.6% of reserves, and deposits for $40.1 billion. The archive photograph shows the Bank of Korea’s museum in Seoul.",
+          "photoAlt": "Stone facade of the Bank of Korea’s museum in Seoul, with taller buildings behind it.",
+          "photoCaption": "Archive photo, February 19, 2024. The Bank of Korea’s museum in Seoul, seen from the street. Photograph by Sean Young (@assanges)."
+        },
+        "es": {
+          "title": "Las reservas de divisas de Corea del Sur alcanzan su mayor nivel desde abril de 2022",
+          "summary": "El banco central tenía 449.300 millones de dólares estadounidenses en reservas oficiales a finales de noviembre, 6.100 millones más que un mes antes.",
+          "body": "Las reservas de divisas de Corea del Sur crecieron por segundo mes consecutivo. Según el informe que el Banco de Corea publicó el 3 de diciembre en Seúl, pasaron de 443.200 millones de dólares a finales de octubre a 449.300 millones a finales de noviembre. La agencia Yonhap indica que en abril de 2022 se alcanzó por última vez un nivel comparable.\n\nEl banco central atribuye el aumento, entre otros factores, al incremento de los depósitos en divisas de las instituciones financieras y a los rendimientos de sus inversiones. Los títulos sumaban 384.800 millones de dólares, el 85,6 % de las reservas, y los depósitos ascendían a 40.100 millones. La foto de archivo muestra el museo del Banco de Corea en Seúl.",
+          "photoAlt": "Fachada de piedra del museo del Banco de Corea en Seúl, con edificios más altos al fondo.",
+          "photoCaption": "Foto de archivo del 19 de febrero de 2024. El museo del Banco de Corea en Seúl, visto desde la calle. Fotografía de Sean Young (@assanges)."
+        },
+        "ar": {
+          "title": "احتياطيات كوريا الجنوبية من النقد الأجنبي تبلغ أعلى مستوى منذ أبريل 2022",
+          "summary": "بلغت الاحتياطيات الرسمية لدى البنك المركزي 449.3 مليار دولار أمريكي في نهاية نوفمبر، بزيادة شهرية قدرها 6.1 مليارات دولار.",
+          "body": "ارتفعت احتياطيات كوريا الجنوبية من النقد الأجنبي للشهر الثاني على التوالي. وبحسب بيان أصدره بنك كوريا في سيول في 3 ديسمبر، زادت الاحتياطيات من 443.2 مليار دولار أمريكي في نهاية أكتوبر إلى 449.3 ملياراً في نهاية نوفمبر. وأفادت وكالة يونهاب بأن آخر مرة بلغت فيها مستوى مماثلاً كانت في أبريل 2022.\n\nوعزا البنك المركزي الزيادة جزئياً إلى ارتفاع ودائع المؤسسات المالية بالعملات الأجنبية وإلى عوائد استثماراته. وبلغت قيمة الأوراق المالية 384.8 مليار دولار، أي 85.6% من الاحتياطيات، فيما بلغت الودائع 40.1 مليار دولار. وتُظهر صورة الأرشيف متحف بنك كوريا في سيول.",
+          "photoAlt": "الواجهة الحجرية لمتحف بنك كوريا في سيول وخلفها مبانٍ أعلى ارتفاعاً.",
+          "photoCaption": "صورة أرشيفية من 19 فبراير 2024 لمتحف بنك كوريا في سيول كما يبدو من الشارع. تصوير شون يونغ (@assanges)."
+        },
+        "zh-CN": {
+          "title": "韩国外汇储备升至2022年4月以来最高水平",
+          "summary": "截至11月底，韩国央行持有的官方储备为4493亿美元，比上月增加61亿美元。",
+          "body": "韩国外汇储备连续第二个月上升。韩国银行12月3日在首尔公布的数据显示，官方外汇储备由10月底的4432亿美元增至11月底的4493亿美元。据韩联社报道，上一次达到这一水平是在2022年4月。\n\n韩国央行表示，金融机构外币存款增加和投资收益都是推动储备增长的因素。储备中，有价证券为3848亿美元，占85.6%；存款为401亿美元。资料照片中是位于首尔的韩国银行货币博物馆。",
+          "photoAlt": "首尔韩国银行货币博物馆的石砌正面，其后可见较高的楼宇。",
+          "photoCaption": "资料照片，摄于2024年2月19日。从街道望向首尔的韩国银行货币博物馆。摄影：Sean Young（@assanges）。"
+        },
+        "ru": {
+          "title": "Валютные резервы Южной Кореи достигли максимума с апреля 2022 года",
+          "summary": "На конец ноября официальные резервы центрального банка составляли 449,3 млрд долларов США, увеличившись за месяц на 6,1 млрд.",
+          "body": "Валютные резервы Южной Кореи выросли второй месяц подряд. Согласно отчёту, опубликованному Банком Кореи в Сеуле 3 декабря, объём резервов увеличился с 443,2 млрд долларов США в конце октября до 449,3 млрд в конце ноября. По данным агентства «Рёнхап», в последний раз сопоставимый уровень наблюдался в апреле 2022 года.\n\nСреди причин роста центробанк назвал увеличение валютных депозитов финансовых учреждений и доход от инвестиций. На ценные бумаги пришлось 384,8 млрд долларов, или 85,6 % резервов, на депозиты — 40,1 млрд. На архивной фотографии изображён музей Банка Кореи в Сеуле.",
+          "photoAlt": "Каменный фасад музея Банка Кореи в Сеуле на фоне более высоких зданий.",
+          "photoCaption": "Архивное фото от 19 февраля 2024 года. Вид с улицы на музей Банка Кореи в Сеуле. Фотограф Шон Янг (@assanges)."
+        },
+        "ko": {
+          "title": "한국 외환보유액, 2022년 4월 이후 최대",
+          "summary": "11월 말 공식 외환보유액은 4,493억 달러로 한 달 사이 61억 달러 늘었다.",
+          "body": "한국의 외환보유액이 두 달 연속 증가했다. 한국은행이 12월 3일 서울에서 발표한 자료에 따르면 외환보유액은 10월 말 4,432억 달러에서 11월 말 4,493억 달러로 늘었다. 연합뉴스에 따르면 2022년 4월 이후 가장 큰 규모다.\n\n한국은행은 금융기관의 외화예수금 증가와 자산 운용수익 등을 증가 요인으로 꼽았다. 유가증권은 3,848억 달러로 전체 보유액의 85.6%였으며 예치금은 401억 달러였다. 자료 사진은 서울에 있는 한국은행 화폐박물관이다.",
+          "photoAlt": "뒤로 높은 건물들이 보이는 서울 한국은행 화폐박물관의 석조 정면.",
+          "photoCaption": "2024년 2월 19일 자료 사진. 거리에서 바라본 서울 한국은행 화폐박물관. 촬영 Sean Young(@assanges)."
+        }
+      }
+    }
+  ]
+}
