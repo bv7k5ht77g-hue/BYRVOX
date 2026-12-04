@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-04T15",
+  "articles": [
+    {
+      "eventKey": "etats-unis-emploi-salarie-novembre-2026-stagnation",
+      "title": "Aux États-Unis, l’emploi salarié stagne en novembre et le chômage atteint 4 %",
+      "category": "Économie",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "US payrolls stall in November as unemployment edges down to 4%",
+          "summary": "Nonfarm employers had 6,000 fewer jobs in November. Revisions to the previous two months also weakened the autumn figures.",
+          "body": "US nonfarm payroll employment barely changed in November. The Bureau of Labor Statistics (BLS) estimates a net loss of 6,000 jobs. Its December 4 report also revised September and October down. Combined gains for those months were 78,000 below earlier estimates, the Associated Press noted.\n\nThe unemployment rate slipped from 4.1% in October to 4.0% in November. The figures come from separate surveys. The BLS surveys employers to count payroll jobs and households to determine how many people are working or looking for work.\n\nThe household survey counted 6.9 million unemployed people in November, down from 7.8 million a year earlier. The BLS, which publishes the estimates, is part of the Department of Labor, whose Washington building appears in the archive photograph.",
+          "photoAlt": "Steps lead up to the Department of Labor building in Washington.",
+          "photoCaption": "Archive photograph, February 7, 2025. The Department of Labor in Washington, photographed by G. Edward Johnson."
+        },
+        "es": {
+          "title": "El empleo en Estados Unidos se estanca en noviembre y el desempleo baja al 4 %",
+          "summary": "Los empleadores no agrícolas registraron 6.000 puestos menos en noviembre. Las revisiones de los dos meses anteriores también debilitan el balance del otoño.",
+          "body": "El empleo asalariado no agrícola apenas varió en Estados Unidos en noviembre. La Oficina de Estadísticas Laborales (BLS) calcula una pérdida neta de 6.000 puestos. Su informe del 4 de diciembre revisó a la baja septiembre y octubre. En conjunto, se crearon 78.000 puestos menos de lo estimado para esos dos meses, señaló Associated Press.\n\nLa tasa de desempleo pasó del 4,1 % en octubre al 4,0 % en noviembre. Los indicadores proceden de encuestas distintas. La BLS consulta a los empleadores para contar puestos y a los hogares para determinar cuántas personas trabajan o buscan empleo.\n\nLa encuesta de hogares contabilizó 6,9 millones de desempleados en noviembre, frente a 7,8 millones un año antes. La BLS, que publica estas estimaciones, pertenece al Departamento de Trabajo, cuya fachada en Washington aparece en la fotografía de archivo.",
+          "photoAlt": "Una escalinata conduce a la fachada del Departamento de Trabajo en Washington.",
+          "photoCaption": "Archivo del 7 de febrero de 2025. El Departamento de Trabajo en Washington, fotografiado por G. Edward Johnson."
+        },
+        "ar": {
+          "title": "استقرار التوظيف في الولايات المتحدة في نوفمبر وتراجع البطالة إلى 4%",
+          "summary": "تراجع عدد الوظائف لدى أرباب العمل خارج القطاع الزراعي بمقدار 6 آلاف في نوفمبر. كما خفّضت مراجعة الشهرين السابقين حصيلة التوظيف خلال الخريف.",
+          "body": "لم يتغير التوظيف بأجر خارج القطاع الزراعي في الولايات المتحدة كثيراً في نوفمبر. ويقدّر مكتب إحصاءات العمل صافي التراجع بستة آلاف وظيفة. وراجع تقريره الصادر في 4 ديسمبر بيانات سبتمبر وأكتوبر نزولاً. وأشارت أسوشيتد برس إلى أن إجمالي الزيادة خلال الشهرين يقل عن التقديرات السابقة بمقدار 78 ألف وظيفة.\n\nانخفض معدل البطالة من 4.1% في أكتوبر إلى 4.0% في نوفمبر. ويستند المؤشران إلى مسحين منفصلين. يسأل المكتب أصحاب العمل عن الوظائف المسجلة في كشوف الرواتب، ويسأل الأسر عن عدد الأفراد الذين يعملون أو يبحثون عن عمل.\n\nوأحصى مسح الأسر 6.9 ملايين عاطل في نوفمبر مقابل 7.8 ملايين قبل عام. ويتبع المكتب الذي ينشر هذه التقديرات لوزارة العمل، وتظهر واجهة مبناها في واشنطن في الصورة الأرشيفية.",
+          "photoAlt": "درج يؤدي إلى واجهة مبنى وزارة العمل في واشنطن.",
+          "photoCaption": "صورة أرشيفية التقطها جي. إدوارد جونسون في 7 فبراير 2025 لمبنى وزارة العمل في واشنطن."
+        },
+        "zh-CN": {
+          "title": "美国11月非农就业几乎持平，失业率微降至4%",
+          "summary": "美国非农雇主11月的就业岗位减少了6000个。此前两个月的数据也被下调，显示秋季就业增长弱于先前估计。",
+          "body": "美国11月非农受薪岗位数量变化不大。美国劳工统计局估计，当月净减少6000个岗位。该局在12月4日发布的报告中还下调了9月和10月的数据。美联社指出，两个月合计新增的就业岗位比此前估计少了7.8万个。\n\n失业率从10月的4.1%降至11月的4.0%。就业岗位和失业率来自两项不同的月度调查。劳工统计局向雇主调查工资名册上的岗位数，同时通过住户调查了解有多少人正在工作或寻找工作。\n\n住户调查显示，11月失业人数为690万，一年前为780万。发布这些估计数据的劳工统计局隶属于美国劳工部。档案照片展示了劳工部位于华盛顿的办公楼正面。",
+          "photoAlt": "台阶通往位于华盛顿的美国劳工部大楼。",
+          "photoCaption": "档案照片，摄于2025年2月7日。华盛顿的美国劳工部大楼。摄影：G. Edward Johnson。"
+        },
+        "ru": {
+          "title": "Занятость в США почти не изменилась в ноябре, а безработица снизилась до 4%",
+          "summary": "В несельскохозяйственных отраслях стало на 6 тысяч рабочих мест меньше. Пересмотр данных за два предыдущих месяца также ухудшил итоги осени.",
+          "body": "Число рабочих мест вне сельского хозяйства в США в ноябре почти не изменилось. Бюро трудовой статистики оценивает чистое сокращение в 6 тысяч мест. В отчёте от 4 декабря бюро также пересмотрело показатели за сентябрь и октябрь. По данным Associated Press, суммарный прирост за эти два месяца оказался на 78 тысяч рабочих мест меньше прежней оценки.\n\nУровень безработицы снизился с 4,1% в октябре до 4,0% в ноябре. Показатели получают из разных обследований. Бюро опрашивает работодателей для подсчёта рабочих мест, а домохозяйства — чтобы определить, сколько людей работают или ищут работу.\n\nПо данным опроса домохозяйств, в ноябре безработными были 6,9 млн человек против 7,8 млн годом ранее. Бюро входит в состав Министерства труда США. На архивном снимке виден фасад здания министерства в Вашингтоне.",
+          "photoAlt": "Ступени ведут к зданию Министерства труда США в Вашингтоне.",
+          "photoCaption": "Архивное фото от 7 февраля 2025 года. Министерство труда США в Вашингтоне. Фото G. Edward Johnson."
+        },
+        "ko": {
+          "title": "미국 11월 비농업 일자리 제자리걸음…실업률은 4%로 하락",
+          "summary": "11월 미국 비농업 부문 일자리가 6천 개 줄었다. 앞선 두 달의 통계도 하향 조정돼 가을 고용 실적은 이전 추정보다 약해졌다.",
+          "body": "미국의 11월 비농업 부문 급여 일자리 수에는 큰 변화가 없었다. 노동통계국(BLS)은 일자리가 6천 개 순감한 것으로 추산했다. 12월 4일 보고서에서는 9월과 10월 수치도 하향 조정했다. AP통신에 따르면 두 달을 합친 일자리 증가 폭은 종전 추정치보다 7만 8천 개 작았다.\n\n실업률은 10월 4.1%에서 11월 4.0%로 소폭 낮아졌다. 두 지표는 서로 다른 조사에서 나온다. 노동통계국은 사업체 조사로 급여를 받는 일자리 수를 집계하고, 가구 조사로 일하는 사람과 구직 중인 사람의 수를 파악한다.\n\n가구 조사에서 집계된 11월 실업자는 690만 명으로 1년 전의 780만 명보다 적었다. 이 추정치를 발표하는 노동통계국은 미국 노동부 산하 기관이다. 기록 사진에는 워싱턴에 있는 노동부 청사의 정면이 담겼다.",
+          "photoAlt": "계단이 워싱턴의 미국 노동부 청사 정면으로 이어진다.",
+          "photoCaption": "2025년 2월 7일 기록 사진. 워싱턴의 미국 노동부 청사. 촬영 G. Edward Johnson."
+        }
+      },
+      "sources": [
+        {
+          "name": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Department_of_Labor_front_Washington_DC_2025-02-07_15-38-57.jpg/1280px-Department_of_Labor_front_Washington_DC_2025-02-07_15-38-57.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Department_of_Labor_front_Washington_DC_2025-02-07_15-38-57.jpg",
+        "credit": "G. Edward Johnson",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "capturedOn": "2025-02-07",
+        "subject": "département du Travail",
+        "context": "Washington",
+        "alt": "Un escalier mène à la façade du département du Travail à Washington.",
+        "caption": "Archive du 7 février 2025. Le département du Travail à Washington, photographié par G. Edward Johnson."
+      },
+      "summary": "Les employeurs non agricoles comptaient 6 000 postes de moins en novembre. Les révisions des deux mois précédents affaiblissent aussi le bilan de l’automne.",
+      "body": "L’emploi salarié non agricole a peu bougé aux États-Unis en novembre. Le Bureau of Labor Statistics (BLS) estime la variation nette à une perte de 6 000 postes. Son rapport du 4 décembre révise aussi septembre et octobre à la baisse : sur ces deux mois réunis, la progression est inférieure de 78 000 postes aux estimations précédentes, relève Associated Press.\n\nLe taux de chômage est passé de 4,1 % en octobre à 4,0 % en novembre. Les deux indicateurs proviennent d’enquêtes distinctes. Le BLS interroge les employeurs pour compter les postes salariés et les ménages pour déterminer combien de personnes travaillent ou cherchent un emploi.\n\nL’enquête auprès des ménages dénombre 6,9 millions de chômeurs en novembre, contre 7,8 millions un an plus tôt. Le BLS, qui publie ces estimations, relève du département du Travail, dont la façade à Washington figure sur la photographie d’archive."
+    },
+    {
+      "eventKey": "floride-cap-canaveral-lancement-mda-chorus-decembre-2026",
+      "title": "En Floride, une Falcon 9 décolle de Cap Canaveral avec les satellites radar de MDA",
+      "category": "Sciences",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Falcon 9 lifts off from Cape Canaveral, Florida, carrying MDA radar satellites",
+          "summary": "The CHORUS mission carries five satellites, including two for Canada’s MDA and two for Finland’s ICEYE. The first stage returned to Florida.",
+          "body": "A SpaceX Falcon 9 lifted off from Space Launch Complex 40 at Cape Canaveral at 7:55 a.m. Florida time on December 4, Space.com reported. Inside the fairing were two radar satellites for Canada’s MDA, two more for ICEYE and a fifth payload called Rose, listed on the manifest by SEOPS.\n\nAfter stage separation, the reusable booster turned back. According to Space.com, it landed at Cape Canaveral about seven and a half minutes after liftoff. SpaceX said in its mission description that this was the booster’s fifteenth flight.\n\nMeanwhile, the upper stage continued carrying the satellites. The archive photograph shows an earlier departure from the same complex. On October 13 a Falcon 9 launched the CRS-35 resupply mission there, leaving a plume visible from Cocoa Beach.",
+          "photoAlt": "A luminous Falcon 9 plume seen from Cocoa Beach after liftoff from Cape Canaveral.",
+          "photoCaption": "Archive photograph, October 13, 2026. The plume of a Falcon 9 leaving Cape Canaveral on the CRS-35 resupply mission, as seen from Cocoa Beach. Photo NASA/John Kraus."
+        },
+        "es": {
+          "title": "Un Falcon 9 despega de Cabo Cañaveral, en Florida, con los satélites de radar de MDA",
+          "summary": "La misión CHORUS transporta cinco satélites, dos para la canadiense MDA y dos para la finlandesa ICEYE. La primera etapa regresó a Florida.",
+          "body": "Un Falcon 9 de SpaceX despegó del complejo de lanzamiento 40 de Cabo Cañaveral el 4 de diciembre a las 7:55 de la mañana, hora de Florida, informó Space.com. Bajo la cofia viajaban dos satélites de radar para la canadiense MDA, otros dos para ICEYE y una quinta carga llamada Rose, registrada por SEOPS.\n\nTras separarse las etapas, el propulsor reutilizable emprendió el regreso. Según Space.com, aterrizó en Cabo Cañaveral unos siete minutos y medio después del despegue. SpaceX indicó en su presentación de la misión que era el decimoquinto vuelo de ese propulsor.\n\nMientras tanto, la etapa superior seguía transportando los satélites. La imagen de archivo muestra un lanzamiento anterior desde el mismo complejo. El 13 de octubre despegó allí un Falcon 9 en la misión de reabastecimiento CRS-35, cuya estela pudo verse desde Cocoa Beach.",
+          "photoAlt": "Estela luminosa de un Falcon 9 vista desde Cocoa Beach tras el despegue de Cabo Cañaveral.",
+          "photoCaption": "Archivo del 13 de octubre de 2026. Estela del Falcon 9 que despegó de Cabo Cañaveral en la misión de reabastecimiento CRS-35, vista desde Cocoa Beach. Foto NASA/John Kraus."
+        },
+        "ar": {
+          "title": "انطلاق فالكون 9 من كيب كانافيرال في فلوريدا حاملاً أقمار إم دي إيه الرادارية",
+          "summary": "تحمل مهمة كورَس خمسة أقمار اصطناعية، اثنين لشركة إم دي إيه الكندية واثنين لشركة آيس آي الفنلندية. وعادت المرحلة الأولى إلى فلوريدا.",
+          "body": "انطلق صاروخ فالكون 9 التابع لسبيس إكس من مجمع الإطلاق 40 في كيب كانافيرال يوم 4 ديسمبر عند الساعة 7:55 صباحاً بتوقيت فلوريدا، وفق موقع Space.com. وحمل تحت غطائه قمرين راداريين للشركة الكندية إم دي إيه وقمرين آخرين لشركة آيس آي وحمولة خامسة اسمها روز أدرجتها شركة سيوبس في قائمة الحمولة.\n\nبعد انفصال المرحلتين، استدار المعزز القابل لإعادة الاستخدام في طريق العودة. وأفاد الموقع بأنه هبط في كيب كانافيرال بعد نحو سبع دقائق ونصف من الإقلاع. وذكرت سبيس إكس في وصف المهمة أن هذه الرحلة هي الخامسة عشرة للمعزز.\n\nفي الأثناء واصلت المرحلة العليا حمل الأقمار. وتُظهر الصورة الأرشيفية عملية إطلاق سابقة من المجمّع نفسه، إذ انطلق منه فالكون 9 في 13 أكتوبر في مهمة الإمداد CRS-35، وشوهد أثر عوادمه من كوكوا بيتش.",
+          "photoAlt": "أثر مضيء لعوادم فالكون 9 بعد مغادرته كيب كانافيرال كما بدا من كوكوا بيتش.",
+          "photoCaption": "صورة أرشيفية من 13 أكتوبر 2026. أثر عوادم فالكون 9 بعد إقلاعه من كيب كانافيرال في مهمة الإمداد CRS-35 كما شوهد من كوكوا بيتش. تصوير ناسا/جون كراوس."
+        },
+        "zh-CN": {
+          "title": "猎鹰9号从佛罗里达州卡纳维拉尔角升空，搭载MDA雷达卫星",
+          "summary": "CHORUS任务搭载五颗卫星，其中两颗属于加拿大MDA公司，两颗属于芬兰ICEYE公司。火箭一级返回佛罗里达州。",
+          "body": "据Space.com报道，佛罗里达州当地时间12月4日上午7时55分，SpaceX的一枚猎鹰9号从卡纳维拉尔角40号发射场升空。整流罩内装有加拿大MDA公司的两颗雷达卫星、ICEYE公司的另外两颗卫星，以及由SEOPS列入载荷清单的第五个载荷Rose。\n\n两级分离后，可重复使用的一级助推器掉头返航。据Space.com报道，它在起飞约七分半钟后着陆于卡纳维拉尔角。SpaceX在任务说明中表示，这是这枚助推器第十五次飞行。\n\n与此同时，火箭上面级继续运送卫星。档案照片记录了同一发射场此前的一次发射。10月13日，一枚猎鹰9号从这里升空，执行CRS-35补给任务，在可可比奇可以看到火箭留下的尾迹。",
+          "photoAlt": "从可可比奇可见猎鹰9号离开卡纳维拉尔角后发亮的尾迹。",
+          "photoCaption": "档案照片，摄于2026年10月13日。从可可比奇看到猎鹰9号从卡纳维拉尔角升空执行CRS-35补给任务时的尾迹。摄影：NASA/John Kraus。"
+        },
+        "ru": {
+          "title": "Falcon 9 стартовала с мыса Канаверал во Флориде с радиолокационными спутниками MDA",
+          "summary": "Миссия CHORUS несёт пять спутников, включая два аппарата канадской MDA и два финской ICEYE. Первая ступень вернулась во Флориду.",
+          "body": "Ракета Falcon 9 компании SpaceX стартовала с комплекса № 40 на мысе Канаверал 4 декабря в 7:55 утра по местному времени, сообщает Space.com. Под обтекателем находились два радиолокационных спутника канадской MDA, ещё два аппарата для ICEYE и пятый груз Rose, включённый в перечень компанией SEOPS.\n\nПосле разделения ступеней многоразовый ускоритель развернулся для возвращения. По данным Space.com, он приземлился на мысе Канаверал примерно через семь с половиной минут после старта. В описании миссии SpaceX указала, что для этой ступени полёт стал пятнадцатым.\n\nТем временем верхняя ступень продолжала полёт со спутниками. На архивном снимке показан предыдущий старт с того же комплекса. 13 октября отсюда отправилась Falcon 9 с миссией снабжения CRS-35. Её след был виден из Кокоа-Бич.",
+          "photoAlt": "Светящийся след Falcon 9 после старта с мыса Канаверал, вид из Кокоа-Бич.",
+          "photoCaption": "Архивное фото от 13 октября 2026 года. Вид из Кокоа-Бич на след Falcon 9, стартовавшей с мыса Канаверал с миссией снабжения CRS-35. Фото NASA/John Kraus."
+        },
+        "ko": {
+          "title": "플로리다 케이프커내버럴에서 MDA 레이더 위성 실은 팰컨 9 발사",
+          "summary": "CHORUS 임무에는 캐나다 MDA의 위성 두 기와 핀란드 ICEYE의 위성 두 기 등 모두 다섯 기가 실렸다. 1단은 플로리다로 돌아왔다.",
+          "body": "Space.com에 따르면 스페이스X의 팰컨 9 로켓이 플로리다 현지 시각 12월 4일 오전 7시 55분 케이프커내버럴 40번 발사 단지에서 이륙했다. 페어링 안에는 캐나다 MDA의 레이더 위성 두 기, ICEYE의 위성 두 기와 SEOPS가 탑재 목록에 올린 다섯 번째 탑재체 로즈가 실렸다.\n\n단 분리 후 재사용 가능한 1단 추진체는 방향을 돌렸다. Space.com은 추진체가 이륙 약 7분 30초 만에 케이프커내버럴에 착륙했다고 전했다. 스페이스X의 임무 설명에 따르면 이번이 이 추진체의 열다섯 번째 비행이다.\n\n그동안 상단은 위성을 싣고 비행을 계속했다. 기록 사진은 같은 발사 단지에서 이뤄진 앞선 발사를 담았다. 10월 13일 팰컨 9가 이곳에서 CRS-35 보급 임무를 위해 이륙했고, 로켓의 배기 흔적은 코코아비치에서도 볼 수 있었다.",
+          "photoAlt": "케이프커내버럴에서 발사된 팰컨 9의 빛나는 배기 흔적을 코코아비치에서 본 모습.",
+          "photoCaption": "2026년 10월 13일 기록 사진. CRS-35 보급 임무를 위해 케이프커내버럴에서 이륙한 팰컨 9의 배기 흔적을 코코아비치에서 촬영했다. 사진 NASA/John Kraus."
+        }
+      },
+      "sources": [
+        {
+          "name": "SpaceX",
+          "url": "https://www.spacex.com/launches/mdachorus",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "https://images-assets.nasa.gov/image/NHQ20261013_admin_0004/NHQ20261013_admin_0004~large.jpg",
+        "sourceUrl": "https://images.nasa.gov/details/NHQ20261013_admin_0004",
+        "credit": "NASA/John Kraus",
+        "license": "NASA Media Usage Guidelines — usage éditorial",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "capturedOn": "2026-10-13",
+        "subject": "Falcon 9",
+        "context": "Cap Canaveral",
+        "alt": "Panache lumineux de la Falcon 9 après son départ de Cap Canaveral, vu depuis Cocoa Beach.",
+        "caption": "Archive du 13 octobre 2026. Depuis Cocoa Beach, le panache de la Falcon 9 partie de Cap Canaveral pour la mission de ravitaillement CRS-35. Photo NASA/John Kraus."
+      },
+      "summary": "La mission CHORUS emporte cinq satellites, dont deux pour la société canadienne MDA et deux pour la société finlandaise ICEYE. Le premier étage est revenu en Floride.",
+      "body": "Une Falcon 9 de SpaceX a décollé du complexe de lancement 40 de Cap Canaveral le 4 décembre à 7 h 55, heure de Floride, rapporte Space.com. Sous la coiffe se trouvaient deux satellites radar de la société canadienne MDA, deux autres pour ICEYE et une cinquième charge appelée Rose, inscrite au manifeste par SEOPS.\n\nAprès la séparation des étages, le propulseur réutilisable a rebroussé chemin. Selon le reportage de Space.com, il s’est posé à Cap Canaveral environ sept minutes et demie après le départ. SpaceX indiquait dans sa présentation de la mission qu’il s’agissait de son quinzième vol.\n\nPendant ce temps, l’étage supérieur poursuivait le transport des satellites. Le cliché d’archive illustre un précédent départ depuis le même complexe : le 13 octobre, une Falcon 9 y avait lancé la mission de ravitaillement CRS-35, dont le panache était visible depuis Cocoa Beach."
+    }
+  ]
+}
