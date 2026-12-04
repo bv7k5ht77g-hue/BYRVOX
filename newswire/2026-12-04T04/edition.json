@@ -1,0 +1,238 @@
+{
+  "hour": "2026-12-04T04",
+  "articles": [
+    {
+      "eventKey": "philippines-inflation-prix-consommation-novembre-2026",
+      "category": "Économie",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Philippine Statistics Authority",
+          "url": "https://psa.gov.ph/content/seasonally-adjusted-consumer-price-index-2018100-november-2026",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/money/economy/1011639/inflation-eases-to-7-4-in-november-2026/story/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "The Philippine Star",
+          "url": "https://www.philstar.com/business/2026/12/04/2574575/inflation-eases-74-november-2026",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "subject": "marché public de Real",
+        "context": "Quezon",
+        "capturedOn": "2026-11-29",
+        "credit": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Real_Public_Market_Street,_Quezon,_Nov_2026_(1).jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Real_Public_Market_Street,_Quezon,_Nov_2026_(1).jpg",
+        "alt": "Rue bordée de commerces près du marché public de Real, dans la province de Quezon.",
+        "caption": "Archive du 29 novembre 2026. La rue du marché public de Real, province de Quezon, aux Philippines. Photo de Ralff Nestor Nacor."
+      },
+      "translations": {
+        "en": {
+          "title": "Annual inflation in the Philippines slows to 7.4% in November",
+          "summary": "Prices kept rising year over year, but more slowly than in October. The increase remained steeper for the lowest-income households.",
+          "body": "Consumer prices in the Philippines rose 7.4% in November from the same month in 2025, after a 7.8% rise in October. A slower increase in transport costs helped ease inflation, according to figures presented on December 4 by the Philippine Statistics Authority and reported by GMA News and The Philippine Star.\n\nFor the 30% of households with the lowest incomes, annual inflation still reached 9.1%, down from 9.5% in October. Real Public Market in Quezon province illustrates the country’s neighborhood commerce. The published rates cover the Philippines as a whole.",
+          "photoAlt": "Shops line a street near Real Public Market in Quezon province.",
+          "photoCaption": "Archive photo, November 29, 2026. The street by Real Public Market in Quezon province, Philippines. Photo by Ralff Nestor Nacor."
+        },
+        "es": {
+          "title": "La inflación anual en Filipinas se modera al 7,4 % en noviembre",
+          "summary": "Los precios siguieron subiendo en términos interanuales, aunque a menor ritmo que en octubre. El aumento sigue siendo mayor para los hogares de menores ingresos.",
+          "body": "Los precios al consumidor en Filipinas aumentaron un 7,4 % en noviembre frente al mismo mes de 2025, tras un alza del 7,8 % en octubre. El menor ritmo de encarecimiento del transporte contribuyó a la desaceleración, según las cifras presentadas el 4 de diciembre por la autoridad estadística filipina y recogidas por GMA News y The Philippine Star.\n\nPara el 30 % de los hogares con menores ingresos, la inflación anual aún alcanzó el 9,1 %, frente al 9,5 % de octubre. El mercado público de Real, en la provincia de Quezon, ilustra el comercio de proximidad del país. Las tasas publicadas corresponden al conjunto de Filipinas.",
+          "photoAlt": "Calle con comercios junto al mercado público de Real, en la provincia de Quezon.",
+          "photoCaption": "Foto de archivo del 29 de noviembre de 2026. Calle del mercado público de Real, provincia de Quezon, Filipinas. Foto de Ralff Nestor Nacor."
+        },
+        "ar": {
+          "title": "التضخم السنوي في الفلبين يتباطأ إلى 7.4% في نوفمبر",
+          "summary": "واصلت الأسعار ارتفاعها على أساس سنوي لكن بوتيرة أبطأ من أكتوبر. وظلت الزيادة أشد على الأسر الأقل دخلاً.",
+          "body": "ارتفعت أسعار المستهلكين في الفلبين 7.4% في نوفمبر مقارنة بالشهر نفسه من عام 2025، بعد زيادة بلغت 7.8% في أكتوبر. وساهم تباطؤ ارتفاع تكاليف النقل في تراجع التضخم، بحسب أرقام عرضتها هيئة الإحصاء الفلبينية في 4 ديسمبر ونقلتها جي إم إيه نيوز وصحيفة ذا فلبين ستار.\n\nوبالنسبة إلى أدنى 30% من الأسر دخلاً، ظل التضخم السنوي عند 9.1% مقابل 9.5% في أكتوبر. وتُظهر السوق العامة في بلدة ريال بمحافظة كيزون جانباً من التجارة المحلية في البلاد. وتشمل المعدلات المنشورة الفلبين بأكملها.",
+          "photoAlt": "شارع تصطف فيه المتاجر قرب السوق العامة في ريال بمحافظة كيزون.",
+          "photoCaption": "صورة أرشيفية في 29 نوفمبر 2026. شارع السوق العامة في ريال بمحافظة كيزون في الفلبين. تصوير رالف نستور ناكور."
+        },
+        "zh-CN": {
+          "title": "菲律宾11月通胀率放缓至7.4%",
+          "summary": "物价继续同比上涨，但涨幅较10月收窄。低收入家庭面临的价格涨幅仍然更大。",
+          "body": "菲律宾11月消费价格比2025年同期上涨7.4%，低于10月的7.8%。据GMA新闻和《菲律宾星报》报道，菲律宾统计局12月4日公布的数据显示，交通成本涨幅收窄是通胀放缓的原因之一。\n\n收入最低的30%家庭面临的同比通胀率仍达9.1%，10月为9.5%。奎松省雷亚尔镇的公共市场展现了当地社区商业的面貌。上述通胀率为菲律宾全国数据。",
+          "photoAlt": "奎松省雷亚尔公共市场附近街道两侧的商铺。",
+          "photoCaption": "档案照片，摄于2026年11月29日。菲律宾奎松省雷亚尔公共市场旁的街道。摄影：Ralff Nestor Nacor。"
+        },
+        "ru": {
+          "title": "Годовая инфляция на Филиппинах в ноябре замедлилась до 7,4%",
+          "summary": "Цены продолжили расти в годовом выражении, но медленнее, чем в октябре. Сильнее всего подорожание ощущали домохозяйства с низкими доходами.",
+          "body": "В ноябре потребительские цены на Филиппинах выросли на 7,4% к тому же месяцу 2025 года после роста на 7,8% в октябре. Замедлению инфляции способствовал более умеренный рост транспортных расходов, следует из данных, которые 4 декабря представило Статистическое управление Филиппин и о которых сообщили GMA News и The Philippine Star.\n\nДля 30% домохозяйств с самыми низкими доходами годовая инфляция всё ещё составляла 9,1% против 9,5% в октябре. Муниципальный рынок в Реале, провинция Кесон, иллюстрирует местную розничную торговлю. Опубликованные показатели охватывают все Филиппины.",
+          "photoAlt": "Улица с магазинами возле муниципального рынка в Реале, провинция Кесон.",
+          "photoCaption": "Архивное фото от 29 ноября 2026 года. Улица у муниципального рынка в Реале, провинция Кесон, Филиппины. Фото Ралффа Нестора Накора."
+        },
+        "ko": {
+          "title": "필리핀 11월 물가 상승률 7.4%로 둔화",
+          "summary": "소비자물가는 1년 전보다 계속 올랐지만 상승세는 10월보다 약해졌다. 저소득 가구가 겪은 물가 상승률은 여전히 더 높았다.",
+          "body": "필리핀의 11월 소비자물가는 2025년 같은 달보다 7.4% 올랐다. 10월 상승률은 7.8%였다. GMA 뉴스와 필리핀 스타가 보도한 필리핀 통계청의 12월 4일 발표에 따르면 교통비 상승세가 약해지면서 전체 물가 상승률이 둔화했다.\n\n소득 하위 30% 가구의 전년 동월 대비 물가 상승률은 10월 9.5%에서 11월 9.1%로 낮아졌지만 여전히 높았다. 케손주 레알 공설시장은 필리핀 지역 상권의 한 모습을 보여준다. 발표된 수치는 필리핀 전국을 기준으로 한다.",
+          "photoAlt": "케손주 레알 공설시장 주변 거리를 따라 상점들이 늘어서 있다.",
+          "photoCaption": "2026년 11월 29일 자료 사진. 필리핀 케손주 레알 공설시장 옆 거리. 사진 랄프 네스토르 나코르."
+        }
+      },
+      "title": "Aux Philippines, l’inflation annuelle ralentit à 7,4 % en novembre",
+      "summary": "Les prix ont continué de monter sur un an, mais moins vite qu’en octobre. La hausse reste plus forte pour les ménages aux revenus les plus modestes.",
+      "body": "Aux Philippines, les prix à la consommation ont augmenté de 7,4 % en novembre par rapport au même mois de 2025, après une hausse de 7,8 % en octobre. La progression moins rapide des coûts du transport a contribué à ce ralentissement, selon les chiffres présentés le 4 décembre par l’autorité statistique philippine et rapportés par GMA News et The Philippine Star.\n\nPour les 30 % de ménages ayant les revenus les plus faibles, la hausse annuelle atteint encore 9,1 %, contre 9,5 % en octobre. Le marché public de Real, dans la province de Quezon, illustre les commerces de proximité du pays. Les taux publiés portent sur l’ensemble des Philippines."
+    },
+    {
+      "eventKey": "californie-san-francisco-docusign-resultats-trimestre-octobre-2026",
+      "title": "À San Francisco, Docusign relève ses prévisions de chiffre d’affaires",
+      "category": "Économie",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Docusign — document déposé auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/earnings/26/12/63857383/docusign-stock-climbs-on-q3-double-beat-strong-outlook",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Docusign",
+        "context": "San Francisco",
+        "capturedOn": "2017-08-22",
+        "credit": "Coolcaesar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DocuSignHeadquarters.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/DocuSignHeadquarters.jpg",
+        "alt": "Façade vitrée du siège de Docusign à San Francisco, avec l’enseigne au-dessus de l’entrée.",
+        "caption": "Archive du 22 août 2017. L’entrée du siège de Docusign à San Francisco, en Californie. Photo de Coolcaesar."
+      },
+      "translations": {
+        "en": {
+          "title": "San Francisco’s Docusign raises its revenue forecast",
+          "summary": "The California software company now expects fiscal 2027 revenue of $3.513 billion to $3.515 billion.",
+          "body": "Docusign announced in San Francisco on December 3 that revenue for the quarter ended October 31 reached US$896.9 million, up 9.6% year over year. Adjusted earnings were $1.25 per share, according to results filed with the SEC and reported by Benzinga.\n\nThe new annual range exceeds even the top of the previous forecast of $3.499 billion to $3.507 billion. For the fourth quarter, the contract management software company expects revenue of $910 million to $912 million.",
+          "photoAlt": "Glass façade of Docusign’s San Francisco headquarters, with its sign above the entrance.",
+          "photoCaption": "Archive photo, August 22, 2017. The entrance to Docusign’s headquarters in San Francisco, California. Photo by Coolcaesar."
+        },
+        "es": {
+          "title": "Docusign eleva en San Francisco su previsión de ingresos",
+          "summary": "La empresa californiana de software prevé ahora unos ingresos de entre 3.513 y 3.515 millones de dólares en su ejercicio fiscal 2027.",
+          "body": "Docusign anunció el 3 de diciembre en San Francisco que facturó 896,9 millones de dólares estadounidenses en el trimestre cerrado el 31 de octubre, un 9,6 % más que un año antes. El beneficio ajustado fue de 1,25 dólares por acción, según los resultados presentados ante la SEC y recogidos por Benzinga.\n\nLa nueva horquilla anual supera incluso el máximo de la previsión anterior, que iba de 3.499 a 3.507 millones de dólares. Para el cuarto trimestre, la empresa de software de gestión de contratos prevé unos ingresos de entre 910 y 912 millones de dólares.",
+          "photoAlt": "Fachada acristalada de la sede de Docusign en San Francisco con el rótulo sobre la entrada.",
+          "photoCaption": "Foto de archivo del 22 de agosto de 2017. Entrada a la sede de Docusign en San Francisco, California. Foto de Coolcaesar."
+        },
+        "ar": {
+          "title": "دوكيوساين ترفع توقعاتها للإيرادات في سان فرانسيسكو",
+          "summary": "تتوقع شركة البرمجيات الكاليفورنية الآن إيرادات تتراوح بين 3.513 و3.515 مليارات دولار في سنتها المالية 2027.",
+          "body": "أعلنت دوكيوساين في سان فرانسيسكو يوم 3 ديسمبر أن إيرادات الربع المنتهي في 31 أكتوبر بلغت 896.9 مليون دولار أمريكي، بزيادة سنوية قدرها 9.6%. وبلغ الربح المعدل للسهم 1.25 دولار، بحسب النتائج التي أودعتها الشركة لدى هيئة الأوراق المالية والبورصات الأمريكية وأوردتها بنزينغا.\n\nيتجاوز النطاق السنوي الجديد حتى الحد الأعلى للتوقعات السابقة التي تراوحت بين 3.499 و3.507 مليارات دولار. وتتوقع شركة برمجيات إدارة العقود إيرادات تتراوح بين 910 و912 مليون دولار في الربع الرابع.",
+          "photoAlt": "الواجهة الزجاجية لمقر دوكيوساين في سان فرانسيسكو وتعلو المدخل لافتة الشركة.",
+          "photoCaption": "صورة أرشيفية بتاريخ 22 أغسطس 2017 لمدخل مقر دوكيوساين في سان فرانسيسكو بولاية كاليفورنيا. تصوير Coolcaesar."
+        },
+        "zh-CN": {
+          "title": "旧金山软件公司Docusign上调营收预期",
+          "summary": "这家加州软件企业预计，2027财年营收将达到35.13亿至35.15亿美元。",
+          "body": "Docusign于12月3日在旧金山宣布，截至10月31日的季度营收为8.969亿美元，同比增长9.6%。据公司向美国证券交易委员会提交、并由Benzinga报道的业绩数据，调整后每股收益为1.25美元。\n\n新的全年预测区间整体高于原先34.99亿至35.07亿美元的区间。这家合同管理软件公司预计第四季度营收将达到9.10亿至9.12亿美元。",
+          "photoAlt": "Docusign旧金山总部的玻璃外墙，入口上方可见公司标识。",
+          "photoCaption": "档案照片，摄于2017年8月22日。画面为加利福尼亚州旧金山市Docusign总部入口。摄影：Coolcaesar。"
+        },
+        "ru": {
+          "title": "Docusign из Сан-Франциско повысила прогноз выручки",
+          "summary": "Калифорнийская компания теперь ожидает выручку от 3,513 до 3,515 млрд долларов за 2027 финансовый год.",
+          "body": "3 декабря в Сан-Франциско Docusign сообщила, что выручка за квартал, завершившийся 31 октября, выросла на 9,6% в годовом выражении и достигла 896,9 млн долларов США. По данным отчёта для Комиссии по ценным бумагам и биржам США, о котором сообщила Benzinga, скорректированная прибыль составила 1,25 доллара на акцию.\n\nНовый годовой диапазон целиком выше прежнего прогноза в 3,499–3,507 млрд долларов. В четвёртом квартале разработчик программ для управления договорами ожидает выручку от 910 до 912 млн долларов.",
+          "photoAlt": "Стеклянный фасад штаб-квартиры Docusign в Сан-Франциско с вывеской над входом.",
+          "photoCaption": "Архивное фото от 22 августа 2017 года. Вход в штаб-квартиру Docusign в Сан-Франциско, штат Калифорния. Фото Coolcaesar."
+        },
+        "ko": {
+          "title": "샌프란시스코 도큐사인, 연간 매출 전망 상향",
+          "summary": "캘리포니아 소프트웨어 기업 도큐사인은 2027회계연도 매출을 35억 1,300만~35억 1,500만 달러로 전망했다.",
+          "body": "도큐사인은 12월 3일 샌프란시스코에서 10월 31일 마감한 분기 매출이 8억 9,690만 미국 달러로 전년 동기 대비 9.6% 늘었다고 발표했다. 미국 증권거래위원회에 제출한 자료와 벤징가 보도에 따르면 조정 주당순이익은 1.25달러였다.\n\n새 연간 전망치의 하한도 종전 전망인 34억 9,900만~35억 700만 달러의 상한을 웃돈다. 계약 관리 소프트웨어를 공급하는 이 회사는 4분기 매출을 9억 1,000만~9억 1,200만 달러로 예상했다.",
+          "photoAlt": "샌프란시스코 도큐사인 본사의 유리 외벽과 입구 위 회사 간판.",
+          "photoCaption": "2017년 8월 22일 자료 사진. 캘리포니아주 샌프란시스코 도큐사인 본사 입구. 사진 Coolcaesar."
+        }
+      },
+      "summary": "L’éditeur de logiciels californien vise désormais entre 3,513 et 3,515 milliards de dollars de revenus pour son exercice 2027.",
+      "body": "Docusign a annoncé le 3 décembre à San Francisco un chiffre d’affaires de 896,9 millions de dollars américains pour le trimestre clos le 31 octobre, en hausse de 9,6 % sur un an. Le bénéfice ajusté a atteint 1,25 dollar par action, selon les résultats déposés auprès de la SEC et rapportés par Benzinga.\n\nLa nouvelle fourchette annuelle dépasse même le haut de la prévision précédente, qui allait de 3,499 à 3,507 milliards de dollars. Pour le quatrième trimestre, l’entreprise de logiciels de gestion de contrats prévoit entre 910 et 912 millions de dollars de revenus."
+    },
+    {
+      "eventKey": "illinois-ulta-beauty-resultats-trimestre-octobre-2026",
+      "title": "Dans l’Illinois, Ulta Beauty annonce une hausse de 7,8 % de ses ventes trimestrielles",
+      "category": "Économie",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Ulta Beauty — document déposé auprès de la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/ulta-beauty-stock-rises-2-as-earnings-and-revenue-top-estimates-5065411",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "subject": "Ulta Beauty",
+        "context": "magasin",
+        "capturedOn": "2024-03-30",
+        "credit": "Mjrmtg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty,_South_Point_Shopping_Center,_McDonough.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ulta_Beauty,_South_Point_Shopping_Center,_McDonough.jpg",
+        "alt": "Façade du magasin Ulta Beauty au centre commercial South Point de McDonough, en Géorgie.",
+        "caption": "Archive du 30 mars 2024. Le magasin Ulta Beauty du centre commercial South Point à McDonough, en Géorgie. Photo de Mjrmtg."
+      },
+      "translations": {
+        "en": {
+          "title": "In Illinois, Ulta Beauty reports a 7.8% rise in quarterly sales",
+          "summary": "The beauty retailer’s sales reached $3.08 billion. More transactions helped drive comparable sales growth.",
+          "body": "Ulta Beauty reported results for the quarter ended October 31 on December 3 in Bolingbrook, Illinois. Net sales rose 7.8% year over year. Comparable sales, a measure that limits the impact of new store openings, grew 5.8%. Transactions increased 4%, according to the company’s regulatory filing and Investing.com.\n\nNet income rose 9% to US$251.7 million. The retailer now expects annual net sales growth of 7.9% to 8%, up from its previous forecast of 6.7% to 7.2%.",
+          "photoAlt": "Front of the Ulta Beauty store at South Point Shopping Center in McDonough, Georgia.",
+          "photoCaption": "Archive photo, March 30, 2024. The Ulta Beauty store at South Point Shopping Center in McDonough, Georgia. Photo by Mjrmtg."
+        },
+        "es": {
+          "title": "Ulta Beauty anuncia en Illinois un aumento del 7,8 % en sus ventas trimestrales",
+          "summary": "Las ventas de la cadena de cosméticos alcanzaron los 3.080 millones de dólares. El aumento de las transacciones impulsó las ventas comparables.",
+          "body": "Ulta Beauty presentó el 3 de diciembre en Bolingbrook, Illinois, los resultados del trimestre cerrado el 31 de octubre. Las ventas netas crecieron un 7,8 % interanual. Las ventas comparables, una medida que limita el efecto de la apertura de tiendas, subieron un 5,8 %. Las transacciones aumentaron un 4 %, según el documento regulatorio del grupo e Investing.com.\n\nEl beneficio neto subió un 9 %, hasta los 251,7 millones de dólares estadounidenses. La cadena prevé ahora que las ventas netas anuales crezcan entre un 7,9 % y un 8 %, frente al 6,7 %-7,2 % anterior.",
+          "photoAlt": "Fachada de la tienda Ulta Beauty en el centro comercial South Point de McDonough, Georgia.",
+          "photoCaption": "Foto de archivo del 30 de marzo de 2024. Tienda Ulta Beauty en el centro comercial South Point de McDonough, Georgia. Foto de Mjrmtg."
+        },
+        "ar": {
+          "title": "ألتا بيوتي تعلن في إلينوي ارتفاع مبيعاتها الفصلية 7.8%",
+          "summary": "بلغت مبيعات سلسلة مستحضرات التجميل 3.08 مليارات دولار. وساهم ارتفاع عدد المعاملات في نمو المبيعات على أساس قابل للمقارنة.",
+          "body": "نشرت ألتا بيوتي في 3 ديسمبر في بولينغبروك بولاية إلينوي نتائج الربع المنتهي في 31 أكتوبر. وارتفع صافي المبيعات 7.8% على أساس سنوي. وزادت المبيعات القابلة للمقارنة، وهي مقياس يحد من أثر افتتاح المتاجر، بنسبة 5.8%. وارتفع عدد المعاملات 4%، بحسب إفصاح الشركة وموقع Investing.com.\n\nارتفع صافي الربح 9% إلى 251.7 مليون دولار أمريكي. وتتوقع السلسلة الآن نمو صافي المبيعات السنوية بنسبة تتراوح بين 7.9% و8%، مقابل توقعات سابقة تراوحت بين 6.7% و7.2%.",
+          "photoAlt": "واجهة متجر ألتا بيوتي في مركز ساوث بوينت التجاري في ماكدونو بولاية جورجيا.",
+          "photoCaption": "صورة أرشيفية في 30 مارس 2024 لمتجر ألتا بيوتي بمركز ساوث بوينت التجاري في ماكدونو بولاية جورجيا. تصوير Mjrmtg."
+        },
+        "zh-CN": {
+          "title": "Ulta Beauty在伊利诺伊州公布季度销售额增长7.8%",
+          "summary": "这家美妆零售商的销售额达30.8亿美元。交易笔数增加推动了可比销售额增长。",
+          "body": "Ulta Beauty于12月3日在伊利诺伊州博林布鲁克公布了截至10月31日的季度业绩。净销售额同比增长7.8%。剔除新店开业等因素影响的可比销售额增长5.8%。据公司监管文件和Investing.com报道，交易笔数增长4%。\n\n净利润增长9%，达到2.517亿美元。公司现预计全年净销售额增长7.9%至8%，此前的预测为增长6.7%至7.2%。",
+          "photoAlt": "佐治亚州麦克多诺市南角购物中心的Ulta Beauty门店外观。",
+          "photoCaption": "档案照片，摄于2024年3月30日。佐治亚州麦克多诺市南角购物中心的Ulta Beauty门店。摄影：Mjrmtg。"
+        },
+        "ru": {
+          "title": "Ulta Beauty сообщила в Иллинойсе о росте квартальных продаж на 7,8%",
+          "summary": "Продажи сети косметических магазинов достигли 3,08 млрд долларов. Увеличение числа покупок поддержало рост сопоставимых продаж.",
+          "body": "3 декабря в Болингбруке, штат Иллинойс, Ulta Beauty представила результаты за квартал, завершившийся 31 октября. Чистые продажи выросли на 7,8% год к году. Сопоставимые продажи, показатель, ограничивающий влияние открытия новых магазинов, увеличились на 5,8%. Число покупок выросло на 4%, сообщают компания в своей отчётности и Investing.com.\n\nЧистая прибыль увеличилась на 9% и составила 251,7 млн долларов США. Теперь сеть ожидает роста годовых чистых продаж на 7,9–8% против прежнего прогноза в 6,7–7,2%.",
+          "photoAlt": "Фасад магазина Ulta Beauty в торговом центре South Point в Макдоно, штат Джорджия.",
+          "photoCaption": "Архивное фото от 30 марта 2024 года. Магазин Ulta Beauty в торговом центре South Point в Макдоно, штат Джорджия. Фото Mjrmtg."
+        },
+        "ko": {
+          "title": "울타 뷰티, 일리노이주에서 분기 매출 7.8% 증가 발표",
+          "summary": "화장품 유통업체 울타 뷰티의 매출은 30억 8,000만 달러였다. 거래 건수 증가가 비교 가능 매출 성장을 뒷받침했다.",
+          "body": "울타 뷰티는 12월 3일 일리노이주 볼링브룩에서 10월 31일 마감 분기 실적을 발표했다. 순매출은 전년 동기 대비 7.8% 늘었다. 신규 매장 개점 효과를 제한한 비교 가능 매출은 5.8% 증가했다. 회사 공시와 인베스팅닷컴에 따르면 거래 건수는 4% 늘었다.\n\n순이익은 9% 증가한 2억 5,170만 미국 달러였다. 회사는 연간 순매출 증가율 전망을 기존 6.7~7.2%에서 7.9~8%로 높였다.",
+          "photoAlt": "조지아주 맥도너 사우스포인트 쇼핑센터에 있는 울타 뷰티 매장 외관.",
+          "photoCaption": "2024년 3월 30일 자료 사진. 조지아주 맥도너 사우스포인트 쇼핑센터의 울타 뷰티 매장. 사진 Mjrmtg."
+        }
+      },
+      "summary": "Les ventes du distributeur de cosmétiques ont atteint 3,08 milliards de dollars. Une hausse du nombre de transactions a soutenu la croissance à périmètre comparable.",
+      "body": "Ulta Beauty a publié le 3 décembre à Bolingbrook, dans l’Illinois, les résultats du trimestre clos le 31 octobre. Ses ventes nettes ont progressé de 7,8 % sur un an. À périmètre comparable, ce qui limite l’effet des ouvertures de magasins, elles ont augmenté de 5,8 %. Le nombre de transactions a progressé de 4 %, selon le dépôt réglementaire du groupe et Investing.com.\n\nLe bénéfice net a atteint 251,7 millions de dollars américains, en hausse de 9 %. Le distributeur prévoit désormais une croissance annuelle des ventes nettes comprise entre 7,9 % et 8 %, contre 6,7 % à 7,2 % auparavant."
+    }
+  ]
+}
