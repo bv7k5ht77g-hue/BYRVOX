@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-04T18",
+  "articles": [
+    {
+      "eventKey": "alaska-seisme-au-sud-unalaska-trois-decembre-2026",
+      "title": "En Alaska, un séisme enregistré à 120 kilomètres au sud d’Unalaska",
+      "category": "États-Unis",
+      "summary": "Les deux réseaux sismologiques situent l’épicentre en mer jeudi soir. L’institut géologique américain estime la magnitude à 5,4 et le centre sismologique de l’Alaska à 5,1.",
+      "body": "Un séisme s’est produit jeudi 3 décembre au soir au large des îles Aléoutiennes, en Alaska. Le centre sismologique de l’Alaska a enregistré la secousse à 18 h 23, heure locale. La même secousse figure au catalogue de l’institut géologique américain (USGS) à la date du vendredi 4 décembre, à 3 h 23 UTC.\n\nL’USGS situe l’épicentre à 121 kilomètres au sud d’Unalaska et estime la magnitude à 5,4. Le centre de l’Alaska le place à 76 milles, soit environ 122 kilomètres, au sud de la même ville et retient une magnitude de 5,1. Les deux bulletins donnent la même heure à la seconde près.\n\nUnalaska, que l’on voit sur la photographie d’archives, est la ville qui sert de repère aux deux réseaux pour situer l’épicentre en mer.",
+      "sources": [
+        {
+          "name": "U.S. Geological Survey",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Alaska Earthquake Center",
+          "url": "https://earthquake.alaska.edu/event/aka2026xysdxv",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/210717_Unalaska_%2851325434183%29.jpg/1280px-210717_Unalaska_%2851325434183%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:210717_Unalaska_(51325434183).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "credit": "James Brooks",
+        "subject": "Unalaska",
+        "context": "îles Aléoutiennes",
+        "capturedOn": "2021-07-17",
+        "alt": "Vue d’Unalaska, dans les îles Aléoutiennes, avec des bâtiments entre la baie et les montagnes.",
+        "caption": "Archive du 17 juillet 2021. Unalaska, dans les îles Aléoutiennes, vue depuis les hauteurs. Photo de James Brooks."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Earthquake recorded about 120 kilometres south of Unalaska, Alaska",
+          "summary": "Both seismic networks placed Thursday evening’s epicentre offshore. The US Geological Survey estimated the magnitude at 5.4 and the Alaska Earthquake Center at 5.1.",
+          "body": "An earthquake struck off Alaska’s Aleutian Islands on the evening of Thursday, December 3. The Alaska Earthquake Center recorded it at 6:23 p.m. local time. The US Geological Survey (USGS) lists the same quake on Friday, December 4, at 03:23 UTC.\n\nThe USGS placed the epicentre 121 kilometres south of Unalaska and estimated its magnitude at 5.4. The Alaska centre placed it 76 miles, or about 122 kilometres, south of the same town and put the magnitude at 5.1. The two bulletins give the same time down to the second.\n\nUnalaska, seen in the archive photograph, is the town both networks used to locate the offshore epicentre.",
+          "photoAlt": "Buildings between the bay and the mountains in Unalaska in the Aleutian Islands.",
+          "photoCaption": "Archive photograph taken July 17, 2021. Unalaska in the Aleutian Islands, seen from higher ground. Photograph by James Brooks."
+        },
+        "es": {
+          "title": "Registran un sismo a unos 120 kilómetros al sur de Unalaska, en Alaska",
+          "summary": "Las dos redes sísmicas situaron el epicentro en el mar el jueves por la tarde. El Servicio Geológico de Estados Unidos estimó la magnitud en 5,4 y el Centro de Terremotos de Alaska en 5,1.",
+          "body": "Un sismo sacudió las aguas de las islas Aleutianas, en Alaska, la tarde del jueves 3 de diciembre. El Centro de Terremotos de Alaska lo registró a las 18:23, hora local. El catálogo del Servicio Geológico de Estados Unidos (USGS) fecha el mismo sismo el viernes 4 de diciembre a las 03:23 UTC.\n\nEl USGS situó el epicentro a 121 kilómetros al sur de Unalaska y estimó la magnitud en 5,4. El centro de Alaska lo ubicó a 76 millas, unos 122 kilómetros, al sur de la misma localidad y calculó una magnitud de 5,1. La hora de ambos boletines coincide hasta el segundo.\n\nUnalaska, que aparece en la fotografía de archivo, es la localidad que ambas redes tomaron como referencia para situar el epicentro en el mar.",
+          "photoAlt": "Vista de Unalaska, en las islas Aleutianas, con edificios entre la bahía y las montañas.",
+          "photoCaption": "Fotografía de archivo del 17 de julio de 2021. Vista de Unalaska, en las islas Aleutianas, desde una zona elevada. Fotografía de James Brooks."
+        },
+        "ar": {
+          "title": "رصد زلزال على بعد نحو 120 كيلومتراً جنوب أونالاسكا في ألاسكا",
+          "summary": "حددت شبكتا رصد الزلازل مركز الهزة في البحر مساء الخميس. وقدّرت هيئة المسح الجيولوجي الأميركية قوتها بـ5.4، فيما قدّرها مركز زلازل ألاسكا بـ5.1.",
+          "body": "وقع زلزال قبالة جزر ألوشيان في ألاسكا مساء الخميس 3 ديسمبر. وسجّل مركز زلازل ألاسكا الهزة عند الساعة 6:23 مساءً بالتوقيت المحلي. ويورد سجل هيئة المسح الجيولوجي الأميركية الهزة نفسها بتاريخ الجمعة 4 ديسمبر عند الساعة 03:23 بالتوقيت العالمي المنسق.\n\nحددت الهيئة مركز الزلزال على مسافة 121 كيلومتراً جنوب أونالاسكا وقدّرت قوته بـ5.4. ووضع مركز ألاسكا مركز الهزة على مسافة 76 ميلاً، أي نحو 122 كيلومتراً، جنوب البلدة نفسها، وقدّر قوتها بـ5.1. ويتطابق توقيت الهزة في النشرتين حتى الثانية.\n\nتظهر أونالاسكا في الصورة الأرشيفية، وهي البلدة التي اتخذتها الشبكتان مرجعاً لتحديد موقع مركز الزلزال في البحر.",
+          "photoAlt": "منظر لأونالاسكا في جزر ألوشيان، وتبدو مبانٍ بين الخليج والجبال.",
+          "photoCaption": "صورة أرشيفية التُقطت في 17 يوليو 2021 لأونالاسكا في جزر ألوشيان من موقع مرتفع. تصوير جيمس بروكس."
+        },
+        "zh-CN": {
+          "title": "阿拉斯加州乌纳拉斯卡以南约120公里海域发生地震",
+          "summary": "两个地震监测机构都将周四晚间这次地震的震中定位在海上。美国地质调查局测定震级为5.4级，阿拉斯加地震中心测定为5.1级。",
+          "body": "12月3日星期四晚，阿拉斯加州阿留申群岛附近海域发生地震。阿拉斯加地震中心记录的发震时间为当地时间18时23分。美国地质调查局以协调世界时记录，同一次地震的时间为12月4日星期五3时23分。\n\n美国地质调查局将震中定位在乌纳拉斯卡以南121公里处，测定震级为5.4级。阿拉斯加地震中心将震中定位在该市以南76英里（约122公里）处，测定震级为5.1级。两份通报给出的发震时间精确到秒，完全一致。\n\n资料照片中是乌纳拉斯卡市。两个监测机构都以该市为参照，描述海上震中的位置。",
+          "photoAlt": "从高处望向阿留申群岛的乌纳拉斯卡，海湾与群山之间可见建筑。",
+          "photoCaption": "资料照片摄于2021年7月17日，从高处俯瞰阿留申群岛的乌纳拉斯卡。摄影：詹姆斯·布鲁克斯。"
+        },
+        "ru": {
+          "title": "У берегов Аляски зарегистрировано землетрясение в 120 километрах к югу от Уналашки",
+          "summary": "Обе сейсмологические службы определили, что эпицентр землетрясения в четверг вечером находился в море. Геологическая служба США оценила магнитуду в 5,4, а Сейсмологический центр Аляски — в 5,1.",
+          "body": "Вечером в четверг, 3 декабря, у Алеутских островов на Аляске произошло землетрясение. Сейсмологический центр Аляски зарегистрировал толчок в 18:23 по местному времени. В каталоге Геологической службы США (USGS) то же событие датировано пятницей, 4 декабря, 03:23 по всемирному координированному времени.\n\nПо оценке USGS, эпицентр находился в 121 километре к югу от Уналашки, магнитуда составила 5,4. Центр Аляски указал расстояние в 76 миль, или около 122 километров, к югу от того же города и оценил магнитуду в 5,1. Время толчка в двух сводках совпадает с точностью до секунды.\n\nНа архивном снимке видна Уналашка. Обе службы использовали этот город как ориентир, указывая расположение эпицентра в море.",
+          "photoAlt": "Вид на Уналашку на Алеутских островах. Между бухтой и горами видны здания.",
+          "photoCaption": "Архивный снимок от 17 июля 2021 года. Вид с возвышенности на Уналашку на Алеутских островах. Фото Джеймса Брукса."
+        },
+        "ko": {
+          "title": "미국 알래스카주 어널래스카 남쪽 약 120㎞ 해역에서 지진",
+          "summary": "두 지진 관측 기관 모두 목요일 저녁 지진의 진앙을 해상으로 분석했다. 미국 지질조사국은 규모를 5.4로, 알래스카 지진센터는 5.1로 추정했다.",
+          "body": "12월 3일 목요일 저녁 알래스카주 알류샨 열도 앞바다에서 지진이 발생했다. 알래스카 지진센터가 기록한 발생 시각은 현지 시각 오후 6시 23분이다. 미국 지질조사국(USGS)의 목록에는 같은 지진이 협정세계시 기준 12월 4일 금요일 오전 3시 23분에 발생한 것으로 기록됐다.\n\nUSGS는 진앙을 어널래스카 남쪽 121㎞ 해상으로 파악하고 규모를 5.4로 추정했다. 알래스카 지진센터는 진앙이 같은 도시에서 남쪽으로 76마일(약 122㎞) 떨어져 있으며 규모는 5.1이라고 밝혔다. 두 기관이 발표한 발생 시각은 초 단위까지 일치한다.\n\n자료 사진 속 어널래스카는 두 기관이 바다에 있는 진앙의 위치를 설명할 때 기준으로 삼은 도시다.",
+          "photoAlt": "알류샨 열도의 어널래스카 전경. 만과 산 사이에 건물들이 보인다.",
+          "photoCaption": "2021년 7월 17일 촬영한 자료 사진. 높은 곳에서 내려다본 알류샨 열도의 어널래스카. 사진 제임스 브룩스."
+        }
+      }
+    },
+    {
+      "eventKey": "londres-ftse-franchit-onze-mille-points-premiere-fois-decembre-2026",
+      "title": "À Londres, le FTSE 100 franchit les 11 000 points pour la première fois",
+      "category": "Économie",
+      "summary": "L’indice des grandes valeurs britanniques a dépassé 11 000 points vendredi matin, puis a clôturé autour de 10 976 points, un record de fin de séance.",
+      "body": "À la Bourse de Londres, le FTSE 100 a dépassé 11 000 points pour la première fois vendredi 4 décembre. ITV a signalé le franchissement de ce seuil dans son compte rendu. L’indice, qui suit les grandes sociétés cotées à Londres, a atteint un sommet de 11 021,58 points en séance.\n\nL’indice se situait encore au-dessus du seuil dans l’après-midi, avant de céder une partie de son avance. Le Guardian a fait état d’un record de clôture autour de 10 976 points.\n\nAlliance News chiffre la clôture à 10 976,26 points, en hausse de 49,74 points sur la veille. Le précédent record de fin de séance ne remontait qu’à jeudi.",
+      "sources": [
+        {
+          "name": "Alliance News",
+          "url": "https://www.lse.co.uk/news/london-market-close-ftse-100-tops-11000-as-us-tech-worries-resurface-ht5ejpy8nse3mtq.html",
+          "publishedAt": "2026-12-04T17:00:00Z"
+        },
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-04/ftse-100-reaches-11000-milestone-for-first-time",
+          "publishedAt": "2026-12-04T13:14:00Z"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+          "publishedAt": "2026-12-04T16:43:55Z"
+        },
+        {
+          "name": "Investors’ Chronicle — relevé du 4 décembre",
+          "url": "https://markets.investorschronicle.co.uk/data/indices/tearsheet/historical?s=FTSE%3AFSI",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/London_Stock_Exchange_1520.jpg/1280px-London_Stock_Exchange_1520.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Stock_Exchange_1520.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "credit": "Kaihsu Tai",
+        "subject": "Bourse de Londres",
+        "context": "Londres",
+        "capturedOn": "2007-10-02",
+        "alt": "Entrée vitrée de la Bourse de Londres au Royaume-Uni, avec un blason sur la façade.",
+        "caption": "Archive du 2 octobre 2007. L’entrée de la Bourse de Londres, au Royaume-Uni. Photo de Kaihsu Tai."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "London’s FTSE 100 breaks 11,000 points for the first time",
+          "summary": "The UK blue-chip index passed 11,000 on Friday morning and ended the day at around 10,976, a record close.",
+          "body": "The FTSE 100 rose above 11,000 points for the first time on Friday, December 4, at the London Stock Exchange. ITV reported the milestone in its market coverage. The index, which tracks large London-listed companies, reached an intraday high of 11,021.58.\n\nThe index was still above the threshold in the afternoon before giving up some of its gains. The Guardian reported a record close of around 10,976 points.\n\nAlliance News put the closing level at 10,976.26, up 49.74 points on the previous day. The previous closing record had been set just a day earlier, on Thursday.",
+          "photoAlt": "Glass entrance to the London Stock Exchange in the United Kingdom, with a coat of arms on the façade.",
+          "photoCaption": "Archive photograph taken October 2, 2007. The entrance to the London Stock Exchange in the United Kingdom. Photograph by Kaihsu Tai."
+        },
+        "es": {
+          "title": "El FTSE 100 de Londres supera los 11.000 puntos por primera vez",
+          "summary": "El índice británico de grandes empresas superó los 11.000 puntos el viernes por la mañana y terminó en torno a los 10.976, un récord de cierre.",
+          "body": "El FTSE 100 superó los 11.000 puntos por primera vez el viernes 4 de diciembre en la Bolsa de Londres. ITV informó del hito en su crónica bursátil. El índice, que sigue a grandes empresas cotizadas en Londres, alcanzó un máximo intradía de 11.021,58 puntos.\n\nEl índice seguía por encima del umbral por la tarde, antes de ceder parte de sus ganancias. The Guardian informó de un cierre récord en torno a los 10.976 puntos.\n\nAlliance News cifró el cierre en 10.976,26 puntos, una subida de 49,74 respecto a la víspera. El anterior récord de cierre se había establecido apenas un día antes, el jueves.",
+          "photoAlt": "Entrada acristalada de la Bolsa de Londres, en el Reino Unido, con un escudo en la fachada.",
+          "photoCaption": "Fotografía de archivo del 2 de octubre de 2007. Entrada de la Bolsa de Londres, en el Reino Unido. Fotografía de Kaihsu Tai."
+        },
+        "ar": {
+          "title": "مؤشر فوتسي 100 في لندن يتجاوز 11 ألف نقطة للمرة الأولى",
+          "summary": "تجاوز مؤشر الشركات الكبرى في بريطانيا 11 ألف نقطة صباح الجمعة، ثم أنهى الجلسة قرب 10,976 نقطة، مسجلاً أعلى مستوى إغلاق له.",
+          "body": "تجاوز مؤشر فوتسي 100 في بورصة لندن مستوى 11 ألف نقطة للمرة الأولى يوم الجمعة 4 ديسمبر. وأوردت قناة آي تي في هذا التطور في تغطيتها للتداولات. وبلغ المؤشر، الذي يتتبع أداء شركات كبرى مدرجة في لندن، ذروته خلال الجلسة عند 11,021.58 نقطة.\n\nوظل المؤشر فوق مستوى 11 ألف نقطة خلال فترة بعد الظهر قبل أن يتخلى عن بعض مكاسبه. وأفادت صحيفة الغارديان بأنه سجل إغلاقاً قياسياً قرب 10,976 نقطة.\n\nوحددت وكالة ألاينس نيوز مستوى الإغلاق عند 10,976.26 نقطة، بزيادة 49.74 نقطة عن اليوم السابق. وكان المؤشر قد سجل الرقم القياسي السابق للإغلاق يوم الخميس، قبل جلسة الجمعة بيوم واحد.",
+          "photoAlt": "المدخل الزجاجي لبورصة لندن في المملكة المتحدة، وعلى الواجهة شعار نبالة.",
+          "photoCaption": "صورة أرشيفية التُقطت في 2 أكتوبر 2007 لمدخل بورصة لندن في المملكة المتحدة. تصوير كايسو تاي."
+        },
+        "zh-CN": {
+          "title": "伦敦富时100指数首次突破11000点",
+          "summary": "英国蓝筹股指数周五上午突破11000点，随后收于约10976点，创收盘新高。",
+          "body": "12月4日星期五，伦敦证券交易所的富时100指数首次突破11000点。英国独立电视台（ITV）在市场报道中记录了这一突破。该指数追踪在伦敦上市的大型公司，当天盘中最高升至11021.58点。\n\n当天下午，指数一度仍高于11000点，随后回吐部分涨幅。据《卫报》报道，收盘点位约为10976点，创下新高。\n\n据联盟新闻社报道，指数最终收于10976.26点，较前一交易日上涨49.74点。上一次收盘纪录是前一天星期四刚刚创下的。",
+          "photoAlt": "英国伦敦证券交易所的玻璃入口，外墙上可见盾形纹章。",
+          "photoCaption": "资料照片摄于2007年10月2日，图为英国伦敦证券交易所入口。摄影：Kaihsu Tai。"
+        },
+        "ru": {
+          "title": "Лондонский индекс FTSE 100 впервые превысил 11 000 пунктов",
+          "summary": "Утром в пятницу британский индекс крупнейших компаний поднялся выше 11 000 пунктов и завершил торги примерно на отметке 10 976, установив рекорд закрытия.",
+          "body": "В пятницу, 4 декабря, индекс FTSE 100 на Лондонской фондовой бирже впервые превысил 11 000 пунктов. Об этом сообщил телеканал ITV в обзоре торгов. Индекс, отражающий динамику акций крупных компаний, торгующихся в Лондоне, достиг внутридневного максимума в 11 021,58 пункта.\n\nВо второй половине дня индекс ещё держался выше 11 000 пунктов, но затем растерял часть прироста. По данным The Guardian, торги завершились на рекордной отметке около 10 976 пунктов.\n\nАгентство Alliance News приводит точное значение на закрытии — 10 976,26 пункта, на 49,74 пункта выше уровня предыдущего дня. Прежний рекорд закрытия продержался всего день: он был установлен в четверг.",
+          "photoAlt": "Стеклянный вход в здание Лондонской фондовой биржи в Великобритании, на фасаде виден герб.",
+          "photoCaption": "Архивное фото от 2 октября 2007 года. Вход в здание Лондонской фондовой биржи в Великобритании. Фото Kaihsu Tai."
+        },
+        "ko": {
+          "title": "런던 FTSE 100 지수, 사상 처음으로 11,000선 돌파",
+          "summary": "영국 대형주 지수가 금요일 오전 11,000선을 넘어선 뒤 약 10,976으로 거래를 마쳐 종가 기준 최고치를 기록했다.",
+          "body": "12월 4일 금요일 런던증권거래소에서 FTSE 100 지수가 처음으로 11,000선을 넘어섰다. 영국 방송 ITV도 당일 증시 보도에서 이 소식을 전했다. 런던에 상장된 대형주를 추종하는 이 지수는 장중 11,021.58까지 올랐다.\n\n지수는 오후에도 한동안 11,000선을 웃돌다가 상승분을 일부 반납했다. 가디언은 지수가 약 10,976으로 거래를 마쳐 종가 기준 최고치를 경신했다고 전했다.\n\n얼라이언스 뉴스에 따르면 종가는 전날보다 49.74포인트 오른 10,976.26이었다. 직전 최고 종가는 불과 하루 전인 목요일에 세워졌다.",
+          "photoAlt": "영국 런던증권거래소의 유리 출입구. 건물 외벽에 문장이 보인다.",
+          "photoCaption": "2007년 10월 2일 촬영한 자료 사진. 영국 런던증권거래소 출입구. 사진 Kaihsu Tai."
+        }
+      }
+    }
+  ]
+}
