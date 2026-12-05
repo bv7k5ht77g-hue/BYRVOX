@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-05T13",
+  "articles": [
+    {
+      "eventKey": "san-francisco-fermeture-bretelle-central-freeway-decembre-2026",
+      "title": "À San Francisco, la bretelle vers la Central Freeway fermée pour le week-end",
+      "category": "États-Unis",
+      "summary": "À San Francisco, en Californie, les automobilistes qui arrivent par la route 101 en direction nord doivent passer par la 7e Rue pour rejoindre la Central Freeway. La réouverture est prévue lundi 7 décembre à 6 h, heure locale.",
+      "body": "Caltrans a programmé 55 heures de fermeture pour réparer les joints du viaduc qui relie la route 101 nord à la Central Freeway. Le chantier prévu à San Francisco commence le vendredi 4 décembre à 23 h et concerne aussi la sortie de la 9e Rue. Le calendrier annoncé par l’agence laisse les deux accès fermés pendant toute la journée de samedi et de dimanche.\n\nPour rejoindre la Central Freeway, Caltrans dirige les conducteurs vers l’Interstate 80 est, puis la sortie de la 7e Rue. De là, ils peuvent reprendre l’I-80 ouest en direction de la route 101 sud et suivre la bretelle vers la Central Freeway. Pour atteindre la 9e Rue, la déviation emprunte plutôt la 7e Rue puis Harrison Street.",
+      "sources": [
+        {
+          "name": "Caltrans, district 4",
+          "url": "https://dot.ca.gov/caltrans-near-me/district-4/d4-news/2026-12-02-us101-full-weekend-closures-nb-connector-central-freeway",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "name": "NBC Bay Area, Christie Smith",
+          "url": "https://www.nbcbayarea.com/news/local/central-freeway-connector-close-weekend-sf/4186266/",
+          "publishedAt": "2026-12-04T18:41:00-08:00"
+        },
+        {
+          "name": "KRON4, Ryan Mense, extrait dans The San Francisco",
+          "url": "https://thesanfrancisco.org/news/major-connector-ramp-in-sf-will-close-through-weekend",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Central_Freeway_and_Mission_Bay_viewed_from_Buena_Vista%2C_July_2017.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Freeway_and_Mission_Bay_viewed_from_Buena_Vista,_July_2017.JPG",
+        "subject": "Central Freeway",
+        "context": "San Francisco",
+        "capturedOn": "2017-07-02",
+        "credit": "Pi.1415926535 / Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "La Central Freeway traverse San Francisco, avec les immeubles de Mission Bay et la baie en arrière-plan.",
+        "caption": "Archive du 2 juillet 2017. Vue de la Central Freeway et de Mission Bay depuis le parc Buena Vista, à San Francisco."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "San Francisco’s Central Freeway connector scheduled to close for the weekend",
+          "summary": "Drivers arriving in San Francisco, California, on northbound US 101 must detour via 7th Street to reach the Central Freeway. The ramp is scheduled to reopen at 6 a.m. local time on Monday, December 7.",
+          "body": "Caltrans scheduled a 55-hour closure to repair bridge joints on the viaduct linking northbound US 101 to the Central Freeway. The San Francisco work was scheduled to begin at 11 p.m. on Friday, December 4, and also affects the 9th Street off-ramp. Under the agency’s timetable, both routes are closed throughout Saturday and Sunday.\n\nFor the Central Freeway, Caltrans directs drivers onto eastbound Interstate 80 and off at 7th Street. From there, they can enter westbound I-80 toward southbound US 101 and follow the connector to the Central Freeway. For 9th Street, the detour follows 7th Street and then Harrison Street.",
+          "photoAlt": "The Central Freeway crosses San Francisco, with Mission Bay buildings and the bay in the background.",
+          "photoCaption": "Archive photo, July 2, 2017. The Central Freeway and Mission Bay seen from Buena Vista Park in San Francisco."
+        },
+        "es": {
+          "title": "Cierre de fin de semana en el enlace con la Central Freeway de San Francisco",
+          "summary": "En San Francisco, California, quienes lleguen por la carretera 101 en sentido norte deberán pasar por la calle 7 para acceder a la Central Freeway. La reapertura está prevista para el lunes 7 de diciembre a las 6 de la mañana, hora local.",
+          "body": "Caltrans programó un cierre de 55 horas para reparar las juntas del viaducto que conecta la 101 norte con la Central Freeway. El inicio de las obras en San Francisco estaba previsto para el viernes 4 de diciembre a las 23:00. También se ve afectada la salida de la calle 9. Según el calendario de la agencia, ambos accesos permanecen cerrados todo el sábado y el domingo.\n\nPara llegar a la Central Freeway, Caltrans indica que se tome la Interestatal 80 hacia el este y se salga por la calle 7. Desde allí se puede entrar en la I-80 oeste hacia la 101 sur y seguir el enlace con la Central Freeway. Para llegar a la calle 9, el desvío recorre la calle 7 y después Harrison Street.",
+          "photoAlt": "La Central Freeway atraviesa San Francisco, con los edificios de Mission Bay y la bahía al fondo.",
+          "photoCaption": "Archivo del 2 de julio de 2017. Vista de la Central Freeway y Mission Bay desde el parque Buena Vista, en San Francisco."
+        },
+        "ar": {
+          "title": "إغلاق وصلة سنترال فريواي في سان فرانسيسكو خلال عطلة نهاية الأسبوع",
+          "summary": "على القادمين إلى سان فرانسيسكو بولاية كاليفورنيا عبر الطريق 101 شمالاً المرور بالشارع السابع للوصول إلى سنترال فريواي. ومن المقرر إعادة فتح الوصلة الساعة السادسة صباح الاثنين 7 ديسمبر بالتوقيت المحلي.",
+          "body": "حددت إدارة النقل في كاليفورنيا مدة الإغلاق بـ55 ساعة لإصلاح فواصل الجسر الذي يربط الطريق 101 شمالاً بسنترال فريواي. وحُدد موعد بدء الأشغال في سان فرانسيسكو الساعة الحادية عشرة مساء الجمعة 4 ديسمبر، وتشمل أيضاً مخرج الشارع التاسع. ووفق جدول الإدارة، يستمر إغلاق المنفذين طوال السبت والأحد.\n\nتوجه الإدارة السائقين المتجهين إلى سنترال فريواي إلى الطريق السريع 80 شرقاً ثم إلى مخرج الشارع السابع. ومن هناك يمكنهم دخول الطريق 80 غرباً باتجاه الطريق 101 جنوباً ثم اتباع الوصلة إلى سنترال فريواي. أما للوصول إلى الشارع التاسع، فيمر التحويل بالشارع السابع ثم شارع هاريسون.",
+          "photoAlt": "يمتد طريق سنترال فريواي عبر سان فرانسيسكو وتظهر خلفه مباني ميشن باي ومياه الخليج.",
+          "photoCaption": "صورة أرشيفية في 2 يوليو 2017. طريق سنترال فريواي وحي ميشن باي كما يبدوان من متنزه بوينا فيستا في سان فرانسيسكو."
+        },
+        "zh-CN": {
+          "title": "旧金山中央高速公路连接匝道周末封闭",
+          "summary": "在加利福尼亚州旧金山，沿美国101号公路北行的驾车者须绕经第七街，才能驶入中央高速公路。匝道预计于当地时间12月7日星期一早上6时重新开放。",
+          "body": "加州交通局安排了55小时的封闭施工，以维修连接101号公路北行线与中央高速公路的高架桥接缝。旧金山这项工程原定于12月4日星期五晚上11时开始，第九街出口匝道也在封闭范围内。根据交通局公布的时间表，两处通道周六和周日全天封闭。\n\n要前往中央高速公路，交通局指引司机驶入80号州际公路东行线，从第七街出口驶离。之后可驶回80号州际公路西行线，朝101号公路南行方向行驶，再循连接匝道进入中央高速公路。前往第九街的车辆则经第七街转入哈里森街。",
+          "photoAlt": "中央高速公路穿过旧金山，背景是米申湾的建筑和海湾。",
+          "photoCaption": "资料照片，摄于2017年7月2日。从旧金山布埃纳维斯塔公园远望中央高速公路和米申湾。"
+        },
+        "ru": {
+          "title": "В Сан-Франциско на выходные закрывают съезд на Central Freeway",
+          "summary": "В Сан-Франциско, штат Калифорния, водителям, едущим на север по трассе US 101, для выезда на Central Freeway нужно сделать крюк через 7-ю улицу. Открытие запланировано на понедельник, 7 декабря, в 6 утра по местному времени.",
+          "body": "Департамент транспорта Калифорнии запланировал перекрытие на 55 часов для ремонта стыков эстакады между северным направлением US 101 и Central Freeway. Начало работ в Сан-Франциско назначили на пятницу, 4 декабря, в 23:00. Ограничения затрагивают и съезд на 9-ю улицу. По графику оба проезда закрыты всю субботу и воскресенье.\n\nЧтобы попасть на Central Freeway, ведомство направляет водителей на восток по межштатной трассе I-80 до съезда на 7-ю улицу. Оттуда можно вернуться на I-80 в западном направлении в сторону южного участка US 101 и по съезду попасть на Central Freeway. Объезд к 9-й улице проходит по 7-й улице и далее по Харрисон-стрит.",
+          "photoAlt": "Central Freeway проходит через Сан-Франциско, на заднем плане видны здания района Мишен-Бей и залив.",
+          "photoCaption": "Архивный снимок от 2 июля 2017 года. Вид из парка Буэна-Виста на Central Freeway и Мишен-Бей в Сан-Франциско."
+        },
+        "ko": {
+          "title": "샌프란시스코 센트럴 프리웨이 연결로 주말 통제",
+          "summary": "캘리포니아주 샌프란시스코에서 101번 국도 북행 차로를 통해 센트럴 프리웨이로 가려면 7번가를 거쳐야 한다. 재개통 예정 시각은 현지 시각 12월 7일 월요일 오전 6시다.",
+          "body": "캘리포니아 교통국은 101번 국도 북행 차로와 센트럴 프리웨이를 잇는 고가도로의 이음부를 보수하기 위해 55시간 동안 통행을 막는 일정을 잡았다. 샌프란시스코 공사 시작 시각은 12월 4일 금요일 밤 11시로 예정됐으며 9번가 진출로도 통제 대상이다. 교통국 일정에 따르면 두 통로는 토요일과 일요일 내내 폐쇄된다.\n\n교통국은 센트럴 프리웨이 방면 차량에 80번 주간고속도로 동행 차로를 타고 7번가에서 빠져나오도록 안내한다. 여기서 101번 국도 남행 방면으로 이어지는 80번 서행 차로에 진입한 뒤 연결로를 따라가면 센트럴 프리웨이에 닿는다. 9번가로 갈 때는 7번가에서 해리슨 스트리트로 우회한다.",
+          "photoAlt": "샌프란시스코를 가로지르는 센트럴 프리웨이 뒤로 미션 베이의 건물들과 바다가 보인다.",
+          "photoCaption": "2017년 7월 2일 자료사진. 샌프란시스코 부에나 비스타 공원에서 바라본 센트럴 프리웨이와 미션 베이."
+        }
+      }
+    },
+    {
+      "eventKey": "abou-dabi-norris-russell-troisiemes-essais-2026",
+      "title": "À Abou Dabi, Norris devance Russell dans les derniers essais libres",
+      "category": "Formule 1",
+      "summary": "Aux Émirats arabes unis, Lando Norris a signé le meilleur tour des troisièmes essais du Grand Prix d’Abou Dabi, samedi 5 décembre. George Russell a intercalé sa Mercedes entre les deux McLaren.",
+      "body": "Lando Norris a couvert le circuit de Yas Marina en 1 min 24 s 902 au volant de sa McLaren. Déjà en tête vendredi lors de la deuxième séance, il a cette fois devancé George Russell de 160 millièmes de seconde. Le classement officiel de la Formule 1 place Oscar Piastri troisième, à 202 millièmes de son coéquipier.\n\nMax Verstappen a pris la quatrième place sur Red Bull, à 253 millièmes du meilleur temps. Les quatre premiers ont ainsi bouclé leur tour le plus rapide dans un intervalle à peine supérieur à un quart de seconde. Cette séance concluait les essais libres avant les qualifications qui déterminent l’ordre de départ.",
+      "sources": [
+        {
+          "name": "Formule 1, classement des essais libres 3",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "PlanetF1",
+          "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026-fp3",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Formula 1, compte rendu",
+          "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+          "publishedAt": "2026-12-05T11:45:00Z"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Lando_Norris_2026_Las_Vegas_GP_FP3.png/1280px-Lando_Norris_2026_Las_Vegas_GP_FP3.png",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lando_Norris_2026_Las_Vegas_GP_FP3.png",
+        "subject": "Lando Norris",
+        "context": "McLaren",
+        "capturedOn": "2026-11-20",
+        "credit": "Wexford001 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "La McLaren orange de Lando Norris sort d’un virage du circuit de Las Vegas sous les projecteurs.",
+        "caption": "Archive du 20 novembre 2026 à Las Vegas. Lando Norris sort du virage 7 au volant de sa McLaren MCL40 lors des troisièmes essais libres."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Norris beats Russell in final Abu Dhabi practice",
+          "summary": "Lando Norris set the fastest lap in third practice for the Abu Dhabi Grand Prix in the United Arab Emirates on Saturday, December 5. George Russell put his Mercedes between the two McLarens.",
+          "body": "Lando Norris lapped Yas Marina in 1:24.902 in his McLaren. Fastest in Friday’s second session, he finished 0.160 seconds ahead of George Russell this time. The official Formula 1 classification puts Oscar Piastri third, 0.202 seconds behind his teammate.\n\nMax Verstappen took fourth for Red Bull, 0.253 seconds off the pace. Just over a quarter of a second separated the fastest laps of the first four drivers. The session brought free practice to a close ahead of qualifying, which determines the starting order.",
+          "photoAlt": "Lando Norris’s orange McLaren exits a corner under the lights at the Las Vegas circuit.",
+          "photoCaption": "Archive photo from Las Vegas, November 20, 2026. Lando Norris exits Turn 7 in his McLaren MCL40 during third practice."
+        },
+        "es": {
+          "title": "Norris supera a Russell en los últimos libres de Abu Dabi",
+          "summary": "Lando Norris marcó la vuelta más rápida en los terceros entrenamientos libres del Gran Premio de Abu Dabi, en los Emiratos Árabes Unidos, el sábado 5 de diciembre. George Russell colocó su Mercedes entre los dos McLaren.",
+          "body": "Lando Norris recorrió Yas Marina en 1 min 24,902 s al volante de su McLaren. Tras liderar la segunda sesión del viernes, esta vez aventajó a George Russell en 160 milésimas. La clasificación oficial de la Fórmula 1 sitúa tercero a Oscar Piastri, a 202 milésimas de su compañero.\n\nMax Verstappen fue cuarto con Red Bull, a 253 milésimas del mejor registro. Poco más de un cuarto de segundo separó las vueltas más rápidas de los cuatro primeros. La sesión puso fin a los entrenamientos libres antes de la clasificación que decide el orden de salida.",
+          "photoAlt": "El McLaren naranja de Lando Norris sale de una curva del circuito de Las Vegas bajo los focos.",
+          "photoCaption": "Foto de archivo del 20 de noviembre de 2026 en Las Vegas. Lando Norris sale de la curva 7 al volante de su McLaren MCL40 en los terceros libres."
+        },
+        "ar": {
+          "title": "نوريس يتقدم على راسل في التجارب الحرة الأخيرة في أبوظبي",
+          "summary": "سجل لاندو نوريس أسرع لفة في التجارب الحرة الثالثة لجائزة أبوظبي الكبرى في الإمارات يوم السبت 5 ديسمبر. ووضع جورج راسل سيارته مرسيدس بين سيارتي مكلارين.",
+          "body": "قطع لاندو نوريس لفة على حلبة ياس مارينا بسيارته مكلارين في دقيقة و24.902 ثانية. وبعد تصدره الحصة الثانية يوم الجمعة، تفوق هذه المرة على جورج راسل بفارق 0.160 ثانية. ووفق الترتيب الرسمي للفورمولا 1 حل أوسكار بياستري ثالثاً بفارق 0.202 ثانية عن زميله.\n\nوجاء ماكس فيرستابن رابعاً مع ريد بول بفارق 0.253 ثانية عن أفضل زمن. وبذلك فصل بين أسرع لفات السائقين الأربعة الأوائل ما يزيد قليلاً على ربع ثانية. واختتمت الحصة التجارب الحرة قبل التصفيات التي تحدد ترتيب الانطلاق.",
+          "photoAlt": "سيارة لاندو نوريس البرتقالية من مكلارين تخرج من أحد منعطفات حلبة لاس فيغاس تحت الأضواء.",
+          "photoCaption": "صورة أرشيفية من لاس فيغاس في 20 نوفمبر 2026. لاندو نوريس يخرج من المنعطف السابع بسيارته مكلارين MCL40 في التجارب الحرة الثالثة."
+        },
+        "zh-CN": {
+          "title": "阿布扎比最后一次自由练习赛，诺里斯领先拉塞尔",
+          "summary": "12月5日星期六，兰多·诺里斯在阿联酋举行的阿布扎比大奖赛第三次自由练习中跑出最快圈。乔治·拉塞尔驾驶梅赛德斯赛车，排在两辆迈凯伦之间。",
+          "body": "兰多·诺里斯驾驶迈凯伦赛车，在亚斯码头赛道跑出1分24秒902。继周五第二次练习取得头名后，这一次他领先乔治·拉塞尔0.160秒。一级方程式官方成绩显示，奥斯卡·皮亚斯特里位列第三，比队友慢0.202秒。\n\n红牛车手马克斯·维斯塔潘排名第四，与最快成绩相差0.253秒。前四名车手的最快圈速相差仅略多于四分之一秒。至此，自由练习全部结束，接下来决定发车顺序的是排位赛。",
+          "photoAlt": "在拉斯维加斯赛道的灯光下，兰多·诺里斯驾驶橙色迈凯伦赛车驶出弯道。",
+          "photoCaption": "资料照片，2026年11月20日摄于拉斯维加斯。兰多·诺里斯在第三次自由练习中驾驶迈凯伦MCL40驶出7号弯。"
+        },
+        "ru": {
+          "title": "Норрис опередил Расселла в заключительной тренировке в Абу-Даби",
+          "summary": "В субботу, 5 декабря, Ландо Норрис показал лучшее время в третьей свободной практике Гран-при Абу-Даби в ОАЭ. Джордж Расселл на «Мерседесе» расположился между двумя «Макларенами».",
+          "body": "Ландо Норрис проехал круг по трассе «Яс-Марина» на «Макларене» за 1 минуту 24,902 секунды. Как и во второй пятничной тренировке, он оказался быстрее всех. На этот раз он опередил Джорджа Расселла на 0,160 секунды. Согласно официальному протоколу Формулы-1, Оскар Пиастри стал третьим, уступив напарнику 0,202 секунды.\n\nМакс Ферстаппен из «Ред Булл» занял четвёртое место, отстав на 0,253 секунды. Таким образом, лучшие круги первой четвёрки уложились в интервал чуть больше четверти секунды. Свободные тренировки завершились перед квалификацией, определяющей порядок старта.",
+          "photoAlt": "Оранжевый «Макларен» Ландо Норриса выходит из поворота на освещённой прожекторами трассе в Лас-Вегасе.",
+          "photoCaption": "Архивный снимок от 20 ноября 2026 года, Лас-Вегас. Ландо Норрис выходит из седьмого поворота на «Макларене» MCL40 во время третьей тренировки."
+        },
+        "ko": {
+          "title": "아부다비 마지막 연습 주행에서 노리스가 러셀 앞서",
+          "summary": "12월 5일 토요일 아랍에미리트에서 열린 아부다비 그랑프리 3차 자유 연습에서 랜도 노리스가 가장 빠른 랩을 기록했다. 조지 러셀은 메르세데스를 몰고 두 맥라렌 사이에 이름을 올렸다.",
+          "body": "랜도 노리스는 맥라렌으로 야스 마리나 서킷 한 바퀴를 1분 24초 902에 돌았다. 금요일 2차 연습에서도 선두였던 그는 이번에는 조지 러셀을 0.160초 앞섰다. 포뮬러 1 공식 기록에 따르면 오스카 피아스트리가 팀 동료 노리스보다 0.202초 뒤진 3위였다.\n\n레드불의 막스 페르스타펜은 최고 기록에 0.253초 뒤져 4위에 올랐다. 상위 네 명의 최고 랩 기록 차이는 0.25초를 조금 넘었다. 이번 세션으로 자유 연습이 끝났으며 이어지는 예선에서 출발 순서를 정한다.",
+          "photoAlt": "랜도 노리스의 주황색 맥라렌이 조명을 밝힌 라스베이거스 서킷의 코너를 빠져나온다.",
+          "photoCaption": "2026년 11월 20일 라스베이거스 자료사진. 랜도 노리스가 3차 자유 연습에서 맥라렌 MCL40을 몰고 7번 코너를 빠져나온다."
+        }
+      }
+    }
+  ]
+}
