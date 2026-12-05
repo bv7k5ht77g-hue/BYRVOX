@@ -1,0 +1,233 @@
+{
+  "hour": "2026-12-05T05",
+  "articles": [
+    {
+      "eventKey": "new-york-rougeole-decret-sages-femmes-decembre-2026",
+      "title": "Rougeole à New York : le décret élargit le rôle des sages-femmes",
+      "category": "Santé",
+      "summary": "Les sages-femmes habilitées pourront administrer le vaccin ROR sans supervision médicale sur prescription collective. La mesure s’applique dans tout l’État jusqu’au 2 janvier 2027.",
+      "body": "La gouverneure Kathy Hochul a signé vendredi 4 décembre à Albany la prolongation de l’état d’urgence lié à la circulation du virus de la rougeole. Le décret précédent permettait déjà aux sages-femmes de vacciner, mais exigeait une supervision médicale, rappelle le Times Union.\n\nLe nouveau texte leur permet de vacciner sur prescription collective sans cette supervision. Il les autorise aussi à prescrire certains prélèvements et analyses pour rechercher une infection. Ces dispositions temporaires étendent les possibilités de vaccination et de dépistage pendant l’épidémie.",
+      "verified": true,
+      "photo": {
+        "subject": "virus de la rougeole",
+        "context": "rougeole",
+        "capturedOn": null,
+        "download": "media/rougeole.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Measles_Virus_Particle.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "credit": "CDC / NIAID",
+        "alt": "Une particule du virus de la rougeole colorisée en rouge sur une micrographie électronique.",
+        "caption": "Micrographie électronique non datée du virus de la rougeole, utilisée à titre d’illustration. Microscopie des CDC, colorisation du NIAID."
+      },
+      "sources": [
+        {
+          "name": "Gouverneure de l’État de New York — décret 65.2",
+          "url": "https://www.governor.ny.gov/sites/default/files/2026-12/eo_65.2.pdf",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Times Union",
+          "url": "https://www.timesunion.com/capitol/article/hochul-expands-vaccine-access-new-measles-22564237.php",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "New York expands midwives’ role in measles response",
+          "summary": "Licensed midwives may administer the MMR vaccine under a standing order without medical supervision. The measure applies statewide through January 2, 2027.",
+          "body": "Governor Kathy Hochul signed an extension of the emergency over the spread of the measles virus in Albany on Friday, December 4. The previous order already allowed midwives to vaccinate, but required medical supervision, the Times Union reported.\n\nThe new order allows them to vaccinate under a standing order without that supervision. It also authorizes them to order certain specimens and tests to detect infection. The temporary provisions expand access to vaccination and testing during the outbreak.",
+          "photoAlt": "A measles virus particle appears red in a colorized electron micrograph.",
+          "photoCaption": "Undated electron micrograph of the measles virus, used for illustration. Microscopy by CDC, colorization by NIAID."
+        },
+        "es": {
+          "title": "Nueva York amplía el papel de las matronas ante el sarampión",
+          "summary": "Las matronas habilitadas podrán administrar la vacuna triple vírica sin supervisión médica mediante una orden general. La medida rige en todo el estado hasta el 2 de enero de 2027.",
+          "body": "La gobernadora Kathy Hochul firmó el viernes 4 de diciembre en Albany la prórroga de la emergencia por la circulación del virus del sarampión. La orden anterior ya permitía a las matronas vacunar, pero exigía supervisión médica, recuerda el Times Union.\n\nLa nueva orden permite vacunar mediante una prescripción general sin esa supervisión. También autoriza a las matronas a solicitar la toma de determinadas muestras y pruebas para detectar la infección. Las disposiciones temporales amplían el acceso a la vacunación y al diagnóstico durante el brote.",
+          "photoAlt": "Una partícula del virus del sarampión coloreada en rojo en una micrografía electrónica.",
+          "photoCaption": "Micrografía electrónica sin fecha del virus del sarampión, utilizada como ilustración. Microscopía de los CDC, colorización del NIAID."
+        },
+        "ar": {
+          "title": "نيويورك توسّع دور القابلات في مواجهة الحصبة",
+          "summary": "يُسمح للقابلات المرخّصات بإعطاء اللقاح الثلاثي ضد الحصبة والنكاف والحصبة الألمانية بموجب أمر طبي عام من دون إشراف طبي. ويسري التدبير في الولاية حتى 2 يناير 2027.",
+          "body": "وقّعت الحاكمة كاثي هوكول في ألباني يوم الجمعة 4 ديسمبر تمديد حالة الطوارئ بسبب انتشار فيروس الحصبة. وذكّرت صحيفة تايمز يونيون بأن الأمر السابق كان يجيز للقابلات إعطاء اللقاح شرط الإشراف الطبي.\n\nويتيح الأمر الجديد إعطاء اللقاح بموجب أمر طبي عام من دون ذلك الإشراف. كما يسمح للقابلات بطلب أخذ عينات محددة وإجراء تحاليل للكشف عن العدوى. وتوسّع هذه التدابير المؤقتة فرص الحصول على اللقاح والفحوص أثناء التفشي.",
+          "photoAlt": "جسيم من فيروس الحصبة يظهر باللون الأحمر في صورة مجهرية إلكترونية ملوّنة.",
+          "photoCaption": "صورة مجهرية إلكترونية غير مؤرخة لفيروس الحصبة لأغراض الإيضاح. التصوير لمراكز مكافحة الأمراض والوقاية منها والتلوين للمعهد الوطني للحساسية والأمراض المعدية."
+        },
+        "zh-CN": {
+          "title": "纽约州扩大助产士在麻疹防控中的职责",
+          "summary": "持证助产士可依据常设医嘱，在无医疗监督的情况下接种麻腮风疫苗。该措施在全州适用，有效期至2027年1月2日。",
+          "body": "12月4日星期五，州长凯西·霍楚尔在奥尔巴尼签署行政令，延长因麻疹病毒传播而宣布的紧急状态。《时报联盟报》指出，此前的行政令已允许助产士接种疫苗，但要求接受医疗监督。\n\n新令允许助产士依据常设医嘱接种疫苗，无需上述监督。她们也可开具特定样本采集和检测医嘱，以查明感染。这些临时条款扩大了疫情期间疫苗接种和检测的渠道。",
+          "photoAlt": "着色电子显微照片中的麻疹病毒颗粒呈红色。",
+          "photoCaption": "拍摄日期不详的麻疹病毒电子显微照片，用作示意。美国疾控中心拍摄，美国国家过敏与传染病研究所着色。"
+        },
+        "ru": {
+          "title": "Штат Нью-Йорк расширил полномочия акушерок в борьбе с корью",
+          "summary": "Лицензированные акушерки смогут вводить вакцину против кори, паротита и краснухи по общему назначению без медицинского надзора. Мера действует по всему штату до 2 января 2027 года.",
+          "body": "В пятницу, 4 декабря, в Олбани губернатор Кэти Хокул подписала указ о продлении режима чрезвычайной ситуации в связи с распространением вируса кори. Как напоминает Times Union, прежний указ уже разрешал акушеркам проводить вакцинацию, но требовал медицинского надзора.\n\nНовый указ позволяет им делать прививки по общему назначению без такого надзора. Он также разрешает назначать взятие определённых образцов и их анализ для выявления инфекции. Временные положения расширяют доступ к вакцинации и обследованию во время вспышки.",
+          "photoAlt": "Частица вируса кори выделена красным на раскрашенной электронной микрофотографии.",
+          "photoCaption": "Иллюстрация: электронная микрофотография вируса кори, дата съёмки неизвестна. Микроскопия CDC, цветовая обработка NIAID."
+        },
+        "ko": {
+          "title": "뉴욕주, 홍역 대응 위해 조산사 권한 확대",
+          "summary": "면허를 보유한 조산사는 포괄 처방에 따라 의료 감독 없이 홍역·볼거리·풍진 혼합백신을 접종할 수 있다. 조치는 2027년 1월 2일까지 주 전역에 적용된다.",
+          "body": "캐시 호컬 주지사는 12월 4일 금요일 올버니에서 홍역 바이러스 확산에 따른 비상사태를 연장하는 행정명령에 서명했다. 타임스 유니언에 따르면 기존 명령도 조산사의 예방접종을 허용했으나 의료 감독을 요구했다.\n\n새 명령은 조산사가 포괄 처방에 따라 이런 감독 없이 접종할 수 있도록 한다. 감염 여부를 확인하기 위해 특정 검체의 채취와 검사를 지시하는 것도 허용한다. 이번 한시 조치로 유행 기간 예방접종과 검사를 받을 경로가 늘어난다.",
+          "photoAlt": "색을 입힌 전자현미경 사진에서 홍역 바이러스 입자가 붉게 보인다.",
+          "photoCaption": "촬영일 미상의 홍역 바이러스 전자현미경 자료 사진. 미국 질병통제예방센터 촬영, 미국 국립알레르기전염병연구소 채색."
+        }
+      }
+    },
+    {
+      "eventKey": "rome-fao-prix-alimentaires-novembre-2026-sucre-cereales",
+      "title": "Le sucre et les céréales tirent les prix alimentaires mondiaux vers le bas",
+      "category": "Économie",
+      "summary": "L’indice de la FAO a perdu 1,3 % en novembre, à 132 points. Il reste supérieur de 5,4 % à son niveau de novembre 2025.",
+      "body": "La baisse du sucre a pesé sur l’indice des matières premières alimentaires publié vendredi 4 décembre à Rome par la FAO. Après quatre hausses mensuelles, l’indice du sucre a cédé 9,7 % en novembre. Au Brésil, grand producteur de canne à sucre, la dépréciation du réal a encouragé les ventes, selon l’organisation.\n\nLes céréales ont reculé de 2,8 %, notamment sous l’effet des disponibilités de maïs à l’exportation aux États-Unis. Reuters relève que l’indice général est passé de 133,7 points en octobre, après révision, à 132 points. Il suit les cours internationaux des matières premières alimentaires.",
+      "verified": true,
+      "photo": {
+        "subject": "canne à sucre",
+        "context": "Brésil",
+        "capturedOn": "2009-05-14",
+        "download": "media/canne.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugarcane_harvest_Piracicaba_05_2009_5783.JPG",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "credit": "Mario Roberto Duran Ortiz (Mariordo)",
+        "alt": "Une machine charge de la canne à sucre dans une remorque au Brésil.",
+        "caption": "Archive du 14 mai 2009. Récolte mécanisée de canne à sucre à Piracicaba, dans l’État de São Paulo, au Brésil. Photo de Mario Roberto Duran Ortiz."
+      },
+      "sources": [
+        {
+          "name": "FAO",
+          "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/world-food-prices-extend-monthly-fall-in-november-5066624",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Sugar and cereals pull world food commodity prices lower",
+          "summary": "The FAO index fell 1.3% in November to 132 points. It remained 5.4% above its November 2025 level.",
+          "body": "Sugar weighed on the food commodity index released in Rome on Friday, December 4, by FAO. After four monthly gains, the sugar index fell 9.7% in November. In Brazil, a major sugarcane producer, a weaker real encouraged sales, the agency said.\n\nCereals fell 2.8%, partly because of ample US maize supplies available for export. Reuters noted that the overall index fell from a revised 133.7 points in October to 132. It tracks international food commodity prices.",
+          "photoAlt": "A machine loads sugarcane into a trailer in Brazil.",
+          "photoCaption": "Archive, May 14, 2009. Mechanized sugarcane harvest in Piracicaba, São Paulo state, Brazil. Photograph by Mario Roberto Duran Ortiz."
+        },
+        "es": {
+          "title": "El azúcar y los cereales arrastran a la baja los precios mundiales de los alimentos",
+          "summary": "El índice de la FAO cayó un 1,3 % en noviembre, hasta 132 puntos. Se mantuvo un 5,4 % por encima de noviembre de 2025.",
+          "body": "El azúcar pesó en el índice de materias primas alimentarias que la FAO publicó en Roma el viernes 4 de diciembre. Tras cuatro subidas mensuales, el índice del azúcar cayó un 9,7 % en noviembre. En Brasil, un gran productor de caña de azúcar, la depreciación del real alentó las ventas, según la organización.\n\nLos cereales bajaron un 2,8 %, en parte por la abundancia de maíz estadounidense para exportar. Reuters señala que el índice general pasó de 133,7 puntos en octubre, tras la revisión, a 132. El indicador sigue las cotizaciones internacionales de las materias primas alimentarias.",
+          "photoAlt": "Una máquina carga caña de azúcar en un remolque en Brasil.",
+          "photoCaption": "Archivo del 14 de mayo de 2009. Cosecha mecanizada de caña de azúcar en Piracicaba, estado de São Paulo, Brasil. Fotografía de Mario Roberto Duran Ortiz."
+        },
+        "ar": {
+          "title": "السكر والحبوب يدفعان أسعار السلع الغذائية العالمية إلى الانخفاض",
+          "summary": "تراجع مؤشر الفاو 1.3% في نوفمبر إلى 132 نقطة، وبقي أعلى بـ5.4% من مستواه في نوفمبر 2025.",
+          "body": "ضغط السكر على مؤشر أسعار السلع الغذائية الذي أصدرته منظمة الأغذية والزراعة في روما يوم الجمعة 4 ديسمبر. فبعد أربعة ارتفاعات شهرية، انخفض مؤشر السكر 9.7% في نوفمبر. وقالت المنظمة إن تراجع الريال شجع المبيعات في البرازيل، وهي من كبار منتجي قصب السكر.\n\nوهبطت الحبوب 2.8%، ويعود ذلك جزئياً إلى وفرة الذرة المتاحة للتصدير في الولايات المتحدة. وأشارت رويترز إلى أن المؤشر العام تراجع من 133.7 نقطة في أكتوبر بعد المراجعة إلى 132 نقطة. ويتتبع المؤشر الأسعار الدولية للسلع الغذائية الأساسية.",
+          "photoAlt": "آلة تحمّل قصب السكر في مقطورة بالبرازيل.",
+          "photoCaption": "صورة أرشيفية من 14 مايو 2009. حصاد آلي لقصب السكر في بيراسيكابا بولاية ساو باولو في البرازيل. تصوير ماريو روبرتو دوران أورتيز."
+        },
+        "zh-CN": {
+          "title": "食糖和谷物带动全球食品原料价格下跌",
+          "summary": "粮农组织食品价格指数11月下降1.3%，至132点，仍比2025年11月高5.4%。",
+          "body": "联合国粮农组织12月4日星期五在罗马公布的食品价格指数受到食糖价格下跌的拖累。糖价指数连续四个月上升后，11月回落9.7%。粮农组织指出，在甘蔗生产大国巴西，雷亚尔贬值推动了销售。\n\n谷物价格下跌2.8%，部分原因是美国可供出口的玉米充足。路透社指出，总指数从10月修订后的133.7点降至132点。该指标追踪国际食品原料的市场价格。",
+          "photoAlt": "巴西的一台机械正将甘蔗装入拖车。",
+          "photoCaption": "资料照片，摄于2009年5月14日。巴西圣保罗州皮拉西卡巴的机械化甘蔗收割作业。马里奥·罗伯托·杜兰·奥尔蒂斯摄。"
+        },
+        "ru": {
+          "title": "Сахар и зерновые потянули мировые цены на продовольствие вниз",
+          "summary": "Индекс ФАО в ноябре снизился на 1,3%, до 132 пунктов. Он остался на 5,4% выше уровня ноября 2025 года.",
+          "body": "Снижение цен на сахар сказалось на индексе продовольственных товаров, опубликованном ФАО в Риме в пятницу, 4 декабря. После четырёх месяцев роста сахарный индекс упал в ноябре на 9,7%. В Бразилии, одном из крупнейших производителей сахарного тростника, ослабление реала стимулировало продажи, отмечает организация.\n\nЦены на зерновые снизились на 2,8%, в частности благодаря большому объёму кукурузы, доступной для экспорта из США. По данным Reuters, общий индекс опустился с пересмотренных 133,7 пункта в октябре до 132. Он отражает международные котировки продовольственного сырья.",
+          "photoAlt": "Машина загружает сахарный тростник в прицеп в Бразилии.",
+          "photoCaption": "Архив, 14 мая 2009 года. Механизированная уборка сахарного тростника в Пирасикабе, штат Сан-Паулу, Бразилия. Фото Марио Роберто Дурана Ортиса."
+        },
+        "ko": {
+          "title": "설탕과 곡물이 세계 식량 가격 하락 이끌어",
+          "summary": "유엔 식량농업기구의 11월 지수는 132로 한 달 전보다 1.3% 하락했다. 2025년 11월보다는 5.4% 높았다.",
+          "body": "유엔 식량농업기구가 12월 4일 금요일 로마에서 발표한 식량원자재 가격 지수에는 설탕값 하락이 큰 영향을 미쳤다. 설탕 지수는 넉 달 연속 오른 뒤 11월에 9.7% 떨어졌다. 기구는 주요 사탕수수 생산국 브라질에서 헤알화 약세가 판매를 촉진했다고 설명했다.\n\n곡물 가격은 2.8% 내렸다. 미국의 수출용 옥수수 공급이 풍부했던 점이 영향을 줬다. 로이터에 따르면 전체 지수는 수정된 10월 수치인 133.7에서 132로 낮아졌다. 이 지수는 식량원자재의 국제 시세를 추적한다.",
+          "photoAlt": "브라질에서 기계가 사탕수수를 트레일러에 싣고 있다.",
+          "photoCaption": "2009년 5월 14일 자료 사진. 브라질 상파울루주 피라시카바에서 기계로 사탕수수를 수확하는 모습. 마리오 로베르토 두란 오르티스 촬영."
+        }
+      }
+    },
+    {
+      "eventKey": "canada-recolte-ble-canola-baisse-estimation-novembre-2026",
+      "title": "Au Canada, la récolte de blé recule de 8 % après le record de 2025",
+      "category": "Économie",
+      "summary": "Les exploitations canadiennes ont produit 37,3 millions de tonnes de blé en 2026. La Saskatchewan en a récolté 17,9 millions de tonnes, en baisse de 4,4 %.",
+      "body": "La baisse de la récolte de blé dans les Prairies se retrouve dans les estimations publiées le 4 décembre par Statistique Canada. Deux facteurs se conjuguent au pays : les superficies récoltées ont diminué et chaque acre a donné en moyenne moins de grain. Malgré ce recul, la production nationale dépasse encore sa moyenne sur cinq ans.\n\nLa Saskatchewan, dont les terres autour de Weyburn font partie de la zone de culture du blé, a aussi enregistré une baisse de rendement. Le tableau publié par la rédaction agricole d’AgCanada montre le recul d’une autre grande culture : la production canadienne de canola s’établit à 20,3 millions de tonnes, en baisse de 8,7 % sur un an.",
+      "verified": true,
+      "photo": {
+        "subject": "blé",
+        "context": "Saskatchewan",
+        "capturedOn": "2006-04-09",
+        "download": "media/ble.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_and_Blue_(126039806).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "credit": "BriYYZ / Wikimedia Commons",
+        "alt": "Champ de blé et silo sous un ciel sombre près de Weyburn, en Saskatchewan.",
+        "caption": "Archive du 9 avril 2006. Un champ de blé au début du printemps près de Weyburn, en Saskatchewan. Photo de BriYYZ."
+      },
+      "sources": [
+        {
+          "name": "Statistique Canada",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204b-eng.htm",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "AgCanada",
+          "url": "https://www.agcanada.com/market-update/statistics-canada-crop-production-summary-2",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Canada’s wheat harvest falls 8% from its 2025 record",
+          "summary": "Canadian farms produced 37.3 million tonnes of wheat in 2026. Saskatchewan harvested 17.9 million tonnes, down 4.4%.",
+          "body": "The decline in the Prairie wheat harvest shows up in the estimates Statistics Canada published on December 4. Two factors combined nationally. Farmers harvested fewer acres and each acre yielded less grain on average. Despite the decline, national production remained above its five-year average.\n\nSaskatchewan, where wheat is grown on the land around Weyburn, also recorded a drop in yield. A table published by agricultural news outlet AgCanada shows a decline in another major crop. Canada produced 20.3 million tonnes of canola, down 8.7% from a year earlier.",
+          "photoAlt": "A wheat field and silo beneath a dark sky near Weyburn, Saskatchewan.",
+          "photoCaption": "Archive, April 9, 2006. A wheat field in early spring near Weyburn, Saskatchewan. Photograph by BriYYZ."
+        },
+        "es": {
+          "title": "La cosecha de trigo de Canadá cae un 8 % tras el récord de 2025",
+          "summary": "Las explotaciones canadienses produjeron 37,3 millones de toneladas de trigo en 2026. Saskatchewan cosechó 17,9 millones, un 4,4 % menos.",
+          "body": "El retroceso de la cosecha de trigo en las Praderas se refleja en las estimaciones publicadas el 4 de diciembre por Statistics Canada. Dos factores coincidieron a escala nacional: disminuyó la superficie cosechada y cada acre rindió, en promedio, menos grano. Pese al descenso, la producción nacional siguió por encima de su media de cinco años.\n\nSaskatchewan, donde se cultiva trigo en las tierras que rodean Weyburn, también registró una caída del rendimiento. El cuadro publicado por el medio agrícola AgCanada recoge el retroceso de otro cultivo importante: Canadá produjo 20,3 millones de toneladas de canola, un 8,7 % menos que el año anterior.",
+          "photoAlt": "Un campo de trigo y un silo bajo un cielo oscuro cerca de Weyburn, Saskatchewan.",
+          "photoCaption": "Archivo del 9 de abril de 2006. Campo de trigo a principios de la primavera cerca de Weyburn, Saskatchewan. Fotografía de BriYYZ."
+        },
+        "ar": {
+          "title": "محصول القمح الكندي يتراجع 8% بعد المستوى القياسي في 2025",
+          "summary": "أنتجت المزارع الكندية 37.3 مليون طن من القمح في 2026. وبلغ المحصول في ساسكاتشوان 17.9 مليون طن بانخفاض 4.4%.",
+          "body": "ظهر تراجع محصول القمح في مقاطعات البراري في التقديرات التي نشرتها هيئة الإحصاء الكندية في 4 ديسمبر. واجتمع عاملان على الصعيد الوطني: تقلصت المساحة المحصودة وانخفض متوسط كمية الحبوب التي ينتجها كل فدان. ورغم التراجع بقي الإنتاج الوطني فوق متوسطه لخمس سنوات.\n\nوسجلت ساسكاتشوان، حيث يُزرع القمح في الأراضي المحيطة بويبرن، انخفاضاً في الغلة أيضاً. ويظهر الجدول الذي نشره موقع أغكندا الزراعي تراجع محصول رئيسي آخر، إذ بلغ إنتاج كندا من الكانولا 20.3 مليون طن بانخفاض 8.7% عن العام السابق.",
+          "photoAlt": "حقل قمح وصومعة تحت سماء داكنة قرب ويبرن في ساسكاتشوان.",
+          "photoCaption": "صورة أرشيفية من 9 أبريل 2006. حقل قمح في مطلع الربيع قرب ويبرن في ساسكاتشوان. تصوير BriYYZ."
+        },
+        "zh-CN": {
+          "title": "加拿大2026年小麦产量较2025年纪录下降8%",
+          "summary": "加拿大农场2026年生产小麦3730万吨。萨斯喀彻温省收获1790万吨，下降4.4%。",
+          "body": "加拿大统计局12月4日公布的估算反映出草原省份小麦减产。全国收获面积减少，每英亩平均产量也下降。尽管如此，全国小麦产量仍高于五年平均水平。\n\n萨斯喀彻温省的韦本周边是小麦种植区，该省的单产也出现下降。农业媒体AgCanada公布的表格还显示，另一种主要作物同样减产：加拿大全国油菜籽产量为2030万吨，同比下降8.7%。",
+          "photoAlt": "萨斯喀彻温省韦本附近，暗色天空下的麦田和粮仓。",
+          "photoCaption": "资料照片，摄于2006年4月9日。萨斯喀彻温省韦本附近早春的麦田。BriYYZ摄。"
+        },
+        "ru": {
+          "title": "Урожай пшеницы в Канаде сократился на 8% после рекорда 2025 года",
+          "summary": "Канадские хозяйства в 2026 году собрали 37,3 млн тонн пшеницы. В Саскачеване урожай составил 17,9 млн тонн, снизившись на 4,4%.",
+          "body": "Оценки Статистического управления Канады, опубликованные 4 декабря, отражают снижение сбора пшеницы в степных провинциях. По стране уменьшилась убранная площадь, а каждый акр в среднем дал меньше зерна. Несмотря на спад, общий урожай остался выше среднего за пять лет.\n\nВ Саскачеване, где пшеницу выращивают в том числе в окрестностях Уэйберна, урожайность также снизилась. В таблице аграрного издания AgCanada отмечен спад и по другой важной культуре: канадский урожай канолы составил 20,3 млн тонн, на 8,7% меньше, чем годом ранее.",
+          "photoAlt": "Пшеничное поле и зернохранилище под тёмным небом вблизи Уэйберна, Саскачеван.",
+          "photoCaption": "Архив, 9 апреля 2006 года. Пшеничное поле ранней весной вблизи Уэйберна в Саскачеване. Фото BriYYZ."
+        },
+        "ko": {
+          "title": "캐나다 밀 수확량, 2025년 기록 이후 8% 감소",
+          "summary": "캐나다 농가의 2026년 밀 생산량은 3,730만 톤이었다. 서스캐처원주는 1,790만 톤으로 4.4% 줄었다.",
+          "body": "캐나다 통계청이 12월 4일 발표한 추정치에는 대평원 지역의 밀 수확량 감소가 반영됐다. 전국적으로 수확 면적이 줄고 에이커당 평균 수확량도 감소했다. 그럼에도 전국 생산량은 5년 평균을 웃돌았다.\n\n웨이번 주변에서 밀을 재배하는 서스캐처원주에서도 단위 면적당 수확량이 줄었다. 농업 전문 매체 애그캐나다가 공개한 표에는 또 다른 주요 작물의 감소도 나타난다. 캐나다의 카놀라 생산량은 2,030만 톤으로 전년보다 8.7% 줄었다.",
+          "photoAlt": "서스캐처원주 웨이번 인근 어두운 하늘 아래 보이는 밀밭과 곡물 저장고.",
+          "photoCaption": "2006년 4월 9일 자료 사진. 서스캐처원주 웨이번 인근의 이른 봄 밀밭. BriYYZ 촬영."
+        }
+      }
+    }
+  ]
+}
