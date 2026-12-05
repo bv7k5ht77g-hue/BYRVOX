@@ -1,0 +1,233 @@
+{
+  "hour": "2026-12-05T06",
+  "articles": [
+    {
+      "eventKey": "quebec-fermeture-pont-ile-aux-tourtes-weekend-decembre-2026",
+      "title": "Québec : le pont de l’Île-aux-Tourtes ferme dans les deux sens jusqu’à lundi matin",
+      "category": "Québec",
+      "summary": "La fermeture de l’autoroute 40 entre Senneville et Vaudreuil-Dorion est prévue jusqu’au 7 décembre à 5 h. Le péage du pont Serge-Marcil sur l’autoroute 30 est suspendu pendant l’entrave.",
+      "body": "Le ministère des Transports du Québec a fixé la fermeture du pont de l’Île-aux-Tourtes à 23 h 59 le vendredi 4 décembre, heure locale. Les automobilistes qui empruntent habituellement l’autoroute 40 pour entrer dans l’île de Montréal par l’ouest, ou pour la quitter, doivent prévoir un autre trajet dans les deux directions.\n\nLe ministère recommande le transport collectif, rapporte TVA Nouvelles. Pour les automobilistes qui choisissent l’autoroute 30, la suspension du péage au pont Serge-Marcil offre un itinéraire supplémentaire. À Senneville, le chantier du nouveau pont de l’Île-aux-Tourtes se trouve du côté nord de la structure existante.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Exo — avis de fermeture",
+          "url": "https://exo.quebec/fr/etat-du-service/perturbations-avis/piat-fermeture-decembre-2026",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "TVA Nouvelles",
+          "url": "https://www.tvanouvelles.ca/2026/12/04/entraves-routieres-des-fermetures-dans-le-tunnel-la-fontaine-et-sur-le-pont-de-lile-aux-tourtes",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "media/pont.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_bridge_Ile_aux_tourtes.jpg",
+        "credit": "LBoulay",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "pont de l’Île-aux-Tourtes",
+        "context": "Senneville",
+        "capturedOn": "2024-06-20",
+        "alt": "Vue panoramique du chantier du nouveau pont de l’Île-aux-Tourtes à côté du pont existant.",
+        "caption": "Archive du 20 juin 2024. Vue panoramique du chantier du nouveau pont de l’Île-aux-Tourtes sur la liaison entre Senneville et Vaudreuil-Dorion. Photo de LBoulay."
+      },
+      "translations": {
+        "en": {
+          "title": "Quebec closes Île-aux-Tourtes bridge in both directions until Monday morning",
+          "summary": "The Highway 40 closure between Senneville and Vaudreuil-Dorion is scheduled to last until 5 a.m. on December 7. Tolls on Highway 30’s Serge-Marcil bridge are suspended during the closure.",
+          "body": "Quebec’s transport ministry set the start of the Île-aux-Tourtes bridge closure for 11:59 p.m. local time on Friday, December 4. Drivers who normally take Highway 40 to reach Montreal Island from the west or to leave the island must plan another route in either direction.\n\nThe ministry recommends public transit, TVA Nouvelles reported. For drivers taking Highway 30, the toll suspension at the Serge-Marcil bridge offers another route. At Senneville, the new Île-aux-Tourtes bridge is being built on the north side of the existing crossing.",
+          "photoAlt": "Panoramic view of construction of the new Île-aux-Tourtes bridge beside the existing bridge.",
+          "photoCaption": "Archive, June 20, 2024. Panoramic view of construction of the new Île-aux-Tourtes bridge on the link between Senneville and Vaudreuil-Dorion. Photograph by LBoulay."
+        },
+        "es": {
+          "title": "Quebec cierra el puente de Île-aux-Tourtes en ambos sentidos hasta el lunes por la mañana",
+          "summary": "El cierre de la autopista 40 entre Senneville y Vaudreuil-Dorion está previsto hasta las 5 de la mañana del 7 de diciembre. Durante el cierre se suspende el peaje del puente Serge-Marcil en la autopista 30.",
+          "body": "El Ministerio de Transportes de Quebec fijó el inicio del cierre del puente de Île-aux-Tourtes para las 23:59 del viernes 4 de diciembre, hora local. Quienes suelen tomar la autopista 40 para entrar en la isla de Montreal por el oeste o para salir de ella deberán buscar otra ruta en ambos sentidos.\n\nEl ministerio recomienda el transporte público, informó TVA Nouvelles. Para quienes elijan la autopista 30, la suspensión del peaje en el puente Serge-Marcil ofrece otra ruta. En Senneville, las obras del nuevo puente de Île-aux-Tourtes se encuentran al norte de la estructura actual.",
+          "photoAlt": "Vista panorámica de las obras del nuevo puente de Île-aux-Tourtes junto al puente existente.",
+          "photoCaption": "Archivo del 20 de junio de 2024. Vista panorámica de las obras del nuevo puente de Île-aux-Tourtes, que conecta Senneville con Vaudreuil-Dorion. Fotografía de LBoulay."
+        },
+        "ar": {
+          "title": "كيبيك تغلق جسر إيل أو تورت في الاتجاهين حتى صباح الاثنين",
+          "summary": "من المقرر أن يستمر إغلاق الطريق السريع 40 بين سينفيل وفودروي دوريون حتى الخامسة صباح 7 ديسمبر. وتُعلّق رسوم عبور جسر سيرج مارسيل على الطريق السريع 30 خلال الإغلاق.",
+          "body": "حددت وزارة النقل في كيبيك الساعة 11:59 من مساء الجمعة 4 ديسمبر بالتوقيت المحلي موعداً لبدء إغلاق جسر إيل أو تورت. وعلى السائقين الذين اعتادوا دخول جزيرة مونتريال من الغرب عبر الطريق السريع 40 أو مغادرتها عبره التخطيط لمسار آخر في كلا الاتجاهين.\n\nوأفادت قناة تي في آ نوفيل بأن الوزارة توصي باستخدام النقل العام. ويتيح تعليق الرسوم عند جسر سيرج مارسيل مساراً إضافياً لمن يختارون الطريق السريع 30. وفي سينفيل تقع ورشة بناء جسر إيل أو تورت الجديد إلى الشمال من الجسر القائم.",
+          "photoAlt": "منظر بانورامي لأعمال إنشاء جسر إيل أو تورت الجديد بجوار الجسر القائم.",
+          "photoCaption": "صورة أرشيفية من 20 يونيو 2024. منظر بانورامي لورشة جسر إيل أو تورت الجديد على الطريق بين سينفيل وفودروي دوريون. تصوير LBoulay."
+        },
+        "zh-CN": {
+          "title": "魁北克省图尔特岛大桥双向封闭至周一早间",
+          "summary": "塞讷维尔至沃德勒伊多里翁之间的40号高速公路路段预计封闭至12月7日早上5时。封闭期间，30号高速公路的塞尔日·马西尔大桥暂停收费。",
+          "body": "魁北克省交通部门将图尔特岛大桥封闭的开始时间定为当地时间12月4日星期五23时59分。平时经40号高速公路从西侧进出蒙特利尔岛的驾驶人，在两个方向都需要改走其他路线。\n\n据TVA新闻报道，交通部门建议乘坐公共交通。对于选择30号高速公路的驾驶人，塞尔日·马西尔大桥暂停收费提供了另一条路线。在塞讷维尔，新图尔特岛大桥的施工区位于旧桥北侧。",
+          "photoAlt": "新图尔特岛大桥工地全景，旁边是既有桥梁。",
+          "photoCaption": "资料照片，摄于2024年6月20日。连接塞讷维尔和沃德勒伊多里翁的新图尔特岛大桥工地全景。LBoulay摄。"
+        },
+        "ru": {
+          "title": "В Квебеке мост Иль-о-Турт закрывают в обоих направлениях до утра понедельника",
+          "summary": "Участок автомагистрали 40 между Сенвилем и Водрёй-Дорьоном планируют открыть 7 декабря в 5 утра. На время перекрытия отменён сбор за проезд по мосту Серж-Марсиль на автомагистрали 30.",
+          "body": "Министерство транспорта Квебека назначило начало перекрытия моста Иль-о-Турт на пятницу, 4 декабря, в 23:59 по местному времени. Водителям, которые обычно въезжают на остров Монреаль с запада по автомагистрали 40 или выезжают с острова тем же путём, придётся выбрать другой маршрут в обоих направлениях.\n\nКак сообщает TVA Nouvelles, министерство рекомендует общественный транспорт. Временный бесплатный проезд по мосту Серж-Марсиль даёт дополнительный вариант при объезде по автомагистрали 30. В Сенвиле стройплощадка нового моста Иль-о-Турт расположена с северной стороны действующего перехода.",
+          "photoAlt": "Панорама строительства нового моста Иль-о-Турт рядом с действующим мостом.",
+          "photoCaption": "Архив, 20 июня 2024 года. Панорамный вид стройплощадки нового моста Иль-о-Турт на дороге между Сенвилем и Водрёй-Дорьоном. Фото LBoulay."
+        },
+        "ko": {
+          "title": "퀘벡주, 일오투르트 다리 월요일 아침까지 양방향 통제",
+          "summary": "센빌과 보드뢰유도리옹을 잇는 40번 고속도로 구간은 12월 7일 오전 5시까지 통제될 예정이다. 이 기간 30번 고속도로의 세르주마르실 다리 통행료는 면제된다.",
+          "body": "퀘벡주 교통부는 일오투르트 다리의 통제 시작 시각을 현지 시각 12월 4일 금요일 오후 11시 59분으로 정했다. 평소 40번 고속도로를 이용해 서쪽에서 몬트리올섬에 들어가거나 섬을 빠져나가는 운전자는 양방향 모두 다른 경로를 이용해야 한다.\n\nTVA 누벨에 따르면 교통부는 대중교통 이용을 권고했다. 30번 고속도로를 택하는 운전자는 세르주마르실 다리를 통행료 없이 건너 우회할 수 있다. 센빌의 새 일오투르트 다리 공사 현장은 기존 다리 북쪽에 있다.",
+          "photoAlt": "기존 다리 옆의 새 일오투르트 다리 공사 현장을 담은 전경.",
+          "photoCaption": "2024년 6월 20일 자료 사진. 센빌과 보드뢰유도리옹을 연결하는 새 일오투르트 다리 공사 현장 전경. LBoulay 촬영."
+        }
+      }
+    },
+    {
+      "eventKey": "washington-cour-supreme-recours-abrams-preuves-decembre-2026",
+      "title": "La Cour suprême des États-Unis examinera le recours de James Abrams",
+      "category": "Justice",
+      "summary": "Les juges vont préciser comment un prévenu peut conserver en appel le droit de contester la suffisance des preuves présentées lors de son procès.",
+      "body": "À Washington, la Cour suprême des États-Unis a accepté vendredi 4 décembre d’entendre le recours de James P. Abrams. Son ordonnance ouvre l’examen du dossier. Ancien dirigeant de la société EthosGen, Abrams a été condamné par un tribunal fédéral de Pennsylvanie. Selon Bloomberg Law, il a contesté en appel la suffisance des preuves relatives aux accusations de fraude électronique et de vol.\n\nLe désaccord porte sur la demande d’acquittement présentée au procès. Une demande générale suffit-elle pour que la cour d’appel réexamine la suffisance des preuves, ou la défense doit-elle préciser chaque lacune pour éviter un contrôle plus limité ? La Cour suprême devra trancher cette question de procédure.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Cour suprême des États-Unis — ordonnance",
+          "url": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/us-law-week/us-supreme-court-to-review-former-energy-ceos-criminal-appeal",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "media/cour.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_pediment_of_the_Supreme_Court_building,_2024.jpg",
+        "credit": "Bravodelnorte",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "subject": "Cour suprême des États-Unis",
+        "context": "Washington",
+        "capturedOn": "2024-09-07",
+        "alt": "Fronton et colonnes de la Cour suprême des États-Unis à Washington.",
+        "caption": "Archive du 7 septembre 2024. Le fronton ouest de la Cour suprême des États-Unis à Washington. Photo de Bravodelnorte."
+      },
+      "translations": {
+        "en": {
+          "title": "US Supreme Court agrees to hear James Abrams’s appeal",
+          "summary": "The justices will consider what a defendant must do at trial to preserve a challenge to the sufficiency of the evidence on appeal.",
+          "body": "In Washington on Friday, December 4, the US Supreme Court agreed to hear James P. Abrams’s case. Its order opens the case for review. Abrams, the former head of EthosGen, was convicted in federal court in Pennsylvania. Bloomberg Law reported that he challenged the sufficiency of the evidence on the wire fraud and theft charges on appeal.\n\nThe dispute concerns the motion for acquittal made at trial. Is a general motion enough for the appeals court to review the sufficiency of the evidence afresh, or must the defense identify each specific shortcoming to avoid a more limited review? That is the procedural question before the Supreme Court.",
+          "photoAlt": "Pediment and columns of the US Supreme Court in Washington.",
+          "photoCaption": "Archive, September 7, 2024. The west pediment of the US Supreme Court in Washington. Photograph by Bravodelnorte."
+        },
+        "es": {
+          "title": "El Tribunal Supremo de Estados Unidos examinará el recurso de James Abrams",
+          "summary": "Los jueces estudiarán qué debe hacer un acusado durante el juicio para conservar el derecho a cuestionar en apelación la suficiencia de las pruebas.",
+          "body": "El viernes 4 de diciembre, en Washington, el Tribunal Supremo de Estados Unidos aceptó examinar el recurso de James P. Abrams. La orden abre la revisión del caso. Abrams, exdirectivo de EthosGen, fue condenado por un tribunal federal de Pensilvania. Según Bloomberg Law, cuestionó en apelación la suficiencia de las pruebas relativas a los cargos de fraude por medios electrónicos y robo.\n\nLa controversia gira en torno a la petición de absolución formulada en el juicio. ¿Basta con una petición general para que el tribunal de apelación vuelva a valorar la suficiencia de las pruebas, o debe la defensa señalar cada deficiencia para evitar una revisión más limitada? Esa es la cuestión procesal que resolverá el Supremo.",
+          "photoAlt": "Frontón y columnas del Tribunal Supremo de Estados Unidos en Washington.",
+          "photoCaption": "Archivo del 7 de septiembre de 2024. Frontón oeste del Tribunal Supremo de Estados Unidos en Washington. Fotografía de Bravodelnorte."
+        },
+        "ar": {
+          "title": "المحكمة العليا الأميركية توافق على النظر في طعن جيمس أبرامز",
+          "summary": "سينظر القضاة في الخطوات اللازمة أثناء المحاكمة ليحتفظ المتهم بحقه في الطعن في كفاية الأدلة أمام محكمة الاستئناف.",
+          "body": "وافقت المحكمة العليا الأميركية في واشنطن يوم الجمعة 4 ديسمبر على النظر في طعن جيمس بي أبرامز. ويفتح القرار باب مراجعة القضية. وكانت محكمة اتحادية في بنسلفانيا قد أدانت أبرامز، الرئيس السابق لشركة إيثوس جين. ووفقاً لبلومبرغ لو، طعن أمام محكمة الاستئناف في كفاية الأدلة المتعلقة بتهمتي الاحتيال عبر الاتصالات والسرقة.\n\nويتعلق الخلاف بطلب البراءة المقدم أثناء المحاكمة. فهل يكفي طلب عام لكي تعيد محكمة الاستئناف النظر في كفاية الأدلة، أم يتعين على الدفاع تحديد كل نقص لتجنب مراجعة أضيق نطاقاً؟ هذه هي المسألة الإجرائية المعروضة على المحكمة العليا.",
+          "photoAlt": "قوصرة وأعمدة مبنى المحكمة العليا الأميركية في واشنطن.",
+          "photoCaption": "صورة أرشيفية من 7 سبتمبر 2024. القوصرة الغربية لمبنى المحكمة العليا الأميركية في واشنطن. تصوير Bravodelnorte."
+        },
+        "zh-CN": {
+          "title": "美国最高法院同意审理詹姆斯·艾布拉姆斯的上诉案",
+          "summary": "大法官将审视，被告在庭审中必须采取哪些步骤，才能在上诉时质疑证据是否充分。",
+          "body": "12月4日星期五，美国最高法院在华盛顿同意审理詹姆斯·P·艾布拉姆斯的案件。这项命令启动了审查程序。艾布拉姆斯曾执掌EthosGen公司，在宾夕法尼亚州一家联邦法院被定罪。据彭博法律报道，他在上诉中质疑与电信欺诈和盗窃指控有关的证据是否充分。\n\n争议围绕庭审中提出的无罪判决动议。笼统地提出动议，是否足以让上诉法院重新审查证据的充分性？还是说，辩方必须逐项指出证据的缺陷，才能避免适用更严格受限的审查标准？最高法院将裁决这一程序问题。",
+          "photoAlt": "华盛顿美国最高法院建筑的山花和立柱。",
+          "photoCaption": "资料照片，摄于2024年9月7日。华盛顿美国最高法院建筑西侧的山花。Bravodelnorte摄。"
+        },
+        "ru": {
+          "title": "Верховный суд США рассмотрит жалобу Джеймса Абрамса",
+          "summary": "Судьи определят, какие действия обвиняемого в первой инстанции позволяют ему оспорить в апелляции достаточность доказательств.",
+          "body": "В Вашингтоне в пятницу, 4 декабря, Верховный суд США принял к рассмотрению жалобу Джеймса П. Абрамса. Постановление открывает пересмотр дела. Бывший руководитель EthosGen был осуждён федеральным судом в Пенсильвании. По данным Bloomberg Law, в апелляции он оспорил достаточность доказательств по обвинениям в мошенничестве с использованием средств связи и в краже.\n\nСпор касается ходатайства об оправдании, поданного в ходе процесса. Достаточно ли общего ходатайства, чтобы апелляционный суд заново оценил достаточность доказательств, или защите нужно указать каждый конкретный недостаток, чтобы избежать более ограниченной проверки? Верховному суду предстоит решить этот процессуальный вопрос.",
+          "photoAlt": "Фронтон и колонны здания Верховного суда США в Вашингтоне.",
+          "photoCaption": "Архив, 7 сентября 2024 года. Западный фронтон здания Верховного суда США в Вашингтоне. Фото Bravodelnorte."
+        },
+        "ko": {
+          "title": "미국 연방대법원, 제임스 에이브럼스 사건 심리 결정",
+          "summary": "대법관들은 피고인이 항소심에서 증거가 충분했는지 다툴 권리를 보전하려면 재판 중 어떤 조치를 취해야 하는지 판단한다.",
+          "body": "미국 연방대법원은 12월 4일 금요일 워싱턴에서 제임스 P. 에이브럼스 사건을 심리하기로 했다. 이번 결정으로 사건 심사가 시작된다. 에토스젠의 전 경영자인 에이브럼스는 펜실베이니아주 연방법원에서 유죄 판결을 받았다. 블룸버그 로에 따르면 그는 항소심에서 통신을 이용한 사기와 절도 혐의를 뒷받침할 증거가 충분했는지 다퉜다.\n\n쟁점은 재판에서 제기하는 무죄판결 신청이다. 포괄적인 신청만으로 항소법원이 증거의 충분성을 새로 심사할 수 있는지, 아니면 더 제한적인 심사를 피하려면 변호인이 증거의 결함을 하나씩 지적해야 하는지가 문제다. 대법원은 이 절차적 쟁점에 대해 판단할 예정이다.",
+          "photoAlt": "워싱턴에 있는 미국 연방대법원 건물의 삼각 박공과 기둥.",
+          "photoCaption": "2024년 9월 7일 자료 사진. 워싱턴에 있는 미국 연방대법원 건물의 서쪽 박공. Bravodelnorte 촬영."
+        }
+      }
+    },
+    {
+      "eventKey": "inde-reserves-change-sous-700-milliards-novembre-2026",
+      "title": "Les réserves de change de l’Inde repassent sous 700 milliards de dollars",
+      "category": "Économie",
+      "summary": "Les réserves atteignaient 699,39 milliards de dollars américains le 27 novembre. La baisse de la valeur de l’or a plus que compensé la hausse des avoirs en devises.",
+      "body": "La Banque de réserve de l’Inde, dont le siège est à Mumbai, a publié vendredi 4 décembre son relevé pour la semaine close le 27 novembre. Le total a diminué de 1,51 milliard de dollars américains en une semaine, après avoir atteint 700,90 milliards la semaine précédente, selon les données également rapportées par Press Trust of India.\n\nLes deux principales composantes ont évolué en sens inverse. La valeur déclarée des réserves d’or a reculé de 3,33 milliards de dollars, à 91,19 milliards. Les avoirs en devises ont augmenté de 1,86 milliard, à 585,05 milliards. Cette progression a donc amorti la baisse du total.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Reserve Bank of India — bulletin statistique",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Press Trust of India, via ThePrint",
+          "url": "https://theprint.in/economy/forex-reserves-drop-usd-1-51-bn-to-usd-699-39-bn/3117796/",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "media/banque.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+        "credit": "DesiBoy101",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "Banque de réserve de l’Inde",
+        "context": "Mumbai",
+        "capturedOn": "2024-09-22",
+        "alt": "Façade du siège de la Banque de réserve de l’Inde à Mumbai, vue depuis la rue.",
+        "caption": "Archive du 22 septembre 2024. Le siège de la Banque de réserve de l’Inde à Mumbai. Photo de DesiBoy101."
+      },
+      "translations": {
+        "en": {
+          "title": "India’s foreign exchange reserves slip below $700 billion",
+          "summary": "Reserves stood at US$699.39 billion on November 27. The decline in the value of gold outweighed an increase in foreign currency assets.",
+          "body": "The Reserve Bank of India, headquartered in Mumbai, published its figures for the week ended November 27 on Friday, December 4. Total reserves fell by US$1.51 billion in a week from US$700.90 billion a week earlier, according to the figures also reported by Press Trust of India.\n\nThe two largest components moved in opposite directions. The reported value of gold reserves fell by US$3.33 billion to US$91.19 billion. Foreign currency assets rose by US$1.86 billion to US$585.05 billion, cushioning the overall decline.",
+          "photoAlt": "Street view of the headquarters of the Reserve Bank of India in Mumbai.",
+          "photoCaption": "Archive, September 22, 2024. The Reserve Bank of India headquarters in Mumbai. Photograph by DesiBoy101."
+        },
+        "es": {
+          "title": "Las reservas de divisas de la India vuelven a bajar de 700.000 millones de dólares",
+          "summary": "Las reservas se situaron en 699.390 millones de dólares estadounidenses el 27 de noviembre. La caída del valor del oro superó el aumento de los activos en divisas.",
+          "body": "El Banco de la Reserva de la India, con sede en Bombay, publicó el viernes 4 de diciembre las cifras de la semana concluida el 27 de noviembre. El total disminuyó en 1.510 millones de dólares en una semana, desde los 700.900 millones de la semana anterior, según los datos recogidos también por Press Trust of India.\n\nLos dos componentes principales evolucionaron en sentidos opuestos. El valor declarado de las reservas de oro cayó en 3.330 millones de dólares, hasta 91.190 millones. Los activos en divisas aumentaron en 1.860 millones, hasta 585.050 millones de dólares, lo que amortiguó la caída del total.",
+          "photoAlt": "Fachada de la sede del Banco de la Reserva de la India en Bombay, vista desde la calle.",
+          "photoCaption": "Archivo del 22 de septiembre de 2024. Sede del Banco de la Reserva de la India en Bombay. Fotografía de DesiBoy101."
+        },
+        "ar": {
+          "title": "احتياطيات الهند من النقد الأجنبي تهبط مجدداً دون 700 مليار دولار",
+          "summary": "بلغت الاحتياطيات 699.39 مليار دولار أميركي في 27 نوفمبر. وتجاوز الانخفاض في قيمة الذهب الزيادة في الأصول بالعملات الأجنبية.",
+          "body": "نشر بنك الاحتياطي الهندي، ومقره مومباي، يوم الجمعة 4 ديسمبر بيانات الأسبوع المنتهي في 27 نوفمبر. وانخفض الإجمالي بمقدار 1.51 مليار دولار أميركي في أسبوع بعدما بلغ 700.90 مليار في الأسبوع السابق، وفقاً للبيانات التي نقلتها أيضاً وكالة برس ترست أوف إنديا.\n\nوتحرك أكبر مكوّنين في اتجاهين متعاكسين. فقد تراجعت القيمة المعلنة لاحتياطيات الذهب بمقدار 3.33 مليارات دولار إلى 91.19 ملياراً. وارتفعت الأصول بالعملات الأجنبية بمقدار 1.86 مليار دولار إلى 585.05 ملياراً، مما خفف من هبوط الإجمالي.",
+          "photoAlt": "واجهة مقر بنك الاحتياطي الهندي في مومباي كما تبدو من الشارع.",
+          "photoCaption": "صورة أرشيفية من 22 سبتمبر 2024. مقر بنك الاحتياطي الهندي في مومباي. تصوير DesiBoy101."
+        },
+        "zh-CN": {
+          "title": "印度外汇储备再次跌破7000亿美元",
+          "summary": "截至11月27日，印度外汇储备为6993.9亿美元。黄金价值的降幅超过了外币资产的增幅。",
+          "body": "总部位于孟买的印度储备银行于12月4日星期五公布截至11月27日当周的数据。据印度报业托拉斯也报道的这组数据，外汇储备总额一周减少15.1亿美元，此前一周为7009.0亿美元。\n\n两项主要构成走势相反。黄金储备的账面价值减少33.3亿美元，至911.9亿美元。外币资产增加18.6亿美元，至5850.5亿美元，缓和了储备总额的降幅。",
+          "photoAlt": "从街道望向印度储备银行孟买总部的外立面。",
+          "photoCaption": "资料照片，摄于2024年9月22日。印度储备银行孟买总部。DesiBoy101摄。"
+        },
+        "ru": {
+          "title": "Валютные резервы Индии вновь опустились ниже 700 млрд долларов",
+          "summary": "На 27 ноября резервы составляли 699,39 млрд долларов США. Снижение стоимости золота превысило прирост активов в иностранной валюте.",
+          "body": "Резервный банк Индии, штаб-квартира которого находится в Мумбаи, в пятницу, 4 декабря, опубликовал данные за неделю, завершившуюся 27 ноября. За неделю совокупные резервы сократились на 1,51 млрд долларов США с 700,90 млрд неделей ранее. Эти данные также приводит Press Trust of India.\n\nДва крупнейших компонента изменились в противоположных направлениях. Заявленная стоимость золотых резервов снизилась на 3,33 млрд долларов, до 91,19 млрд. Активы в иностранной валюте выросли на 1,86 млрд, до 585,05 млрд долларов, смягчив общее снижение.",
+          "photoAlt": "Вид с улицы на фасад штаб-квартиры Резервного банка Индии в Мумбаи.",
+          "photoCaption": "Архив, 22 сентября 2024 года. Штаб-квартира Резервного банка Индии в Мумбаи. Фото DesiBoy101."
+        },
+        "ko": {
+          "title": "인도 외환보유액 다시 7,000억 달러 아래로",
+          "summary": "11월 27일 기준 외환보유액은 미화 6,993억 9,000만 달러였다. 금 보유액의 평가액 하락 폭이 외화자산 증가 폭을 웃돌았다.",
+          "body": "뭄바이에 본부를 둔 인도준비은행은 12월 4일 금요일, 11월 27일로 끝난 한 주의 수치를 발표했다. 인도 PTI 통신도 전한 자료에 따르면 총보유액은 전주 7,009억 달러에서 한 주 동안 15억 1,000만 달러 줄었다.\n\n주요 두 항목은 반대 방향으로 움직였다. 금 보유액의 공시 가치는 33억 3,000만 달러 줄어 911억 9,000만 달러를 기록했다. 외화자산은 18억 6,000만 달러 늘어난 5,850억 5,000만 달러로 전체 감소 폭을 줄였다.",
+          "photoAlt": "거리에서 바라본 뭄바이 인도준비은행 본부의 외관.",
+          "photoCaption": "2024년 9월 22일 자료 사진. 뭄바이에 있는 인도준비은행 본부. DesiBoy101 촬영."
+        }
+      }
+    }
+  ]
+}
