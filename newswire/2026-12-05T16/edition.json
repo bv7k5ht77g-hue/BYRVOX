@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-05T16",
+  "articles": [
+    {
+      "eventKey": "texas-dallas-fort-worth-risque-orages-violents-decembre-2026",
+      "title": "Au Texas, des orages violents sont attendus samedi dans la région de Dallas",
+      "category": "États-Unis",
+      "summary": "Dans le nord du Texas, la période la plus préoccupante va de la fin de l’après-midi à la soirée du 5 décembre. De gros grêlons, des rafales destructrices et des tornades sont possibles.",
+      "body": "Le bureau du National Weather Service à Fort Worth prévoit plusieurs passages orageux dans le nord du Texas entre samedi après-midi et le début de la matinée de dimanche. Dans son bulletin de 5 h 55, heure locale, il situe le risque de tornades surtout en soirée, si certains orages restent isolés.\n\nDallas et Denton figurent parmi les villes les plus exposées, selon le San Antonio Express-News. À mesure que les orages se regrouperont en ligne et progresseront vers l’est, le vent pourrait devenir le principal danger. Le service météorologique signale aussi un risque local de crues soudaines là où de fortes pluies se succéderaient.",
+      "sources": [
+        {
+          "name": "National Weather Service Fort Worth — bulletin archivé",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDFWD&e=202612051155",
+          "publishedAt": "2026-12-05T05:55:00-06:00"
+        },
+        {
+          "name": "San Antonio Express-News",
+          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-rain-san-antonio-cold-front-coming-22564574.php",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Fort Worth",
+        "context": "Texas",
+        "alt": "Vue en hauteur des immeubles du centre de Fort Worth, au Texas.",
+        "caption": "Archive du 22 janvier 2025. Le centre de Fort Worth, au Texas, photographié par temps clair.",
+        "credit": "Bob 123ehhdee",
+        "capturedOn": "2025-01-22",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/82/Fort_Worth_Skyline_2025.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Worth_Skyline_2025.jpg"
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Severe thunderstorms expected Saturday in the Dallas area of Texas",
+          "summary": "In North Texas, the greatest concern is from late afternoon into the evening of December 5. Large hail, damaging gusts and tornadoes are possible.",
+          "body": "The National Weather Service office in Fort Worth expects several rounds of storms in North Texas between Saturday afternoon and early Sunday morning. In its 5:55 a.m. local bulletin, the office said the tornado risk would be greatest in the evening if some storms remain isolated.\n\nDallas and Denton are among the cities most exposed, according to the San Antonio Express-News. As storms merge into a line and move east, wind could become the main hazard. The weather service also flagged a localized risk of flash flooding in places hit by repeated heavy downpours.",
+          "photoAlt": "Elevated view of downtown buildings in Fort Worth, Texas.",
+          "photoCaption": "Archive, January 22, 2025. Downtown Fort Worth, Texas, photographed in clear weather."
+        },
+        "es": {
+          "title": "Se esperan tormentas fuertes el sábado en la zona de Dallas, en Texas",
+          "summary": "En el norte de Texas, el periodo de mayor riesgo abarca desde el final de la tarde hasta la noche del 5 de diciembre. Son posibles el granizo de gran tamaño, las rachas destructivas y los tornados.",
+          "body": "La oficina del Servicio Meteorológico Nacional en Fort Worth prevé varias rondas de tormentas en el norte de Texas entre la tarde del sábado y la madrugada del domingo. En su boletín de las 5:55 de la mañana, hora local, señala que el riesgo de tornados será mayor por la noche si algunas tormentas permanecen aisladas.\n\nDallas y Denton figuran entre las ciudades más expuestas, según el San Antonio Express-News. A medida que las tormentas formen una línea y avancen hacia el este, el viento podría convertirse en el principal peligro. El servicio también advierte de posibles inundaciones repentinas localizadas donde se sucedan lluvias intensas.",
+          "photoAlt": "Vista elevada de los edificios del centro de Fort Worth, Texas.",
+          "photoCaption": "Archivo del 22 de enero de 2025. El centro de Fort Worth, Texas, fotografiado con tiempo despejado."
+        },
+        "ar": {
+          "title": "توقعات بعواصف رعدية شديدة السبت في منطقة دالاس بولاية تكساس",
+          "summary": "تمتد فترة الخطر الأكبر في شمال تكساس من أواخر عصر 5 ديسمبر إلى المساء، مع احتمال تساقط بَرَد كبير وهبوب رياح مدمرة وتشكّل أعاصير قمعية.",
+          "body": "يتوقع مكتب هيئة الأرصاد الجوية الوطنية في فورت وورث موجات متعاقبة من العواصف في شمال تكساس بين بعد ظهر السبت وصباح الأحد الباكر. وذكر المكتب في نشرته الصادرة الساعة 5:55 صباحاً بالتوقيت المحلي أن خطر الأعاصير القمعية يتركز في المساء إذا ظلت بعض العواصف منفصلة.\n\nوبحسب صحيفة سان أنطونيو إكسبريس نيوز، تعد دالاس ودنتون من المدن الأكثر عرضة للخطر. وقد تصبح الرياح الخطر الرئيسي مع انتظام العواصف في خط يتقدم شرقاً. كما حذرت الهيئة من احتمال حدوث سيول مفاجئة محلية حيث تتكرر الأمطار الغزيرة.",
+          "photoAlt": "منظر من موقع مرتفع لمباني وسط فورت وورث في تكساس.",
+          "photoCaption": "صورة أرشيفية من 22 يناير 2025 لوسط فورت وورث في تكساس في طقس صافٍ."
+        },
+        "zh-CN": {
+          "title": "得克萨斯州达拉斯地区星期六预计有强雷暴",
+          "summary": "12月5日傍晚至夜间是得克萨斯州北部最需警惕的时段，可能出现大冰雹、破坏性阵风和龙卷风。",
+          "body": "美国国家气象局沃思堡办公室预计，从星期六下午到星期日清晨，得克萨斯州北部将出现多轮雷暴。该办公室在当地时间早晨5时55分发布的预报中指出，如果部分雷暴维持孤立发展，夜间出现龙卷风的风险尤其值得关注。\n\n据《圣安东尼奥快报》报道，达拉斯和登顿都属于风险较高的城市。随着雷暴连成一线向东移动，大风可能成为主要威胁。气象部门还指出，反复遭受强降雨的地点可能出现局部突发性洪水。",
+          "photoAlt": "从高处俯瞰得克萨斯州沃思堡市中心的建筑群。",
+          "photoCaption": "资料照片，摄于2025年1月22日。晴朗天气下的得克萨斯州沃思堡市中心。"
+        },
+        "ru": {
+          "title": "В районе Далласа в субботу ожидаются сильные грозы",
+          "summary": "На севере Техаса наиболее опасный период ожидается ближе к вечеру и вечером 5 декабря. Возможны крупный град, разрушительные порывы ветра и торнадо.",
+          "body": "Отделение Национальной метеорологической службы США в Форт-Уэрте ожидает несколько волн гроз на севере Техаса со второй половины субботы до раннего утра воскресенья. В бюллетене, выпущенном в 5:55 утра по местному времени, отмечается, что риск торнадо особенно велик вечером, если отдельные грозовые ячейки останутся обособленными.\n\nПо данным San Antonio Express-News, Даллас и Дентон входят в число наиболее подверженных риску городов. По мере объединения гроз в линию и её продвижения на восток главной опасностью может стать ветер. Метеослужба также предупреждает о возможных внезапных паводках там, где сильные ливни пройдут несколько раз.",
+          "photoAlt": "Вид с высоты на здания в центре Форт-Уэрта, штат Техас.",
+          "photoCaption": "Архивный снимок от 22 января 2025 года. Центр Форт-Уэрта в Техасе в ясную погоду."
+        },
+        "ko": {
+          "title": "텍사스주 댈러스 일대에 토요일 강한 뇌우 예보",
+          "summary": "12월 5일 늦은 오후부터 저녁까지 텍사스 북부의 위험이 가장 클 전망이다. 큰 우박과 강한 돌풍, 토네이도가 발생할 수 있다.",
+          "body": "미국 국립기상청 포트워스 사무소는 토요일 오후부터 일요일 이른 아침까지 텍사스 북부에 여러 차례 뇌우가 지나갈 것으로 예보했다. 현지 시각 오전 5시 55분 발표한 예보에 따르면 일부 뇌우가 서로 합쳐지지 않고 유지될 경우 특히 저녁에 토네이도가 발생할 위험이 있다.\n\n샌안토니오 익스프레스뉴스에 따르면 댈러스와 덴턴은 위험이 큰 도시들에 속한다. 뇌우가 띠 모양으로 합쳐져 동쪽으로 이동하면 바람이 가장 큰 위협이 될 수 있다. 기상청은 강한 비가 반복되는 곳에서 국지적으로 돌발 홍수가 일어날 가능성도 제기했다.",
+          "photoAlt": "높은 곳에서 본 텍사스주 포트워스 도심의 건물들.",
+          "photoCaption": "2025년 1월 22일 자료 사진. 맑은 날 촬영한 텍사스주 포트워스 도심."
+        }
+      }
+    },
+    {
+      "eventKey": "abou-dabi-isack-hadjar-premiere-pole-decembre-2026",
+      "title": "À Abou Dabi, Isack Hadjar décroche sa première pole position en Formule 1",
+      "category": "Formule 1",
+      "summary": "Sur le circuit de Yas Marina, le Français a devancé la Mercedes de Kimi Antonelli de 117 millièmes de seconde. George Russell a terminé troisième des qualifications.",
+      "body": "Les essais libres avaient souri à McLaren. Les qualifications du samedi 5 décembre ont donné un autre résultat à Abou Dabi. Au volant de sa Red Bull, Isack Hadjar a signé un tour en 1 min 23 s 956 lors de sa première tentative dans la dernière partie de la séance, selon le compte rendu de la Formule 1.\n\nCe temps a tenu jusqu’au bout. D’après RacingNews365, Kimi Antonelli a été le dernier pilote à boucler un tour et s’est hissé au deuxième rang, devant son coéquipier George Russell. Max Verstappen a pris la quatrième place sur l’autre Red Bull. Hadjar obtient ainsi la première pole position de sa carrière en Formule 1.",
+      "sources": [
+        {
+          "name": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q",
+          "publishedAt": "2026-12-05T15:27:00Z"
+        },
+        {
+          "name": "RacingNews365",
+          "url": "https://racingnews365.com/2026-f1-abu-dhabi-grand-prix-qualifying-results",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Isack Hadjar",
+        "context": "Red Bull",
+        "alt": "La Red Bull d’Isack Hadjar, vue de profil sur la piste de Spa-Francorchamps.",
+        "caption": "Archive du 28 juillet 2026. La Red Bull d’Isack Hadjar à Spa-Francorchamps, en Belgique.",
+        "credit": "Der Alf",
+        "capturedOn": "2026-07-28",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/F1_2026%2C_Red_Bull_Racing%2C_Red_Bull_RB22%2C_Isack_Hadjar%2C_Spa_Francorchamps_%2855425734799%29.jpg/1280px-F1_2026%2C_Red_Bull_Racing%2C_Red_Bull_RB22%2C_Isack_Hadjar%2C_Spa_Francorchamps_%2855425734799%29.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:F1_2026,_Red_Bull_Racing,_Red_Bull_RB22,_Isack_Hadjar,_Spa_Francorchamps_(55425734799).jpg"
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Isack Hadjar takes his first Formula 1 pole in Abu Dhabi",
+          "summary": "At Yas Marina, the French driver beat Kimi Antonelli’s Mercedes by 0.117 seconds. George Russell finished third in qualifying.",
+          "body": "McLaren had enjoyed a strong practice showing. Qualifying on Saturday, December 5, produced a different result in Abu Dhabi. Driving for Red Bull, Isack Hadjar set a time of 1:23.956 on his first run in the final part of the session, according to Formula 1’s report.\n\nThe time stood. According to RacingNews365, Kimi Antonelli was the last driver to complete a lap and moved into second ahead of teammate George Russell. Max Verstappen took fourth in the other Red Bull. Hadjar secured the first pole position of his Formula 1 career.",
+          "photoAlt": "Side view of Isack Hadjar’s Red Bull on track at Spa-Francorchamps.",
+          "photoCaption": "Archive, July 28, 2026. Isack Hadjar’s Red Bull at Spa-Francorchamps in Belgium."
+        },
+        "es": {
+          "title": "Isack Hadjar consigue en Abu Dabi su primera pole en la Fórmula 1",
+          "summary": "El francés superó al Mercedes de Kimi Antonelli por 117 milésimas de segundo en Yas Marina. George Russell terminó tercero en la clasificación.",
+          "body": "McLaren había destacado en los entrenamientos libres. La clasificación del sábado 5 de diciembre arrojó otro resultado en Abu Dabi. Al volante de su Red Bull, Isack Hadjar marcó 1:23.956 en su primer intento de la última fase de la sesión, según la crónica de la Fórmula 1.\n\nEl tiempo se mantuvo imbatido. Según RacingNews365, Kimi Antonelli fue el último piloto en completar una vuelta y subió al segundo puesto por delante de su compañero George Russell. Max Verstappen quedó cuarto con el otro Red Bull. Hadjar logró así su primera pole en la Fórmula 1.",
+          "photoAlt": "El Red Bull de Isack Hadjar visto de perfil en la pista de Spa-Francorchamps.",
+          "photoCaption": "Archivo del 28 de julio de 2026. El Red Bull de Isack Hadjar en Spa-Francorchamps, Bélgica."
+        },
+        "ar": {
+          "title": "إسحاق حجار يتصدر شبكة الانطلاق لأول مرة في الفورمولا 1 بتفوقه في أبوظبي",
+          "summary": "على حلبة ياس مارينا، تفوق السائق الفرنسي بفارق 117 جزءاً من الألف من الثانية على كيمي أنتونيلي سائق مرسيدس. وأنهى جورج راسل التصفيات ثالثاً.",
+          "body": "تألق فريق مكلارين في التجارب الحرة، لكن تصفيات السبت 5 ديسمبر أسفرت عن نتيجة مختلفة في أبوظبي. وبحسب تقرير الفورمولا 1، سجل إسحاق حجار بسيارة ريد بُل دقيقة و23.956 ثانية في محاولته الأولى في القسم الأخير من الحصة.\n\nوصمد هذا الزمن حتى النهاية. ووفق موقع ريسينغ نيوز 365، كان كيمي أنتونيلي آخر من أنهى لفة وصعد إلى المركز الثاني أمام زميله جورج راسل. وحل ماكس فيرستابن رابعاً بسيارة ريد بُل الأخرى، لينال حجار مركز الانطلاق الأول للمرة الأولى في مسيرته في الفورمولا 1.",
+          "photoAlt": "منظر جانبي لسيارة ريد بُل بقيادة إسحاق حجار على حلبة سبا فرانكورشان.",
+          "photoCaption": "صورة أرشيفية من 28 يوليو 2026 لسيارة ريد بُل التي يقودها إسحاق حجار على حلبة سبا فرانكورشان في بلجيكا."
+        },
+        "zh-CN": {
+          "title": "伊萨克·哈贾尔在阿布扎比拿下个人首个F1杆位",
+          "summary": "在亚斯码头赛道，这位法国车手以0.117秒的优势击败梅赛德斯车手基米·安东内利。乔治·拉塞尔排在第三。",
+          "body": "迈凯伦在自由练习中表现出色，但12月5日星期六在阿布扎比进行的排位赛给出了不同的结果。据F1官方报道，伊萨克·哈贾尔驾驶红牛赛车，在排位赛最后阶段首次冲刺就跑出1分23秒956。\n\n直到最后也无人超越这个成绩。据RacingNews365报道，基米·安东内利最后一个完成计时圈，升至第二，领先队友乔治·拉塞尔。马克斯·维斯塔潘驾驶另一辆红牛赛车排名第四。哈贾尔由此取得F1生涯首个杆位。",
+          "photoAlt": "从侧面看伊萨克·哈贾尔驾驶红牛赛车驶过斯帕-弗朗科尔尚赛道。",
+          "photoCaption": "资料照片，摄于2026年7月28日。伊萨克·哈贾尔的红牛赛车行驶在比利时斯帕-弗朗科尔尚赛道上。"
+        },
+        "ru": {
+          "title": "Исак Хаджар в Абу-Даби впервые завоевал поул в Формуле-1",
+          "summary": "На трассе Яс-Марина француз опередил Кими Антонелли на Mercedes на 0,117 секунды. Джордж Расселл завершил квалификацию третьим.",
+          "body": "В свободных заездах хорошо выступила McLaren. Квалификация в Абу-Даби в субботу, 5 декабря, принесла другой результат. По данным Формулы-1, в первой попытке финального сегмента Исак Хаджар на Red Bull прошёл круг за 1 минуту 23,956 секунды.\n\nЭто время никто не улучшил. Как сообщает RacingNews365, Кими Антонелли последним завершил круг и поднялся на второе место, опередив напарника Джорджа Расселла. Макс Ферстаппен на второй машине Red Bull стал четвёртым. Так Хаджар завоевал первый поул в своей карьере в Формуле-1.",
+          "photoAlt": "Машина Red Bull Исака Хаджара на трассе Спа-Франкоршам, вид сбоку.",
+          "photoCaption": "Архивный снимок от 28 июля 2026 года. Red Bull Исака Хаджара на трассе Спа-Франкоршам в Бельгии."
+        },
+        "ko": {
+          "title": "이삭 하자르, 아부다비에서 F1 데뷔 첫 폴 포지션",
+          "summary": "프랑스 출신 하자르가 야스 마리나 서킷에서 메르세데스의 키미 안토넬리를 0.117초 차로 앞섰다. 조지 러셀이 예선 3위를 기록했다.",
+          "body": "자유 주행에서는 맥라렌이 강세를 보였지만 12월 5일 토요일 아부다비 예선에서는 다른 결과가 나왔다. F1 공식 보도에 따르면 이삭 하자르는 레드불 머신으로 예선 마지막 세션 첫 시도에서 1분 23초 956을 기록했다.\n\n끝까지 이 기록을 넘어선 선수는 없었다. 레이싱뉴스365에 따르면 마지막으로 랩을 마친 키미 안토넬리가 팀 동료 조지 러셀을 앞서며 2위에 올랐다. 다른 레드불 머신을 몬 막스 페르스타펜이 4위에 자리했다. 이로써 하자르는 F1 데뷔 후 처음으로 폴 포지션을 차지했다.",
+          "photoAlt": "스파프랑코르샹 서킷을 달리는 이삭 하자르의 레드불 머신을 옆에서 본 모습.",
+          "photoCaption": "2026년 7월 28일 자료 사진. 벨기에 스파프랑코르샹 서킷에서 촬영한 이삭 하자르의 레드불 머신."
+        }
+      }
+    }
+  ]
+}
