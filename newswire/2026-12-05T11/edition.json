@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-05T11",
+  "articles": [
+    {
+      "summary": "Le fabricant taïwanais de semi-conducteurs a également inauguré son campus sud agrandi. Les 100 milliards de dollars évoqués sur place sont déjà compris dans ses investissements annoncés.",
+      "body": "TSMC a donné le coup d’envoi du chantier de sa cinquième usine de semi-conducteurs en Arizona le 4 décembre, à Phoenix. Lors de la même cérémonie, l’entreprise a inauguré son campus sud agrandi. Les implantations nord et sud doivent réunir la fabrication de puces et leur conditionnement avancé, selon le groupe.\n\nLa cérémonie a aussi suscité une question sur le coût du programme. TSMC a précisé à Reuters que les 100 milliards de dollars évoqués par son dirigeant C. C. Wei faisaient déjà partie des 265 milliards annoncés pour l’Arizona. La photographie d’archive montre un chantier antérieur à Phoenix, celui de Fab 21 en novembre 2023.",
+      "sources": [
+        {
+          "name": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "AMD",
+          "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "media/fab21.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+        "credit": "Hunter Trick (TrickHunter) / Wikimedia Commons",
+        "license": "CC BY-SA 4.0 · WebP",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "subject": "Fab 21",
+        "context": "Phoenix",
+        "capturedOn": "2023-11-05",
+        "alt": "Vue aérienne des bâtiments et des grues du chantier de Fab 21 à Phoenix.",
+        "caption": "Archive du 5 novembre 2023. Fab 21, une usine de TSMC à Phoenix, pendant sa construction."
+      },
+      "title": "À Phoenix, TSMC lance le chantier de sa cinquième usine de puces en Arizona",
+      "eventKey": "arizona-phoenix-tsmc-cinquieme-usine-puces-decembre-2026",
+      "category": "États-Unis",
+      "translations": {
+        "en": {
+          "title": "TSMC breaks ground in Phoenix on its fifth Arizona chip plant",
+          "summary": "The Taiwanese chipmaker also dedicated its expanded South Campus. The $100 billion mentioned at the event was already included in its announced investment.",
+          "body": "TSMC broke ground on its fifth Arizona semiconductor plant in Phoenix on December 4. At the same ceremony, the company dedicated its expanded South Campus. Together, the North and South campuses are intended to bring chip manufacturing and advanced packaging to the site, according to the company.\n\nThe ceremony also raised a question about the cost of the program. TSMC told Reuters that the $100 billion mentioned by its chief executive C. C. Wei was already part of the $265 billion announced for Arizona. The archive photograph shows an earlier construction project in Phoenix, Fab 21 in November 2023.",
+          "photoAlt": "Aerial view of buildings and cranes at the Fab 21 construction site in Phoenix.",
+          "photoCaption": "Archive, November 5, 2023. Fab 21, a TSMC plant in Phoenix, under construction."
+        },
+        "es": {
+          "title": "TSMC inicia en Phoenix las obras de su quinta fábrica de chips en Arizona",
+          "summary": "El fabricante taiwanés también inauguró la ampliación de su campus sur. Los 100.000 millones de dólares mencionados en el acto ya estaban incluidos en la inversión anunciada.",
+          "body": "TSMC inició el 4 de diciembre en Phoenix las obras de su quinta fábrica de semiconductores en Arizona. En la misma ceremonia inauguró la ampliación de su campus sur. Según la compañía, los complejos norte y sur reunirán la fabricación de chips y su encapsulado avanzado.\n\nLa ceremonia también suscitó dudas sobre el coste del programa. TSMC aclaró a Reuters que los 100.000 millones de dólares mencionados por su director ejecutivo, C. C. Wei, ya formaban parte de los 265.000 millones anunciados para Arizona. La fotografía de archivo muestra unas obras anteriores en Phoenix, las de Fab 21 en noviembre de 2023.",
+          "photoAlt": "Vista aérea de edificios y grúas en las obras de Fab 21 en Phoenix.",
+          "photoCaption": "Archivo del 5 de noviembre de 2023. Fab 21, una fábrica de TSMC en Phoenix, durante su construcción."
+        },
+        "ar": {
+          "title": "تي إس إم سي تبدأ في فينيكس بناء خامس مصنع لها للرقائق في أريزونا",
+          "summary": "دشّنت الشركة التايوانية أيضاً توسعة مجمّعها الجنوبي. ومبلغ المئة مليار دولار الذي ذُكر خلال المراسم مدرج بالفعل ضمن استثماراتها المعلنة.",
+          "body": "أطلقت تي إس إم سي في 4 ديسمبر في فينيكس أعمال بناء خامس مصنع لها لأشباه الموصلات في ولاية أريزونا. ودشّنت خلال المراسم نفسها مجمّعها الجنوبي بعد توسعته. وتقول الشركة إن المجمّعين الشمالي والجنوبي سيجمعان تصنيع الرقائق وتقنيات التغليف المتقدم.\n\nوأثارت المراسم تساؤلاً بشأن كلفة البرنامج. وأوضحت الشركة لرويترز أن المئة مليار دولار التي أشار إليها رئيسها التنفيذي سي سي وي تدخل ضمن مبلغ 265 مليار دولار المعلن لأريزونا. وتظهر الصورة الأرشيفية مشروعاً سابقاً في فينيكس هو مصنع فاب 21 أثناء بنائه في نوفمبر 2023.",
+          "photoAlt": "صورة جوية للمباني والرافعات في موقع بناء مصنع فاب 21 في فينيكس.",
+          "photoCaption": "صورة أرشيفية من 5 نوفمبر 2023. مصنع فاب 21 التابع لشركة تي إس إم سي في فينيكس أثناء بنائه."
+        },
+        "zh-CN": {
+          "title": "台积电在凤凰城动工兴建其在亚利桑那州的第五座晶圆厂",
+          "summary": "这家台湾芯片制造商也为扩建后的南园区揭幕。仪式上提及的1000亿美元已计入此前公布的投资额。",
+          "body": "12月4日，台积电在凤凰城为其在亚利桑那州的第五座半导体工厂举行动土仪式，同时为扩建后的南园区揭幕。公司表示，南北两个园区将集芯片制造和先进封装于一体。\n\n仪式也引发了对项目投资额的疑问。台积电向路透社澄清，首席执行官魏哲家提及的1000亿美元已经包含在此前公布的亚利桑那州2650亿美元投资总额中。资料照片摄于2023年11月，展示的是凤凰城较早动工的Fab 21晶圆厂。",
+          "photoAlt": "从空中俯瞰凤凰城Fab 21工地的建筑和起重机。",
+          "photoCaption": "资料照片，摄于2023年11月5日。台积电位于凤凰城的Fab 21晶圆厂当时正在建设中。"
+        },
+        "ru": {
+          "title": "TSMC начала в Финиксе строительство своего пятого завода микросхем в Аризоне",
+          "summary": "Тайваньский производитель также открыл расширенную южную площадку. Упомянутые на церемонии 100 млрд долларов уже входили в объявленный объём инвестиций.",
+          "body": "4 декабря TSMC начала в Финиксе строительство своего пятого полупроводникового завода в Аризоне. На той же церемонии компания открыла расширенную южную площадку. По данным TSMC, на северной и южной площадках планируется совместить производство микросхем и их передовую корпусировку.\n\nПосле церемонии возник вопрос о стоимости программы. TSMC пояснила Reuters, что упомянутые гендиректором Си Си Вэем 100 млрд долларов уже входят в объявленные для Аризоны 265 млрд. На архивном фото — более ранняя стройка в Финиксе, завод Fab 21 в ноябре 2023 года.",
+          "photoAlt": "Вид с воздуха на здания и краны на стройплощадке Fab 21 в Финиксе.",
+          "photoCaption": "Архивный снимок от 5 ноября 2023 года. Завод TSMC Fab 21 в Финиксе во время строительства."
+        },
+        "ko": {
+          "title": "TSMC, 피닉스에서 애리조나 다섯 번째 반도체 공장 착공",
+          "summary": "대만 반도체 기업 TSMC는 확장한 남부 캠퍼스도 개장했다. 행사에서 언급된 1,000억 달러는 기존에 발표한 투자액에 포함된 금액이다.",
+          "body": "TSMC는 12월 4일 피닉스에서 애리조나주 다섯 번째 반도체 공장 착공식을 열었다. 같은 행사에서 확장한 남부 캠퍼스도 개장했다. 회사는 북부와 남부 캠퍼스를 통해 반도체 제조와 첨단 패키징을 한곳에 모을 계획이라고 밝혔다.\n\n행사 이후 전체 투자 규모를 둘러싸고 의문이 제기됐다. TSMC는 웨이저자 최고경영자가 언급한 1,000억 달러가 이미 발표한 애리조나 투자액 2,650억 달러에 포함된다고 로이터에 설명했다. 자료 사진은 피닉스에서 앞서 진행된 공사로, 2023년 11월의 팹 21 건설 현장이다.",
+          "photoAlt": "피닉스 팹 21 공사장의 건물과 크레인을 항공 촬영한 모습.",
+          "photoCaption": "2023년 11월 5일 자료 사진. 피닉스에서 건설 중인 TSMC의 팹 21 공장."
+        }
+      },
+      "verified": true
+    },
+    {
+      "summary": "La vingtième édition d’Artisanat en fête est annoncée pour les 5 et 6 décembre au centre de congrès El Rancho. Les organisateurs y attendent près de 200 artisans.",
+      "body": "À Pétion-Ville, les artisans haïtiens ont rendez-vous avec le public les samedi 5 et dimanche 6 décembre. Le Nouvelliste, coorganisateur d’Artisanat en fête, annonce près de 200 artisans sélectionnés dans différentes disciplines pour cette vingtième édition, au centre de congrès El Rancho, avenue Panaméricaine.\n\nLe journal organise la foire avec l’Institut de recherche et de promotion de l’art haïtien. Lors de la présentation du programme, son directeur général Max Chauvet a invité le public à venir découvrir et soutenir le travail des exposants, rapporte Le National. Le stand photographié en Haïti en 2018 illustre une précédente édition d’Artisanat en fête.",
+      "sources": [
+        {
+          "name": "Le Nouvelliste — coorganisateur",
+          "url": "https://lenouvelliste.com/article/274566/artisanat-en-fete-celebre-sa-20e-edition-les-5-et-6-decembre-prochains",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Le National",
+          "url": "https://www.lenational.org/article/culture/3566/artisanat-en-fete-tenue-de-la-20e-edition-les-5-et-6-decembre",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/10/Artisanat_Party.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artisanat_Party.jpg",
+        "credit": "Marquenol Corrielan / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "subject": "stand",
+        "context": "Artisanat en fête",
+        "capturedOn": "2018-11-10",
+        "alt": "Un homme écrit à un stand d’Artisanat en fête, devant des objets ornés de motifs colorés.",
+        "caption": "Archive du 10 novembre 2018. Un stand d’Artisanat en fête en Haïti."
+      },
+      "title": "En Haïti, près de 200 artisans attendus à la foire de Pétion-Ville",
+      "eventKey": "haiti-petion-ville-vingtieme-foire-artisanat-en-fete-decembre-2026",
+      "category": "Haïti",
+      "translations": {
+        "en": {
+          "title": "Nearly 200 artisans expected at the craft fair in Pétion-Ville, Haiti",
+          "summary": "The 20th edition of Artisanat en fête is scheduled for December 5 and 6 at the El Rancho Convention Center. Organizers expect nearly 200 artisans.",
+          "body": "Haitian artisans will meet the public in Pétion-Ville on Saturday and Sunday, December 5 and 6. Le Nouvelliste, a co-organizer of Artisanat en fête, says nearly 200 artisans from a range of disciplines have been selected for this 20th edition at the El Rancho Convention Center on Avenue Panaméricaine.\n\nThe newspaper organizes the fair with the Institute for Research and Promotion of Haitian Art. At the program presentation, the newspaper’s director general, Max Chauvet, invited the public to discover and support the exhibitors’ work, Le National reports. The stand photographed in Haiti in 2018 illustrates an earlier edition of Artisanat en fête.",
+          "photoAlt": "A man writes at an Artisanat en fête stand displaying objects with colorful patterns.",
+          "photoCaption": "Archive, November 10, 2018. A stand at Artisanat en fête in Haiti."
+        },
+        "es": {
+          "title": "Cerca de 200 artesanos participarán en la feria de Pétion-Ville, en Haití",
+          "summary": "La vigésima edición de Artisanat en fête está prevista para el 5 y 6 de diciembre en el centro de convenciones El Rancho. Los organizadores esperan a cerca de 200 artesanos.",
+          "body": "Los artesanos haitianos tienen una cita con el público en Pétion-Ville el sábado 5 y el domingo 6 de diciembre. Le Nouvelliste, coorganizador de Artisanat en fête, anuncia que cerca de 200 artesanos de distintas disciplinas han sido seleccionados para esta vigésima edición en el centro de convenciones El Rancho, en la avenida Panaméricaine.\n\nEl periódico organiza la feria junto con el Instituto de Investigación y Promoción del Arte Haitiano. Durante la presentación del programa, su director general, Max Chauvet, invitó al público a conocer y apoyar el trabajo de los expositores, según Le National. El puesto fotografiado en Haití en 2018 ilustra una edición anterior de Artisanat en fête.",
+          "photoAlt": "Un hombre escribe en un puesto de Artisanat en fête, junto a objetos decorados con motivos de colores.",
+          "photoCaption": "Archivo del 10 de noviembre de 2018. Un puesto de Artisanat en fête en Haití."
+        },
+        "ar": {
+          "title": "توقّع مشاركة نحو 200 حرفي في معرض بيتيون فيل في هايتي",
+          "summary": "من المقرر أن تقام الدورة العشرون من معرض «أرتيزانا أون فيت» في 5 و6 ديسمبر بمركز إل رانشو للمؤتمرات. ويتوقع المنظمون مشاركة نحو 200 حرفي.",
+          "body": "يلتقي حرفيون من هايتي بالجمهور في بيتيون فيل يومي السبت 5 والأحد 6 ديسمبر. وأعلنت صحيفة لو نوفليست، الشريكة في تنظيم معرض «أرتيزانا أون فيت»، اختيار نحو 200 حرفي من تخصصات مختلفة لهذه الدورة العشرين التي يستضيفها مركز إل رانشو للمؤتمرات في جادة باناميريكين.\n\nوتنظم الصحيفة المعرض بالتعاون مع معهد أبحاث الفن الهايتي والترويج له. وخلال عرض البرنامج دعا مدير الصحيفة العام ماكس شوفيه الجمهور إلى التعرف على أعمال العارضين ودعمها، بحسب صحيفة لو ناسيونال. ويظهر الجناح المصوّر في هايتي عام 2018 جانباً من دورة سابقة للمعرض.",
+          "photoAlt": "رجل يكتب في جناح بمعرض «أرتيزانا أون فيت» أمام قطع مزخرفة بألوان مختلفة.",
+          "photoCaption": "صورة أرشيفية من 10 نوفمبر 2018 لجناح في معرض «أرتيزانا أون فيت» في هايتي."
+        },
+        "zh-CN": {
+          "title": "海地佩蒂翁维尔手工艺展预计迎来近200名手艺人",
+          "summary": "第二十届“Artisanat en fête”手工艺展定于12月5日至6日在埃尔兰乔会议中心举行。主办方预计将有近200名手艺人参展。",
+          "body": "12月5日星期六和6日星期日，海地手艺人将在佩蒂翁维尔与公众见面。联合主办方《新闻人报》表示，近200名来自不同门类的手艺人获选参加第二十届展会，地点为泛美大道上的埃尔兰乔会议中心。\n\n该报与海地艺术研究和推广学会共同举办展会。据《国民报》报道，在介绍展会安排时，《新闻人报》总经理马克斯·肖韦邀请公众前来了解并支持参展者的创作。配图是2018年在海地拍摄的往届展位。",
+          "photoAlt": "一名男子在手工艺展的展位上书写，面前摆放着饰有彩色图案的物品。",
+          "photoCaption": "资料照片，摄于2018年11月10日。图为海地“Artisanat en fête”手工艺展的一个展位。"
+        },
+        "ru": {
+          "title": "На ярмарке в гаитянском Петионвиле ожидают около 200 ремесленников",
+          "summary": "Двадцатая ярмарка Artisanat en fête запланирована на 5 и 6 декабря в конференц-центре El Rancho. Организаторы ожидают около 200 мастеров.",
+          "body": "В субботу и воскресенье, 5 и 6 декабря, гаитянские ремесленники встретятся с публикой в Петионвиле. По данным газеты Le Nouvelliste, выступающей соорганизатором Artisanat en fête, для участия в двадцатой ярмарке отобраны около 200 мастеров разных направлений. Место проведения — конференц-центр El Rancho на авеню Панамерикен.\n\nГазета организует ярмарку совместно с Институтом исследования и продвижения гаитянского искусства. Как сообщает Le National, на презентации программы генеральный директор газеты Макс Шове пригласил посетителей познакомиться с работами участников и поддержать мастеров. На фотографии, сделанной на Гаити в 2018 году, показан стенд одной из предыдущих ярмарок.",
+          "photoAlt": "Мужчина пишет за столом на ярмарке Artisanat en fête. Перед ним предметы с красочными узорами.",
+          "photoCaption": "Архивный снимок от 10 ноября 2018 года. Стенд на ярмарке Artisanat en fête на Гаити."
+        },
+        "ko": {
+          "title": "아이티 페티옹빌 공예 박람회에 장인 약 200명 참가 예정",
+          "summary": "제20회 ‘아르티자나 앙 페트’ 공예 박람회가 12월 5일과 6일 엘란초 컨벤션센터에서 열릴 예정이다. 주최 측은 약 200명의 장인이 참가할 것으로 내다봤다.",
+          "body": "아이티 장인들이 12월 5일 토요일과 6일 일요일 페티옹빌에서 관람객과 만난다. 공동 주최사인 르 누벨리스트는 다양한 분야의 장인 약 200명이 이번 제20회 박람회에 선정됐다고 밝혔다. 행사는 파나메리켄 대로의 엘란초 컨벤션센터에서 열릴 예정이다.\n\n르 누벨리스트는 아이티 예술 연구·진흥 기관과 함께 박람회를 주최한다. 르 나시오날에 따르면 막스 쇼베 르 누벨리스트 대표는 프로그램 발표 자리에서 관람객들이 출품작을 둘러보고 장인들의 작업을 응원해 달라고 말했다. 사진은 2018년 아이티에서 촬영한 이전 박람회의 부스다.",
+          "photoAlt": "공예 박람회 부스에서 한 남성이 색색의 무늬로 장식된 물건들 앞에 앉아 글을 쓰고 있다.",
+          "photoCaption": "2018년 11월 10일 자료 사진. 아이티의 아르티자나 앙 페트 박람회 부스."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
