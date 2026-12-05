@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-05T14",
+  "articles": [
+    {
+      "eventKey": "maryland-goddard-artemis-ii-bilan-suivi-volontaire-2026",
+      "category": "Sciences",
+      "title": "Depuis le Maryland, la NASA dresse le bilan du suivi radio bénévole d’Orion",
+      "summary": "Dix-huit des 34 groupes sélectionnés ont réussi à suivre le vaisseau d’Artemis II pendant son voyage autour de la Lune en avril. La NASA a publié le 4 décembre son analyse des mesures recueillies.",
+      "body": "À Greenbelt, dans le Maryland, le centre Goddard de la NASA a comparé les relevés de volontaires avec la trajectoire de référence du vaisseau Orion. Douze groupes ont satisfait au critère de régularité retenu par l’agence américaine : au moins 80 % de leurs données concordaient avec cette trajectoire. Au total, la campagne a fourni plus de 500 heures de mesures jugées précises.\n\nLes participants écoutaient depuis le sol le signal émis par Orion. Dans son propre rapport d’avril, la Deep Space Exploration Society décrit plusieurs périodes de bonne réception, entrecoupées de difficultés techniques. L’agence étudie la possibilité de compléter ses réseaux par de telles observations lors de futures missions lunaires.",
+      "sources": [
+        {
+          "name": "NASA, résultats de la campagne",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "SpaceAndSky",
+          "url": "https://spaceandsky.com/artemis-ii-volunteer-tracking-orion-results/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Deep Space Exploration Society, rapport de Richard Hambly",
+          "url": "https://dses.science/wp-content/uploads/Projects/Artemis-II/Doppler-Tracking-of-Orion.pdf",
+          "publishedAt": "2026-04-15"
+        }
+      ],
+      "photo": {
+        "subject": "Orion",
+        "context": "NASA",
+        "capturedOn": "2026-04-07",
+        "download": "https://images-assets.nasa.gov/image/art002e012495/art002e012495~orig.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orion_in_Flight_(art002e012495).jpg",
+        "credit": "NASA / Johnson Space Center",
+        "license": "Domaine public aux États-Unis (NASA)",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Le flanc blanc du vaisseau Orion porte les lettres rouges de la NASA sur fond noir.",
+        "caption": "Archive du 7 avril 2026. Une caméra fixée à un panneau solaire photographie Orion pendant la mission Artemis II de la NASA."
+      },
+      "translations": {
+        "en": {
+          "title": "NASA assesses volunteer radio tracking of Orion from its Maryland center",
+          "summary": "Eighteen of the 34 groups selected successfully tracked the Artemis II spacecraft on its April journey around the Moon. NASA released its analysis of their measurements on December 4.",
+          "body": "At its Goddard center in Greenbelt, Maryland, NASA compared the volunteers’ observations with Orion’s reference trajectory. Twelve groups met the US agency’s threshold for consistent tracking: at least 80% of their data matched that trajectory. In total, the campaign yielded more than 500 hours of measurements judged accurate.\n\nParticipants listened from the ground for the signal transmitted by Orion. In its own April report, the Deep Space Exploration Society described several periods of good reception interrupted by technical difficulties. NASA is studying whether such observations could supplement its networks on future lunar missions.",
+          "photoAlt": "The white side of Orion bears NASA’s red lettering against a black background.",
+          "photoCaption": "Archive photo, April 7, 2026. A camera mounted on a solar array photographed Orion during NASA’s Artemis II mission."
+        },
+        "es": {
+          "title": "La NASA evalúa en Maryland el seguimiento de Orión por radio desde estaciones voluntarias",
+          "summary": "Dieciocho de los 34 grupos seleccionados lograron seguir la nave de Artemis II en su viaje alrededor de la Luna en abril. La NASA publicó el 4 de diciembre su análisis de las mediciones.",
+          "body": "En Greenbelt, Maryland, el centro Goddard de la NASA comparó las observaciones de los voluntarios con la trayectoria de referencia de Orión. Doce grupos cumplieron el criterio de regularidad de la agencia estadounidense: al menos el 80 % de sus datos coincidía con esa trayectoria. En total, la campaña aportó más de 500 horas de mediciones consideradas precisas.\n\nLos participantes escuchaban desde tierra la señal emitida por Orión. En su propio informe de abril, la Deep Space Exploration Society describe varios periodos de buena recepción interrumpidos por dificultades técnicas. La NASA estudia si estas observaciones podrían complementar sus redes en futuras misiones lunares.",
+          "photoAlt": "El costado blanco de Orión luce las letras rojas de la NASA sobre un fondo negro.",
+          "photoCaption": "Archivo del 7 de abril de 2026. Una cámara instalada en un panel solar fotografió a Orión durante la misión Artemis II de la NASA."
+        },
+        "ar": {
+          "title": "ناسا تقيّم من مركزها في ماريلاند نتائج تتبّع المتطوعين لمركبة أوريون بالراديو",
+          "summary": "نجحت 18 مجموعة من أصل 34 اختيرت للمشاركة في تتبّع مركبة أرتميس 2 خلال رحلتها حول القمر في أبريل. ونشرت ناسا تحليلها للقياسات في 4 ديسمبر.",
+          "body": "قارن مركز غودارد التابع لناسا في غرينبيلت بولاية ماريلاند أرصاد المتطوعين بالمسار المرجعي لمركبة أوريون. وحققت 12 مجموعة معيار الانتظام الذي حددته الوكالة الأميركية، إذ تطابق ما لا يقل عن 80٪ من بيانات كل منها مع ذلك المسار. وفي المجمل أسفرت الحملة عن أكثر من 500 ساعة من القياسات التي اعتُبرت دقيقة.\n\nاستمع المشاركون من الأرض إلى الإشارة التي تبثها أوريون. وفي تقريرها الصادر في أبريل وصفت جمعية استكشاف الفضاء العميق عدة فترات من الاستقبال الجيد تخللتها صعوبات تقنية. وتدرس ناسا إمكان الاستعانة بهذه الأرصاد لدعم شبكاتها في مهمات قمرية مقبلة.",
+          "photoAlt": "حروف ناسا الحمراء على الجانب الأبيض لمركبة أوريون أمام خلفية سوداء.",
+          "photoCaption": "صورة أرشيفية من 7 أبريل 2026. كاميرا مثبتة على لوح شمسي تصوّر أوريون خلال مهمة أرتميس 2 التابعة لناسا."
+        },
+        "zh-CN": {
+          "title": "美国航天局在马里兰州评估志愿团队对猎户座飞船的无线电跟踪成果",
+          "summary": "今年4月，在“阿耳忒弥斯二号”绕月飞行期间，入选的34个团队中有18个成功跟踪到飞船。美国航天局于12月4日公布了对观测数据的分析。",
+          "body": "美国航天局位于马里兰州格林贝尔特的戈达德中心将志愿者的观测数据与猎户座飞船的参考轨迹进行比对。12个团队达到了该局对持续跟踪的要求，即各团队至少有80%的数据与参考轨迹一致。整个项目共取得超过500小时被判定为准确的测量数据。\n\n参与者在地面接收猎户座飞船发出的信号。深空探索协会在4月发布的报告中记录了多个信号接收良好的时段，其间也遇到了技术困难。美国航天局正在研究，未来执行月球任务时能否用此类观测补充现有跟踪网络。",
+          "photoAlt": "漆黑的背景前，猎户座飞船的白色外壳上印有红色的NASA字样。",
+          "photoCaption": "资料照片，摄于2026年4月7日。在美国航天局“阿耳忒弥斯二号”任务期间，安装在太阳能电池板上的相机拍下了猎户座飞船。"
+        },
+        "ru": {
+          "title": "В центре NASA в Мэриленде оценили результаты радионаблюдений добровольцев за «Орионом»",
+          "summary": "В апреле во время полёта «Артемиды-2» вокруг Луны 18 из 34 отобранных групп смогли отследить корабль. NASA опубликовало анализ измерений 4 декабря.",
+          "body": "В Центре Годдарда в Гринбелте, штат Мэриленд, специалисты NASA сопоставили наблюдения добровольцев с опорной траекторией «Ориона». Двенадцать групп выполнили критерий устойчивого слежения, установленный американским агентством: не менее 80 % данных каждой группы соответствовали этой траектории. В общей сложности кампания дала более 500 часов измерений, признанных точными.\n\nУчастники принимали на Земле радиосигнал «Ориона». В своём апрельском отчёте Общество исследования дальнего космоса описало несколько периодов хорошего приёма, между которыми возникали технические трудности. NASA изучает возможность дополнить свои сети такими наблюдениями во время будущих лунных миссий.",
+          "photoAlt": "На белом борту «Ориона» видны красные буквы NASA на фоне черноты космоса.",
+          "photoCaption": "Архивный снимок от 7 апреля 2026 года. Камера на солнечной панели сфотографировала «Орион» во время миссии NASA «Артемида-2»."
+        },
+        "ko": {
+          "title": "미 항공우주국, 메릴랜드에서 자원 관측팀의 오리온 전파 추적 결과 분석",
+          "summary": "선정된 34개 팀 가운데 18개 팀이 지난 4월 달 주위를 비행한 아르테미스 2호 우주선을 추적하는 데 성공했다. 미 항공우주국(NASA)은 12월 4일 관측 자료 분석 결과를 발표했다.",
+          "body": "메릴랜드주 그린벨트의 NASA 고다드 센터는 자원 관측팀의 측정값을 오리온 우주선의 기준 궤적과 대조했다. 12개 팀은 각 팀 자료의 80% 이상이 해당 궤적과 일치해 NASA가 정한 지속 추적 기준을 충족했다. 전체 관측에서 정확하다고 판정된 측정 자료는 500시간을 넘었다.\n\n참가자들은 지상에서 오리온이 송출하는 신호를 수신했다. 심우주탐사협회는 자체 4월 보고서에 여러 차례 신호가 잘 잡혔지만 중간에 기술적 어려움도 겪었다고 기록했다. NASA는 향후 달 탐사 임무에서 이런 관측을 기존 추적망을 보완하는 데 쓸 수 있을지 검토하고 있다.",
+          "photoAlt": "검은 배경을 뒤로 오리온의 흰 동체에 붉은 NASA 글자가 보인다.",
+          "photoCaption": "2026년 4월 7일 자료사진. NASA 아르테미스 2호 임무 중 태양 전지판에 장착한 카메라로 촬영한 오리온."
+        }
+      },
+      "verified": true
+    },
+    {
+      "eventKey": "tonga-nukualofa-japon-accord-digue-decembre-2026",
+      "category": "International",
+      "title": "Aux Tonga, le Japon finance la remise en état de la digue de Nuku’alofa",
+      "summary": "Le Japon accordera jusqu’à 4,243 milliards de yens pour renforcer la protection du littoral de la capitale des Tonga. Le premier ministre tongien et le ministre japonais des Affaires étrangères ont signé l’accord le 5 décembre.",
+      "body": "À Nuku’alofa, le premier ministre des Tonga, Lord Fakafanua, et le ministre japonais des Affaires étrangères, Toshimitsu Motegi, ont signé les documents qui encadrent le financement de la digue. Selon le ministère japonais, le tsunami de janvier 2022 avait fortement endommagé l’ouvrage en maçonnerie qui protège cette partie de la capitale.\n\nLe projet vise à rétablir la protection contre les tsunamis et les surcotes de tempête sur le littoral nord. Le média local Matangi Tonga situe le front de mer du palais royal dans le secteur concerné. Le montant annoncé est le plafond de la subvention japonaise.",
+      "sources": [
+        {
+          "name": "Ministère japonais des Affaires étrangères, accord sur la digue",
+          "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04574.html",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Matangi Tonga",
+          "url": "https://matangitonga.to/2026/12/05/japans-foreign-minister-signs-top65-million-grant-nukualofa-seawall-project-during",
+          "publishedAt": "2026-12-05T20:47:00+13:00"
+        },
+        {
+          "name": "Ministry of Foreign Affairs of Japan, visite aux Tonga",
+          "url": "https://www.mofa.go.jp/a_o/ocn/to/pageite_000001_01976.html",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Lord Fakafanua",
+        "context": "Nuku’alofa",
+        "capturedOn": "2026-12-05",
+        "download": "media/signature-tonga.webp",
+        "sourceUrl": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04574.html",
+        "credit": "Ministry of Foreign Affairs of Japan, 2026-12-05 (WebP)",
+        "license": "Public Data License 1.0",
+        "licenseUrl": "https://www.mofa.go.jp/about/legalmatters.html",
+        "alt": "Lord Fakafanua et Toshimitsu Motegi signent des documents côte à côte, à Nuku’alofa.",
+        "caption": "À Nuku’alofa, le 5 décembre 2026, Lord Fakafanua, à gauche, et Toshimitsu Motegi signent l’accord de financement de la digue."
+      },
+      "translations": {
+        "en": {
+          "title": "Japan to fund repairs to the seawall in Tonga’s capital, Nukuʻalofa",
+          "summary": "Japan will provide up to 4.243 billion yen to strengthen coastal protection in Tonga’s capital. The Tongan prime minister and Japan’s foreign minister signed the agreement on December 5.",
+          "body": "In Nukuʻalofa, Tongan Prime Minister Lord Fakafanua and Japanese Foreign Minister Toshimitsu Motegi signed the documents setting out the funding for the seawall. According to Japan’s foreign ministry, the January 2022 tsunami severely damaged the masonry structure protecting this part of the capital.\n\nThe project aims to restore protection against tsunamis and storm surges on the northern shore. Local outlet Matangi Tonga reports that the area includes the seafront by the Royal Palace. The announced sum is the upper limit of the Japanese grant.",
+          "photoAlt": "Lord Fakafanua and Toshimitsu Motegi sign documents side by side in Nukuʻalofa.",
+          "photoCaption": "In Nukuʻalofa on December 5, 2026, Lord Fakafanua, left, and Toshimitsu Motegi sign the seawall funding agreement."
+        },
+        "es": {
+          "title": "Japón financiará la reparación del dique costero de Nukualofa, capital de Tonga",
+          "summary": "Japón aportará hasta 4.243 millones de yenes para reforzar la protección del litoral de la capital tongana. El primer ministro de Tonga y el ministro de Exteriores japonés firmaron el acuerdo el 5 de diciembre.",
+          "body": "En Nukualofa, el primer ministro de Tonga, lord Fakafanua, y el ministro japonés de Asuntos Exteriores, Toshimitsu Motegi, firmaron los documentos que establecen la financiación del dique. Según el ministerio japonés, el tsunami de enero de 2022 causó graves daños a la estructura de mampostería que protege esta parte de la capital.\n\nEl proyecto busca restablecer la protección frente a tsunamis y marejadas ciclónicas en la costa norte. Según el medio local Matangi Tonga, el tramo afectado incluye el frente marítimo del Palacio Real. El importe anunciado es el límite máximo de la subvención japonesa.",
+          "photoAlt": "Lord Fakafanua y Toshimitsu Motegi firman documentos sentados uno junto al otro en Nukualofa.",
+          "photoCaption": "En Nukualofa, el 5 de diciembre de 2026, lord Fakafanua, a la izquierda, y Toshimitsu Motegi firman el acuerdo de financiación del dique."
+        },
+        "ar": {
+          "title": "اليابان تموّل ترميم الحاجز البحري في نوكوالوفا عاصمة تونغا",
+          "summary": "ستقدم اليابان ما يصل إلى 4.243 مليارات ين لتعزيز حماية ساحل عاصمة تونغا. ووقّع رئيس وزراء تونغا ووزير الخارجية الياباني الاتفاق في 5 ديسمبر.",
+          "body": "في نوكوالوفا، وقّع رئيس وزراء تونغا اللورد فاكافانوا ووزير الخارجية الياباني توشيميتسو موتيغي الوثائق التي تنظم تمويل الحاجز البحري. وبحسب الوزارة اليابانية، ألحق تسونامي يناير 2022 أضراراً جسيمة بالحاجز الحجري الذي يحمي هذا الجزء من العاصمة.\n\nيهدف المشروع إلى إعادة تأمين الساحل الشمالي من أمواج تسونامي وارتفاع مياه البحر المصاحب للعواصف. وذكرت وسيلة الإعلام المحلية ماتانغي تونغا أن المنطقة المعنية تشمل الواجهة البحرية للقصر الملكي. ويمثل المبلغ المعلن الحد الأقصى للمنحة اليابانية.",
+          "photoAlt": "اللورد فاكافانوا وتوشيميتسو موتيغي يوقعان الوثائق جنباً إلى جنب في نوكوالوفا.",
+          "photoCaption": "في نوكوالوفا يوم 5 ديسمبر 2026، يوقّع اللورد فاكافانوا، إلى اليسار، وتوشيميتسو موتيغي اتفاق تمويل الحاجز البحري."
+        },
+        "zh-CN": {
+          "title": "日本将资助修复汤加首都努库阿洛法的海堤",
+          "summary": "日本将提供最高42.43亿日元的赠款，加强汤加首都的海岸防护。汤加首相与日本外相于12月5日签署了协议。",
+          "body": "汤加首相法卡法努阿勋爵与日本外相茂木敏充在努库阿洛法签署了海堤项目的资助文件。据日本外务省介绍，2022年1月的海啸严重损坏了保护首都这一地段的石砌海堤。\n\n该项目旨在恢复北部海岸抵御海啸和风暴潮的能力。据当地媒体《马唐吉汤加》报道，项目涉及的岸段包括王宫前的海滨。公布的金额是日本赠款的上限。",
+          "photoAlt": "法卡法努阿勋爵与茂木敏充在努库阿洛法并排而坐，签署文件。",
+          "photoCaption": "2026年12月5日，在努库阿洛法，法卡法努阿勋爵（左）与茂木敏充签署海堤项目资助协议。"
+        },
+        "ru": {
+          "title": "Япония профинансирует восстановление береговой дамбы в столице Тонги Нукуалофе",
+          "summary": "Япония выделит до 4,243 млрд иен на укрепление береговой защиты столицы Тонги. Премьер-министр островного королевства и глава МИД Японии подписали соглашение 5 декабря.",
+          "body": "В Нукуалофе премьер-министр Тонги лорд Факафануа и министр иностранных дел Японии Тосимицу Мотэги подписали документы о финансировании береговой дамбы. По сведениям японского министерства, цунами в январе 2022 года серьёзно повредило каменное сооружение, которое защищает эту часть столицы.\n\nЦель проекта — восстановить защиту северного побережья от цунами и штормовых нагонов. Как сообщает местное издание Matangi Tonga, в этот участок входит набережная у королевского дворца. Объявленная сумма представляет собой верхний предел японского гранта.",
+          "photoAlt": "Лорд Факафануа и Тосимицу Мотэги сидят рядом и подписывают документы в Нукуалофе.",
+          "photoCaption": "Нукуалофа, 5 декабря 2026 года. Лорд Факафануа (слева) и Тосимицу Мотэги подписывают соглашение о финансировании береговой дамбы."
+        },
+        "ko": {
+          "title": "일본, 통가 수도 누쿠알로파의 방조제 복구 지원",
+          "summary": "일본이 통가 수도의 해안 방재 시설을 강화하기 위해 최대 42억 4,300만 엔을 무상 지원한다. 통가 총리와 일본 외무상은 12월 5일 협정에 서명했다.",
+          "body": "통가의 파카파누아 총리와 모테기 도시미쓰 일본 외무상은 누쿠알로파에서 방조제 사업의 자금 지원을 정하는 문서에 서명했다. 일본 외무성에 따르면 2022년 1월 발생한 쓰나미로 수도의 이 구간을 보호하는 석조 방조제가 크게 파손됐다.\n\n이 사업은 북쪽 해안에서 쓰나미와 폭풍해일에 대비한 방재 기능을 회복하는 것이 목적이다. 현지 매체 마탕기 통가는 왕궁 앞 해안도 사업 대상 구역에 포함된다고 보도했다. 발표된 금액은 일본 무상원조의 상한액이다.",
+          "photoAlt": "누쿠알로파에서 파카파누아 총리와 모테기 도시미쓰 외무상이 나란히 앉아 문서에 서명하고 있다.",
+          "photoCaption": "2026년 12월 5일 누쿠알로파에서 파카파누아 총리(왼쪽)와 모테기 도시미쓰 외무상이 방조제 사업 자금 지원 협정에 서명하고 있다."
+        }
+      },
+      "verified": true
+    }
+  ]
+}
