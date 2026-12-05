@@ -1,0 +1,31 @@
+# Édition du 5 décembre 2026 à 18 h UTC
+
+Un article livré à 13 h 02 à Toronto. Le registre public confirme le rang 1 à 18:02:17.673 UTC, reçu `wire:2026-12-05T18:1`. États-Unis 1, Californie 1, tous les autres États 0. Canada 0, autres pays 0. Aucun lien transfrontalier à décompter. Le sujet figure à la une et au RSS. Le titre, le résumé, les deux paragraphes, la légende, le crédit et le texte alternatif ont été retrouvés sur chacune des sept pages linguistiques. La photo servie correspond à la photo examinée. [Article](https://byrvox.today/article/californie-manhattan-beach-seisme-magnitude-decembre-cinq-2026) · [Une](https://byrvox.today/) · [Édition](https://byrvox.today/newswire?hour=2026-12-05T18) · [Registre](https://byrvox.today/api/newswire)
+
+## Historique avant sélection
+
+Les 24 manifestes du 4 décembre à 18 h au 5 décembre à 17 h UTC comprenaient 53 rangs. Le registre consulté remontait au 4 décembre à 22:10:35.644 UTC (45 reçus). Le rapprochement des manifestes et des bilans de livraison antérieurs complète cette fenêtre. Après exclusion du rang de San Francisco déjà traité, 52 événements livrés se répartissent entre les États-Unis (27), le Canada (8) et les autres pays (17). La Floride comptait deux sujets propres, la Californie et le Delaware trois chacun, New York quatre et le Texas cinq, outre le sujet commun au Texas et au Nouveau-Mexique. [Flux RSS](https://byrvox.today/rss.xml)
+
+## Vérification et choix de l’image
+
+Le relevé du réseau sismique et CBS Los Angeles concordent sur la secousse du 5 décembre, son heure, sa magnitude et sa localisation. Les mesures proviennent du même réseau. Le reportage du Los Angeles Times documente séparément la séquence antérieure. L’article distingue la nouvelle secousse de la réplique identifiée jeudi. [Caltech](https://scedc.caltech.edu/recent/Quakes/ci41585784.html) · [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/manhattan-beach-earthquake-december-5/) · [Los Angeles Times](https://www.latimes.com/california/story/2026-12-03/3-7-magnitude-earthquake-strikes-manhattan-beach)
+
+La recherche d’un cliché de samedi a notamment fait ressortir une photographie de dégâts du 28 novembre. Trois images du lieu ont été ouvertes. Le cliché retenu montre la jetée et la côte par temps clair. La page source et les métadonnées originales le datent du 12 mai 2022 malgré la date différente dans le nom du fichier. L’autre vue datée, mise en avant en 2024, a été prise en janvier 2014. La troisième vue ne comporte pas de date attestée. [Cliché de Fastily et licence](https://commons.wikimedia.org/wiki/File:Manhattan_Beach_Pier_1_2022-06-06.jpeg)
+
+## Veille, pistes écartées et limites
+
+Les contrôles complets ont abouti pour le sujet californien. Les recherches groupées et les résultats de repérage ci-dessous ne constituent pas une vérification locale exhaustive de chaque territoire.
+
+| Zone | Sources repérées et décision |
+| --- | --- |
+| Floride | Requêtes sur Miami–Dade, Broward, Fort Lauderdale, Naples–Collier, Lehigh Acres–Lee, Tallahassee et Orlando. Notes locales de Plantation Now, Davie Today et Fort Lauderdale Journal. Le point météo recoupait la chaleur déjà couverte. Les résultats du centre Kennedy décrivaient des missions futures. |
+| Californie | Los Angeles, San Francisco et sa baie, Sacramento et San Diego. La secousse matinale du comté de Los Angeles disposait d’un relevé et de reportages locaux. Le calendrier sportif du San Francisco Chronicle portait sur des événements à venir. |
+| Texas | Houston, Dallas–Fort Worth, Austin et San Antonio. Houston Chronicle et Texas Tribune. Le vote anticipé dans les scrutins locaux faisait l’objet d’un article daté du 2 décembre. Aucun résultat nouveau vérifié pour le créneau. |
+| New York et Massachusetts | État et ville de New York, Nassau, Suffolk, Long Island et Boston. Right Now LI, Daily Voice et synthèse hebdomadaire de Babylon. Les informations repérées ne permettaient pas d’isoler et de recouper un fait nouveau avec une photo appropriée. |
+| Delaware | Wilmington, Dover et comtés de Kent, New Castle et Sussex. Vérification des résultats du DNREC et du service d’information de l’État. L’appel à projets sur le bassin de Chesapeake a déjà été traité. |
+| Canada | Recherche sur le Québec, l’Ontario, les Prairies, la Colombie-Britannique et les provinces atlantiques. Québec 511 et Mobilité Montréal décrivaient des travaux planifiés. À Tremblant, l’organisateur signalait l’annulation des courses et les calendriers affichaient encore les créneaux. Aucun résultat sportif à publier. Les reprises de l’enquête sur le cannabis québécois en France provenaient du même bureau d’enquête. |
+| Caraïbes | Veille incluant Kingston, Haïti, Martinique, Guadeloupe, Cuba, Porto Rico, République dominicaine, Bahamas, Barbade et Trinité-et-Tobago. Le Nouvelliste et Haïti-Tempo ont rendu compte du mandat du comité de normalisation du football haïtien. Le communiqué original du 4 décembre n’a pas été retrouvé. À Kingston, les titres de la Jamaica Gleaner restaient à recouper. |
+| Afrique et Asie | Repérage sur l’Afrique du Nord, de l’Ouest, du Centre, de l’Est et australe, dont les sommaires d’AfrikaKompas, du 225 et d’AFREEQUE. Recherche asiatique incluant Japon, Chine, Kazakhstan, Asie du Sud et du Sud-Est et Moyen-Orient. Les résultats groupés n’ont pas permis de constituer un dossier vérifié et illustré. |
+| Europe, Amérique latine et Océanie | Recherches en français, portugais, espagnol et anglais. Les résultats de Paris et du Portugal mêlaient annonces antérieures et sommaires. Repérage du bulletin uruguayen d’En Perspectiva et des journaux de RNZ, avec recherche sur l’Australie, la Nouvelle-Zélande et le Pacifique insulaire. Aucune seconde confirmation et photographie qualifiée pour une piste supplémentaire. |
+
+L’édition reste en dessous de la répartition visée pour sept nouvelles. Le prochain passage pourra reprendre la recherche du communiqué de la fédération haïtienne, les dossiers locaux floridiens et les développements canadiens appuyés par des sources de terrain.
