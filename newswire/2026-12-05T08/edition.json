@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-05T08",
+  "articles": [
+    {
+      "title": "En Californie, la forêt nationale de San Bernardino prend le nom de John Wayne",
+      "summary": "Un décret signé le 4 décembre donne le nom de l’acteur à la forêt située à l’est de Los Angeles. Il charge aussi le ministère de l’Intérieur de renommer Santiago Peak.",
+      "body": "La forêt nationale de San Bernardino, dans le sud de la Californie, s’appelle désormais « John Wayne National Forest » aux termes d’un décret signé vendredi par Donald Trump. D’après le Los Angeles Times, le président américain a annoncé la mesure à Simi Valley, lors d’un forum organisé à la bibliothèque présidentielle Ronald-Reagan.\n\nLe décret publié par la Maison-Blanche vise un second lieu. Il demande au secrétaire à l’Intérieur de donner le nom de « John Wayne Peak » à Santiago Peak, point culminant du comté d’Orange. Le texte distingue ainsi le changement de nom de la forêt, qu’il prononce directement, de la démarche que doit accomplir le ministère pour le sommet.",
+      "category": "États-Unis",
+      "eventKey": "californie-decret-foret-san-bernardino-john-wayne-decembre-2026",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Maison-Blanche",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/8c4479c95543b32f3268c86968526cca",
+          "publishedAt": "2026-12-05T01:15:49Z"
+        },
+        {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "subject": "Santiago Peak",
+        "context": "Californie",
+        "capturedOn": "2021-11-21",
+        "download": "media/santiago.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Center_of_Santiago_Peak.jpg",
+        "credit": "Bluesnote / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "caption": "Archive du 21 novembre 2021. Les antennes au sommet de Santiago Peak, en Californie, cinq ans avant le décret.",
+        "alt": "Des pylônes et des antennes se dressent sur Santiago Peak en Californie."
+      },
+      "translations": {
+        "en": {
+          "title": "California’s San Bernardino National Forest takes John Wayne’s name",
+          "summary": "A December 4 executive order gives the actor’s name to the forest east of Los Angeles. It also directs the Interior Department to rename Santiago Peak.",
+          "body": "Under an executive order signed Friday by Donald Trump, the San Bernardino National Forest in Southern California is now named John Wayne National Forest. The Los Angeles Times reported that the US president announced the move at a forum at the Ronald Reagan Presidential Library in Simi Valley.\n\nThe order published by the White House covers a second location. It instructs the interior secretary to rename Santiago Peak, the highest point in Orange County, John Wayne Peak. The order directly renames the forest while assigning the department the task of renaming the summit.",
+          "photoAlt": "Towers and antennas stand atop Santiago Peak in California.",
+          "photoCaption": "Archive photograph from November 21, 2021. Antennas on California’s Santiago Peak five years before the order."
+        },
+        "es": {
+          "title": "El bosque nacional de San Bernardino, en California, pasa a llamarse John Wayne",
+          "summary": "Un decreto firmado el 4 de diciembre da el nombre del actor al bosque situado al este de Los Ángeles. También encarga al Departamento del Interior cambiar el nombre de Santiago Peak.",
+          "body": "El bosque nacional de San Bernardino, en el sur de California, se llama ahora John Wayne National Forest en virtud de un decreto firmado el viernes por Donald Trump. Según Los Angeles Times, el presidente estadounidense anunció la medida durante un foro en la Biblioteca Presidencial Ronald Reagan, en Simi Valley.\n\nEl decreto publicado por la Casa Blanca abarca otro lugar. Encomienda al secretario del Interior dar el nombre de John Wayne Peak a Santiago Peak, el punto más alto del condado de Orange. El texto cambia directamente el nombre del bosque y deja en manos del departamento el trámite relativo a la cumbre.",
+          "photoAlt": "Torres y antenas en la cima de Santiago Peak, en California.",
+          "photoCaption": "Archivo del 21 de noviembre de 2021. Antenas en Santiago Peak, California, cinco años antes del decreto."
+        },
+        "ar": {
+          "title": "غابة سان برناردينو الوطنية في كاليفورنيا تحمل اسم جون واين",
+          "summary": "أطلق أمر تنفيذي وُقّع في 4 ديسمبر اسم الممثل على الغابة الواقعة شرق لوس أنجلوس، وكلّف وزارة الداخلية أيضاً بتغيير اسم قمة سانتياغو.",
+          "body": "أصبح اسم غابة سان برناردينو الوطنية في جنوب كاليفورنيا «غابة جون واين الوطنية» بموجب أمر تنفيذي وقّعه دونالد ترامب يوم الجمعة. وذكرت لوس أنجلوس تايمز أن الرئيس الأميركي أعلن القرار في منتدى بمكتبة رونالد ريغان الرئاسية في سيمي فالي.\n\nويتناول الأمر الذي نشره البيت الأبيض موقعاً ثانياً، إذ يطلب من وزير الداخلية إطلاق اسم «قمة جون واين» على قمة سانتياغو، أعلى نقطة في مقاطعة أورنج. وهكذا غيّر الأمر اسم الغابة مباشرة وأسند إلى الوزارة مهمة تغيير اسم القمة.",
+          "photoAlt": "أبراج وهوائيات على قمة سانتياغو في كاليفورنيا.",
+          "photoCaption": "صورة أرشيفية من 21 نوفمبر 2021 للهوائيات على قمة سانتياغو في كاليفورنيا قبل خمس سنوات من صدور الأمر."
+        },
+        "zh-CN": {
+          "title": "加利福尼亚州圣贝纳迪诺国家森林更名为约翰·韦恩国家森林",
+          "summary": "12月4日签署的一项行政令以这位演员的名字为洛杉矶以东的森林命名，并指示内政部为圣地亚哥峰更名。",
+          "body": "根据唐纳德·特朗普周五签署的行政令，位于南加州的圣贝纳迪诺国家森林现更名为约翰·韦恩国家森林。据《洛杉矶时报》报道，美国总统在西米谷罗纳德·里根总统图书馆举行的一场论坛上宣布了这一决定。\n\n白宫发布的行政令还涉及另一处地标。行政令指示内政部长将奥兰治县最高点圣地亚哥峰改名为约翰·韦恩峰。森林的名称由行政令直接更改，山峰更名则交由内政部办理。",
+          "photoAlt": "加利福尼亚州圣地亚哥峰顶的铁塔和天线。",
+          "photoCaption": "资料照片摄于2021年11月21日，距行政令签署约五年。图为加利福尼亚州圣地亚哥峰顶的天线。"
+        },
+        "ru": {
+          "title": "Национальный лес Сан-Бернардино в Калифорнии получил имя Джона Уэйна",
+          "summary": "Указ от 4 декабря присваивает имя актёра лесу к востоку от Лос-Анджелеса и поручает Министерству внутренних дел переименовать гору Сантьяго-Пик.",
+          "body": "Согласно указу, подписанному Дональдом Трампом в пятницу, национальный лес Сан-Бернардино на юге Калифорнии теперь носит имя Джона Уэйна. По данным Los Angeles Times, президент США объявил об этом на форуме в Президентской библиотеке Рональда Рейгана в Сими-Валли.\n\nОпубликованный Белым домом указ касается и другого объекта. Министру внутренних дел поручено присвоить имя Джона Уэйна горе Сантьяго-Пик, высшей точке округа Ориндж. Таким образом, лес переименован самим указом, а смену названия горы предстоит провести министерству.",
+          "photoAlt": "Башни и антенны на вершине Сантьяго-Пик в Калифорнии.",
+          "photoCaption": "Архивное фото от 21 ноября 2021 года. Антенны на вершине Сантьяго-Пик в Калифорнии за пять лет до указа."
+        },
+        "ko": {
+          "title": "미국 캘리포니아 샌버너디노 국유림, 존 웨인 국유림으로 개명",
+          "summary": "12월 4일 서명된 행정명령은 로스앤젤레스 동쪽 국유림에 배우 존 웨인의 이름을 붙였다. 내무부에는 산티아고봉의 이름도 바꾸도록 지시했다.",
+          "body": "도널드 트럼프 미국 대통령이 금요일 서명한 행정명령에 따라 남부 캘리포니아의 샌버너디노 국유림 명칭이 존 웨인 국유림으로 바뀌었다. 로스앤젤레스 타임스에 따르면 트럼프 대통령은 시미밸리의 로널드 레이건 대통령 도서관에서 열린 포럼에서 이를 발표했다.\n\n백악관이 공개한 행정명령에는 또 다른 지명도 담겼다. 오렌지 카운티 최고 지점인 산티아고봉을 존 웨인봉으로 바꾸도록 내무장관에게 지시했다. 국유림 명칭은 행정명령으로 직접 변경됐고 산봉우리의 개명 절차는 내무부가 맡는다.",
+          "photoAlt": "캘리포니아 산티아고봉 정상에 서 있는 철탑과 안테나.",
+          "photoCaption": "2021년 11월 21일 자료 사진. 행정명령 서명 약 5년 전 캘리포니아 산티아고봉 정상의 안테나."
+        }
+      }
+    },
+    {
+      "title": "En Nouvelle-Zélande, un comité divisé propose d’autoriser la mine d’or de Bendigo-Ophir",
+      "summary": "Cinq des sept experts se sont prononcés en faveur du projet dans les monts Dunstan. Deux membres jugent les données insuffisantes pour évaluer le risque pour les eaux souterraines.",
+      "body": "Le comité chargé d’examiner la mine de Bendigo-Ophir a publié le 4 décembre un projet de décision favorable sous conditions. Dans les monts Dunstan, dans le district de Central Otago sur l’île du Sud, le promoteur veut exploiter quatre gisements à ciel ouvert et creuser aussi sous terre sur l’un des sites.\n\nSelon le média local The Wānaka App, deux experts sur sept auraient refusé l’autorisation, faute de données suffisantes sur les risques pour les nappes d’Ardgour et de Bendigo. Le conseil du district va examiner les conditions proposées. Il précise que la décision finale est attendue en janvier 2027 et qu’elle relève du comité.",
+      "category": "Nouvelle-Zélande",
+      "eventKey": "nouvelle-zelande-bendigo-ophir-projet-decision-mine-or-decembre-2026",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Comité d’experts",
+          "url": "https://www.fasttrack.govt.nz/projects/bendigoophir-gold-project/draft-decision-and-conditions",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "The Wānaka App",
+          "url": "https://wanakaapp.nz/NewsStory/internal-link/6b122ea46d820e002d712599",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "name": "Conseil du district de Central Otago",
+          "url": "https://www.codc.govt.nz/your-council/news?item=id:30f9iw15p1cxby7umddx",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "photo": {
+        "subject": "monts Dunstan",
+        "context": "Central Otago",
+        "capturedOn": "2017-02-12",
+        "download": "media/dunstan.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Dunstan_-_Dunstan_Arm_(panorama).jpg",
+        "credit": "Ulrich Lange / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "caption": "Archive du 12 février 2017. Les monts Dunstan vus depuis le lac du même nom, dans le district de Central Otago. Vue régionale.",
+        "alt": "Le lac Dunstan au premier plan et les monts Dunstan à l’arrière-plan dans le district de Central Otago."
+      },
+      "translations": {
+        "en": {
+          "title": "Divided panel proposes approval for New Zealand’s Bendigo-Ophir gold mine",
+          "summary": "Five of seven experts backed the project in the Dunstan Mountains. Two found the evidence insufficient to assess the risk to groundwater.",
+          "body": "On December 4 the panel reviewing the Bendigo-Ophir mine released a draft decision recommending approval with conditions. In the Dunstan Mountains of Central Otago on the South Island, the developer wants to mine four deposits by open pit and also work underground at one site.\n\nAccording to local outlet The Wānaka App, two of the seven experts would have refused approval because they found too little evidence to assess risks to the Ardgour and Bendigo aquifers. The district council will review the proposed conditions. It says the panel is responsible for the final decision, expected in January 2027.",
+          "photoAlt": "Lake Dunstan in the foreground and the Dunstan Mountains beyond it in Central Otago.",
+          "photoCaption": "Archive photograph from February 12, 2017. A regional view of the Dunstan Mountains from Lake Dunstan in Central Otago."
+        },
+        "es": {
+          "title": "Un comité dividido propone autorizar la mina de oro de Bendigo-Ophir en Nueva Zelanda",
+          "summary": "Cinco de los siete expertos respaldaron el proyecto en los montes Dunstan. Dos consideraron insuficientes los datos para evaluar el riesgo para las aguas subterráneas.",
+          "body": "El comité encargado de examinar la mina de Bendigo-Ophir publicó el 4 de diciembre un proyecto de decisión favorable con condiciones. En los montes Dunstan, en el distrito de Central Otago de la Isla Sur, el promotor quiere explotar cuatro yacimientos a cielo abierto y realizar además trabajos subterráneos en uno de ellos.\n\nSegún el medio local The Wānaka App, dos de los siete expertos habrían denegado la autorización por falta de datos para evaluar los riesgos para los acuíferos de Ardgour y Bendigo. El consejo del distrito estudiará las condiciones propuestas. Precisa que la decisión definitiva corresponde al comité y se espera para enero de 2027.",
+          "photoAlt": "El lago Dunstan en primer plano y los montes Dunstan al fondo, en Central Otago.",
+          "photoCaption": "Archivo del 12 de febrero de 2017. Vista regional de los montes Dunstan desde el lago del mismo nombre en Central Otago."
+        },
+        "ar": {
+          "title": "لجنة منقسمة تقترح الموافقة على منجم بنديغو–أوفير للذهب في نيوزيلندا",
+          "summary": "أيّد خمسة من سبعة خبراء المشروع في جبال دنستان. ورأى اثنان أن البيانات غير كافية لتقييم المخاطر على المياه الجوفية.",
+          "body": "نشرت اللجنة المكلفة بدراسة منجم بنديغو–أوفير يوم 4 ديسمبر مسودة قرار توصي بالموافقة بشروط. ويريد صاحب المشروع في جبال دنستان بمنطقة سنترال أوتاغو في الجزيرة الجنوبية استخراج الذهب من أربعة مكامن بحفر سطحية، والعمل أيضاً تحت الأرض في أحد المواقع.\n\nبحسب وسيلة الإعلام المحلية «ذا واناكا آب»، كان اثنان من الخبراء السبعة يفضلان رفض الترخيص لنقص الأدلة اللازمة لتقييم المخاطر على خزاني أردغور وبنديغو الجوفيين. وسيدرس مجلس المنطقة الشروط المقترحة. وأوضح أن القرار النهائي من اختصاص اللجنة وأن صدوره متوقع في يناير 2027.",
+          "photoAlt": "بحيرة دنستان في المقدمة وجبال دنستان خلفها في سنترال أوتاغو.",
+          "photoCaption": "صورة أرشيفية من 12 فبراير 2017. منظر عام لجبال دنستان من البحيرة التي تحمل الاسم نفسه في سنترال أوتاغو."
+        },
+        "zh-CN": {
+          "title": "新西兰专家组就本迪戈—奥菲尔金矿存在分歧，多数建议有条件批准",
+          "summary": "七名专家中有五人支持位于邓斯坦山脉的项目。另两人认为，现有证据不足以评估地下水面临的风险。",
+          "body": "12月4日，审查本迪戈—奥菲尔金矿的专家组公布决定草案，建议有条件批准该项目。矿址位于南岛中奥塔哥区的邓斯坦山脉。开发商计划露天开采四处矿床，并在其中一处兼用地下开采。\n\n据当地媒体The Wānaka App报道，七名专家中的两人主张不予批准，因为评估阿德古尔和本迪戈两处含水层所面临风险的证据不足。区议会将审查拟议条件，并表示最终决定由专家组作出，预计于2027年1月公布。",
+          "photoAlt": "近处是邓斯坦湖，远处是中奥塔哥区的邓斯坦山脉。",
+          "photoCaption": "资料照片摄于2017年2月12日。从中奥塔哥区的邓斯坦湖眺望同名山脉，展示这一带的地貌。"
+        },
+        "ru": {
+          "title": "В Новой Зеландии эксперты разошлись в оценке золотого рудника Бендиго-Офир",
+          "summary": "Пятеро из семи экспертов поддержали проект в горах Данстан. Двое сочли, что данных недостаточно для оценки риска для подземных вод.",
+          "body": "4 декабря комиссия по проекту Бендиго-Офир опубликовала проект решения с рекомендацией выдать разрешение при соблюдении ряда условий. В горах Данстан в округе Сентрал-Отаго на Южном острове разработчик хочет вести открытую добычу на четырёх месторождениях, а на одном из них также добывать золото под землёй.\n\nПо данным местного издания The Wānaka App, двое из семи экспертов высказались бы против разрешения из-за нехватки данных о рисках для водоносных горизонтов Ардгур и Бендиго. Совет округа изучит предложенные условия. По его сообщению, окончательное решение принимает комиссия, и ожидается оно в январе 2027 года.",
+          "photoAlt": "Озеро Данстан на переднем плане и горы Данстан вдали в округе Сентрал-Отаго.",
+          "photoCaption": "Архивный снимок от 12 февраля 2017 года. Вид на горы Данстан с одноимённого озера в округе Сентрал-Отаго."
+        },
+        "ko": {
+          "title": "뉴질랜드 전문가위원회, 의견 갈린 끝에 벤디고·오피르 금광 조건부 승인 제안",
+          "summary": "전문가 7명 중 5명이 던스턴산맥의 금광 사업을 지지했다. 2명은 지하수 위험을 평가할 자료가 부족하다고 판단했다.",
+          "body": "벤디고·오피르 금광을 심사하는 위원회가 12월 4일 조건부 승인을 권고하는 결정 초안을 공개했다. 사업자는 남섬 센트럴오타고 지역의 던스턴산맥에서 광상 네 곳을 노천 방식으로 개발하고 그중 한 곳에서는 지하 채굴도 할 계획이다.\n\n지역 매체 더 와나카 앱에 따르면 전문가 7명 중 2명은 아드거와 벤디고 대수층에 대한 위험을 평가할 자료가 부족해 허가를 거부해야 한다고 봤다. 지역 의회는 제안된 조건을 검토할 예정이다. 의회는 최종 결정권이 위원회에 있으며 결정은 2027년 1월로 예상된다고 밝혔다.",
+          "photoAlt": "센트럴오타고의 던스턴 호수 너머로 던스턴산맥이 보인다.",
+          "photoCaption": "2017년 2월 12일 자료 사진. 센트럴오타고의 던스턴 호수에서 같은 이름의 산맥을 바라본 지역 풍경."
+        }
+      }
+    }
+  ]
+}
