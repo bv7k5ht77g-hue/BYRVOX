@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-05T18",
+  "articles": [
+    {
+      "eventKey": "californie-manhattan-beach-seisme-magnitude-decembre-cinq-2026",
+      "title": "En Californie, un séisme de magnitude 3,3 enregistré au large de Manhattan Beach",
+      "category": "États-Unis",
+      "summary": "Les sismologues ont situé l’épicentre à neuf kilomètres à l’ouest-sud-ouest de Manhattan Beach. La secousse de samedi matin intervient une semaine après le séisme de magnitude 5,0 dans le même secteur.",
+      "body": "À 7 h 16, heure locale, samedi 5 décembre, les instruments du réseau sismique du sud de la Californie ont enregistré une secousse de magnitude 3,3 au large de Manhattan Beach, dans le comté de Los Angeles. Le relevé publié par Caltech situe son foyer à une dizaine de kilomètres de profondeur. Depuis la côte, où se trouve la jetée de Manhattan Beach, l’épicentre se situait en mer.\n\nCBS Los Angeles replace cette secousse dans une semaine d’activité sismique au large de la ville. Le samedi 28 novembre, la magnitude avait atteint 5,0 dans ce secteur. Jeudi 3 décembre, une secousse de magnitude 4,0 s’y était produite. Le Los Angeles Times a rapporté que les sismologues avaient identifié celle de jeudi comme une réplique du séisme du 28 novembre.",
+      "photo": {
+        "subject": "Manhattan Beach",
+        "context": "Californie",
+        "capturedOn": "2022-05-12",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/73/Manhattan_Beach_Pier_1_2022-06-06.jpeg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manhattan_Beach_Pier_1_2022-06-06.jpeg",
+        "alt": "À Manhattan Beach, en Californie, une vague déferle sur le sable devant la jetée.",
+        "caption": "Archive du 12 mai 2022. La jetée de Manhattan Beach et le rivage du Pacifique, en Californie. Photo de Fastily.",
+        "credit": "Fastily / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "verified": true,
+      "sources": [
+        {
+          "name": "Southern California Earthquake Data Center / Caltech",
+          "url": "https://scedc.caltech.edu/recent/Quakes/ci41585784.html",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/manhattan-beach-earthquake-december-5/",
+          "publishedAt": "2026-12-05T07:37:00-08:00"
+        },
+        {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-03/3-7-magnitude-earthquake-strikes-manhattan-beach",
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Magnitude 3.3 earthquake recorded off Manhattan Beach in California",
+          "summary": "Seismologists located the epicenter nine kilometers west-southwest of Manhattan Beach. Saturday morning’s tremor came a week after a magnitude 5.0 earthquake in the same area.",
+          "body": "At 7:16 a.m. local time on Saturday, December 5, the Southern California seismic network recorded a magnitude 3.3 earthquake off Manhattan Beach in Los Angeles County. Caltech’s event report put its depth at about ten kilometers. The epicenter lay out at sea from the coast where Manhattan Beach Pier stands.\n\nCBS Los Angeles placed the tremor in the context of a week of seismic activity offshore. A magnitude 5.0 earthquake struck the area on Saturday, November 28, followed by a magnitude 4.0 quake on Thursday, December 3. The Los Angeles Times reported that seismologists identified Thursday’s quake as an aftershock of the November 28 earthquake.",
+          "photoAlt": "A wave breaks on the sand in front of the pier at Manhattan Beach, California.",
+          "photoCaption": "Archive photo, May 12, 2022. Manhattan Beach Pier and the Pacific shoreline in California. Photo by Fastily."
+        },
+        "es": {
+          "title": "Registran un sismo de magnitud 3,3 frente a Manhattan Beach, California",
+          "summary": "Los sismólogos situaron el epicentro a nueve kilómetros al oeste-suroeste de Manhattan Beach. El temblor del sábado por la mañana ocurrió una semana después del sismo de magnitud 5,0 en la misma zona.",
+          "body": "A las 7:16 de la mañana, hora local, del sábado 5 de diciembre, la red sísmica del sur de California registró un sismo de magnitud 3,3 frente a Manhattan Beach, en el condado de Los Ángeles. El informe publicado por Caltech situó el foco a unos diez kilómetros de profundidad. El epicentro quedó mar adentro frente a la costa donde se alza el muelle de Manhattan Beach.\n\nCBS Los Angeles enmarcó el temblor en una semana de actividad sísmica frente a la ciudad. El sábado 28 de noviembre se registró un sismo de magnitud 5,0 en la zona y el jueves 3 de diciembre se produjo otro de magnitud 4,0. Según Los Angeles Times, los sismólogos identificaron el temblor del jueves como una réplica del terremoto del 28 de noviembre.",
+          "photoAlt": "Una ola rompe en la arena frente al muelle de Manhattan Beach, en California.",
+          "photoCaption": "Foto de archivo del 12 de mayo de 2022. Muelle de Manhattan Beach y costa del Pacífico en California. Foto de Fastily."
+        },
+        "ar": {
+          "title": "تسجيل زلزال بقوة 3.3 قبالة مانهاتن بيتش في كاليفورنيا",
+          "summary": "حدد علماء الزلازل المركز السطحي على بعد تسعة كيلومترات إلى الغرب والجنوب الغربي من مانهاتن بيتش. وجاءت هزة صباح السبت بعد أسبوع من زلزال بلغت قوته 5.0 في المنطقة نفسها.",
+          "body": "عند الساعة 7:16 من صباح السبت 5 ديسمبر بالتوقيت المحلي، سجلت شبكة رصد الزلازل في جنوب كاليفورنيا هزة بقوة 3.3 قبالة مانهاتن بيتش في مقاطعة لوس أنجلوس. وبحسب بيانات معهد كاليفورنيا للتقنية، وقعت بؤرة الهزة على عمق نحو عشرة كيلومترات. وكان مركزها السطحي في البحر قبالة الساحل الذي يقع عليه رصيف مانهاتن بيتش.\n\nووضعت شبكة «سي بي إس لوس أنجلوس» الهزة في سياق أسبوع من النشاط الزلزالي قبالة المدينة. فقد شهدت المنطقة زلزالاً بقوة 5.0 يوم السبت 28 نوفمبر، ثم هزة بقوة 4.0 يوم الخميس 3 ديسمبر. وذكرت صحيفة «لوس أنجلوس تايمز» أن علماء الزلازل صنّفوا هزة الخميس على أنها هزة ارتدادية لزلزال 28 نوفمبر.",
+          "photoAlt": "موجة تتكسر على الرمال أمام رصيف مانهاتن بيتش في كاليفورنيا.",
+          "photoCaption": "صورة أرشيفية التقطت في 12 مايو 2022 لرصيف مانهاتن بيتش وساحل المحيط الهادئ في كاليفورنيا. تصوير Fastily."
+        },
+        "zh-CN": {
+          "title": "美国加州曼哈顿比奇近海发生3.3级地震",
+          "summary": "地震学家测定，震中位于曼哈顿比奇西南偏西约9公里处。周六早上的这次地震距离同一海域发生5.0级地震已有一周。",
+          "body": "当地时间12月5日星期六早上7时16分，南加州地震监测网记录到洛杉矶县曼哈顿比奇近海发生3.3级地震。加州理工学院发布的记录显示，震源深度约为10公里。震中位于曼哈顿比奇栈桥所在海岸的外海。\n\n据哥伦比亚广播公司洛杉矶台报道，该市近海一周来多次发生地震。11月28日星期六，这片海域曾发生5.0级地震。12月3日星期四，当地又发生4.0级地震。《洛杉矶时报》报道，地震学家认定星期四的地震是11月28日地震的余震。",
+          "photoAlt": "在加利福尼亚州曼哈顿比奇，海浪拍打着栈桥前的沙滩。",
+          "photoCaption": "资料照片，摄于2022年5月12日。图为加利福尼亚州曼哈顿比奇栈桥与太平洋沿岸。摄影：Fastily。"
+        },
+        "ru": {
+          "title": "У побережья Манхэттен-Бич в Калифорнии зарегистрировано землетрясение магнитудой 3,3",
+          "summary": "По данным сейсмологов, эпицентр находился в девяти километрах к западу-юго-западу от Манхэттен-Бич. Утренний толчок в субботу произошёл через неделю после землетрясения магнитудой 5,0 в том же районе.",
+          "body": "В субботу, 5 декабря, в 7:16 по местному времени сейсмическая сеть Южной Калифорнии зарегистрировала землетрясение магнитудой 3,3 у побережья Манхэттен-Бич в округе Лос-Анджелес. По данным Калифорнийского технологического института, очаг залегал на глубине около десяти километров. Эпицентр находился в море напротив побережья, где стоит пирс Манхэттен-Бич.\n\nТелеканал CBS Los Angeles сообщил, что сейсмическая активность у побережья города наблюдается уже неделю. В субботу, 28 ноября, в этом районе произошло землетрясение магнитудой 5,0, а в четверг, 3 декабря, — магнитудой 4,0. По сообщению Los Angeles Times, сейсмологи определили, что подземный толчок в четверг был афтершоком землетрясения 28 ноября.",
+          "photoAlt": "Волна набегает на песчаный пляж у пирса Манхэттен-Бич в Калифорнии.",
+          "photoCaption": "Архивный снимок от 12 мая 2022 года. Пирс Манхэттен-Бич и тихоокеанское побережье Калифорнии. Фото Fastily."
+        },
+        "ko": {
+          "title": "캘리포니아 맨해튼비치 앞바다에서 규모 3.3 지진 관측",
+          "summary": "지진학자들이 파악한 진앙은 맨해튼비치에서 서남서쪽으로 9km 떨어진 곳이다. 토요일 아침의 이번 지진은 같은 해역에서 규모 5.0 지진이 발생한 지 일주일 만에 일어났다.",
+          "body": "현지 시간으로 12월 5일 토요일 오전 7시 16분, 남부 캘리포니아 지진 관측망이 로스앤젤레스 카운티 맨해튼비치 앞바다에서 규모 3.3의 지진을 기록했다. 캘리포니아공과대학이 발표한 관측 자료에 따르면 진원 깊이는 약 10km였다. 진앙은 맨해튼비치 부두가 있는 해안에서 바다 쪽에 위치했다.\n\nCBS 로스앤젤레스는 지난 일주일 동안 이 도시 앞바다에서 지진이 이어졌다고 보도했다. 11월 28일 토요일에는 같은 해역에서 규모 5.0의 지진이 일어났고, 12월 3일 목요일에는 규모 4.0의 지진이 발생했다. 로스앤젤레스 타임스에 따르면 지진학자들은 목요일 지진을 11월 28일 지진의 여진으로 분류했다.",
+          "photoAlt": "캘리포니아 맨해튼비치 부두 앞 모래사장에 파도가 부서지는 모습.",
+          "photoCaption": "2022년 5월 12일 촬영한 자료 사진. 캘리포니아 맨해튼비치 부두와 태평양 연안. 사진 Fastily."
+        }
+      }
+    }
+  ]
+}
