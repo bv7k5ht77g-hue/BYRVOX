@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-06T17",
+  "articles": [
+    {
+      "eventKey": "delaware-lewes-avis-petites-embarcations-baie-six-decembre-2026",
+      "title": "Au Delaware, un avis aux petites embarcations entre en vigueur dimanche soir dans la baie",
+      "category": "États-Unis",
+      "summary": "Dans la baie du Delaware, l’avis court de dimanche à 21 h à mardi à 1 h, heure locale. Au large, le service météo américain a relevé le niveau d’alerte.",
+      "body": "À Lewes, sur la rive sud de la baie du Delaware, les plaisanciers devront compter avec un renforcement du vent dans la nuit de dimanche à lundi. Selon le bulletin diffusé dimanche 6 décembre par le National Weather Service de Mount Holly, l’avis aux petites embarcations pour la baie s’applique du dimanche à 21 h au mardi 8 décembre à 1 h, heure locale.\n\nSur les eaux de l’Atlantique au large de la côte, le service météo a relevé sa veille au niveau d’alerte de coup de vent pour la nuit et la journée de lundi. Dans ses prévisions pour la péninsule de Delmarva, la chaîne locale WBOC prévoit de la pluie et un vent du sud qui forcira pendant la nuit.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "National Weather Service, Mount Holly — bulletin archivé",
+          "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=AFDPHI&e=202612061118",
+          "publishedAt": "2026-12-06T06:18:00-05:00"
+        },
+        {
+          "name": "WBOC",
+          "url": "https://www.wboc.com/weather/forecast-december-6th-2026/article_e52205a7-c855-4d4f-af85-fb3101d276e7.html",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "Lewes",
+        "context": "baie du Delaware",
+        "capturedOn": "2023-10-16",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Lewes_Beach_in_Delaware.jpg/1280px-Lewes_Beach_in_Delaware.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewes_Beach_in_Delaware.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "Harrison Keely / Wikimedia Commons",
+        "alt": "Plage de Lewes au bord de la baie du Delaware, avec des promeneurs près de l’eau.",
+        "caption": "Archive du 16 octobre 2023. La plage de Lewes sur la baie du Delaware. Photo de Harrison Keely."
+      },
+      "translations": {
+        "en": {
+          "title": "Small craft advisory takes effect Sunday evening on Delaware Bay",
+          "summary": "The bay advisory runs from 9 p.m. Sunday to 1 a.m. Tuesday, local time. Offshore, the US weather service has raised the alert level.",
+          "body": "In Lewes, on the southern shore of Delaware Bay, boaters can expect strengthening winds overnight Sunday into Monday. In its Sunday, December 6 bulletin, the National Weather Service in Mount Holly said the bay’s small craft advisory runs from 9 p.m. Sunday until 1 a.m. Tuesday, December 8, local time.\n\nFor Atlantic waters off the coast, the weather service upgraded its gale watch to a warning for Sunday night and Monday. Local broadcaster WBOC forecasts rain on the Delmarva Peninsula and strengthening southerly winds overnight.",
+          "photoAlt": "People walking near the water on Lewes Beach along Delaware Bay.",
+          "photoCaption": "Archive photo, October 16, 2023. Lewes Beach on Delaware Bay. Photo by Harrison Keely."
+        },
+        "es": {
+          "title": "Aviso para embarcaciones menores desde el domingo por la noche en la bahía de Delaware",
+          "summary": "El aviso en la bahía rige desde las 21:00 del domingo hasta la 1:00 del martes, hora local. Mar adentro, el servicio meteorológico estadounidense elevó el nivel de alerta.",
+          "body": "En Lewes, en la orilla sur de la bahía de Delaware, se espera que el viento arrecie durante la noche del domingo al lunes. Según el boletín del domingo 6 de diciembre del Servicio Meteorológico Nacional en Mount Holly, el aviso para embarcaciones menores en la bahía rige desde las 21:00 del domingo hasta la 1:00 del martes 8 de diciembre, hora local.\n\nPara las aguas del Atlántico frente a la costa, el servicio elevó la vigilancia a aviso de temporal para la noche del domingo y la jornada del lunes. La cadena local WBOC prevé lluvias en la península de Delmarva y un viento del sur cada vez más intenso durante la noche.",
+          "photoAlt": "Personas pasean junto al agua en la playa de Lewes, en la bahía de Delaware.",
+          "photoCaption": "Archivo del 16 de octubre de 2023. Playa de Lewes, en la bahía de Delaware. Fotografía de Harrison Keely."
+        },
+        "ar": {
+          "title": "تنبيه للقوارب الصغيرة في خليج ديلاوير بدءاً من مساء الأحد",
+          "summary": "يسري التنبيه في الخليج من التاسعة مساء الأحد حتى الواحدة من صباح الثلاثاء بالتوقيت المحلي. ورفعت هيئة الأرصاد الأميركية مستوى التحذير في عرض البحر.",
+          "body": "يُتوقع اشتداد الرياح ليل الأحد إلى الاثنين قبالة مدينة لويس على الساحل الجنوبي لخليج ديلاوير. وأوضحت هيئة الأرصاد الجوية الوطنية في ماونت هولي في نشرتها يوم الأحد 6 ديسمبر أن التنبيه للقوارب الصغيرة في الخليج يسري من التاسعة مساء الأحد حتى الواحدة من صباح الثلاثاء 8 ديسمبر بالتوقيت المحلي.\n\nوفي مياه الأطلسي قبالة الساحل، رفعت الهيئة مستوى التنبيه إلى تحذير من رياح عاصفة ليل الأحد ونهار الاثنين. وتتوقع قناة WBOC المحلية أمطاراً في شبه جزيرة دلمارفا ورياحاً جنوبية تشتد خلال الليل.",
+          "photoAlt": "متنزهون قرب المياه على شاطئ لويس في خليج ديلاوير.",
+          "photoCaption": "صورة أرشيفية من 16 أكتوبر 2023 لشاطئ لويس على خليج ديلاوير. تصوير هاريسون كيلي."
+        },
+        "zh-CN": {
+          "title": "特拉华湾小型船只注意通告周日晚生效",
+          "summary": "海湾内的通告从当地时间周日21时持续至周二凌晨1时。美国国家气象局已调高大西洋近海的警戒级别。",
+          "body": "在特拉华湾南岸的刘易斯，周日夜间至周一风力将增强。美国国家气象局芒特霍利办公室在12月6日星期日的公报中表示，湾内小型船只注意通告将从当地时间周日21时持续至12月8日星期二凌晨1时。\n\n对于沿岸以外的大西洋水域，气象局已将周日夜间和周一的大风预警升级为警报。当地电视台WBOC预计，德尔马瓦半岛将有降雨，夜间南风将逐渐增强。",
+          "photoAlt": "特拉华湾刘易斯海滩上，人们在水边散步。",
+          "photoCaption": "资料照片，摄于2023年10月16日。特拉华湾畔的刘易斯海滩。摄影：哈里森·基利。"
+        },
+        "ru": {
+          "title": "В заливе Делавэр с вечера воскресенья действует предупреждение для маломерных судов",
+          "summary": "Предупреждение для залива действует с 21 часа воскресенья до часа ночи вторника по местному времени. В открытом море метеослужба США повысила уровень опасности.",
+          "body": "У города Льюис на южном берегу залива Делавэр в ночь на понедельник ожидается усиление ветра. По данным бюллетеня Национальной метеорологической службы США в Маунт-Холли от воскресенья, 6 декабря, предупреждение для маломерных судов в заливе действует с 21 часа воскресенья до часа ночи вторника, 8 декабря, по местному времени.\n\nДля вод Атлантики у побережья служба повысила уровень оповещения до штормового предупреждения на ночь с воскресенья на понедельник и на понедельник днём. Местный телеканал WBOC прогнозирует дождь на полуострове Делмарва и усиление южного ветра ночью.",
+          "photoAlt": "Люди гуляют у воды на пляже Льюиса на берегу залива Делавэр.",
+          "photoCaption": "Архивный снимок от 16 октября 2023 года. Пляж Льюиса на берегу залива Делавэр. Фото Харрисона Кили."
+        },
+        "ko": {
+          "title": "델라웨어만, 일요일 밤부터 소형 선박 주의보",
+          "summary": "만 안쪽의 주의보는 현지 시간 일요일 오후 9시부터 화요일 오전 1시까지다. 미국 기상 당국은 앞바다의 경보 수준도 높였다.",
+          "body": "델라웨어만 남쪽 해안의 루이스에서는 일요일 밤부터 월요일 사이 바람이 강해질 전망이다. 미국 국립기상청 마운트홀리 사무소는 12월 6일 일요일 발표한 예보에서 만 안쪽의 소형 선박 주의보가 현지 시간 일요일 오후 9시부터 12월 8일 화요일 오전 1시까지 적용된다고 밝혔다.\n\n기상청은 해안 밖 대서양 해역에 대해서는 일요일 밤과 월요일의 강풍 예비경보를 경보로 격상했다. 지역 방송 WBOC는 델마바반도에 비가 내리고 밤사이 남풍이 강해질 것으로 예보했다.",
+          "photoAlt": "델라웨어만의 루이스 해변에서 사람들이 물가를 걷고 있다.",
+          "photoCaption": "2023년 10월 16일 촬영한 자료 사진. 델라웨어만의 루이스 해변. 사진 해리슨 킬리."
+        }
+      }
+    },
+    {
+      "eventKey": "martinique-transmartinique-guillon-campano-134-km-decembre-2026",
+      "title": "TransMartinique : Antoine Guillon remporte le 134 km, Manon Campano première femme",
+      "category": "Martinique",
+      "summary": "Antoine Guillon a relié Grand’Rivière à Sainte-Anne en 19 h 11 min 34 s. Manon Campano occupe la cinquième place au classement général provisoire.",
+      "body": "Antoine Guillon a remporté le 134 km individuel de la TransMartinique. Le pointage à l’arrivée à Sainte-Anne lui attribue un temps de 19 h 11 min 34 s pour la traversée de l’île depuis Grand’Rivière. Selon la radio locale RCI, qui a rendu compte de l’arrivée dimanche 6 décembre, il s’agit de sa sixième victoire dans cet ultra-trail.\n\nManon Campano a été la première femme à franchir la ligne. Le classement provisoire de RaceTime la place cinquième au général. Karim Benabbou a pris la deuxième place de la course, en 20 h 49 min 31 s.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "RaceTime — arrivée du 134 km",
+          "url": "https://racetime.le-sportif.com/RaceTime/Portal_RaceTime_EventActivityDetail_StageInformation_TrackerList.aspx?EndRank=50&EventID=229946&RaceTime_CheckPointID=1065&RaceTime_StageID=3718&Racetime_EventActivityID=1525&StartRank=1",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "RCI Martinique",
+          "url": "https://rci.fm/martinique/infos/Sport/Antoine-Guillon-triomphe-pour-la-6e-fois-sur-la-TransMartinique",
+          "publishedAt": "2026-12-06T11:31:00-04:00"
+        },
+        {
+          "name": "Faim de Trail",
+          "url": "https://faimdetrail.fr/tendances-rendez-vous/transmartinique-2026-resultats-guillon-campano/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "Antoine Guillon",
+        "context": "ultra-trail",
+        "capturedOn": "2015-03-07",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antoine_Guillon_%282015%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antoine_Guillon_(2015).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "credit": "Juan Ramón Rodríguez Sosa / El Coleccionista de Instantes Fotografía & Video (recadrage Wikimedia Commons)",
+        "alt": "Antoine Guillon court sur un chemin avec deux bâtons lors d’un ultra-trail à Grande Canarie.",
+        "caption": "Archive du 7 mars 2015. Antoine Guillon lors de la Transgrancanaria, un ultra-trail à Grande Canarie. Photo de Juan Ramón Rodríguez Sosa."
+      },
+      "translations": {
+        "en": {
+          "title": "Antoine Guillon wins the 134 km TransMartinique, Manon Campano finishes first among women",
+          "summary": "Antoine Guillon ran from Grand’Rivière to Sainte-Anne in 19:11:34. Manon Campano stands fifth overall in the provisional results.",
+          "body": "Antoine Guillon won the individual 134 km TransMartinique. Timing at the finish in Sainte-Anne put his crossing of the island from Grand’Rivière at 19 hours, 11 minutes and 34 seconds. Local radio station RCI reported on Sunday, December 6 that this was his sixth victory in the ultra-trail race.\n\nManon Campano was the first woman across the line. RaceTime’s provisional results list her fifth overall. Karim Benabbou finished second in the race in 20:49:31.",
+          "photoAlt": "Antoine Guillon runs with two poles on a trail during an ultramarathon on Gran Canaria.",
+          "photoCaption": "Archive photo, March 7, 2015. Antoine Guillon at the Transgrancanaria ultra-trail on Gran Canaria. Photo by Juan Ramón Rodríguez Sosa."
+        },
+        "es": {
+          "title": "Antoine Guillon gana los 134 km de la TransMartinique y Manon Campano es la primera mujer",
+          "summary": "Antoine Guillon recorrió el trayecto de Grand’Rivière a Sainte-Anne en 19 h 11 min 34 s. Manon Campano figura quinta en la general provisional.",
+          "body": "Antoine Guillon ganó la prueba individual de 134 km de la TransMartinique. El cronometraje en la meta de Sainte-Anne registró 19 horas, 11 minutos y 34 segundos para su travesía de la isla desde Grand’Rivière. Según la emisora local RCI, que informó de la llegada el domingo 6 de diciembre, es su sexta victoria en este ultratrail.\n\nManon Campano fue la primera mujer en cruzar la meta. La clasificación provisional de RaceTime la sitúa quinta en la general. Karim Benabbou terminó segundo en la prueba con 20 h 49 min 31 s.",
+          "photoAlt": "Antoine Guillon corre con dos bastones por un sendero durante un ultratrail en Gran Canaria.",
+          "photoCaption": "Archivo del 7 de marzo de 2015. Antoine Guillon en la Transgrancanaria, un ultratrail en Gran Canaria. Fotografía de Juan Ramón Rodríguez Sosa."
+        },
+        "ar": {
+          "title": "أنطوان غيون يفوز بسباق ترانس مارتينيك لمسافة 134 كيلومتراً ومانون كامبانو أولى السيدات",
+          "summary": "قطع أنطوان غيون المسافة من غراند ريفيير إلى سانت آن في 19 ساعة و11 دقيقة و34 ثانية. وحلّت مانون كامبانو خامسة في الترتيب العام المؤقت.",
+          "body": "فاز أنطوان غيون بالسباق الفردي لمسافة 134 كيلومتراً في ترانس مارتينيك. وسجّل التوقيت عند خط النهاية في سانت آن 19 ساعة و11 دقيقة و34 ثانية لعبوره الجزيرة انطلاقاً من غراند ريفيير. وذكرت إذاعة RCI المحلية في تغطيتها يوم الأحد 6 ديسمبر أن هذا فوزه السادس في سباق الجري الجبلي الطويل هذا.\n\nوكانت مانون كامبانو أول امرأة تعبر خط النهاية، وحلّت خامسة في الترتيب العام المؤقت الذي نشرته منصة RaceTime. وأنهى كريم بن عبو السباق في المركز الثاني بزمن قدره 20 ساعة و49 دقيقة و31 ثانية.",
+          "photoAlt": "أنطوان غيون يركض مستعيناً بعصوين في سباق جري طويل على مسارات جزيرة غران كناريا.",
+          "photoCaption": "صورة أرشيفية من 7 مارس 2015. أنطوان غيون في سباق ترانس غران كناريا للجري الجبلي الطويل في جزيرة غران كناريا. تصوير خوان رامون رودريغيز سوسا."
+        },
+        "zh-CN": {
+          "title": "安托万·吉永赢得马提尼克134公里越野赛，玛农·坎帕诺获女子第一",
+          "summary": "吉永从大里维耶尔跑到圣安娜，用时19小时11分34秒。坎帕诺在暂定总排名中列第五。",
+          "body": "安托万·吉永赢得马提尼克穿越赛134公里个人组冠军。圣安娜终点计时显示，他从大里维耶尔出发横穿该岛，用时19小时11分34秒。当地电台RCI在12月6日星期日的报道中说，这是他第六次赢得这项超级越野赛。\n\n玛农·坎帕诺是首位冲线的女子选手。根据RaceTime的暂定成绩，她在所有选手中排名第五。卡里姆·本阿布以20小时49分31秒获得总排名第二。",
+          "photoAlt": "安托万·吉永手持两根跑杖，在大加那利岛超级越野赛的山路上奔跑。",
+          "photoCaption": "资料照片，摄于2015年3月7日。安托万·吉永参加大加那利岛穿越超级越野赛。摄影：胡安·拉蒙·罗德里格斯·索萨。"
+        },
+        "ru": {
+          "title": "Антуан Гийон выиграл 134 км на Мартинике, Манон Кампано стала первой среди женщин",
+          "summary": "Гийон преодолел дистанцию от Гран-Ривьера до Сент-Анна за 19 часов 11 минут 34 секунды. Кампано занимает пятое место в предварительном общем зачёте.",
+          "body": "Антуан Гийон выиграл индивидуальный забег TransMartinique на 134 км. По данным хронометража в Сент-Анне, он пересёк остров от Гран-Ривьера до финиша за 19 часов 11 минут 34 секунды. Местная радиостанция RCI в репортаже в воскресенье, 6 декабря, сообщила, что это его шестая победа на этом ультратрейле.\n\nПервой среди женщин финишировала Манон Кампано. В предварительном общем зачёте RaceTime она пятая. Второе место в забеге занял Карим Бенаббу с результатом 20 часов 49 минут 31 секунда.",
+          "photoAlt": "Антуан Гийон бежит по тропе с двумя палками на ультрамарафоне на острове Гран-Канария.",
+          "photoCaption": "Архивный снимок от 7 марта 2015 года. Антуан Гийон на ультратрейле Transgrancanaria на острове Гран-Канария. Фото Хуана Рамона Родригеса Сосы."
+        },
+        "ko": {
+          "title": "트랑스마르티니크 134㎞ 앙투안 기용 우승, 마농 캉파노 여자 1위",
+          "summary": "앙투안 기용은 그랑리비에르에서 생트안까지 19시간 11분 34초 만에 달렸다. 마농 캉파노는 잠정 종합 순위 5위에 올랐다.",
+          "body": "앙투안 기용이 트랑스마르티니크 134㎞ 개인전에서 우승했다. 생트안 결승점에서 측정한 기록에 따르면 기용은 그랑리비에르에서 출발해 마르티니크섬을 횡단하는 데 19시간 11분 34초가 걸렸다. 현지 라디오 RCI는 12월 6일 일요일 결승 소식을 전하며 기용이 이 울트라 트레일 대회에서 여섯 번째 우승을 거뒀다고 보도했다.\n\n여자 선수 중 가장 먼저 결승선을 통과한 마농 캉파노는 레이스타임 잠정 종합 순위에서 5위에 올랐다. 카림 베나부가 20시간 49분 31초로 종합 2위를 차지했다.",
+          "photoAlt": "앙투안 기용이 그란카나리아섬 울트라 트레일 대회에서 두 손에 폴을 들고 산길을 달리고 있다.",
+          "photoCaption": "2015년 3월 7일 촬영한 자료 사진. 그란카나리아섬에서 열린 트란스그란카나리아 울트라 트레일 대회에 출전한 앙투안 기용. 사진 후안 라몬 로드리게스 소사."
+        }
+      }
+    }
+  ]
+}
