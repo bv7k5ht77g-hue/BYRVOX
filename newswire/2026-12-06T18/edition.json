@@ -1,0 +1,167 @@
+{
+  "hour": "2026-12-06T18",
+  "articles": [
+    {
+      "eventKey": "new-york-lirr-grand-central-madison-reprise-signalisation-decembre-2026",
+      "title": "À New York, la MTA annonce la reprise des trains de Long Island à Grand Central Madison",
+      "category": "États-Unis",
+      "summary": "La MTA a annoncé dimanche la reprise de la desserte du terminal de Manhattan. Une panne de signalisation avait contraint le Long Island Rail Road à détourner des trains vers Penn Station.",
+      "body": "Les trains du Long Island Rail Road desservent de nouveau Grand Central Madison, à New York, a annoncé la Metropolitan Transportation Authority (MTA) dimanche 6 décembre. Dans son bulletin de reprise, elle indique que le premier départ vers Port Washington était prévu à 13 h, heure locale, suivi à 13 h 09 d’un train pour Babylon passant par Jamaica.\n\nUne panne de signalisation près du terminal de Manhattan avait interrompu les liaisons dans les deux sens le matin. Selon News 12 Long Island, des trains avaient été déviés vers Penn Station et les perturbations avaient notamment touché les lignes de Babylon, Far Rockaway, Hempstead, West Hempstead et Ronkonkoma.",
+      "photo": {
+        "subject": "Long Island Rail Road",
+        "context": "Grand Central Madison",
+        "capturedOn": "2025-10-16",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/13/Long_Island_Rail_Road_train_at_the_platform%2C_Grand_Central_Madison%2C_New_York_City%2C_October_2025.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Island_Rail_Road_train_at_the_platform,_Grand_Central_Madison,_New_York_City,_October_2025.jpg",
+        "credit": "NevinThompson / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Train du Long Island Rail Road à quai, portes ouvertes, à Grand Central Madison, à Manhattan.",
+        "caption": "Archive du 16 octobre 2025. Un train du Long Island Rail Road à quai à Grand Central Madison, à New York. Photo de NevinThompson."
+      },
+      "verified": true,
+      "sources": [
+        {
+          "name": "Metropolitan Transportation Authority — Long Island Rail Road",
+          "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Flirr-alerts.json",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "News 12 Long Island",
+          "url": "https://longisland.news12.com/2026/12/06/multiple-branches-of-the-lirr-rerouted-due-to-signal-trouble-at-grand-central/EBMwV6Um6tGZiZLqdwuze",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Wisevoter, d’après Newsday",
+          "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/06/lirr-delays-grand-central-signal-problems",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "Long Island trains are serving Grand Central Madison again, New York’s MTA says",
+          "summary": "The MTA announced on Sunday that service to the Manhattan terminal had resumed. Signal trouble had forced the Long Island Rail Road to divert trains to Penn Station.",
+          "body": "Long Island Rail Road trains are serving Grand Central Madison in New York again, the Metropolitan Transportation Authority (MTA) announced on Sunday, December 6. Its service update said the first departure for Port Washington was scheduled for 1 p.m. local time, followed at 1:09 p.m. by a train for Babylon via Jamaica.\n\nSignal trouble near the Manhattan terminal had interrupted service in both directions that morning. News 12 Long Island reported that trains had been diverted to Penn Station and that affected branches included Babylon, Far Rockaway, Hempstead, West Hempstead and Ronkonkoma.",
+          "photoAlt": "A Long Island Rail Road train stands with its doors open at a Grand Central Madison platform in Manhattan.",
+          "photoCaption": "Archive photo, October 16, 2025. A Long Island Rail Road train at a Grand Central Madison platform in New York. Photo by NevinThompson."
+        },
+        "es": {
+          "title": "Nueva York recupera el servicio de Long Island en Grand Central Madison, anuncia la MTA",
+          "summary": "La MTA anunció el domingo la reanudación del servicio en la terminal de Manhattan. Un fallo de señalización había obligado al Long Island Rail Road a desviar trenes a Penn Station.",
+          "body": "Los trenes del Long Island Rail Road vuelven a parar en Grand Central Madison, en Nueva York, anunció la Autoridad Metropolitana de Transporte (MTA) el domingo 6 de diciembre. Según su aviso, la primera salida hacia Port Washington estaba prevista para las 13:00, hora local, y a las 13:09 debía salir un tren hacia Babylon vía Jamaica.\n\nUn fallo de señalización cerca de la terminal de Manhattan había interrumpido el servicio en ambos sentidos por la mañana. Según News 12 Long Island, se desviaron trenes a Penn Station y entre los ramales afectados estaban los de Babylon, Far Rockaway, Hempstead, West Hempstead y Ronkonkoma.",
+          "photoAlt": "Un tren del Long Island Rail Road con las puertas abiertas junto a un andén de Grand Central Madison, en Manhattan.",
+          "photoCaption": "Foto de archivo del 16 de octubre de 2025. Un tren del Long Island Rail Road en un andén de Grand Central Madison, en Nueva York. Foto de NevinThompson."
+        },
+        "ar": {
+          "title": "هيئة النقل في نيويورك تعلن عودة قطارات لونغ آيلاند إلى غراند سنترال ماديسون",
+          "summary": "أعلنت هيئة النقل الأحد استئناف الخدمة في محطة مانهاتن بعد أن أجبر عطل في الإشارات شركة قطارات لونغ آيلاند على تحويل قطارات إلى محطة بن.",
+          "body": "أعلنت هيئة النقل الحضرية في نيويورك (MTA) الأحد 6 ديسمبر أن قطارات لونغ آيلاند عادت إلى خدمة محطة غراند سنترال ماديسون. وأوضحت في إشعار استئناف الخدمة أن موعد أول قطار متجه إلى بورت واشنطن كان الواحدة بعد الظهر بالتوقيت المحلي، يليه عند الواحدة وتسع دقائق قطار إلى بابلون عبر محطة جامايكا.\n\nوكان عطل في الإشارات قرب المحطة في مانهاتن قد أوقف الحركة في الاتجاهين صباحاً. وأفادت قناة نيوز 12 لونغ آيلاند بأن قطارات حُوّلت إلى محطة بن، وأن الاضطرابات طالت خصوصاً خطوط بابلون وفار روكاواي وهيمبستيد وويست هيمبستيد ورونكونكوما.",
+          "photoAlt": "قطار من قطارات لونغ آيلاند يقف بأبوابه المفتوحة عند رصيف محطة غراند سنترال ماديسون في مانهاتن.",
+          "photoCaption": "صورة أرشيفية من 16 أكتوبر 2025 لقطار من قطارات لونغ آيلاند عند رصيف محطة غراند سنترال ماديسون في نيويورك. تصوير NevinThompson."
+        },
+        "zh-CN": {
+          "title": "纽约大都会运输署宣布长岛铁路列车恢复停靠大中央麦迪逊站",
+          "summary": "大都会运输署周日宣布，曼哈顿这座终点站已恢复列车服务。此前因信号故障，长岛铁路部分列车改道前往宾夕法尼亚车站。",
+          "body": "纽约大都会运输署（MTA）12月6日星期日宣布，长岛铁路列车恢复停靠纽约大中央麦迪逊站。根据恢复服务通告，前往华盛顿港的首班车原定于当地时间13时发车，随后一班经牙买加站开往巴比伦的列车定于13时09分发车。\n\n当天上午，曼哈顿这座终点站附近发生信号故障，导致双向列车服务中断。据长岛News 12电视台报道，部分列车改道前往宾夕法尼亚车站，受影响的线路包括巴比伦、远洛克威、亨普斯特德、西亨普斯特德和朗康科马支线。",
+          "photoAlt": "一列长岛铁路列车停靠在曼哈顿大中央麦迪逊站的站台旁，车门敞开。",
+          "photoCaption": "资料照片，摄于2025年10月16日。一列长岛铁路列车停靠在纽约大中央麦迪逊站。摄影：NevinThompson。"
+        },
+        "ru": {
+          "title": "В Нью-Йорке поезда с Лонг-Айленда вновь обслуживают станцию Гранд-Сентрал-Мэдисон, сообщило MTA",
+          "summary": "В воскресенье транспортное управление объявило о возобновлении движения на манхэттенском вокзале. Из-за сбоя сигнализации поезда Long Island Rail Road ранее перенаправили на Пенсильванский вокзал.",
+          "body": "Поезда Long Island Rail Road вновь обслуживают станцию Гранд-Сентрал-Мэдисон в Нью-Йорке, сообщило в воскресенье, 6 декабря, транспортное управление MTA. Согласно его уведомлению, первый поезд до Порт-Вашингтона должен был отправиться в 13:00 по местному времени, а в 13:09 был запланирован рейс до Бабилона через станцию Джамейка.\n\nУтром из-за сбоя сигнализации у манхэттенского вокзала движение прервалось в обоих направлениях. По данным News 12 Long Island, часть поездов перенаправили на Пенсильванский вокзал. Сбой затронул, в частности, ветки Бабилон, Фар-Рокавей, Хемпстед, Уэст-Хемпстед и Ронконкома.",
+          "photoAlt": "Поезд Long Island Rail Road с открытыми дверями у платформы станции Гранд-Сентрал-Мэдисон на Манхэттене.",
+          "photoCaption": "Архивный снимок от 16 октября 2025 года. Поезд Long Island Rail Road у платформы станции Гранд-Сентрал-Мэдисон в Нью-Йорке. Фото: NevinThompson."
+        },
+        "ko": {
+          "title": "뉴욕 MTA, 그랜드 센트럴 매디슨역 롱아일랜드 철도 운행 재개 발표",
+          "summary": "뉴욕 광역교통공사(MTA)는 일요일 맨해튼 종착역의 열차 운행이 재개됐다고 밝혔다. 앞서 신호 장애로 롱아일랜드 철도 일부 열차가 펜역으로 우회했다.",
+          "body": "뉴욕 광역교통공사(MTA)는 12월 6일 일요일 롱아일랜드 철도 열차가 뉴욕 그랜드 센트럴 매디슨역에 다시 정차한다고 발표했다. 운행 재개 공지에 따르면 포트워싱턴행 첫 열차의 출발 예정 시각은 현지 시각 오후 1시였고, 이어 자메이카역을 경유하는 바빌론행 열차가 오후 1시 9분에 출발할 예정이었다.\n\n이날 오전 맨해튼 종착역 인근에서 신호 장애가 발생해 양방향 운행이 중단됐다. 뉴스12 롱아일랜드에 따르면 일부 열차는 펜역으로 우회했고 바빌론, 파로커웨이, 헴프스테드, 웨스트헴프스테드, 론콘코마 지선 등이 영향을 받았다.",
+          "photoAlt": "맨해튼 그랜드 센트럴 매디슨역 승강장에 롱아일랜드 철도 열차가 문을 연 채 서 있다.",
+          "photoCaption": "2025년 10월 16일 자료 사진. 뉴욕 그랜드 센트럴 매디슨역 승강장에 정차한 롱아일랜드 철도 열차. 사진 NevinThompson."
+        }
+      }
+    },
+    {
+      "eventKey": "floride-miami-hurricanes-texas-tech-premier-tour-playoff-decembre-2026",
+      "title": "Football universitaire : Miami recevra Texas Tech au premier tour en Floride",
+      "category": "Football américain",
+      "summary": "Septièmes du classement final, les Hurricanes accueilleront les Red Raiders, dixièmes. Les deux équipes abordent les séries avec onze victoires et deux défaites chacune.",
+      "body": "Les Hurricanes de Miami recevront Texas Tech au Hard Rock Stadium de Miami Gardens, en Floride, au premier tour du College Football Playoff. Le comité de sélection a classé Miami septième et Texas Tech dixième dimanche 6 décembre. Les deux équipes affichent le même bilan de onze victoires et deux défaites.\n\nLe classement détermine aussi le lieu de la rencontre. Dans ce tableau à douze équipes, les quatre premières passent directement en quarts de finale. Les formations classées de la cinquième à la huitième place reçoivent au premier tour, ce qui donne à Miami l’avantage du terrain face aux Red Raiders.",
+      "photo": {
+        "subject": "Hard Rock Stadium",
+        "context": "Miami Gardens",
+        "capturedOn": "2026-01-19",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/57/2026-0119_CFP_NCG_pregame_view_-_press_box_view.jpeg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-0119_CFP_NCG_pregame_view_-_press_box_view.jpeg",
+        "credit": "Bobak Ha’Eri / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "alt": "Vue du terrain du Hard Rock Stadium de Miami Gardens depuis la tribune de presse avant la finale universitaire de janvier 2026.",
+        "caption": "Archive du 19 janvier 2026. Le Hard Rock Stadium de Miami Gardens avant la finale nationale du College Football Playoff, vu de la tribune de presse. Photo de Bobak Ha’Eri."
+      },
+      "verified": true,
+      "sources": [
+        {
+          "name": "College Football Playoff — comité de sélection",
+          "url": "https://collegefootballplayoff.com/rankings",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "KCBD",
+          "url": "https://www.kcbd.com/2026/12/06/texas-tech-football-learns-college-football-playoff-fate-today/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Fox Sports",
+          "url": "https://www.foxsports.com/stories/college-football/2026-college-football-playoff-rankings-official-12-team-bracket-revealed",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "College football: Miami will host Texas Tech in the first round in Florida",
+          "summary": "Seventh in the final rankings, the Hurricanes will host the tenth-ranked Red Raiders. Both teams enter the playoff with 11 wins and two losses.",
+          "body": "The Miami Hurricanes will host Texas Tech at Hard Rock Stadium in Miami Gardens, Florida, in the first round of the College Football Playoff. The selection committee ranked Miami seventh and Texas Tech tenth on Sunday, December 6. Both teams have an 11–2 record.\n\nThe rankings also determine where the game is played. In the 12-team bracket, the top four advance directly to the quarterfinals. Teams ranked fifth through eighth host first-round games, giving Miami home-field advantage against the Red Raiders.",
+          "photoAlt": "The field at Hard Rock Stadium in Miami Gardens, seen from the press box before the January 2026 college football title game.",
+          "photoCaption": "Archive photo, January 19, 2026. Hard Rock Stadium in Miami Gardens, seen from the press box before the College Football Playoff national championship game. Photo by Bobak Ha’Eri."
+        },
+        "es": {
+          "title": "Fútbol americano universitario: Miami recibirá a Texas Tech en la primera ronda en Florida",
+          "summary": "Los Hurricanes, séptimos en la clasificación final, recibirán a los Red Raiders, décimos. Ambos equipos llegan a la fase final con once victorias y dos derrotas.",
+          "body": "Los Hurricanes de Miami recibirán a Texas Tech en el Hard Rock Stadium de Miami Gardens, en Florida, en la primera ronda del College Football Playoff. El comité de selección situó a Miami en el séptimo puesto y a Texas Tech en el décimo el domingo 6 de diciembre. Ambos equipos tienen un balance de once victorias y dos derrotas.\n\nLa clasificación también determina la sede del encuentro. En el cuadro de doce equipos, los cuatro primeros pasan directamente a cuartos de final. Los clasificados del quinto al octavo puesto juegan la primera ronda en casa, lo que da a Miami la ventaja de campo frente a los Red Raiders.",
+          "photoAlt": "El campo del Hard Rock Stadium de Miami Gardens visto desde la tribuna de prensa antes de la final universitaria de enero de 2026.",
+          "photoCaption": "Foto de archivo del 19 de enero de 2026. El Hard Rock Stadium de Miami Gardens visto desde la tribuna de prensa antes de la final nacional del College Football Playoff. Foto de Bobak Ha’Eri."
+        },
+        "ar": {
+          "title": "كرة القدم الأميركية الجامعية: ميامي تستضيف تكساس تك في الدور الأول بفلوريدا",
+          "summary": "يستضيف فريق هوريكينز، السابع في التصنيف النهائي، فريق ريد رايدرز صاحب المركز العاشر. ويدخل الفريقان الأدوار الإقصائية برصيد أحد عشر فوزاً وهزيمتين لكل منهما.",
+          "body": "يستضيف ميامي هوريكينز فريق تكساس تك على ملعب هارد روك في ميامي غاردنز بولاية فلوريدا، في الدور الأول من الأدوار الإقصائية لبطولة كرة القدم الأميركية الجامعية. ووضعت لجنة الاختيار الأحد 6 ديسمبر ميامي في المركز السابع وتكساس تك في المركز العاشر. وحقق كل فريق أحد عشر فوزاً مقابل هزيمتين.\n\nويحدد التصنيف أيضاً مكان المباراة. فمن بين الفرق الاثني عشر المشاركة يتأهل أصحاب المراكز الأربعة الأولى مباشرة إلى ربع النهائي، بينما تستضيف الفرق المصنفة من الخامس إلى الثامن مباريات الدور الأول. وبذلك يخوض ميامي مواجهته مع ريد رايدرز على أرضه.",
+          "photoAlt": "أرضية ملعب هارد روك في ميامي غاردنز من مقصورة الصحافة قبل نهائي كرة القدم الأميركية الجامعية في يناير 2026.",
+          "photoCaption": "صورة أرشيفية من 19 يناير 2026. ملعب هارد روك في ميامي غاردنز من مقصورة الصحافة قبل النهائي الوطني لبطولة كرة القدم الأميركية الجامعية. تصوير بوباك حائري."
+        },
+        "zh-CN": {
+          "title": "美国大学橄榄球季后赛首轮：迈阿密将在佛罗里达州主场迎战得克萨斯理工大学",
+          "summary": "最终排名第七的迈阿密飓风队将主场迎战排名第十的红色突袭者队。两队均以11胜2负的战绩进入季后赛。",
+          "body": "大学橄榄球季后赛首轮，迈阿密飓风队将在佛罗里达州迈阿密花园市的硬石体育场迎战得克萨斯理工大学。遴选委员会于12月6日星期日公布排名，迈阿密位列第七，得克萨斯理工位列第十。两队战绩均为11胜2负。\n\n排名也决定比赛场地。在12支球队参赛的赛制下，前四名直接晋级四分之一决赛。排名第五至第八的球队在首轮享有主场优势，因此迈阿密将在主场对阵红色突袭者队。",
+          "photoAlt": "2026年1月大学橄榄球全国冠军赛开赛前，从记者席俯瞰迈阿密花园市的硬石体育场。",
+          "photoCaption": "资料照片，摄于2026年1月19日。大学橄榄球季后赛全国冠军赛开赛前，从记者席望向迈阿密花园市的硬石体育场。摄影：Bobak Ha’Eri。"
+        },
+        "ru": {
+          "title": "Американский студенческий футбол: в первом раунде «Майами» примет «Техас Тек» во Флориде",
+          "summary": "Команда «Харрикейнз», седьмая в итоговом рейтинге, примет «Ред Рейдерз», занявших десятое место. Оба соперника вышли в плей-офф с 11 победами и двумя поражениями.",
+          "body": "«Майами Харрикейнз» примут «Техас Тек» на стадионе «Хард Рок» в Майами-Гарденс, штат Флорида, в первом раунде плей-офф студенческого чемпионата по американскому футболу. В воскресенье, 6 декабря, отборочный комитет поставил «Майами» на седьмое место, а «Техас Тек» — на десятое. У каждой команды 11 побед и два поражения.\n\nРейтинг определяет и место проведения матча. Из 12 участников первые четыре проходят напрямую в четвертьфинал. Команды с пятого по восьмое место проводят первый раунд дома, поэтому против «Ред Рейдерз» команда «Майами» сыграет на своём поле.",
+          "photoAlt": "Поле стадиона «Хард Рок» в Майами-Гарденс с места для прессы перед финалом студенческого чемпионата в январе 2026 года.",
+          "photoCaption": "Архивное фото от 19 января 2026 года. Вид с места для прессы на стадион «Хард Рок» в Майами-Гарденс перед национальным финалом плей-офф студенческого чемпионата по американскому футболу. Фото: Bobak Ha’Eri."
+        },
+        "ko": {
+          "title": "미국 대학 미식축구, 마이애미가 플로리다에서 텍사스텍과 플레이오프 1라운드 홈 경기",
+          "summary": "최종 순위 7위 마이애미 허리케인스가 10위 텍사스텍 레드 레이더스를 홈으로 불러들인다. 두 팀 모두 11승 2패로 플레이오프에 진출했다.",
+          "body": "마이애미 허리케인스는 플로리다주 마이애미가든스의 하드록 스타디움에서 텍사스텍과 대학 미식축구 플레이오프 1라운드 경기를 치른다. 선발위원회는 12월 6일 일요일 마이애미를 7위, 텍사스텍을 10위에 올렸다. 두 팀은 나란히 11승 2패를 기록했다.\n\n순위는 경기 장소도 결정한다. 12개 팀이 참가하는 이 대회에서 상위 네 팀은 8강에 직행한다. 5위부터 8위까지는 1라운드 경기를 홈에서 치르기 때문에 마이애미가 레드 레이더스를 상대로 홈 이점을 누린다.",
+          "photoAlt": "2026년 1월 대학 미식축구 결승전 전, 기자석에서 바라본 마이애미가든스 하드록 스타디움 경기장.",
+          "photoCaption": "2026년 1월 19일 자료 사진. 대학 미식축구 플레이오프 전국 챔피언 결정전을 앞두고 기자석에서 바라본 마이애미가든스 하드록 스타디움. 사진 Bobak Ha’Eri."
+        }
+      }
+    }
+  ]
+}
