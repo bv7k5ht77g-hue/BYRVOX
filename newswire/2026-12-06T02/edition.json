@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-06T02",
+  "articles": [
+    {
+      "eventKey": "texas-fort-hood-execution-nidal-hasan-decembre-2026",
+      "title": "Au Texas, l’armée américaine a exécuté Nidal Hasan à Fort Hood",
+      "category": "Justice",
+      "summary": "L’ancien psychiatre militaire avait été condamné à mort en 2013 pour la fusillade qui avait fait treize morts sur cette base du Texas en 2009.",
+      "body": "L’armée américaine a annoncé avoir exécuté Nidal Hasan, 56 ans, le samedi 5 décembre à Fort Hood, au Texas. L’ancien major a été fusillé sur la base où il avait tué treize personnes le 5 novembre 2009. Selon l’Associated Press, des proches des victimes et des personnes blessées dans l’attaque ont assisté à l’exécution.\n\nEn août 2013, une cour martiale avait reconnu Hasan coupable de treize meurtres avec préméditation et de trente-deux tentatives de meurtre avec préméditation, avant de le condamner à mort. Il s’agit de la première exécution par les forces armées américaines depuis 1961.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "U.S. Army Public Affairs",
+          "url": "https://www.army.mil/article/297291",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Associated Press, via The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/05/fort-hood-shooting-execution/",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Nidal Hasan",
+        "context": "armée américaine",
+        "capturedOn": "2009-05",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nidal_Hasan%2C_2009.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nidal_Hasan,_2009.jpg",
+        "credit": "U.S. Army / Wikimedia Commons",
+        "license": "Domaine public aux États-Unis (œuvre de l’U.S. Army)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army",
+        "alt": "Portrait de Nidal Hasan en uniforme de l’armée américaine.",
+        "caption": "Archive. Nidal Hasan en uniforme de l’armée américaine vers mai 2009, après sa promotion au grade de major. Photo de l’U.S. Army, domaine public aux États-Unis."
+      },
+      "translations": {
+        "en": {
+          "title": "US Army executes Nidal Hasan at Fort Hood in Texas",
+          "summary": "The former Army psychiatrist was sentenced to death in 2013 for the shooting that killed thirteen people at the Texas base in 2009.",
+          "body": "The US Army announced that it had executed Nidal Hasan, 56, on Saturday, December 5, at Fort Hood, Texas. The former major was executed by firing squad on the base where he killed thirteen people on November 5, 2009. The Associated Press reported that victims’ relatives and people wounded in the attack witnessed the execution.\n\nIn August 2013, a court-martial found Hasan guilty of thirteen counts of premeditated murder and thirty-two counts of attempted premeditated murder before sentencing him to death. It was the first execution carried out by the US military since 1961.",
+          "photoAlt": "Portrait of Nidal Hasan in US Army uniform.",
+          "photoCaption": "Archive photo. Nidal Hasan in US Army uniform around May 2009, after his promotion to major. US Army photo, public domain in the United States."
+        },
+        "es": {
+          "title": "El Ejército de Estados Unidos ejecuta a Nidal Hasan en Fort Hood, Texas",
+          "summary": "El expsiquiatra militar había sido condenado a muerte en 2013 por el tiroteo que dejó trece muertos en esa base de Texas en 2009.",
+          "body": "El Ejército de Estados Unidos anunció que ejecutó a Nidal Hasan, de 56 años, el sábado 5 de diciembre en Fort Hood, Texas. El exmayor fue fusilado en la base donde mató a trece personas el 5 de noviembre de 2009. Según Associated Press, familiares de las víctimas y personas heridas en el ataque presenciaron la ejecución.\n\nEn agosto de 2013, un tribunal militar declaró a Hasan culpable de trece cargos de asesinato premeditado y treinta y dos de tentativa de asesinato premeditado, y lo condenó a muerte. Es la primera ejecución que llevan a cabo las fuerzas armadas estadounidenses desde 1961.",
+          "photoAlt": "Retrato de Nidal Hasan con uniforme del Ejército de Estados Unidos.",
+          "photoCaption": "Foto de archivo. Nidal Hasan con uniforme del Ejército estadounidense hacia mayo de 2009, tras su ascenso a mayor. Foto del Ejército de Estados Unidos, de dominio público en ese país."
+        },
+        "ar": {
+          "title": "الجيش الأميركي ينفذ حكم الإعدام في نضال حسن في فورت هود بتكساس",
+          "summary": "حُكم على الطبيب النفسي العسكري السابق بالإعدام عام 2013 إثر إطلاق النار الذي أودى بحياة ثلاثة عشر شخصاً في قاعدة تكساس عام 2009.",
+          "body": "أعلن الجيش الأميركي أنه نفذ حكم الإعدام في نضال حسن، البالغ من العمر 56 عاماً، يوم السبت 5 ديسمبر في قاعدة فورت هود بولاية تكساس. وأُعدم الرائد السابق رمياً بالرصاص في القاعدة التي قتل فيها ثلاثة عشر شخصاً في 5 نوفمبر 2009. وبحسب وكالة أسوشيتد برس، حضر التنفيذ أقارب للضحايا وأشخاص أصيبوا في الهجوم.\n\nفي أغسطس 2013 أدانت محكمة عسكرية حسن بثلاث عشرة تهمة قتل مع سبق الإصرار واثنتين وثلاثين تهمة شروع في القتل مع سبق الإصرار، ثم حكمت عليه بالإعدام. وهذه أول عملية إعدام تنفذها القوات المسلحة الأميركية منذ عام 1961.",
+          "photoAlt": "صورة شخصية لنضال حسن بزي الجيش الأميركي.",
+          "photoCaption": "صورة أرشيفية لنضال حسن بزي الجيش الأميركي تعود إلى نحو مايو 2009 بعد ترقيته إلى رتبة رائد. الصورة للجيش الأميركي وهي ضمن الملك العام في الولايات المتحدة."
+        },
+        "zh-CN": {
+          "title": "美国陆军在得克萨斯州胡德堡对尼达尔·哈桑执行死刑",
+          "summary": "这名前军队精神科医生因2009年在这座得克萨斯州基地制造枪击案、造成13人死亡，于2013年被判处死刑。",
+          "body": "美国陆军宣布，12月5日星期六，56岁的尼达尔·哈桑在得克萨斯州胡德堡被执行死刑。这名前陆军少校遭枪决的地点，正是他于2009年11月5日杀害13人的基地。据美联社报道，部分遇难者亲属和当年袭击中的伤者到场见证了死刑的执行。\n\n2013年8月，军事法庭裁定哈桑犯有13项预谋谋杀罪和32项预谋谋杀未遂罪，随后判处他死刑。这是美国军方自1961年以来首次执行死刑。",
+          "photoAlt": "身穿美国陆军制服的尼达尔·哈桑的肖像。",
+          "photoCaption": "资料照片：约摄于2009年5月，尼达尔·哈桑晋升少校后身穿美国陆军制服。照片由美国陆军提供，在美国属于公有领域。"
+        },
+        "ru": {
+          "title": "Армия США казнила Нидала Хасана на базе Форт-Худ в Техасе",
+          "summary": "Бывшего военного психиатра приговорили к смерти в 2013 году за стрельбу на этой базе в Техасе, где в 2009 году погибли тринадцать человек.",
+          "body": "Армия США сообщила, что в субботу, 5 декабря, на базе Форт-Худ в Техасе был казнён 56-летний Нидал Хасан. Бывшего майора расстреляли на той же базе, где 5 ноября 2009 года он убил тринадцать человек. По данным Associated Press, при казни присутствовали родственники погибших и люди, получившие ранения во время нападения.\n\nВ августе 2013 года военный суд признал Хасана виновным в тринадцати предумышленных убийствах и тридцати двух покушениях на предумышленное убийство, после чего приговорил его к смерти. Это первая казнь, проведённая вооружёнными силами США с 1961 года.",
+          "photoAlt": "Портрет Нидала Хасана в форме армии США.",
+          "photoCaption": "Архивный снимок. Нидал Хасан в форме армии США после присвоения ему звания майора, приблизительно май 2009 года. Фото армии США, общественное достояние в США."
+        },
+        "ko": {
+          "title": "미 육군, 텍사스주 포트 후드에서 니달 하산 사형 집행",
+          "summary": "전직 군 정신과 의사인 하산은 2009년 텍사스의 이 기지에서 13명의 목숨을 앗아간 총격 사건으로 2013년 사형을 선고받았다.",
+          "body": "미 육군은 12월 5일 토요일 텍사스주 포트 후드에서 니달 하산(56)의 사형을 집행했다고 밝혔다. 전직 육군 소령인 하산은 2009년 11월 5일 13명을 살해한 바로 그 기지에서 총살형에 처해졌다. AP통신에 따르면 희생자 유족과 당시 부상자들이 집행을 참관했다.\n\n군사법원은 2013년 8월 하산에게 계획 살인 13건과 계획 살인 미수 32건에 대해 유죄를 인정한 뒤 사형을 선고했다. 미군의 사형 집행은 1961년 이후 처음이다.",
+          "photoAlt": "미 육군 군복을 입은 니달 하산의 초상 사진.",
+          "photoCaption": "자료 사진. 2009년 5월 무렵 소령으로 진급한 뒤 미 육군 군복을 입은 니달 하산. 미 육군 사진으로 미국 내 퍼블릭 도메인 자료."
+        }
+      }
+    },
+    {
+      "eventKey": "quebec-montreal-suzuki-victoire-panthers-six-defaites-decembre-2026",
+      "title": "À Montréal, Nick Suzuki donne la victoire au Canadien face aux Panthers",
+      "category": "LNH",
+      "summary": "Le Canadien de Montréal a remonté deux déficits au Centre Bell et battu la Floride 4 à 2. Oliver Kapanen a marqué deux fois, dont le dernier but dans un filet désert.",
+      "body": "Il a fallu 22 secondes à Nick Suzuki en troisième période pour donner au Canadien de Montréal sa première avance du match. Son but en avantage numérique a fait passer la marque à 3 à 2, samedi 5 décembre au Centre Bell. La victoire de 4 à 2 contre les Panthers de la Floride met fin à une série de six défaites montréalaises, rapporte La Presse Canadienne.\n\nLa feuille de match de la LNH retrace les deux remontées. Oliver Kapanen a répondu à Sam Reinhart en première période, puis Noah Dobson a égalisé après le but d’Anton Lundell en deuxième. Kapanen a aussi inscrit le dernier but, dans un filet désert, à 19 secondes de la fin.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "LNH, feuille de match officielle",
+          "url": "https://www.nhl.com/scores/htmlreports/20262027/GS020465.HTM",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "La Presse Canadienne, via Sportsnet",
+          "url": "https://www.sportsnet.ca/nhl/article/canadiens-end-six-game-skid-with-win-over-panthers/",
+          "publishedAt": "2026-12-05T16:18:00-05:00"
+        },
+        {
+          "name": "Canadiens de Montréal",
+          "url": "https://www.nhl.com/canadiens/news/fla-mtl-game-recap-dec-5-2026",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Nick Suzuki",
+        "context": "Canadien de Montréal",
+        "capturedOn": "2025-03-12",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nick_Suzuki_and_Jakub_Dobe%C5%A1.jpg/1280px-Nick_Suzuki_and_Jakub_Dobe%C5%A1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nick_Suzuki_and_Jakub_Dobe%C5%A1.jpg",
+        "credit": "Jenn G / Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "alt": "Nick Suzuki, numéro 14 du Canadien de Montréal, près du gardien Jakub Dobeš sur la glace.",
+        "caption": "Archive du 12 mars 2025 à Seattle. Nick Suzuki et le gardien Jakub Dobeš portent le maillot du Canadien de Montréal lors du match contre le Kraken. Photo de Jenn G, CC BY-SA 2.0."
+      },
+      "translations": {
+        "en": {
+          "title": "Nick Suzuki scores the winner as Montreal beats the Panthers",
+          "summary": "The Montreal Canadiens came from behind twice at the Bell Centre to beat Florida 4–2. Oliver Kapanen scored twice, sealing the win with an empty-net goal.",
+          "body": "Nick Suzuki needed just 22 seconds in the third period to put the Montreal Canadiens ahead for the first time. His power-play goal made it 3–2 on Saturday, December 5, at the Bell Centre. The 4–2 win over the Florida Panthers ended Montreal’s six-game losing streak, The Canadian Press reported.\n\nThe NHL scoresheet traces Montreal’s two comebacks. Oliver Kapanen answered Sam Reinhart’s goal in the first period, and Noah Dobson tied the game after Anton Lundell scored in the second. Kapanen also scored the final goal into an empty net with 19 seconds left.",
+          "photoAlt": "Nick Suzuki, number 14 for the Montreal Canadiens, on the ice near goaltender Jakub Dobeš.",
+          "photoCaption": "Archive photo from March 12, 2025, in Seattle. Nick Suzuki and goaltender Jakub Dobeš wear Montreal Canadiens jerseys during a game against the Kraken. Photo by Jenn G, CC BY-SA 2.0."
+        },
+        "es": {
+          "title": "Nick Suzuki da la victoria a Montreal frente a los Panthers",
+          "summary": "Los Canadiens de Montreal remontaron dos veces en el Centre Bell y vencieron a Florida por 4-2. Oliver Kapanen anotó dos goles, el último a puerta vacía.",
+          "body": "Nick Suzuki tardó apenas 22 segundos del tercer periodo en poner por delante por primera vez a los Canadiens de Montreal. Su gol en superioridad numérica puso el 3-2 el sábado 5 de diciembre en el Centre Bell. La victoria por 4-2 ante los Panthers de Florida puso fin a una racha de seis derrotas de Montreal, informó The Canadian Press.\n\nEl acta de la NHL recoge las dos remontadas. Oliver Kapanen respondió al gol de Sam Reinhart en el primer periodo y Noah Dobson empató tras el tanto de Anton Lundell en el segundo. Kapanen también anotó el último gol a puerta vacía a 19 segundos del final.",
+          "photoAlt": "Nick Suzuki, número 14 de los Canadiens de Montreal, en el hielo junto al portero Jakub Dobeš.",
+          "photoCaption": "Foto de archivo del 12 de marzo de 2025 en Seattle. Nick Suzuki y el portero Jakub Dobeš visten la camiseta de los Canadiens de Montreal durante el partido contra los Kraken. Foto de Jenn G, CC BY-SA 2.0."
+        },
+        "ar": {
+          "title": "نيك سوزوكي يقود مونتريال للفوز على فلوريدا بانثرز",
+          "summary": "عاد مونتريال كنديانز من التأخر مرتين في مركز بيل وتغلب على فلوريدا 4–2. وسجل أوليفر كابانن هدفين، آخرهما في المرمى الخالي.",
+          "body": "احتاج نيك سوزوكي إلى 22 ثانية فقط من الشوط الثالث ليمنح مونتريال كنديانز التقدم للمرة الأولى. وسجل هدفه مستفيداً من التفوق العددي لتصبح النتيجة 3–2 يوم السبت 5 ديسمبر في مركز بيل. وأنهى الفوز على فلوريدا بانثرز 4–2 سلسلة من ست هزائم لمونتريال، وفق وكالة الصحافة الكندية.\n\nيوضح سجل المباراة الرسمي لدوري الهوكي الوطني كيف عاد مونتريال مرتين. رد أوليفر كابانن على هدف سام راينهارت في الشوط الأول، ثم عادل نواه دوبسون النتيجة بعد هدف أنتون لونديل في الثاني. وسجل كابانن أيضاً الهدف الأخير في المرمى الخالي قبل النهاية بـ19 ثانية.",
+          "photoAlt": "نيك سوزوكي، صاحب القميص رقم 14 في مونتريال كنديانز، على الجليد قرب الحارس ياكوب دوبيش.",
+          "photoCaption": "صورة أرشيفية من سياتل في 12 مارس 2025. يرتدي نيك سوزوكي والحارس ياكوب دوبيش قميصي مونتريال كنديانز خلال مباراة ضد كراكن. تصوير Jenn G، بترخيص CC BY-SA 2.0."
+        },
+        "zh-CN": {
+          "title": "尼克·铃木攻入制胜球，蒙特利尔击败佛罗里达美洲豹",
+          "summary": "蒙特利尔加拿大人队在贝尔中心两度扳平，以4比2击败佛罗里达。奥利弗·卡帕宁攻入两球，最后一球射入空门。",
+          "body": "第三节开场仅22秒，尼克·铃木就帮助蒙特利尔加拿大人队取得本场首次领先。12月5日星期六，他在贝尔中心利用人数优势将比分改写为3比2。据加拿大通讯社报道，蒙特利尔最终以4比2击败佛罗里达美洲豹队，结束六连败。\n\n北美职业冰球联盟的官方比赛记录显示，蒙特利尔两次追平比分。第一节，萨姆·莱因哈特进球后，奥利弗·卡帕宁扳平。第二节，安东·伦德尔破门，诺亚·多布森随后追平。终场前19秒，卡帕宁射入空门，为比赛锁定胜局。",
+          "photoAlt": "蒙特利尔加拿大人队14号球员尼克·铃木在冰面上，身旁是门将雅库布·多贝什。",
+          "photoCaption": "资料照片，2025年3月12日摄于西雅图。尼克·铃木和门将雅库布·多贝什身穿蒙特利尔加拿大人队球衣，参加对阵海怪队的比赛。摄影：Jenn G，CC BY-SA 2.0。"
+        },
+        "ru": {
+          "title": "Ник Судзуки принёс «Монреалю» победу над «Флоридой»",
+          "summary": "«Монреаль Канадиенс» дважды сравнял счёт в «Белл-центре» и победил «Флориду» 4:2. Оливер Капанен забросил две шайбы, последнюю — в пустые ворота.",
+          "body": "Нику Судзуки хватило 22 секунд третьего периода, чтобы впервые в матче вывести «Монреаль Канадиенс» вперёд. В субботу, 5 декабря, в «Белл-центре» он реализовал большинство, сделав счёт 3:2. Как сообщает The Canadian Press, победа над «Флорида Пантерз» со счётом 4:2 прервала серию из шести поражений «Монреаля».\n\nСогласно протоколу НХЛ, хозяева дважды отыгрывались. В первом периоде Оливер Капанен ответил на гол Сэма Райнхарта, а во втором Ноа Добсон сравнял счёт после шайбы Антона Лунделла. За 19 секунд до конца встречи Капанен установил окончательный счёт, поразив пустые ворота.",
+          "photoAlt": "Ник Судзуки, номер 14 «Монреаль Канадиенс», на льду рядом с вратарём Якубом Добешем.",
+          "photoCaption": "Архивный снимок, Сиэтл, 12 марта 2025 года. Ник Судзуки и вратарь Якуб Добеш в форме «Монреаль Канадиенс» во время матча с «Кракен». Фото Jenn G, CC BY-SA 2.0."
+        },
+        "ko": {
+          "title": "닉 스즈키 결승골로 몬트리올, 플로리다 팬서스에 승리",
+          "summary": "몬트리올 캐나디언스가 벨 센터에서 두 차례 동점을 만든 끝에 플로리다를 4-2로 꺾었다. 올리베르 카파넨은 마지막 빈 골대 득점을 포함해 두 골을 기록했다.",
+          "body": "닉 스즈키는 3피리어드 시작 22초 만에 몬트리올 캐나디언스에 이날 첫 리드를 안겼다. 12월 5일 토요일 벨 센터에서 나온 스즈키의 파워플레이 골로 점수는 3-2가 됐다. 캐나디안 프레스에 따르면 몬트리올은 플로리다 팬서스를 4-2로 꺾고 6연패를 끝냈다.\n\n북미아이스하키리그(NHL) 공식 기록에는 몬트리올이 두 차례 따라붙은 과정이 담겨 있다. 1피리어드에는 샘 라인하트의 선제골에 올리베르 카파넨이 응수했고, 2피리어드에는 안톤 룬델이 득점한 뒤 노아 돕슨이 동점을 만들었다. 종료 19초 전 카파넨이 빈 골대에 마지막 골을 넣었다.",
+          "photoAlt": "몬트리올 캐나디언스 14번 닉 스즈키가 빙판 위에서 골리 야쿠프 도베시 곁에 있다.",
+          "photoCaption": "2025년 3월 12일 시애틀 자료 사진. 닉 스즈키와 골리 야쿠프 도베시가 크라켄전에서 몬트리올 캐나디언스 유니폼을 입고 있다. 사진 Jenn G, CC BY-SA 2.0."
+        }
+      }
+    }
+  ]
+}
