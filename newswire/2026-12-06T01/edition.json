@@ -1,0 +1,91 @@
+{
+  "hour": "2026-12-06T01",
+  "articles": [
+    {
+      "eventKey": "georgie-atlanta-bulldogs-texas-derniere-finale-sec-decembre-2026",
+      "title": "À Atlanta, les Bulldogs de Georgia battent Texas et remportent la dernière finale de la SEC",
+      "category": "Football américain",
+      "summary": "Les Longhorns sont revenus à sept points au dernier quart. Un placement de Peyton Woodring puis un touché au sol de Bo Walker ont scellé la victoire de Georgia, 34 à 17.",
+      "body": "Les Bulldogs de Georgia ont remporté la finale de la SEC samedi 5 décembre au Mercedes-Benz Stadium d’Atlanta, en Géorgie. Ils ont battu les Longhorns de Texas 34 à 17. La Southeastern Conference avait annoncé que cette 35e finale serait la dernière de son histoire.\n\nGeorgia menait 24 à 10 à la pause, selon le relevé de l’université. Au dernier quart, une passe d’Arch Manning à Ryan Wingo a ramené Texas à 24 à 17. D’après les comptes rendus du Houston Chronicle et de Burnt Orange Nation, les Bulldogs ont répondu par un placement de 29 verges de Peyton Woodring. Bo Walker a ensuite parcouru les neuf dernières verges jusqu’à la zone des buts.",
+      "sources": [
+        {
+          "name": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/sports/college/longhorns/article/texas-georgia-sec-championship-score-22565754.php",
+          "publishedAt": "2026-12-06T00:47:59Z"
+        },
+        {
+          "name": "Université de Géorgie",
+          "url": "https://georgiadogs.com/news/2026/12/5/football-1-georgia-leads-3-texas-24-10-at-halftime-of-sec-championship-game",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Burnt Orange Nation",
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/108494/texas-longhorns-georgia-bulldogs-final-score-highlights-injuries",
+          "publishedAt": "2026-12-05T19:51:46-05:00"
+        },
+        {
+          "name": "Southeastern Conference",
+          "url": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game",
+          "publishedAt": "2026-11-27"
+        }
+      ],
+      "photo": {
+        "subject": "Bulldogs de Georgia",
+        "context": "finale de la SEC",
+        "capturedOn": "2023-12-02",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2023_SEC_Football_Championship_Game.png",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_SEC_Football_Championship_Game.png",
+        "credit": "The University of Alabama / Wikimedia Commons",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "alt": "Des joueurs de Georgia et d’Alabama au sol dans la zone des buts lors de la finale de la SEC de 2023.",
+        "caption": "Archive du 2 décembre 2023 à Atlanta. Jermaine Burton, d’Alabama, capte une passe de touché face aux Bulldogs de Georgia lors de la finale de la SEC. Image tirée d’une vidéo de l’Université de l’Alabama (CC BY 3.0)."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Georgia beats Texas in Atlanta to win the last SEC championship game",
+          "summary": "The Longhorns cut the deficit to seven in the fourth quarter. A Peyton Woodring field goal and a Bo Walker rushing touchdown sealed Georgia’s 34–17 win.",
+          "body": "The Georgia Bulldogs won the SEC championship game on Saturday, December 5, at Mercedes-Benz Stadium in Atlanta, Georgia, beating the Texas Longhorns 34–17. The Southeastern Conference had announced that its 35th championship game would be its last.\n\nGeorgia led 24–10 at halftime, according to the university’s game report. In the fourth quarter, a pass from Arch Manning to Ryan Wingo pulled Texas within seven at 24–17. The Houston Chronicle and Burnt Orange Nation reported that the Bulldogs answered with a 29-yard field goal by Peyton Woodring. Bo Walker then ran the final nine yards into the end zone.",
+          "photoAlt": "Georgia and Alabama players on the ground in the end zone during the 2023 SEC championship game.",
+          "photoCaption": "Archive image from December 2, 2023, in Atlanta. Alabama’s Jermaine Burton catches a touchdown pass against the Georgia Bulldogs in the SEC championship game. Still from a University of Alabama video (CC BY 3.0)."
+        },
+        "es": {
+          "title": "Georgia vence a Texas en Atlanta y gana la última final de la SEC",
+          "summary": "Los Longhorns se acercaron a siete puntos en el último cuarto. Un gol de campo de Peyton Woodring y un touchdown por tierra de Bo Walker sellaron el triunfo de Georgia por 34-17.",
+          "body": "Los Bulldogs de Georgia ganaron la final de la SEC el sábado 5 de diciembre en el Mercedes-Benz Stadium de Atlanta, en el estado de Georgia. Vencieron a los Longhorns de Texas por 34-17. La Southeastern Conference había anunciado que la 35.ª edición de la final sería la última de su historia.\n\nGeorgia ganaba 24-10 al descanso, según el informe de la universidad. En el último cuarto, un pase de Arch Manning a Ryan Wingo acercó a Texas a 24-17. Según las crónicas del Houston Chronicle y de Burnt Orange Nation, los Bulldogs respondieron con un gol de campo de 29 yardas de Peyton Woodring. Bo Walker recorrió después las nueve yardas finales hasta la zona de anotación.",
+          "photoAlt": "Jugadores de Georgia y Alabama en el suelo en la zona de anotación durante la final de la SEC de 2023.",
+          "photoCaption": "Imagen de archivo del 2 de diciembre de 2023 en Atlanta. Jermaine Burton, de Alabama, atrapa un pase de touchdown ante los Bulldogs de Georgia en la final de la SEC. Fotograma de un vídeo de la Universidad de Alabama (CC BY 3.0)."
+        },
+        "ar": {
+          "title": "جورجيا تهزم تكساس في أتلانتا وتفوز بآخر نهائي لمؤتمر الجنوب الشرقي",
+          "summary": "قلّص لونغهورنز الفارق إلى سبع نقاط في الربع الأخير. وحسمت ركلة ميدانية لبيتون وودرينغ وهجمة أرضية سجل منها بو ووكر الفوز لجورجيا بنتيجة 34–17.",
+          "body": "فاز جورجيا بولدوغز بنهائي مؤتمر الجنوب الشرقي لكرة القدم الأميركية يوم السبت 5 ديسمبر على ملعب مرسيدس بنز في أتلانتا بولاية جورجيا، بعدما تغلب على تكساس لونغهورنز بنتيجة 34–17. وكان المؤتمر قد أعلن أن هذه النسخة الخامسة والثلاثين ستكون الأخيرة في تاريخ النهائي.\n\nتقدمت جورجيا 24–10 عند الاستراحة بحسب تقرير الجامعة. وفي الربع الأخير، قلّصت تمريرة من آرتش مانينغ إلى رايان وينغو الفارق لتصبح النتيجة 24–17. وبحسب صحيفتي هيوستن كرونيكل وبيرنت أورانج نيشن، رد بولدوغز بركلة ميدانية من مسافة 29 ياردة نفذها بيتون وودرينغ. ثم قطع بو ووكر الياردات التسع الأخيرة ركضاً إلى منطقة التسجيل.",
+          "photoAlt": "لاعبون من جورجيا وألاباما على الأرض في منطقة التسجيل خلال نهائي مؤتمر الجنوب الشرقي عام 2023.",
+          "photoCaption": "صورة أرشيفية في أتلانتا بتاريخ 2 ديسمبر 2023. جيرمين بيرتون لاعب ألاباما يلتقط تمريرة مسجلاً أمام جورجيا بولدوغز في نهائي مؤتمر الجنوب الشرقي. لقطة من فيديو لجامعة ألاباما (CC BY 3.0)."
+        },
+        "zh-CN": {
+          "title": "佐治亚大学在亚特兰大击败得克萨斯大学，赢得最后一届SEC决赛",
+          "summary": "长角牛队在第四节一度将分差缩小至7分。佩顿·伍德林踢进任意球，博·沃克随后冲球达阵，斗牛犬队最终以34比17取胜。",
+          "body": "12月5日星期六，佐治亚大学斗牛犬队在佐治亚州亚特兰大的梅赛德斯-奔驰体育场以34比17战胜得克萨斯大学长角牛队，夺得东南联盟（SEC）美式橄榄球冠军。联盟此前宣布，第35届决赛将是最后一届。\n\n据佐治亚大学的比赛报告，斗牛犬队半场以24比10领先。第四节，阿奇·曼宁传球给瑞安·温戈，得克萨斯大学将比分追至17比24。据《休斯敦纪事报》和Burnt Orange Nation报道，佩顿·伍德林随后为斗牛犬队踢进29码任意球。博·沃克跑完最后9码，冲入达阵区。",
+          "photoAlt": "2023年东南联盟决赛中，佐治亚大学和阿拉巴马大学的球员倒在达阵区内。",
+          "photoCaption": "资料画面，2023年12月2日摄于亚特兰大。阿拉巴马大学的杰梅因·伯顿在对阵佐治亚大学斗牛犬队的东南联盟决赛中接球达阵。画面截自阿拉巴马大学视频（CC BY 3.0）。"
+        },
+        "ru": {
+          "title": "«Джорджия» победила «Техас» в Атланте и выиграла последний финал SEC",
+          "summary": "В четвёртой четверти «Лонгхорнс» сократили отставание до семи очков. Филд-гол Пейтона Вудринга и выносной тачдаун Бо Уокера закрепили победу «Джорджии» со счётом 34:17.",
+          "body": "В субботу, 5 декабря, «Джорджия Буллдогс» выиграла финал Юго-Восточной конференции (SEC) по американскому футболу. На стадионе «Мерседес-Бенц» в Атланте, штат Джорджия, команда обыграла «Техас Лонгхорнс» со счётом 34:17. Конференция ранее объявила, что этот 35-й финал станет последним в её истории.\n\nСогласно отчёту университета, к перерыву «Джорджия» вела 24:10. В четвёртой четверти после передачи Арча Мэннинга на Райана Уинго «Техас» сократил отставание до 24:17. Как сообщают Houston Chronicle и Burnt Orange Nation, «Буллдогс» ответили филд-голом Пейтона Вудринга с 29 ярдов. Затем Бо Уокер преодолел последние девять ярдов и вбежал в зачётную зону.",
+          "photoAlt": "Игроки «Джорджии» и «Алабамы» на газоне в зачётной зоне в финале SEC 2023 года.",
+          "photoCaption": "Архивный кадр из Атланты, 2 декабря 2023 года. Джермейн Бёртон из «Алабамы» ловит пас и заносит тачдаун в финале SEC против «Джорджии Буллдогс». Кадр из видео Университета Алабамы (CC BY 3.0)."
+        },
+        "ko": {
+          "title": "조지아, 애틀랜타에서 텍사스 꺾고 마지막 SEC 결승전 우승",
+          "summary": "텍사스 롱혼스는 4쿼터에 7점 차까지 따라붙었다. 페이턴 우드링의 필드골과 보 워커의 러싱 터치다운으로 조지아가 34-17 승리를 확정했다.",
+          "body": "조지아 불도그스가 12월 5일 토요일 조지아주 애틀랜타의 메르세데스 벤츠 스타디움에서 열린 사우스이스턴 콘퍼런스(SEC) 미식축구 결승전에서 텍사스 롱혼스를 34-17로 꺾었다. SEC는 앞서 이번 35번째 결승전이 마지막이라고 발표했다.\n\n조지아대 경기 보고서에 따르면 조지아는 전반을 24-10으로 앞선 채 마쳤다. 4쿼터에 아치 매닝이 라이언 윙고에게 패스를 연결하면서 텍사스가 24-17까지 추격했다. 휴스턴 크로니클과 번트 오렌지 네이션에 따르면 조지아는 페이턴 우드링의 29야드 필드골로 응수했다. 보 워커는 마지막 9야드를 달려 엔드존에 들어갔다.",
+          "photoAlt": "2023년 SEC 결승전 당시 엔드존에 넘어진 조지아와 앨라배마 선수들.",
+          "photoCaption": "2023년 12월 2일 애틀랜타 자료 화면. 앨라배마의 저메인 버턴이 조지아 불도그스와의 SEC 결승전에서 터치다운 패스를 잡는 장면. 앨라배마대 영상에서 발췌(CC BY 3.0)."
+        }
+      }
+    }
+  ]
+}
