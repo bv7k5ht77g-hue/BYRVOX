@@ -1,0 +1,172 @@
+{
+  "hour": "2026-12-06T16",
+  "articles": [
+    {
+      "eventKey": "new-york-long-island-nassau-suffolk-avis-inondation-cotiere-decembre-2026",
+      "title": "À Long Island, un avis d’inondation côtière vise la marée haute de lundi",
+      "category": "États-Unis",
+      "summary": "Dans le sud du comté de Nassau, dont Freeport, l’avis couvre la période de 5 h à 11 h lundi. Il se poursuit jusqu’à 13 h dans trois secteurs du comté de Suffolk.",
+      "body": "Le National Weather Service a émis dimanche 6 décembre un avis d’inondation côtière pour la marée haute du lundi 7 décembre à Long Island, dans l’État de New York. Dans le sud du comté de Nassau, qui comprend Freeport, certaines routes et certains stationnements en bord de mer pourraient être inondés entre 5 h et 11 h, heure locale.\n\nDans le comté voisin de Suffolk, l’avis s’applique de 5 h à 13 h aux secteurs nord-est, sud-ouest et sud-est. Le service météo signale notamment les rives de l’est de la Great South Bay. Dans ses prévisions pour Long Island, la chaîne locale News 12 indique qu’une brève inondation mineure est possible à marée haute lundi matin.",
+      "photo": {
+        "subject": "Freeport",
+        "context": "Long Island",
+        "capturedOn": "2025-10-05",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Freeport%2C_NY_-_Bay_house_02.jpg/1280px-Freeport%2C_NY_-_Bay_house_02.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freeport,_NY_-_Bay_house_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Joe Mabel / Wikimedia Commons",
+        "alt": "Maison et ponton sur un îlot de marais près du canal Woodcleft, à Freeport, sur Long Island.",
+        "caption": "Archive du 5 octobre 2025. Une maison sur un îlot de marais à l’approche du canal Woodcleft, à Freeport, sur Long Island. Photo de Joe Mabel."
+      },
+      "sources": [
+        {
+          "name": "National Weather Service — Freeport et sud de Nassau",
+          "url": "https://forecast.weather.gov/showsigwx.php?firewxzone=NYZ213&lat=40.6575&local_place1=Freeport+NY&lon=-73.5823&product1=Coastal+Flood+Statement&warncounty=NYC059&warnzone=NYZ179",
+          "publishedAt": "2026-12-06T03:37:00-05:00"
+        },
+        {
+          "name": "National Weather Service — Suffolk",
+          "url": "https://beta.weather.gov/forecast/county/36103/",
+          "publishedAt": "2026-12-06T03:37:00-05:00"
+        },
+        {
+          "name": "News 12 — prévisions pour Long Island",
+          "url": "https://newyork.news12.com/wind-alert-strong-gusts-overnight-can-cause-damage-into-thursday",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "NY Metro Watch — bulletin régional",
+          "url": "https://nymetrowatch.com/ny-metro-sitrep-2026-12-06/",
+          "publishedAt": "2026-12-06T05:20:00-05:00"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Coastal flood advisory for Monday’s high tide on Long Island",
+          "summary": "The advisory runs from 5 to 11 a.m. Monday in southern Nassau County, including Freeport. It extends to 1 p.m. in three parts of Suffolk County.",
+          "body": "On Sunday, December 6, the National Weather Service issued a coastal flood advisory for high tide on Monday, December 7, on Long Island, New York. In southern Nassau County, which includes Freeport, some waterfront roads and parking lots could flood between 5 and 11 a.m. local time.\n\nIn neighboring Suffolk County, the advisory runs from 5 a.m. to 1 p.m. in the northeast, southwest and southeast. The weather service highlighted the shores of eastern Great South Bay. In its Long Island forecast, local broadcaster News 12 said a brief period of minor flooding was possible at high tide Monday morning.",
+          "photoAlt": "House and dock on a marsh island near Woodcleft Canal in Freeport, Long Island.",
+          "photoCaption": "Archive photo, October 5, 2025. A house on a marsh island on the approach to Woodcleft Canal in Freeport, Long Island. Photo by Joe Mabel."
+        },
+        "es": {
+          "title": "Aviso de inundación costera en Long Island para la pleamar del lunes",
+          "summary": "En el sur del condado de Nassau, donde se encuentra Freeport, el aviso abarca de las 5 a las 11 de la mañana del lunes. En tres zonas de Suffolk se extiende hasta la 1 de la tarde.",
+          "body": "El Servicio Meteorológico Nacional de Estados Unidos emitió el domingo 6 de diciembre un aviso de inundación costera para la pleamar del lunes 7 en Long Island, estado de Nueva York. En el sur del condado de Nassau, que incluye Freeport, algunas vías y estacionamientos próximos a la costa podrían inundarse entre las 5 y las 11 de la mañana, hora local.\n\nEn el vecino condado de Suffolk, el aviso rige de 5 de la mañana a 1 de la tarde en el noreste, suroeste y sureste. El servicio meteorológico destacó las orillas del sector oriental de la Great South Bay. En su pronóstico para Long Island, el canal local News 12 señaló que podrían producirse inundaciones leves y breves durante la pleamar del lunes por la mañana.",
+          "photoAlt": "Casa y embarcadero en un islote de marisma cerca del canal Woodcleft, en Freeport, Long Island.",
+          "photoCaption": "Archivo del 5 de octubre de 2025. Una casa en un islote de marisma a la entrada del canal Woodcleft, en Freeport, Long Island. Fotografía de Joe Mabel."
+        },
+        "ar": {
+          "title": "تنبيه من فيضانات ساحلية في لونغ آيلاند عند مدّ صباح الاثنين",
+          "summary": "يسري التنبيه يوم الاثنين من الخامسة حتى الحادية عشرة صباحاً في جنوب مقاطعة ناسو، بما في ذلك فريبورت، ويمتد حتى الواحدة ظهراً في ثلاثة قطاعات من مقاطعة سَفُك.",
+          "body": "أصدرت هيئة الأرصاد الجوية الوطنية الأميركية يوم الأحد 6 ديسمبر تنبيهاً من فيضانات ساحلية عند ارتفاع المدّ يوم الاثنين 7 ديسمبر في لونغ آيلاند بولاية نيويورك. وفي جنوب مقاطعة ناسو، التي تضم فريبورت، قد تغمر المياه بعض الطرق ومواقف السيارات القريبة من الشاطئ بين الخامسة والحادية عشرة صباحاً بالتوقيت المحلي.\n\nوفي مقاطعة سَفُك المجاورة يسري التنبيه من الخامسة صباحاً حتى الواحدة ظهراً في القطاعات الشمالية الشرقية والجنوبية الغربية والجنوبية الشرقية. وأشارت الهيئة خصوصاً إلى شواطئ الجزء الشرقي من خليج غريت ساوث باي. وذكرت قناة «نيوز 12» المحلية في نشرتها للجزيرة أن فيضانات طفيفة قد تحدث لفترة وجيزة عند مدّ صباح الاثنين.",
+          "photoAlt": "منزل ورصيف قوارب على جزيرة مستنقعية صغيرة قرب قناة وودكليفت في فريبورت بلونغ آيلاند.",
+          "photoCaption": "صورة أرشيفية من 5 أكتوبر 2025. منزل على جزيرة مستنقعية صغيرة عند الاقتراب من قناة وودكليفت في فريبورت بلونغ آيلاند. تصوير جو مابل."
+        },
+        "zh-CN": {
+          "title": "纽约长岛发布沿海洪水提示，提醒居民留意周一早潮",
+          "summary": "包括弗里波特在内的拿骚县南部，提示时段为周一上午5时至11时。萨福克县三个地区的提示持续到下午1时。",
+          "body": "美国国家气象局于12月6日星期日发布沿海洪水提示，预计纽约州长岛12月7日星期一涨潮时可能发生沿海积水。在拿骚县南部，包括弗里波特在内，部分滨水道路和停车场在当地时间上午5时至11时可能被淹。\n\n邻近的萨福克县东北部、西南部和东南部，提示时段为上午5时至下午1时。气象局特别提到大南湾东部沿岸。当地电视台News 12在长岛天气预报中表示，周一上午高潮时可能短暂出现轻度洪水。",
+          "photoAlt": "纽约长岛弗里波特伍德克莱夫特运河附近一座沼泽小岛上的房屋和码头。",
+          "photoCaption": "资料照片，摄于2025年10月5日。从长岛弗里波特驶近伍德克莱夫特运河时可见沼泽小岛上的一栋房屋。摄影：乔·梅布尔。"
+        },
+        "ru": {
+          "title": "На Лонг-Айленде предупредили о подтоплении побережья во время прилива в понедельник",
+          "summary": "На юге округа Нассо, включая Фрипорт, предупреждение действует в понедельник с 5 до 11 утра. В трёх частях округа Саффолк оно продлится до 13 часов.",
+          "body": "В воскресенье, 6 декабря, Национальная метеорологическая служба США выпустила предупреждение о возможном подтоплении побережья Лонг-Айленда в штате Нью-Йорк во время прилива в понедельник, 7 декабря. На юге округа Нассо, где расположен Фрипорт, с 5 до 11 утра по местному времени вода может затопить отдельные прибрежные дороги и парковки.\n\nВ соседнем округе Саффолк предупреждение действует с 5 до 13 часов на северо-востоке, юго-западе и юго-востоке. Метеослужба особо отметила берега восточной части залива Грейт-Саут-Бей. Местный телеканал News 12 в прогнозе для Лонг-Айленда также сообщил о возможности кратковременного небольшого подтопления во время утреннего прилива в понедельник.",
+          "photoAlt": "Дом и причал на болотистом островке у канала Вудклефт во Фрипорте на Лонг-Айленде.",
+          "photoCaption": "Архивный снимок от 5 октября 2025 года. Дом на болотистом островке на подходе к каналу Вудклефт во Фрипорте на Лонг-Айленде. Фото Джо Мейбла."
+        },
+        "ko": {
+          "title": "뉴욕 롱아일랜드, 월요일 아침 만조 때 해안 침수 주의보",
+          "summary": "프리포트를 포함한 나소 카운티 남부의 주의보는 월요일 오전 5시부터 11시까지다. 서퍽 카운티 세 지역에서는 오후 1시까지 이어진다.",
+          "body": "미국 국립기상청은 12월 6일 일요일, 뉴욕주 롱아일랜드에 12월 7일 월요일 아침 만조에 대비한 해안 침수 주의보를 발령했다. 프리포트를 포함한 나소 카운티 남부에서는 현지 시간 오전 5시부터 11시 사이에 해안가의 일부 도로와 주차장이 물에 잠길 수 있다.\n\n이웃한 서퍽 카운티의 북동부와 남서부, 남동부에서는 주의보가 오전 5시부터 오후 1시까지 적용된다. 기상청은 특히 그레이트사우스베이 동부 연안을 지목했다. 지역 방송 뉴스12도 롱아일랜드 일기예보에서 월요일 아침 만조 때 경미한 침수가 잠시 발생할 수 있다고 전했다.",
+          "photoAlt": "롱아일랜드 프리포트의 우드클레프트 운하 부근 습지 섬에 자리한 집과 선착장.",
+          "photoCaption": "2025년 10월 5일 촬영한 자료 사진. 롱아일랜드 프리포트의 우드클레프트 운하로 접근하면서 보이는 습지 섬의 집. 사진 조 메이블."
+        }
+      }
+    },
+    {
+      "eventKey": "espagne-madrid-armengol-48-anniversaire-constitution-decembre-2026",
+      "title": "À Madrid, Francina Armengol appelle à défendre les libertés pour les 48 ans de la Constitution",
+      "category": "Espagne",
+      "summary": "Au Congrès des députés, la présidente de la Chambre a appelé les Espagnols à réduire les divisions. Elle a rappelé que les institutions doivent représenter la diversité de la société.",
+      "body": "À Madrid, Francina Armengol a appelé dimanche 6 décembre les Espagnols à défendre les libertés garanties par la Constitution de 1978. La présidente du Congrès des députés s’exprimait devant les représentants des institutions réunis pour le 48e anniversaire du texte, dans la salle des Pas perdus du Congrès.\n\nSelon les comptes rendus de RTVE et de l’agence EFE, Armengol a placé l’égalité et la lutte contre la désinformation et la haine parmi les priorités de la vie démocratique. Elle a rappelé que la légitimité des institutions dépend de leur capacité à représenter la diversité de la société et a appelé à réduire les divisions.",
+      "photo": {
+        "subject": "Francina Armengol",
+        "context": "Congrès des députés",
+        "capturedOn": "2024-12-06",
+        "download": "media/armengol-congreso-2024.webp",
+        "sourceUrl": "https://www.lamoncloa.gob.es/multimedia/galeriasfotograficas/presidente/Paginas/2024/061224-sanchez-constitucion.aspx",
+        "license": "Réutilisation autorisée avec mention de la source et de la date (Pool Moncloa)",
+        "licenseUrl": "https://www.lamoncloa.gob.es/lang/en/Paginas/en_AvisoLegal.aspx",
+        "credit": "Ministry of the Presidency. Government of Spain — Pool Moncloa / Borja Puig de la Bellacasa",
+        "alt": "Francina Armengol au pupitre, entourée de représentants des institutions au Congrès des députés à Madrid.",
+        "caption": "Archive du 6 décembre 2024. Francina Armengol s’exprime au Congrès des députés à Madrid lors du 46e anniversaire de la Constitution espagnole. Photo de Borja Puig de la Bellacasa, Pool Moncloa."
+      },
+      "sources": [
+        {
+          "name": "Congreso de los Diputados — cérémonie du 6 décembre",
+          "url": "https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=499&codSesion=250&fechaSesion=06%2F12%2F2026&idLegislaturaElegida=15",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261206/armengol-dia-constitucion-unidad-cerrar-brechas-democracia-exclusion/17346664.shtml",
+          "publishedAt": "2026-12-06T12:27:00+01:00"
+        },
+        {
+          "name": "EFE",
+          "url": "https://efe.com/espana/2026-12-06/armengol-apela-seguir-defendiendo-lo-que-nos-hizo-libres-constitucion/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "In Madrid, Francina Armengol urges Spaniards to defend freedoms on the Constitution’s 48th anniversary",
+          "summary": "The speaker of the Congress of Deputies urged Spaniards to bridge their divides. She said institutions must represent the diversity of the society they serve.",
+          "body": "In Madrid on Sunday, December 6, Francina Armengol called on Spaniards to defend the freedoms guaranteed by the 1978 Constitution. The speaker of the Congress of Deputies addressed institutional representatives gathered for the document’s 48th anniversary in the Congress building’s Hall of Lost Steps.\n\nAccording to RTVE and the EFE news agency, Armengol named equality and the fight against disinformation and hatred as priorities for a democracy. She said institutions draw their legitimacy from their ability to represent society’s diversity and called for efforts to bridge divisions.",
+          "photoAlt": "Francina Armengol at a lectern surrounded by institutional representatives in the Congress of Deputies in Madrid.",
+          "photoCaption": "Archive photo, December 6, 2024. Francina Armengol speaks at the Congress of Deputies in Madrid on the Spanish Constitution’s 46th anniversary. Photo by Borja Puig de la Bellacasa, Pool Moncloa."
+        },
+        "es": {
+          "title": "Francina Armengol llama en Madrid a defender las libertades en el 48.º aniversario de la Constitución",
+          "summary": "La presidenta del Congreso de los Diputados pidió a los españoles que trabajen para cerrar brechas. Recordó que las instituciones deben representar la diversidad de la sociedad.",
+          "body": "Francina Armengol llamó el domingo 6 de diciembre en Madrid a defender las libertades que garantiza la Constitución de 1978. La presidenta del Congreso de los Diputados se dirigió a los representantes institucionales reunidos en el Salón de Pasos Perdidos de la Cámara para conmemorar el 48.º aniversario del texto.\n\nSegún las crónicas de RTVE y la agencia EFE, Armengol situó la igualdad y la lucha contra la desinformación y el odio entre las prioridades de la vida democrática. Recordó que la legitimidad de las instituciones depende de su capacidad de representar la diversidad de la sociedad y pidió trabajar para cerrar las brechas que la dividen.",
+          "photoAlt": "Francina Armengol en el atril, rodeada de representantes institucionales en el Congreso de los Diputados, en Madrid.",
+          "photoCaption": "Archivo del 6 de diciembre de 2024. Francina Armengol interviene en el Congreso de los Diputados, en Madrid, en el 46.º aniversario de la Constitución española. Fotografía de Borja Puig de la Bellacasa, Pool Moncloa."
+        },
+        "ar": {
+          "title": "فرانسينا أرمينغول تدعو من مدريد إلى الدفاع عن الحريات في الذكرى الـ48 للدستور الإسباني",
+          "summary": "دعت رئيسة مجلس النواب الإسبان إلى تضييق الفجوات بينهم، وذكّرت بأن على المؤسسات أن تمثّل تنوّع المجتمع.",
+          "body": "دعت فرانسينا أرمينغول الإسبان يوم الأحد 6 ديسمبر في مدريد إلى الدفاع عن الحريات التي يكفلها دستور عام 1978. وخاطبت رئيسة مجلس النواب ممثلي المؤسسات المجتمعين في قاعة «الخطوات الضائعة» بمبنى المجلس لإحياء الذكرى الثامنة والأربعين للدستور.\n\nوبحسب تقريري هيئة الإذاعة والتلفزيون الإسبانية ووكالة إفي، عدّت أرمينغول المساواة ومكافحة التضليل والكراهية من أولويات الحياة الديمقراطية. وذكّرت بأن شرعية المؤسسات تعتمد على قدرتها على تمثيل تنوّع المجتمع، ودعت إلى العمل على تضييق الفجوات التي تفصل بين أبنائه.",
+          "photoAlt": "فرانسينا أرمينغول عند منصة الخطابة محاطة بممثلي المؤسسات في مجلس النواب بمدريد.",
+          "photoCaption": "صورة أرشيفية من 6 ديسمبر 2024. فرانسينا أرمينغول تتحدث في مجلس النواب بمدريد خلال الذكرى السادسة والأربعين للدستور الإسباني. تصوير بورخا بويغ دي لا بيّاكاسا، بول مونكلوا."
+        },
+        "zh-CN": {
+          "title": "西班牙宪法颁行48周年，众议长阿门戈尔在马德里呼吁捍卫自由",
+          "summary": "众议长呼吁西班牙民众弥合分歧，并表示公共机构应当代表多元的社会。",
+          "body": "12月6日星期日，弗朗西娜·阿门戈尔在马德里呼吁西班牙民众捍卫1978年宪法所保障的自由。在众议院的“失步大厅”，这位众议长向参加宪法48周年纪念活动的各机构代表发表了讲话。\n\n据西班牙广播电视台和埃菲社报道，阿门戈尔将促进平等、打击虚假信息和仇恨列为民主生活的要务。她表示，公共机构的正当性取决于能否代表社会的多样性，并呼吁民众努力弥合分歧。",
+          "photoAlt": "在马德里众议院，弗朗西娜·阿门戈尔站在讲台前，身旁是各机构代表。",
+          "photoCaption": "资料照片，摄于2024年12月6日。弗朗西娜·阿门戈尔在马德里众议院出席西班牙宪法46周年纪念活动并讲话。摄影：博尔哈·普伊格·德拉贝利亚卡萨，蒙克洛亚摄影组。"
+        },
+        "ru": {
+          "title": "В Мадриде Франсина Арменголь призвала защищать свободы в день 48-летия Конституции Испании",
+          "summary": "Председатель Конгресса депутатов призвала испанцев преодолевать разногласия и напомнила, что государственные институты должны представлять общество во всём его многообразии.",
+          "body": "В воскресенье, 6 декабря, в Мадриде Франсина Арменголь призвала испанцев защищать свободы, гарантированные Конституцией 1978 года. Председатель Конгресса депутатов выступила перед представителями государственных институтов, собравшимися в Зале потерянных шагов Конгресса по случаю 48-летия Конституции.\n\nПо сообщениям телерадиокомпании RTVE и агентства EFE, Арменголь назвала равенство и борьбу с дезинформацией и ненавистью среди приоритетов демократического общества. Она напомнила, что легитимность институтов зависит от того, способны ли они представлять общество во всём его многообразии, и призвала преодолевать разногласия.",
+          "photoAlt": "Франсина Арменголь за трибуной в окружении представителей государственных институтов в Конгрессе депутатов в Мадриде.",
+          "photoCaption": "Архивный снимок от 6 декабря 2024 года. Франсина Арменголь выступает в Конгрессе депутатов в Мадриде по случаю 46-летия Конституции Испании. Фото Борхи Пуига де ла Бельякасы, Pool Moncloa."
+        },
+        "ko": {
+          "title": "스페인 헌법 48주년, 아르멩골 하원의장 마드리드서 자유 수호 촉구",
+          "summary": "하원의장은 스페인 국민에게 사회적 분열을 줄이자고 호소했다. 공적 기관은 사회의 다양성을 대표해야 한다고도 강조했다.",
+          "body": "프란시나 아르멩골 스페인 하원의장은 12월 6일 일요일 마드리드에서 1978년 헌법이 보장하는 자유를 지키자고 국민에게 호소했다. 아르멩골 의장은 헌법 제정 48주년을 맞아 하원 ‘잃어버린 발걸음의 홀’에 모인 각 기관 대표들을 상대로 연설했다.\n\n스페인 공영방송 RTVE와 EFE 통신에 따르면 아르멩골 의장은 평등 실현과 허위 정보 및 증오에 맞서는 일을 민주 사회의 우선 과제로 꼽았다. 또한 공적 기관의 정당성은 사회의 다양성을 대표할 수 있는 역량에 달려 있다며 분열을 줄이기 위한 노력을 촉구했다.",
+          "photoAlt": "마드리드 하원에서 각 기관 대표들이 둘러선 가운데 연단에 선 프란시나 아르멩골.",
+          "photoCaption": "2024년 12월 6일 촬영한 자료 사진. 프란시나 아르멩골이 마드리드 하원에서 스페인 헌법 제정 46주년 기념 연설을 하고 있다. 사진 보르하 푸이그 데 라 베야카사, 풀 몽클로아."
+        }
+      }
+    }
+  ]
+}
