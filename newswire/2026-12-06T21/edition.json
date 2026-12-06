@@ -1,0 +1,243 @@
+{
+  "hour": "2026-12-06T21",
+  "articles": [
+    {
+      "eventKey": "delaware-avis-vent-trois-comtes-sept-decembre-2026",
+      "title": "Au Delaware, des rafales de 80 km/h sont possibles lundi dans les trois comtés",
+      "summary": "L’avis du National Weather Service couvre New Castle, Kent et Sussex de 9 h à 17 h lundi. Les véhicules hauts seront particulièrement exposés aux rafales.",
+      "body": "De Wilmington jusqu’aux plages du comté de Sussex, le National Weather Service prévoit lundi 7 décembre un vent d’ouest de 32 à 40 km/h, avec des pointes à 80 km/h. L’avis terrestre, diffusé dimanche, couvre aussi Dover et le littoral de la baie du Delaware, notamment à Lewes. Il sera en vigueur de 9 h à 17 h, heure locale.\n\nLes rafales pourraient emporter des objets mal arrimés, casser des branches et provoquer des coupures de courant isolées. Le service météo appelle les conducteurs de véhicules hauts à la prudence. Les météorologues de CBS Philadelphia situent les rafales les plus fortes après le passage du front froid.",
+      "category": "États-Unis",
+      "sources": [
+        {
+          "name": "National Weather Service, Mount Holly",
+          "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b98f5ba1801fd14d38a3540f557b20658546ff49.001.1",
+          "publishedAt": "2026-12-06T13:32:00-05:00"
+        },
+        {
+          "name": "CBS Philadelphia",
+          "url": "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "Lewes",
+        "context": "baie du Delaware",
+        "capturedOn": "2023-10-16",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Lewes_Beach_in_Delaware.jpg/1280px-Lewes_Beach_in_Delaware.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewes_Beach_in_Delaware.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "Harrison Keely / Wikimedia Commons",
+        "alt": "Des promeneurs longent l’eau sur la plage de Lewes, dans la baie du Delaware.",
+        "caption": "Archive du 16 octobre 2023. La plage de Lewes, sur la baie du Delaware. Photo de Harrison Keely."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Gusts could reach 50 mph Monday across all three Delaware counties",
+          "summary": "The National Weather Service advisory covers New Castle, Kent and Sussex from 9 a.m. to 5 p.m. Monday. High-profile vehicles will be particularly exposed to gusts.",
+          "body": "From Wilmington to the Sussex County beaches, the National Weather Service forecasts west winds of 20 to 25 mph on Monday, December 7, with gusts up to 50 mph. The wind advisory issued Sunday also covers Dover and the Delaware Bay shore, including Lewes. It runs from 9 a.m. to 5 p.m. local time.\n\nGusts could send unsecured objects flying, break branches and cause isolated power outages. The weather service urges drivers of high-profile vehicles to use caution. CBS Philadelphia meteorologists expect the strongest gusts after the cold front passes.",
+          "photoAlt": "People walk along the water at Lewes Beach on Delaware Bay.",
+          "photoCaption": "Archive photo, October 16, 2023. Lewes Beach on Delaware Bay. Photo by Harrison Keely."
+        },
+        "es": {
+          "title": "Las ráfagas podrían alcanzar los 80 km/h el lunes en los tres condados de Delaware",
+          "summary": "El aviso del Servicio Meteorológico Nacional abarca New Castle, Kent y Sussex de 9 a 17 horas del lunes. Los vehículos altos estarán especialmente expuestos a las ráfagas.",
+          "body": "Desde Wilmington hasta las playas del condado de Sussex, el Servicio Meteorológico Nacional prevé vientos del oeste de 32 a 40 km/h el lunes 7 de diciembre, con ráfagas de hasta 80 km/h. El aviso para zonas terrestres, emitido el domingo, también incluye Dover y la costa de la bahía de Delaware, incluida Lewes. Regirá de 9 a 17 horas, hora local.\n\nLas ráfagas podrían arrastrar objetos sueltos, quebrar ramas y provocar cortes de electricidad aislados. El servicio meteorológico pide precaución a quienes conduzcan vehículos altos. Los meteorólogos de CBS Philadelphia prevén las ráfagas más fuertes tras el paso del frente frío.",
+          "photoAlt": "Varias personas caminan junto al agua en la playa de Lewes, en la bahía de Delaware.",
+          "photoCaption": "Imagen de archivo del 16 de octubre de 2023. Playa de Lewes, en la bahía de Delaware. Foto de Harrison Keely."
+        },
+        "ar": {
+          "title": "هبات رياح قد تصل إلى 80 كم/ساعة الاثنين في مقاطعات ديلاوير الثلاث",
+          "summary": "يشمل تنبيه هيئة الأرصاد الجوية الوطنية مقاطعات نيو كاسل وكِنت وساسكس من التاسعة صباحاً حتى الخامسة مساءً الاثنين. وستكون المركبات المرتفعة أكثر عرضة لتأثير الهبات.",
+          "body": "تتوقع هيئة الأرصاد الجوية الوطنية رياحاً غربية بسرعة تتراوح بين 32 و40 كم/ساعة يوم الاثنين 7 ديسمبر، مع هبات تصل إلى 80 كم/ساعة، من ويلمنغتون إلى شواطئ مقاطعة ساسكس. ويشمل التنبيه البري الصادر الأحد مدينة دوفر أيضاً وساحل خليج ديلاوير بما فيه بلدة لويس. ويسري من التاسعة صباحاً حتى الخامسة مساءً بالتوقيت المحلي.\n\nقد تتطاير الأغراض غير المثبتة وتتكسر أغصان الأشجار وينقطع التيار الكهربائي في مناطق متفرقة. ودعت الهيئة سائقي المركبات المرتفعة إلى توخي الحذر. ويتوقع خبراء الأرصاد في محطة «سي بي إس فيلادلفيا» أن تهب أقوى الرياح بعد مرور الجبهة الباردة.",
+          "photoAlt": "متنزهون يسيرون بمحاذاة الماء على شاطئ لويس في خليج ديلاوير.",
+          "photoCaption": "صورة أرشيفية التقطها هاريسون كيلي في 16 أكتوبر 2023 لشاطئ لويس على خليج ديلاوير."
+        },
+        "zh-CN": {
+          "title": "特拉华州三个县周一阵风时速可能达到80公里",
+          "summary": "美国国家气象局发布的大风提示覆盖纽卡斯尔、肯特和萨塞克斯三县，生效时间为周一上午9时至下午5时。车身较高的车辆尤其容易受到阵风影响。",
+          "body": "美国国家气象局预计，12月7日周一，从威尔明顿到萨塞克斯县海滩一带将刮西风，风速每小时32至40公里，阵风最高可达每小时80公里。周日发布的这份陆地大风提示也涵盖多佛和特拉华湾沿岸，包括刘易斯。提示于当地时间上午9时至下午5时生效。\n\n阵风可能吹走未固定的物品、吹断树枝，并造成局部停电。气象局提醒驾驶高车身车辆的人谨慎行车。费城CBS电视台的气象人员预计，最强阵风将出现在冷锋过境后。",
+          "photoAlt": "人们在特拉华湾的刘易斯海滩沿水边散步。",
+          "photoCaption": "资料照片：2023年10月16日拍摄的特拉华湾刘易斯海滩。摄影：Harrison Keely。"
+        },
+        "ru": {
+          "title": "В трёх округах Делавэра в понедельник возможны порывы ветра до 80 км/ч",
+          "summary": "Предупреждение Национальной метеослужбы действует в округах Нью-Касл, Кент и Сассекс с 9 до 17 часов в понедельник. Особенно уязвимы автомобили с высоким кузовом.",
+          "body": "От Уилмингтона до пляжей округа Сассекс Национальная метеослужба прогнозирует на понедельник, 7 декабря, западный ветер скоростью 32–40 км/ч с порывами до 80 км/ч. Выпущенное в воскресенье предупреждение для районов суши распространяется также на Довер и побережье залива Делавэр, включая Льюис. Оно действует с 9 до 17 часов по местному времени.\n\nВетер может унести незакреплённые предметы, сломать ветки и вызвать отдельные перебои с электроснабжением. Метеослужба призывает водителей машин с высоким кузовом к осторожности. По прогнозу метеорологов CBS Philadelphia, самые сильные порывы ожидаются после прохождения холодного фронта.",
+          "photoAlt": "Люди гуляют у воды на пляже Льюиса на берегу залива Делавэр.",
+          "photoCaption": "Архивный снимок от 16 октября 2023 года. Пляж Льюиса на берегу залива Делавэр. Фото Харрисона Кили."
+        },
+        "ko": {
+          "title": "미국 델라웨어주 3개 카운티, 월요일 순간풍속 시속 80㎞ 전망",
+          "summary": "미국 국립기상청의 강풍 주의보는 월요일 오전 9시부터 오후 5시까지 뉴캐슬·켄트·서식스 카운티에 적용된다. 특히 차체가 높은 차량은 돌풍의 영향을 크게 받을 수 있다.",
+          "body": "미국 국립기상청은 12월 7일 월요일 윌밍턴에서 서식스 카운티 해변에 이르는 지역에 시속 32\n\n40㎞의 서풍이 불고 순간풍속은 시속 80㎞에 이를 것으로 내다봤다. 일요일 발표된 육상 강풍 주의보는 도버와 루이스를 비롯한 델라웨어만 연안에도 적용된다. 발효 시간은 현지 시각 오전 9시부터 오후 5시까지다.\n\n돌풍에 고정되지 않은 물건이 날아가거나 나뭇가지가 부러지고 일부 지역에서는 정전이 발생할 수 있다. 기상청은 차체가 높은 차량의 운전자에게 주의를 당부했다. CBS 필라델피아 기상팀은 한랭전선이 지난 뒤 가장 강한 돌풍이 불 것으로 전망했다.",
+          "photoAlt": "델라웨어만의 루이스 해변에서 사람들이 물가를 따라 걷고 있다.",
+          "photoCaption": "2023년 10월 16일 자료 사진. 델라웨어만의 루이스 해변. 촬영 해리슨 킬리."
+        }
+      }
+    },
+    {
+      "eventKey": "ontario-timmins-declaration-entretien-routes-six-decembre-2026",
+      "title": "En Ontario, Timmins prévient que le déneigement pourrait prendre plus de temps",
+      "summary": "La déclaration municipale a pris effet dimanche à 11 h. La Ville donne la priorité aux routes à maintenir praticables et prévient que le dégagement des trottoirs pourrait tarder.",
+      "body": "À Timmins, dans le nord de l’Ontario, le service des travaux publics a déclaré un événement météorologique important à compter de 11 h dimanche 6 décembre. Des avertissements de neige et de pluie verglaçante touchent le secteur de Timmins, de Cochrane et d’Iroquois Falls, comme le rapporte TimminsToday.\n\nLes équipes continueront de déneiger selon les conditions, en traitant d’abord les routes qui en ont le plus besoin. Pour les déplacements au centre-ville comme ailleurs à Timmins, la Ville demande d’éviter les trajets superflus et de laisser les rues libres de véhicules stationnés lorsque c’est possible. Le dégagement des trottoirs pourrait prendre plus de temps que d’habitude.",
+      "category": "Ontario",
+      "sources": [
+        {
+          "name": "Ville de Timmins",
+          "url": "https://www.timmins.ca/blog/One.aspx?portalId=14436689&portletAction=viewpost&postId=21453396",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "TimminsToday",
+          "url": "https://www.timminstoday.com/local-news/significant-weather-event-declared-amid-rainfall-snow-warnings-13098893",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Environnement et Changement climatique Canada",
+          "url": "https://ecalertme.weather.gc.ca/warning-latest_en.php?alert_code=SFW&alert_id=94003&m_id=461423&ualert_id=19643",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "Timmins",
+        "context": "centre-ville",
+        "capturedOn": "2026-08-18",
+        "download": "media/timmins.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timmins,_Ontario.jpg",
+        "credit": "Quintin Soloviev / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "Vue aérienne des rues et des bâtiments du centre-ville de Timmins en été.",
+        "caption": "Archive du 18 août 2026. Le centre-ville de Timmins vu du ciel en été. Photo de Quintin Soloviev."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Timmins warns that snow clearing could take longer in northern Ontario",
+          "summary": "The municipal declaration took effect at 11 a.m. Sunday. Crews will give priority to keeping roads passable, and the city says sidewalk clearing could be delayed.",
+          "body": "The public works department in Timmins, northern Ontario, declared a significant weather event effective at 11 a.m. Sunday, December 6. Snowfall and freezing rain warnings cover the Timmins, Cochrane and Iroquois Falls area, TimminsToday reports.\n\nCrews will continue clearing snow as conditions allow, tackling the roads in greatest need first. For trips downtown and elsewhere in Timmins, the city asks residents to avoid unnecessary travel and to keep parked vehicles off city streets where possible. Clearing sidewalks could take longer than usual.",
+          "photoAlt": "Aerial view of streets and buildings in downtown Timmins in summer.",
+          "photoCaption": "Archive photo, August 18, 2026. Downtown Timmins seen from the air in summer. Photo by Quintin Soloviev."
+        },
+        "es": {
+          "title": "Timmins advierte de posibles demoras en la retirada de nieve en el norte de Ontario",
+          "summary": "La declaración municipal entró en vigor el domingo a las 11. La ciudad dará prioridad a mantener transitables las calles y advierte de que la limpieza de aceras podría demorarse.",
+          "body": "El departamento de obras públicas de Timmins, en el norte de Ontario, declaró un episodio meteorológico significativo con efecto desde las 11 del domingo 6 de diciembre. Hay avisos por nieve y lluvia engelante para la zona de Timmins, Cochrane e Iroquois Falls, según TimminsToday.\n\nLas cuadrillas seguirán retirando la nieve cuando las condiciones lo permitan y atenderán primero las vías que más lo necesiten. Tanto en el centro como en el resto de Timmins, el municipio pide evitar desplazamientos innecesarios y, en lo posible, dejar las calles libres de vehículos estacionados. La limpieza de aceras podría tardar más de lo habitual.",
+          "photoAlt": "Vista aérea de las calles y los edificios del centro de Timmins en verano.",
+          "photoCaption": "Imagen de archivo del 18 de agosto de 2026. El centro de Timmins visto desde el aire en verano. Foto de Quintin Soloviev."
+        },
+        "ar": {
+          "title": "تيمينز في شمال أونتاريو تنبّه إلى أن إزالة الثلوج قد تستغرق وقتاً أطول",
+          "summary": "دخل إعلان البلدية حيز التنفيذ الأحد عند الحادية عشرة صباحاً. وستعطي الفرق الأولوية لإبقاء الطرق سالكة، فيما قد تتأخر إزالة الثلوج عن الأرصفة.",
+          "body": "أعلنت إدارة الأشغال العامة في تيمينز بشمال أونتاريو عن حالة جوية شديدة اعتباراً من الساعة الحادية عشرة صباح الأحد 6 ديسمبر. وأفاد موقع «تيمينز توداي» بأن تحذيرات من تساقط الثلوج والأمطار المتجمدة تشمل منطقة تيمينز وكوكرين وإيروكوا فولز.\n\nستواصل الفرق إزالة الثلوج كلما سمحت الظروف، بدءاً بالطرق الأشد حاجة إلى التدخل. وتطلب البلدية من السكان تجنب التنقل غير الضروري في وسط تيمينز وفي سائر أنحاء المدينة، وإبقاء الشوارع خالية من السيارات المتوقفة حيثما أمكن. وقد تستغرق إزالة الثلوج عن الأرصفة وقتاً أطول من المعتاد.",
+          "photoAlt": "منظر جوي لشوارع وسط تيمينز ومبانيه في الصيف.",
+          "photoCaption": "صورة أرشيفية التقطها كوينتن سولوفييف في 18 أغسطس 2026 لوسط تيمينز من الجو في الصيف."
+        },
+        "zh-CN": {
+          "title": "安大略省蒂明斯市提醒居民，道路和人行道清雪可能耗时更久",
+          "summary": "市政府的恶劣天气声明于周日上午11时生效。市政人员将优先保障道路通行，人行道的清雪工作可能延迟。",
+          "body": "安大略省北部蒂明斯市公共工程部门发布重大天气事件声明，自12月6日周日上午11时起生效。据当地媒体TimminsToday报道，降雪和冻雨预警覆盖蒂明斯、科克伦及易洛魁福尔斯一带。\n\n市政人员将在天气允许时继续清雪，优先处理最需要清理的道路。市政府请居民在蒂明斯市中心及其他城区尽量减少不必要的出行，并尽可能避免在市政道路上停车。清理人行道的时间可能比平常更长。",
+          "photoAlt": "夏季从空中俯瞰蒂明斯市中心的街道与建筑。",
+          "photoCaption": "资料照片：2026年8月18日从空中拍摄的夏季蒂明斯市中心。摄影：Quintin Soloviev。"
+        },
+        "ru": {
+          "title": "В Тимминсе на севере Онтарио предупредили о возможных задержках с уборкой снега",
+          "summary": "Объявление городских служб вступило в силу в 11 часов утра в воскресенье. Приоритетом станет проезд по дорогам, а расчистка тротуаров может задержаться.",
+          "body": "Управление городского хозяйства Тимминса на севере Онтарио объявило о значительном погодном явлении с 11 часов утра воскресенья, 6 декабря. Предупреждения о снегопаде и ледяном дожде действуют в районе Тимминса, Кокрана и Ирокуа-Фолс, сообщает местное издание TimminsToday.\n\nБригады продолжат убирать снег, когда позволят условия, начиная с дорог, где помощь нужнее всего. Жителей центра и других районов Тимминса просят избегать необязательных поездок и по возможности не оставлять машины на городских улицах. На расчистку тротуаров может уйти больше времени, чем обычно.",
+          "photoAlt": "Улицы и здания центра Тимминса летом, вид с воздуха.",
+          "photoCaption": "Архивный снимок от 18 августа 2026 года. Центр Тимминса летом с высоты. Фото Квинтина Соловьёва."
+        },
+        "ko": {
+          "title": "캐나다 온타리오주 티민스시, 도로·보도 제설 지연 가능성 안내",
+          "summary": "시 당국의 기상 상황 선언은 일요일 오전 11시부터 발효됐다. 도로 통행을 유지하는 데 우선순위를 두며 보도 제설은 늦어질 수 있다.",
+          "body": "온타리오주 북부 티민스시 공공사업부는 12월 6일 일요일 오전 11시를 기해 중대한 기상 상황을 선포했다. 현지 매체 티민스투데이에 따르면 티민스와 코크런, 이로쿼이폴스 일대에는 눈과 어는 비 경보가 내려졌다.\n\n작업반은 날씨가 허락하는 대로 제설을 이어가며 작업이 가장 시급한 도로부터 정비한다. 시는 도심을 포함한 티민스 전역에서 불필요한 이동을 피하고 가능하면 시내 도로에 주차하지 말아 달라고 당부했다. 보도에서 눈을 치우는 데는 평소보다 시간이 더 걸릴 수 있다.",
+          "photoAlt": "여름에 상공에서 본 티민스 도심의 도로와 건물들.",
+          "photoCaption": "2026년 8월 18일 자료 사진. 여름철 티민스 도심을 상공에서 촬영했다. 촬영 퀸틴 솔로비예프."
+        }
+      }
+    },
+    {
+      "eventKey": "senegal-saly-sixieme-titre-consecutif-beach-soccer-maroc-2026",
+      "title": "À Saly, le Sénégal bat le Maroc et remporte sa sixième CAN de beach soccer consécutive",
+      "summary": "Devant son public, le Sénégal a gagné la finale 7 à 5. Jean Ninou Diatta a inscrit trois buts contre le Maroc, qui disputait sa première finale continentale.",
+      "body": "Le Sénégal a conservé son titre de champion d’Afrique de beach soccer dimanche 6 décembre à Saly. Les hôtes ont marqué sept fois contre le Maroc. Jean Ninou Diatta a signé un triplé, selon la Confédération africaine de football et le média sénégalais PressAfrik.\n\nCe succès porte à neuf le nombre de titres africains du Sénégal, dont les six derniers d’affilée. Le Maroc repart avec l’argent pour sa première finale continentale. Les deux équipes représenteront l’Afrique à la Coupe du monde de beach soccer 2027, où le Maroc fera ses débuts.",
+      "category": "Soccer",
+      "sources": [
+        {
+          "name": "Confédération africaine de football",
+          "url": "https://www.cafonline.com/caf-beach-soccer-africa-cup-of-nations/news/senegal-retain-caf-beach-soccer-afcon-crown-for-record-sixth-consecutive-title/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "PressAfrik",
+          "url": "https://www.pressafrik.com/CAN-Beach-Soccer-2026-les-Lions-du-Senegal-conservent-leur-couronne-continentale-en-battant-le-Maroc-7-5-a-Saly_a315649.html",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Sport News Africa",
+          "url": "https://sportnewsafrica.com/actualites/senegal-champion-d-afrique-de-beach-soccer-7-5-face-au-maroc/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "Sénégal",
+        "context": "beach soccer",
+        "capturedOn": "2021-08-29",
+        "download": "media/senegal.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-08-29_-_FIFA_Beach_Soccer_World_Cup_-_Match_31_-_Switzerland_v_Senegal_-_Photo_007.jpg",
+        "credit": "Voltmetro / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Deux joueurs du Sénégal sur le sable à Moscou pendant le match contre la Suisse en 2021.",
+        "caption": "Archive du 29 août 2021. Le Sénégal face à la Suisse à Moscou, lors du match pour la troisième place de la Coupe du monde de beach soccer. Photo de Voltmetro."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Senegal beat Morocco in Saly to win a sixth straight Beach Soccer Africa Cup of Nations",
+          "summary": "Playing at home, Senegal won the final 7–5. Jean Ninou Diatta scored three goals against Morocco, who were playing in their first continental final.",
+          "body": "Senegal retained their African beach soccer title on Sunday, December 6, in Saly. The hosts scored seven times against Morocco. Jean Ninou Diatta struck a hat-trick, according to the Confederation of African Football and Senegalese news outlet PressAfrik.\n\nSenegal now have nine African titles, including the last six in succession. Morocco took silver in their first continental final. Both teams will represent Africa at the 2027 Beach Soccer World Cup, where Morocco will make their debut.",
+          "photoAlt": "Two Senegal players on the sand in Moscow during the 2021 match against Switzerland.",
+          "photoCaption": "Archive photo, August 29, 2021. Senegal face Switzerland in the Beach Soccer World Cup third-place match in Moscow. Photo by Voltmetro."
+        },
+        "es": {
+          "title": "Senegal vence a Marruecos en Saly y gana su sexta Copa Africana de fútbol playa consecutiva",
+          "summary": "Ante su público, Senegal ganó la final por 7-5. Jean Ninou Diatta marcó tres goles contra Marruecos, que disputaba su primera final continental.",
+          "body": "Senegal revalidó el título africano de fútbol playa el domingo 6 de diciembre en Saly. El equipo anfitrión marcó siete goles ante Marruecos. Jean Ninou Diatta anotó tres de ellos, según la Confederación Africana de Fútbol y el medio senegalés PressAfrik.\n\nCon esta victoria, Senegal suma nueve títulos africanos, incluidos los seis últimos de forma consecutiva. Marruecos se llevó la plata en su primera final continental. Ambas selecciones representarán a África en el Mundial de fútbol playa de 2027, que supondrá el debut mundialista de Marruecos.",
+          "photoAlt": "Dos jugadores de Senegal sobre la arena en Moscú durante el partido contra Suiza en 2021.",
+          "photoCaption": "Imagen de archivo del 29 de agosto de 2021. Senegal frente a Suiza en Moscú en el partido por el tercer puesto del Mundial de fútbol playa. Foto de Voltmetro."
+        },
+        "ar": {
+          "title": "السنغال تهزم المغرب في سالي وتفوز بكأس أمم أفريقيا لكرة القدم الشاطئية للمرة السادسة توالياً",
+          "summary": "فازت السنغال أمام جمهورها بنتيجة 7-5. وسجل جان نينو دياتا ثلاثة أهداف أمام المغرب الذي خاض النهائي القاري للمرة الأولى.",
+          "body": "احتفظت السنغال بلقب بطلة أفريقيا لكرة القدم الشاطئية الأحد 6 ديسمبر في سالي. وسجل أصحاب الأرض سبعة أهداف في مرمى المغرب، منها ثلاثية لجان نينو دياتا، بحسب الاتحاد الأفريقي لكرة القدم وموقع «برس أفريك» السنغالي.\n\nورفعت السنغال رصيدها إلى تسعة ألقاب أفريقية، بينها ألقاب النسخ الست الأخيرة على التوالي. ونال المغرب الفضية في أول نهائي قاري له. وسيمثل المنتخبان أفريقيا في كأس العالم لكرة القدم الشاطئية 2027، في أول مشاركة للمغرب في البطولة العالمية.",
+          "photoAlt": "لاعبان من السنغال على الرمل في موسكو خلال مباراة سويسرا عام 2021.",
+          "photoCaption": "صورة أرشيفية من 29 أغسطس 2021 للسنغال أمام سويسرا في مباراة المركز الثالث في كأس العالم لكرة القدم الشاطئية بموسكو. تصوير فولت ميترو."
+        },
+        "zh-CN": {
+          "title": "塞内加尔在萨利击败摩洛哥，连续第六次夺得非洲沙滩足球国家杯冠军",
+          "summary": "塞内加尔在主场以7比5赢下决赛。让·尼努·迪亚塔攻入三球，对手摩洛哥则是首次打进这项洲际赛事的决赛。",
+          "body": "12月6日周日，塞内加尔在萨利成功卫冕非洲沙滩足球冠军。东道主在对阵摩洛哥的比赛中打进七球。据非洲足联和塞内加尔媒体PressAfrik报道，让·尼努·迪亚塔上演帽子戏法。\n\n至此，塞内加尔已九次夺得非洲冠军，并包揽最近六届冠军。摩洛哥首次打进非洲决赛便获得银牌。两队都将代表非洲参加2027年沙滩足球世界杯，这也将是摩洛哥的世界杯首秀。",
+          "photoAlt": "2021年在莫斯科对阵瑞士的比赛中，两名塞内加尔球员站在沙地上。",
+          "photoCaption": "资料照片：2021年8月29日，塞内加尔在莫斯科举行的沙滩足球世界杯季军赛中对阵瑞士。摄影：Voltmetro。"
+        },
+        "ru": {
+          "title": "Сенегал победил Марокко в Сали и в шестой раз подряд выиграл Кубок Африки по пляжному футболу",
+          "summary": "На глазах у своих болельщиков Сенегал выиграл финал со счётом 7:5. Жан Нину Диатта забил три мяча в ворота Марокко, впервые вышедшего в континентальный финал.",
+          "body": "В воскресенье, 6 декабря, в Сали сборная Сенегала защитила титул чемпиона Африки по пляжному футболу. Хозяева забили Марокко семь мячей. Как сообщают Африканская конфедерация футбола и сенегальское издание PressAfrik, Жан Нину Диатта оформил хет-трик.\n\nТеперь на счету Сенегала девять континентальных титулов, в том числе шесть подряд в последних шести розыгрышах. Марокко завоевало серебро в своём первом африканском финале. Обе сборные представят Африку на чемпионате мира по пляжному футболу 2027 года, который станет для Марокко дебютным.",
+          "photoAlt": "Два игрока Сенегала на песке в Москве во время матча со Швейцарией в 2021 году.",
+          "photoCaption": "Архивный снимок от 29 августа 2021 года. Сенегал играет со Швейцарией в матче за третье место на чемпионате мира по пляжному футболу в Москве. Фото Voltmetro."
+        },
+        "ko": {
+          "title": "세네갈, 살리에서 모로코 꺾고 아프리카 비치사커 네이션스컵 6연패",
+          "summary": "세네갈이 홈 관중 앞에서 결승전을 7대 5로 이겼다. 장 니누 디아타는 대륙 대회 첫 결승에 오른 모로코를 상대로 세 골을 넣었다.",
+          "body": "세네갈이 12월 6일 일요일 살리에서 아프리카 비치사커 챔피언 자리를 지켰다. 개최국 세네갈은 모로코 골문에 일곱 골을 넣었다. 아프리카축구연맹과 세네갈 매체 프레스아프리크에 따르면 장 니누 디아타가 해트트릭을 기록했다.\n\n이번 승리로 세네갈은 최근 여섯 대회 연속 우승을 포함해 통산 아홉 번째 아프리카 우승을 차지했다. 모로코는 첫 대륙 대회 결승에서 은메달을 따냈다. 두 팀은 아프리카 대표로 2027년 비치사커 월드컵에 출전하며, 모로코로서는 첫 월드컵이다.",
+          "photoAlt": "2021년 모스크바에서 열린 스위스와의 경기 도중 모래 위에 선 세네갈 선수 두 명.",
+          "photoCaption": "2021년 8월 29일 자료 사진. 모스크바에서 열린 비치사커 월드컵 3위 결정전에서 세네갈이 스위스와 맞붙었다. 촬영 볼트메트로."
+        }
+      }
+    }
+  ]
+}
