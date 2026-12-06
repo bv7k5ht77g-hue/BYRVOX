@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-06T06",
+  "articles": [
+    {
+      "eventKey": "californie-vandenberg-lancement-nrol-132-decembre-2026",
+      "category": "États-Unis",
+      "title": "En Californie, une Falcon 9 décolle de Vandenberg pour la mission NROL-132",
+      "summary": "La fusée a décollé samedi à 13 h, heure locale, pour le compte du National Reconnaissance Office. Son premier étage, qui volait pour la 21e fois, a atterri sur une plateforme dans le Pacifique.",
+      "body": "Une Falcon 9 de SpaceX a décollé le 5 décembre à 13 h, heure de Californie (21 h UTC), depuis le complexe de lancement 4 Est de la base de Vandenberg. La fusée emportait des satellites de reconnaissance pour le National Reconnaissance Office, l’agence américaine chargée de cette mission. La Space Force a diffusé un cliché pris au moment du décollage depuis la base californienne.\n\nNROL-132 poursuit le déploiement d’une constellation de satellites de reconnaissance en orbite basse. L’agence américaine ne précise ni le nombre de satellites embarqués ni les instruments qu’ils transportent, rapportent Space.com et GSM. Après s’être séparé de l’étage supérieur, le premier étage de la fusée s’est posé sur la plateforme flottante Of Course I Still Love You. C’était le 21e vol de cet étage, identifié comme B1088.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Space Launch Delta 30 / U.S. Space Force (DVIDS)",
+          "url": "https://www.dvidshub.net/image/10136140/vandenberg-supports-81th-launch-2026",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "name": "GSM Global",
+          "url": "https://gsmglobalnews.com/article/d20261205-nrol132follow1.html",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "photo": {
+        "subject": "Falcon 9",
+        "context": "Vandenberg",
+        "capturedOn": "2026-12-05",
+        "sourceUrl": "https://www.dvidshub.net/image/10136140/vandenberg-supports-81th-launch-2026",
+        "download": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10136140/1000w_q95.jpg",
+        "credit": "Staff Sgt. Daekwon Stith / U.S. Space Force, via DVIDS",
+        "license": "Domaine public aux États-Unis (U.S. Space Force)",
+        "licenseUrl": "https://www.dvidshub.net/about/copyright",
+        "alt": "À Vandenberg, une Falcon 9 s’élève au-dessus du pas de tir, une flamme vive sous le premier étage.",
+        "caption": "La Falcon 9 de la mission NROL-132 quitte le pas de tir de Vandenberg, en Californie, le 5 décembre 2026. Photo de Daekwon Stith / U.S. Space Force."
+      },
+      "translations": {
+        "en": {
+          "title": "Falcon 9 lifts off from Vandenberg in California on the NROL-132 mission",
+          "summary": "The rocket lifted off at 1 p.m. local time on Saturday for the National Reconnaissance Office. Its first stage, flying for the 21st time, landed on a floating platform in the Pacific.",
+          "body": "A SpaceX Falcon 9 lifted off at 1 p.m. California time (21:00 UTC) on December 5 from Space Launch Complex 4 East at Vandenberg. The rocket carried reconnaissance satellites for the National Reconnaissance Office, the U.S. agency responsible for the mission. The Space Force released a photograph taken as the rocket lifted off from the California base.\n\nNROL-132 continues the deployment of a reconnaissance satellite constellation in low Earth orbit. The agency has disclosed neither the number of satellites on board nor the instruments they carry, according to Space.com and GSM. After separating from the upper stage, the rocket’s first stage landed on the floating platform Of Course I Still Love You in the Pacific. It was the 21st flight for this stage, designated B1088.",
+          "photoAlt": "A Falcon 9 rises above the launch pad at Vandenberg, with a bright flame beneath the first stage.",
+          "photoCaption": "The Falcon 9 carrying the NROL-132 mission lifts off from Vandenberg, California, on December 5, 2026. Photo by Daekwon Stith / U.S. Space Force."
+        },
+        "es": {
+          "title": "Un Falcon 9 despega de Vandenberg, en California, para la misión NROL-132",
+          "summary": "El cohete despegó el sábado a las 13:00, hora local, para la Oficina Nacional de Reconocimiento de Estados Unidos. La primera etapa, en su vuelo número 21, aterrizó en una plataforma en el Pacífico.",
+          "body": "Un Falcon 9 de SpaceX despegó el 5 de diciembre a las 13:00, hora de California (21:00 UTC), desde el complejo de lanzamiento 4 Este de la base de Vandenberg. El cohete transportaba satélites de reconocimiento para la Oficina Nacional de Reconocimiento, la agencia estadounidense a cargo de la misión. La Fuerza Espacial difundió una fotografía tomada durante el despegue desde la base californiana.\n\nNROL-132 da continuidad al despliegue de una constelación de satélites de reconocimiento en órbita terrestre baja. La agencia no ha detallado cuántos satélites viajaban a bordo ni qué instrumentos llevan, según Space.com y GSM. Tras separarse de la etapa superior, la primera etapa del cohete aterrizó en la plataforma flotante Of Course I Still Love You, en el Pacífico. Fue el vuelo número 21 de esta etapa, identificada como B1088.",
+          "photoAlt": "Un Falcon 9 se eleva sobre la plataforma de lanzamiento de Vandenberg, con una llama intensa bajo la primera etapa.",
+          "photoCaption": "El Falcon 9 de la misión NROL-132 despega de Vandenberg, California, el 5 de diciembre de 2026. Foto de Daekwon Stith / Fuerza Espacial de Estados Unidos."
+        },
+        "ar": {
+          "title": "صاروخ فالكون 9 ينطلق من قاعدة فاندنبرغ في كاليفورنيا في مهمة NROL-132",
+          "summary": "انطلق الصاروخ السبت عند الواحدة ظهراً بالتوقيت المحلي لحساب مكتب الاستطلاع الوطني الأميركي. وهبطت مرحلته الأولى على منصة عائمة في المحيط الهادئ في رحلتها الحادية والعشرين.",
+          "body": "انطلق صاروخ فالكون 9 التابع لشركة سبيس إكس في 5 ديسمبر عند الواحدة ظهراً بتوقيت كاليفورنيا (21:00 بالتوقيت العالمي المنسق) من مجمع الإطلاق 4 شرق في قاعدة فاندنبرغ. وحمل الصاروخ أقمار استطلاع لحساب مكتب الاستطلاع الوطني، وهو الوكالة الأميركية المسؤولة عن المهمة. ونشرت قوة الفضاء الأميركية صورة التُقطت لحظة إقلاع الصاروخ من القاعدة في كاليفورنيا.\n\nتواصل مهمة NROL-132 نشر مجموعة من أقمار الاستطلاع في مدار أرضي منخفض. وبحسب موقعي Space.com وGSM، لم تكشف الوكالة عن عدد الأقمار على متن الصاروخ أو الأجهزة التي تحملها. وبعد انفصال المرحلة الأولى عن المرحلة العليا، هبطت على المنصة العائمة Of Course I Still Love You في المحيط الهادئ. وكانت هذه الرحلة الحادية والعشرين للمرحلة الأولى التي تحمل الرمز B1088.",
+          "photoAlt": "صاروخ فالكون 9 يرتفع فوق منصة الإطلاق في فاندنبرغ، ويظهر لهب ساطع أسفل مرحلته الأولى.",
+          "photoCaption": "فالكون 9 ينطلق في مهمة NROL-132 من قاعدة فاندنبرغ في كاليفورنيا في 5 ديسمبر 2026. تصوير دايكون ستيث / قوة الفضاء الأميركية."
+        },
+        "zh-CN": {
+          "title": "猎鹰9号从加利福尼亚州范登堡基地升空，执行NROL-132任务",
+          "summary": "火箭于当地时间周六下午1时升空，为美国国家侦察局运送卫星。完成第21次飞行的一级火箭降落在太平洋上的浮动平台。",
+          "body": "12月5日加利福尼亚州当地时间下午1时（协调世界时21时），SpaceX的一枚猎鹰9号火箭从范登堡基地4号发射场东侧工位升空，搭载了负责此次任务的美国国家侦察局的侦察卫星。美国太空军发布了一张在这座加州基地拍摄的火箭起飞瞬间的照片。\n\nNROL-132任务延续了近地轨道侦察卫星星座的部署工作。据Space.com和GSM报道，美国国家侦察局没有说明此次运送的卫星数量，也没有披露卫星搭载了哪些仪器。一级火箭与上面级分离后，降落在太平洋上名为“Of Course I Still Love You”的浮动平台上。这是这枚编号为B1088的一级火箭第21次飞行。",
+          "photoAlt": "一枚猎鹰9号火箭从范登堡发射台升空，一级火箭下方喷出明亮的火焰。",
+          "photoCaption": "2026年12月5日，执行NROL-132任务的猎鹰9号火箭从加利福尼亚州范登堡基地升空。摄影：Daekwon Stith／美国太空军。"
+        },
+        "ru": {
+          "title": "Falcon 9 стартовала с базы Ванденберг в Калифорнии в рамках миссии NROL-132",
+          "summary": "Ракета стартовала в субботу в 13:00 по местному времени по заказу Национального управления военно-космической разведки США. Первая ступень завершила свой 21-й полёт посадкой на платформу в Тихом океане.",
+          "body": "Ракета Falcon 9 компании SpaceX стартовала 5 декабря в 13:00 по калифорнийскому времени (21:00 UTC) с восточной площадки стартового комплекса № 4 базы Ванденберг. На борту находились разведывательные спутники Национального управления военно-космической разведки США, которое отвечает за миссию. Космические силы США опубликовали фотографию, сделанную в момент старта с базы в Калифорнии.\n\nМиссия NROL-132 продолжает развёртывание группировки разведывательных спутников на низкой околоземной орбите. По данным Space.com и GSM, управление не раскрыло число спутников на борту и состав их аппаратуры. После отделения от верхней ступени первая ступень ракеты приземлилась на плавучую платформу Of Course I Still Love You в Тихом океане. Для этой ступени с обозначением B1088 полёт стал 21-м.",
+          "photoAlt": "Falcon 9 поднимается над стартовой площадкой базы Ванденберг. Под первой ступенью видно яркое пламя.",
+          "photoCaption": "Falcon 9 стартует с базы Ванденберг в Калифорнии в рамках миссии NROL-132, 5 декабря 2026 года. Фото Дэйквона Стита / Космические силы США."
+        },
+        "ko": {
+          "title": "팰컨 9, 캘리포니아 밴덴버그 기지에서 NROL-132 임무로 발사",
+          "summary": "미국 국가정찰국의 위성을 실은 로켓이 토요일 현지 시각 오후 1시에 이륙했다. 21번째 비행에 나선 1단 로켓은 태평양의 해상 플랫폼에 착륙했다.",
+          "body": "스페이스X의 팰컨 9 로켓이 12월 5일 캘리포니아 현지 시각 오후 1시(협정세계시 21시) 밴덴버그 기지 제4발사단지 동쪽 발사대에서 이륙했다. 로켓에는 이번 임무를 담당하는 미국 국가정찰국의 정찰위성이 실렸다. 미 우주군은 캘리포니아 기지에서 이륙하는 순간을 촬영한 사진을 공개했다.\n\nNROL-132는 지구 저궤도에 정찰위성군을 배치하는 일련의 임무 가운데 하나다. Space.com과 GSM에 따르면 국가정찰국은 이번에 발사한 위성의 수나 위성에 탑재된 장비를 공개하지 않았다. 상단과 분리된 1단 로켓은 태평양에 있는 해상 플랫폼 ‘Of Course I Still Love You’에 착륙했다. 식별 번호가 B1088인 이 1단 로켓의 21번째 비행이었다.",
+          "photoAlt": "밴덴버그 발사대 위로 팰컨 9 로켓이 솟아오르고 1단 아래로 밝은 화염이 뻗어 있다.",
+          "photoCaption": "2026년 12월 5일, NROL-132 임무를 수행하는 팰컨 9이 캘리포니아 밴덴버그 기지에서 이륙한다. 사진 제공 다이퀀 스티스 / 미 우주군."
+        }
+      }
+    }
+  ]
+}
