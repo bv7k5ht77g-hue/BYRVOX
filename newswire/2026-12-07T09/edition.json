@@ -1,0 +1,91 @@
+{
+  "hour": "2026-12-07T09",
+  "articles": [
+    {
+      "eventKey": "texas-houston-rockets-sengun-suns-six-victoires-domicile-decembre-2026",
+      "title": "À Houston, Şengün marque 35 points et les Rockets signent une sixième victoire de suite",
+      "category": "Basketball",
+      "summary": "Les Houston Rockets ont battu les Phoenix Suns 121 à 110 dimanche au Toyota Center, au Texas. Ils ont remporté les six rencontres de cette série à domicile.",
+      "body": "Alperen Şengün a inscrit 35 points face aux Phoenix Suns le 6 décembre à Houston. Le pivot des Houston Rockets a aussi distribué huit passes décisives, selon le compte rendu du Houston Chronicle. Il a réussi 15 de ses 25 tirs dans la victoire de son équipe, 121 à 110.\n\nHouston menait déjà 94 à 77 après trois quarts. Phoenix a remporté le dernier quart 33 à 27, un retour insuffisant pour effacer ses 17 points de retard. Les Rockets ont ainsi gagné les six matchs de leur série au Toyota Center. Selon l’Associated Press, leur bilan à domicile atteint 13 victoires pour une défaite.",
+      "sources": [
+        {
+          "name": "NBA — feuille de match officielle",
+          "url": "https://www.nba.com/rockets/game/0022601205-suns-vs-rockets-houston-tx-12-06-2026/box-score",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Houston Chronicle — compte rendu à Houston",
+          "url": "https://www.houstonchronicle.com/sports/rockets/article/houston-phoenix-suns-score-sengun-22567243.php",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Associated Press — The Washington Post",
+          "url": "https://www.washingtonpost.com/sports/nba/2026/12/06/suns-rockets-score/c3061906-f1d2-11f1-86fa-1c77a3d526b5_story.html",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Ball Exclusives — progression du score",
+          "url": "https://ballexclusives.com/suns-at-rockets-score-and-updates/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Sengun_layup_against_Pistons.jpg/960px-Sengun_layup_against_Pistons.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sengun_layup_against_Pistons.jpg",
+        "credit": "Pikraken / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "Alperen Şengün",
+        "context": "Houston Rockets",
+        "capturedOn": "2026-01-23",
+        "alt": "Alperen Şengün, en rouge avec le numéro 28 des Houston Rockets, près du panier à Detroit le 23 janvier 2026.",
+        "caption": "Archive du 23 janvier 2026. Alperen Şengün tente un tir près du panier pour les Houston Rockets face aux Pistons, à la Little Caesars Arena de Detroit. Photo de Pikraken, CC BY 4.0."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Şengün scores 35 in Houston as the Rockets win their sixth straight",
+          "summary": "The Houston Rockets beat the Phoenix Suns 121–110 on Sunday at Toyota Center in Texas, winning all six games of their homestand.",
+          "body": "Alperen Şengün scored 35 points against the Phoenix Suns in Houston on December 6. The Houston Rockets center also had eight assists, according to the Houston Chronicle. He made 15 of 25 shots from the field in the 121–110 win.\n\nHouston led 94–77 after three quarters. Phoenix won the fourth 33–27 but could not erase the 17-point deficit. The Rockets won all six games in this stretch at Toyota Center and now have 13 wins and one loss at home, according to the Associated Press.",
+          "photoAlt": "Alperen Şengün in a red Houston Rockets No. 28 jersey near the basket in Detroit on January 23, 2026.",
+          "photoCaption": "Archive photo from January 23, 2026. Alperen Şengün attempts a layup for the Houston Rockets against the Pistons at Little Caesars Arena in Detroit. Photo by Pikraken, CC BY 4.0."
+        },
+        "es": {
+          "title": "Şengün anota 35 puntos en Houston y los Rockets suman su sexta victoria consecutiva",
+          "summary": "Los Houston Rockets derrotaron el domingo a los Phoenix Suns por 121-110 en el Toyota Center de Texas. Ganaron los seis partidos de esta serie en casa.",
+          "body": "Alperen Şengün anotó 35 puntos ante los Phoenix Suns el 6 de diciembre en Houston. El pívot de los Houston Rockets también repartió ocho asistencias, según el Houston Chronicle. Encestó 15 de sus 25 tiros de campo en el triunfo por 121-110.\n\nHouston mandaba por 94-77 al término del tercer cuarto. Phoenix ganó el último por 33-27, pero no pudo remontar la desventaja de 17 puntos. Los Rockets ganaron así los seis partidos de esta serie en el Toyota Center. Según Associated Press, su balance en casa es de 13 victorias y una derrota.",
+          "photoAlt": "Alperen Şengün, con la camiseta roja número 28 de los Houston Rockets, cerca de la canasta en Detroit el 23 de enero de 2026.",
+          "photoCaption": "Archivo del 23 de enero de 2026. Alperen Şengün intenta una bandeja para los Houston Rockets ante los Pistons en el Little Caesars Arena de Detroit. Foto de Pikraken, CC BY 4.0."
+        },
+        "ar": {
+          "title": "شنغون يسجل 35 نقطة في هيوستن وروكتس يحقق فوزه السادس توالياً",
+          "summary": "تغلب هيوستن روكتس على فينيكس صنز 121-110 الأحد في تويوتا سنتر بولاية تكساس، ليحقق الفوز في مبارياته الست المتتالية على أرضه.",
+          "body": "سجل ألبيرين شنغون 35 نقطة أمام فينيكس صنز يوم 6 ديسمبر في هيوستن. وبحسب صحيفة هيوستن كرونيكل، أضاف لاعب ارتكاز هيوستن روكتس ثماني تمريرات حاسمة. ونجح في 15 من أصل 25 محاولة تصويب من الملعب في المباراة التي حسمها فريقه 121-110.\n\nتقدم هيوستن 94-77 بعد ثلاثة أرباع. وتفوق فينيكس 33-27 في الربع الأخير، لكن ذلك لم يكف لتعويض فارق النقاط الـ17. وبذلك فاز روكتس بجميع مباريات هذه السلسلة الست في تويوتا سنتر. وبحسب أسوشيتد برس، بلغ رصيده على أرضه 13 فوزاً مقابل خسارة واحدة.",
+          "photoAlt": "ألبيرين شنغون قرب السلة بقميص هيوستن روكتس الأحمر رقم 28 في ديترويت يوم 23 يناير 2026.",
+          "photoCaption": "صورة أرشيفية من 23 يناير 2026. ألبيرين شنغون يحاول التسجيل من قرب السلة لهيوستن روكتس أمام بيستونز في ليتل سيزرز أرينا في ديترويت. تصوير Pikraken، بترخيص CC BY 4.0."
+        },
+        "zh-CN": {
+          "title": "申京在休斯敦砍下35分，火箭取得六连胜",
+          "summary": "周日，休斯敦火箭在得克萨斯州的丰田中心以121比110击败菲尼克斯太阳，连续六场主场比赛全部获胜。",
+          "body": "12月6日，阿尔佩伦·申京在休斯敦对阵菲尼克斯太阳的比赛中拿下35分。据《休斯敦纪事报》报道，这位休斯敦火箭中锋还送出8次助攻。他在比赛中25投15中，帮助球队以121比110获胜。\n\n三节结束时，火箭以94比77领先。太阳在末节以33比27占优，但未能填平17分的分差。火箭就此赢下本轮在丰田中心进行的全部六场比赛。据美联社报道，火箭的主场战绩达到13胜1负。",
+          "photoAlt": "2026年1月23日，身穿休斯敦火箭红色28号球衣的阿尔佩伦·申京在底特律的篮下。",
+          "photoCaption": "档案照片摄于2026年1月23日。阿尔佩伦·申京代表休斯敦火箭在底特律小凯撒球馆对阵活塞时尝试上篮。摄影：Pikraken，CC BY 4.0。"
+        },
+        "ru": {
+          "title": "Шенгюн набрал 35 очков в Хьюстоне и помог «Рокетс» одержать шестую победу подряд",
+          "summary": "В воскресенье «Хьюстон Рокетс» обыграли «Финикс Санз» на площадке «Тойота-центра» в Техасе со счётом 121:110. Команда выиграла все шесть матчей домашней серии.",
+          "body": "6 декабря в Хьюстоне Алперен Шенгюн набрал 35 очков в матче против «Финикс Санз». По данным Houston Chronicle, центровой «Хьюстон Рокетс» также отдал восемь результативных передач. Он реализовал 15 из 25 бросков с игры и помог команде победить со счётом 121:110.\n\nПосле трёх четвертей «Хьюстон» вёл 94:77. «Финикс» выиграл заключительную четверть 33:27, но отыграть отставание в 17 очков не сумел. Так «Рокетс» выиграли все шесть матчей этой серии в «Тойота-центре». По данным Associated Press, на домашней площадке у команды теперь 13 побед при одном поражении.",
+          "photoAlt": "Алперен Шенгюн в красной форме «Хьюстон Рокетс» под номером 28 у кольца в Детройте 23 января 2026 года.",
+          "photoCaption": "Архивный снимок от 23 января 2026 года. Алперен Шенгюн атакует кольцо в матче «Хьюстон Рокетс» против «Пистонс» на арене «Литл Сизарс» в Детройте. Фото Pikraken, CC BY 4.0."
+        },
+        "ko": {
+          "title": "휴스턴에서 35점 올린 셴귄, 로키츠 6연승 이끌어",
+          "summary": "휴스턴 로키츠가 일요일 텍사스주 도요타 센터에서 피닉스 선스를 121-110으로 꺾었다. 휴스턴은 이번 홈 6연전을 모두 이겼다.",
+          "body": "알페렌 셴귄은 12월 6일 휴스턴에서 열린 피닉스 선스전에서 35점을 넣었다. 휴스턴 크로니클에 따르면 휴스턴 로키츠의 센터 셴귄은 어시스트 8개도 기록했다. 야투 25개 중 15개를 성공시키며 팀의 121-110 승리를 이끌었다.\n\n휴스턴은 3쿼터를 94-77로 앞선 채 마쳤다. 피닉스가 4쿼터에서 33-27로 우위를 보였지만 17점 차를 뒤집기에는 부족했다. 이로써 로키츠는 도요타 센터에서 치른 이번 홈 6연전을 전승으로 마쳤다. AP통신에 따르면 휴스턴의 홈 성적은 13승 1패가 됐다.",
+          "photoAlt": "2026년 1월 23일 디트로이트에서 휴스턴 로키츠의 빨간색 28번 유니폼을 입은 알페렌 셴귄이 골대 근처에 있다.",
+          "photoCaption": "2026년 1월 23일 자료 사진. 휴스턴 로키츠의 알페렌 셴귄이 디트로이트 리틀 시저스 아레나에서 피스턴스를 상대로 레이업을 시도한다. 사진 Pikraken, CC BY 4.0."
+        }
+      }
+    }
+  ]
+}
