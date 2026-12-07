@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-07T10",
+  "articles": [
+    {
+      "eventKey": "washington-cour-supreme-qualite-agir-parents-ferguson-decembre-2026",
+      "title": "À Washington, la Cour suprême examine le recours de parents contre les règles de notification des refuges",
+      "category": "Justice",
+      "summary": "Aux États-Unis, des parents contestent les règles de l’État de Washington sur les mineurs en fugue. L’audience prévue lundi 7 décembre porte sur leur droit de saisir la justice fédérale.",
+      "body": "Qui peut contester la façon dont un refuge signale la présence d’un mineur en fugue ? La Cour suprême des États-Unis doit entendre les parties lundi à 10 h, heure locale, à Washington, dans l’affaire International Partners for Ethical Care v. Ferguson. La question posée aux juges est celle de la qualité pour agir : le préjudice invoqué par les parents est-il suffisamment concret pour que leur recours puisse être examiné ?\n\nDans l’État de Washington, lorsqu’un jeune accueilli dans un refuge agréé recherche certains soins protégés par la loi, notamment des soins d’affirmation de genre, le refuge peut être tenu de prévenir le service de protection de l’enfance plutôt que les parents directement. Le service doit alors tenter de bonne foi de joindre les parents et leur proposer une aide à la réconciliation familiale.\n\nLes parents soutiennent que ces règles entravent déjà leurs décisions familiales. Selon les arguments des parties rapportés par CBS News, l’État estime que le préjudice allégué dépend d’une succession d’événements hypothétiques. Une cour d’appel fédérale a confirmé le rejet du recours faute de qualité pour agir. C’est ce rejet que les parents demandent à la Cour suprême de revoir.",
+      "sources": [
+        {
+          "name": "Cour suprême des États-Unis — dossier 25-840, inscription au rôle du 7 décembre",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-840.html",
+          "publishedAt": "2026-09-04"
+        },
+        {
+          "name": "CBS News — Melissa Quinn",
+          "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/",
+          "publishedAt": "2026-12-06T15:41:00-05:00"
+        },
+        {
+          "name": "Cour suprême des États-Unis — programme du 7 décembre",
+          "url": "https://www.supremecourt.gov/",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+        "credit": "Joe Ravi / Wikimedia Commons · CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "subject": "Cour suprême des États-Unis",
+        "context": "Washington",
+        "capturedOn": "2011-10-10",
+        "alt": "La façade ouest à colonnes de la Cour suprême des États-Unis, illuminée au crépuscule à Washington le 10 octobre 2011.",
+        "caption": "Archive du 10 octobre 2011. La façade ouest de la Cour suprême des États-Unis à Washington, photographiée au crépuscule par Joe Ravi (CC BY-SA 3.0)."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "In Washington, Supreme Court to hear parents’ challenge to shelter notification rules",
+          "summary": "Parents are challenging Washington state’s rules for shelters caring for runaway minors. The hearing scheduled for Monday, December 7, concerns their right to bring the case in federal court.",
+          "body": "Who can challenge the way a shelter reports that a runaway minor is in its care? The U.S. Supreme Court is scheduled to hear arguments in International Partners for Ethical Care v. Ferguson at 10 a.m. local time Monday in Washington, D.C. The question is one of standing. Is the harm the parents allege concrete enough for their challenge to be heard?\n\nIn Washington state, when a young person staying at a licensed shelter seeks certain legally protected health services, including gender-affirming care, the shelter may be required to notify the state child welfare agency instead of contacting the parents directly. The agency must then make a good-faith effort to reach the parents and offer family reconciliation services.\n\nThe parents argue that the rules already interfere with their family decisions. According to CBS News’ account of the parties’ arguments, the state says the alleged harm depends on a series of hypothetical events. A federal appeals court upheld dismissal of the case for lack of standing. The parents want the Supreme Court to review that dismissal.",
+          "photoAlt": "The columned west facade of the U.S. Supreme Court, lit up at dusk in Washington, D.C., on October 10, 2011.",
+          "photoCaption": "Archive photograph, October 10, 2011. The west facade of the U.S. Supreme Court in Washington, D.C., photographed at dusk by Joe Ravi (CC BY-SA 3.0)."
+        },
+        "es": {
+          "title": "La Corte Suprema examinará en Washington si unos padres pueden impugnar las reglas de aviso de los refugios",
+          "summary": "Un grupo de padres impugna las normas del estado de Washington sobre menores que se han ido de casa. La audiencia prevista para el lunes 7 de diciembre abordará su legitimación para demandar ante la justicia federal.",
+          "body": "¿Quién puede impugnar la forma en que un refugio comunica que ha acogido a un menor que se ha ido de casa? La Corte Suprema de Estados Unidos tiene previsto escuchar a las partes en Washington D. C. el lunes a las 10:00, hora local, en el caso International Partners for Ethical Care v. Ferguson. Los jueces deben determinar si el perjuicio que alegan los padres es lo bastante concreto para que se examine su demanda.\n\nEn el estado de Washington, cuando un joven acogido en un refugio autorizado busca determinados servicios de salud protegidos por ley, entre ellos la atención de afirmación de género, el refugio puede estar obligado a avisar al organismo de protección de la infancia en lugar de contactar directamente con los padres. El organismo debe entonces intentar de buena fe ponerse en contacto con ellos y ofrecerles servicios de reconciliación familiar.\n\nLos padres sostienen que las normas ya interfieren en sus decisiones familiares. Según la información de CBS News sobre las posiciones de las partes, el estado considera que el perjuicio alegado depende de una cadena de hechos hipotéticos. Un tribunal federal de apelaciones confirmó la desestimación de la demanda por falta de legitimación. Los padres piden a la Corte Suprema que revise esa decisión.",
+          "photoAlt": "La fachada oeste con columnas de la Corte Suprema de Estados Unidos, iluminada al anochecer en Washington D. C. el 10 de octubre de 2011.",
+          "photoCaption": "Archivo del 10 de octubre de 2011. Fachada oeste de la Corte Suprema de Estados Unidos en Washington D. C., fotografiada al anochecer por Joe Ravi (CC BY-SA 3.0)."
+        },
+        "ar": {
+          "title": "المحكمة العليا في واشنطن تنظر في حق أولياء أمور في الطعن بقواعد الإبلاغ المتبعة في دور الإيواء",
+          "summary": "يطعن أولياء أمور في قواعد ولاية واشنطن المتعلقة بالقاصرين الهاربين من منازلهم. وتتناول جلسة الاثنين 7 ديسمبر مسألة صفتهم القانونية لرفع الدعوى أمام القضاء الاتحادي.",
+          "body": "من يحق له الطعن في الطريقة التي يبلغ بها مركز إيواء عن وجود قاصر هرب من منزله؟ من المقرر أن تستمع المحكمة العليا الأمريكية في واشنطن العاصمة إلى المرافعات في قضية «إنترناشونال بارتنرز فور إيثيكال كير ضد فيرغسون» الاثنين عند العاشرة صباحاً بالتوقيت المحلي. والمسألة المطروحة هي ما إذا كان الضرر الذي يدعيه أولياء الأمور ملموساً بما يكفي للنظر في دعواهم.\n\nفي ولاية واشنطن، إذا طلب قاصر يقيم في مركز إيواء مرخص خدمات صحية معينة يحميها القانون، ومنها الرعاية الصحية لتأكيد الهوية الجندرية، فقد يتعين على المركز إبلاغ هيئة حماية الطفل بدلاً من الاتصال بالوالدين مباشرة. وعلى الهيئة عندئذ أن تحاول بحسن نية الاتصال بهما وأن تعرض عليهما خدمات للمصالحة الأسرية.\n\nيقول أولياء الأمور إن القواعد تؤثر بالفعل في قراراتهم الأسرية. وبحسب عرض شبكة سي بي إس نيوز لحجج الطرفين، ترى الولاية أن وقوع الضرر المدعى به يتوقف على سلسلة أحداث افتراضية. وكانت محكمة استئناف اتحادية قد أيدت رد الدعوى لانتفاء الصفة القانونية. ويطلب أولياء الأمور من المحكمة العليا مراجعة هذا القرار.",
+          "photoAlt": "الواجهة الغربية ذات الأعمدة للمحكمة العليا الأمريكية مضاءة عند الغسق في واشنطن العاصمة في 10 أكتوبر 2011.",
+          "photoCaption": "صورة أرشيفية بتاريخ 10 أكتوبر 2011. الواجهة الغربية للمحكمة العليا الأمريكية في واشنطن العاصمة عند الغسق، بعدسة جو رافي (CC BY-SA 3.0)."
+        },
+        "zh-CN": {
+          "title": "美国最高法院将听取家长就收容机构通知规则提起诉讼的陈述",
+          "summary": "一些家长对华盛顿州关于离家出走未成年人的规定提出异议。定于12月7日星期一举行的听证会将讨论他们是否有资格在联邦法院起诉。",
+          "body": "谁有权质疑收容机构报告离家未成年人下落的方式？美国最高法院定于当地时间周一上午10时在华盛顿特区听取“国际伦理关怀伙伴组织诉弗格森案”双方的口头陈述。法官面临的是原告资格问题：家长所称的损害是否足够具体，使法院可以审理他们的诉求？\n\n在华盛顿州，如果住在持牌收容机构的青少年寻求某些受法律保护的医疗服务，包括性别肯定医疗服务，收容机构在特定情况下须通知州儿童福利部门，而非直接联系家长。该部门随后必须尽诚意设法联系家长，并提供家庭和解服务。\n\n家长主张，这些规定已经妨碍了他们作出家庭决定。据哥伦比亚广播公司新闻部对双方论点的报道，州政府认为，家长所称的损害须在一连串假设事件发生后才会出现。一家联邦上诉法院维持了以原告资格不足为由驳回诉讼的决定。家长请求最高法院复审这一决定。",
+          "photoAlt": "2011年10月10日黄昏，华盛顿特区美国最高法院西侧带有立柱的正面亮起灯光。",
+          "photoCaption": "档案照片，摄于2011年10月10日。乔·拉维摄于黄昏时分，画面为华盛顿特区美国最高法院的西立面（CC BY-SA 3.0）。"
+        },
+        "ru": {
+          "title": "Верховный суд США рассмотрит, могут ли родители оспаривать правила оповещения в приютах",
+          "summary": "Родители оспаривают правила штата Вашингтон, касающиеся подростков, сбежавших из дома. На слушании в понедельник, 7 декабря, суд рассмотрит их право предъявить иск в федеральном суде.",
+          "body": "Кто вправе оспорить порядок, по которому приют сообщает о поступлении сбежавшего из дома подростка? В понедельник в 10:00 по местному времени Верховный суд США в Вашингтоне должен заслушать стороны по делу International Partners for Ethical Care v. Ferguson. Перед судьями стоит вопрос: достаточно ли конкретен вред, на который указывают родители, чтобы суд мог рассмотреть их требования?\n\nВ штате Вашингтон, если подросток в лицензированном приюте обращается за определёнными медицинскими услугами, защищёнными законом, включая помощь, связанную с подтверждением гендерной идентичности, приют в ряде случаев обязан уведомить службу защиты детей вместо прямого обращения к родителям. Служба должна добросовестно попытаться связаться с родителями и предложить помощь в семейном примирении.\n\nРодители утверждают, что правила уже мешают им принимать решения в семье. Как сообщает CBS News, излагая доводы сторон, власти штата считают, что предполагаемый вред зависит от целой цепочки гипотетических событий. Федеральный апелляционный суд оставил в силе решение об отклонении иска из-за отсутствия у истцов права на его предъявление. Родители просят Верховный суд пересмотреть это решение.",
+          "photoAlt": "Освещённый в сумерках западный фасад Верховного суда США с колоннами в Вашингтоне, 10 октября 2011 года.",
+          "photoCaption": "Архивное фото от 10 октября 2011 года. Западный фасад Верховного суда США в Вашингтоне в сумерках. Фото Джо Рави (CC BY-SA 3.0)."
+        },
+        "ko": {
+          "title": "미 연방대법원, 부모가 청소년 쉼터의 통지 규정에 소송을 낼 자격이 있는지 심리",
+          "summary": "부모들이 가출 청소년에 관한 워싱턴주의 규정에 이의를 제기했다. 12월 7일 월요일로 예정된 심리에서는 이들이 연방법원에 소송을 제기할 자격이 있는지를 다룬다.",
+          "body": "쉼터가 가출한 미성년자의 소재를 알리는 방식에 누가 이의를 제기할 수 있을까. 미 연방대법원은 현지 시간 월요일 오전 10시 워싱턴 D.C.에서 ‘인터내셔널 파트너스 포 에시컬 케어 대 퍼거슨’ 사건의 구두변론을 들을 예정이다. 쟁점은 원고 적격이다. 부모들이 주장하는 피해가 법원이 소송을 심리할 만큼 구체적인지가 관건이다.\n\n워싱턴주에서는 인가받은 쉼터에 머무는 청소년이 성별 정체성 확립을 위한 의료 서비스 등 법률로 보호되는 특정 진료를 받으려 할 경우, 쉼터가 부모에게 직접 연락하는 대신 아동보호기관에 알려야 할 수 있다. 이 경우 기관은 성실하게 부모와 연락을 시도하고 가족 화해를 돕는 서비스를 제안해야 한다.\n\n부모들은 해당 규정이 이미 가족의 의사결정을 방해한다고 주장한다. 양측의 입장을 전한 CBS 뉴스에 따르면 주 정부는 부모들이 주장하는 피해가 일어나려면 여러 가정적 사건이 잇따라 발생해야 한다고 본다. 연방항소법원은 원고 적격이 없다는 이유로 소송을 각하한 결정을 유지했다. 부모들은 연방대법원에 이 결정을 재검토해 달라고 요청했다.",
+          "photoAlt": "2011년 10월 10일 해 질 무렵 워싱턴 D.C.에서 조명을 받은 미 연방대법원 서쪽 정면과 기둥들.",
+          "photoCaption": "2011년 10월 10일 자료 사진. 조 라비가 해 질 무렵 워싱턴 D.C.에서 촬영한 미 연방대법원 서쪽 정면. CC BY-SA 3.0."
+        }
+      }
+    }
+  ]
+}
