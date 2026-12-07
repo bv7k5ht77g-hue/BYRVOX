@@ -23,3 +23,13 @@ Avant livraison, lecture du registre public (45 reçus récents), du flux RSS et
 Commande thématique ciblée : un sujet international, pays principal Chine. La Californie est le lieu de la déclaration américaine ; elle ne constitue pas un deuxième article ni un double comptage. Cette commande n’est pas une édition horaire générale et ne remplace pas les recherches de la tâche horaire.
 
 La publication effective doit être confirmée par le reçu `wire:2026-12-07T05-thematique:1` et par la page publique.
+
+## Livraison vérifiée
+
+- Reçu CMS : `wire:2026-12-07T05-thematique:1`.
+- Publication effective : 7 décembre 2026 à 05:57:22.154 UTC, soit 00 h 57 à Toronto.
+- Page vérifiée : https://byrvox.noventra.ca/article/chine-arme-orbitale-paparo-essai-antimissile-decembre-2026?lang=fr
+- Présence confirmée dans le registre public et le RSS.
+- Contrôle dans le navigateur des versions française, anglaise, espagnole, arabe, chinoise simplifiée, russe et coréenne : titres et corps traduits, légendes et textes alternatifs localisés, visuel de 1672 pixels de large chargé.
+- Publication réelle : 1 article ; États-Unis 0, Canada 0, autres régions 1 (Chine).
+- Aucun changement au calendrier, aux réglages ou aux publications de l’agent horaire.
