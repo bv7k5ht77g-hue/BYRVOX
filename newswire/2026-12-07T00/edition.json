@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-07T00",
+  "articles": [
+    {
+      "eventKey": "haiti-cap-haitien-vertieres-explosion-propane-six-decembre-2026",
+      "title": "Au Cap-Haïtien, une explosion de propane fait plusieurs blessés à Vertières",
+      "summary": "Les pompiers sont intervenus dimanche 6 décembre dans le secteur de Vertières, au nord d’Haïti. Deux médias locaux font état de brûlés. Le nombre exact de victimes reste incertain.",
+      "body": "Plusieurs personnes ont été blessées dimanche 6 décembre au Cap-Haïtien lorsqu’une bonbonne de propane a explosé dans le secteur de Vertières. Le Placentin, qui relaie le reportage de Guyno Duverné pour Le Facteur Haïti, situe l’explosion vers midi dans une station où des clients venaient acheter du gaz.\n\nHaïti News Channel rapporte en créole que des flammes et de la fumée ont envahi les lieux et que les pompiers sont intervenus. Les deux médias font état de brûlés, mais leurs décomptes divergent. La cause de l’explosion reste à établir.\n\nLe monument de Vertières, visible sur la photographie d’archive, permet de situer le quartier du Cap-Haïtien où les secours sont intervenus.",
+      "category": "Monde",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Le Placentin, d’après le reportage de Guyno Duverné pour Le Facteur Haïti",
+          "url": "https://www.leplacentin.com/public/post/06-12-2026-cap-haitien-une-explosion-de-gaz-a-verti%C3%A8res-fait-une-quinzaine-de-blesses-dont-deux-enfants",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Haïti News Channel",
+          "url": "https://haitinewstv.com/plizye-moun-boule-nan-yon-eksplozyon-gaz-pwopan-zon-vetye-nan-vil-okap/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "subject": "monument de Vertières",
+        "context": "Cap-Haïtien",
+        "capturedOn": "2023-05-04",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Batalla_de_Verti%C3%A8res_Haiti.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batalla_de_Verti%C3%A8res_Haiti.jpg",
+        "credit": "Wilmeus Tamar / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Statues sur le socle blanc du monument de Vertières au Cap-Haïtien, photographié le 4 mai 2023.",
+        "caption": "Archive du 4 mai 2023. Le monument de Vertières au Cap-Haïtien situe le quartier de l’incendie. Photo de Wilmeus Tamar, Wikimedia Commons, CC BY-SA 4.0."
+      },
+      "translations": {
+        "en": {
+          "title": "Propane explosion injures several people in Vertières, Cap-Haïtien",
+          "summary": "Firefighters responded on Sunday, December 6, in the Vertières area of northern Haiti. Two local outlets report burn injuries. The exact number of casualties remains uncertain.",
+          "body": "Several people were injured on Sunday, December 6, when a propane cylinder exploded in the Vertières area of Cap-Haïtien. Le Placentin, citing Guyno Duverné’s reporting for Le Facteur Haïti, places the explosion at about noon at a station where customers had come to buy gas.\n\nReporting in Haitian Creole, Haïti News Channel said flames and smoke filled the site and firefighters responded. Both outlets report burn injuries, but their counts differ. The cause of the explosion has yet to be determined.\n\nThe Vertières monument in the archive photograph identifies the Cap-Haïtien neighbourhood where emergency crews responded.",
+          "photoAlt": "Statues on the white base of the Vertières monument in Cap-Haïtien, photographed on May 4, 2023.",
+          "photoCaption": "Archive photograph, May 4, 2023. The Vertières monument in Cap-Haïtien identifies the neighbourhood where the fire occurred. Photo by Wilmeus Tamar, Wikimedia Commons, CC BY-SA 4.0."
+        },
+        "es": {
+          "title": "Una explosión de propano deja varios heridos en Vertières, en Cabo Haitiano",
+          "summary": "Los bomberos acudieron el domingo 6 de diciembre al sector de Vertières, en el norte de Haití. Dos medios locales informan de personas con quemaduras. La cifra exacta de víctimas sigue sin conocerse.",
+          "body": "Varias personas resultaron heridas el domingo 6 de diciembre al explotar un cilindro de propano en el sector de Vertières, en Cabo Haitiano. Le Placentin, que recoge el reportaje de Guyno Duverné para Le Facteur Haïti, sitúa la explosión hacia el mediodía en un establecimiento al que habían acudido clientes a comprar gas.\n\nHaïti News Channel informó en criollo haitiano de que el lugar se llenó de fuego y humo y de que acudieron los bomberos. Los dos medios señalan que hubo personas con quemaduras, aunque sus recuentos difieren. Aún se desconoce la causa de la explosión.\n\nEl monumento de Vertières que aparece en la fotografía de archivo permite identificar el barrio de Cabo Haitiano en el que intervinieron los servicios de emergencia.",
+          "photoAlt": "Estatuas sobre el pedestal blanco del monumento de Vertières en Cabo Haitiano, fotografiadas el 4 de mayo de 2023.",
+          "photoCaption": "Archivo del 4 de mayo de 2023. El monumento de Vertières en Cabo Haitiano permite identificar el barrio del incendio. Foto de Wilmeus Tamar, Wikimedia Commons, CC BY-SA 4.0."
+        },
+        "ar": {
+          "title": "إصابة عدة أشخاص في انفجار أسطوانة بروبان في فيرتيير بمدينة كاب هايتيان",
+          "summary": "تدخل رجال الإطفاء الأحد 6 ديسمبر في حي فيرتيير بشمال هايتي. وأفادت وسيلتان إعلاميتان محليتان بوقوع إصابات بحروق، في حين لا يزال العدد الدقيق للمصابين غير مؤكد.",
+          "body": "أصيب عدة أشخاص الأحد 6 ديسمبر عندما انفجرت أسطوانة بروبان في حي فيرتيير بمدينة كاب هايتيان. ونقل موقع «لو بلاسانتان» عن تقرير أعده الصحفي غوينو دوفيرنيه لموقع «لو فاكتور هايتي» أن الانفجار وقع قرابة الظهر في محطة قصدها زبائن لشراء الغاز.\n\nوأفادت «هايتي نيوز تشانل» في تقرير باللغة الكريولية الهايتية بأن النيران والدخان غطيا المكان وأن رجال الإطفاء تدخلوا. وذكرت الوسيلتان وقوع إصابات بحروق، لكنهما اختلفتا في عدد المصابين. ولا يزال سبب الانفجار قيد التحقق.\n\nويظهر في الصورة الأرشيفية نصب فيرتيير الذي يمكن من خلاله التعرف على الحي الذي تدخلت فيه فرق الإنقاذ بمدينة كاب هايتيان.",
+          "photoAlt": "تماثيل على القاعدة البيضاء لنصب فيرتيير في كاب هايتيان، في صورة التقطت في 4 مايو 2023.",
+          "photoCaption": "صورة أرشيفية من 4 مايو 2023. يحدد نصب فيرتيير في كاب هايتيان الحي الذي وقع فيه الحريق. تصوير Wilmeus Tamar، ويكيميديا كومنز، CC BY-SA 4.0."
+        },
+        "zh-CN": {
+          "title": "海地角韦尔蒂耶尔发生丙烷气瓶爆炸，多人受伤",
+          "summary": "12月6日星期日，消防员赶赴海地北部韦尔蒂耶尔一带。两家当地媒体均报道有人被烧伤，确切伤者人数仍待核实。",
+          "body": "12月6日星期日，海地角市韦尔蒂耶尔街区一只丙烷气瓶爆炸，造成多人受伤。当地媒体《Le Placentin》援引记者吉诺·迪韦尔内为《Le Facteur Haïti》所作的报道说，爆炸发生在中午前后，事发时有顾客到这家供气站买气。\n\n海地新闻频道用海地克里奥尔语报道说，现场火焰蔓延，浓烟弥漫，消防员赶到救援。两家媒体都报道有人烧伤，但各自给出的伤者人数不同。爆炸原因仍待查明。\n\n资料照片中的韦尔蒂耶尔纪念碑是当地地标，可帮助读者辨认救援人员出动的海地角街区。",
+          "photoAlt": "海地角韦尔蒂耶尔纪念碑白色基座上的雕像，摄于2023年5月4日。",
+          "photoCaption": "资料照片，摄于2023年5月4日。海地角的韦尔蒂耶尔纪念碑是火灾所在街区的地标。摄影：Wilmeus Tamar，维基共享资源，CC BY-SA 4.0。"
+        },
+        "ru": {
+          "title": "В Кап-Аитьене несколько человек пострадали при взрыве баллона с пропаном в Вертьере",
+          "summary": "В воскресенье, 6 декабря, пожарные выехали в район Вертьер на севере Гаити. Два местных издания сообщают об ожогах у пострадавших. Точное число раненых пока неизвестно.",
+          "body": "В воскресенье, 6 декабря, в районе Вертьер города Кап-Аитьен взорвался баллон с пропаном. Несколько человек получили травмы. Издание Le Placentin со ссылкой на репортаж Гюино Дюверне для Le Facteur Haïti сообщает, что взрыв произошёл около полудня на станции, куда покупатели пришли за газом.\n\nПо сообщению Haïti News Channel на гаитянском креольском языке, место взрыва охватило пламя, поднялся дым, прибыли пожарные. Оба издания сообщают о людях с ожогами, но приводят разные цифры. Причина взрыва пока не установлена.\n\nПамятник Вертьер на архивном снимке служит ориентиром в районе Кап-Аитьена, где работали спасатели.",
+          "photoAlt": "Статуи на белом основании памятника Вертьер в Кап-Аитьене. Снимок сделан 4 мая 2023 года.",
+          "photoCaption": "Архивный снимок от 4 мая 2023 года. Памятник Вертьер в Кап-Аитьене служит ориентиром в районе пожара. Фото Wilmeus Tamar, Wikimedia Commons, CC BY-SA 4.0."
+        },
+        "ko": {
+          "title": "아이티 카파이시앵 베르티에르에서 프로판 가스통 폭발로 여러 명 부상",
+          "summary": "12월 6일 일요일 아이티 북부 베르티에르 일대에 소방대가 출동했다. 현지 매체 두 곳이 화상 환자가 발생했다고 보도했으며, 정확한 피해 인원은 아직 확인되지 않았다.",
+          "body": "12월 6일 일요일 카파이시앵시 베르티에르 지역에서 프로판 가스통이 폭발해 여러 명이 다쳤다. 현지 매체 르 플라상탱은 르 팍퇴르 아이티의 기노 뒤베르네 기자를 인용해, 정오 무렵 손님들이 가스를 사러 온 판매소에서 폭발이 일어났다고 전했다.\n\n아이티 뉴스 채널은 아이티 크레올어 보도를 통해 현장이 화염과 연기로 뒤덮였고 소방대가 출동했다고 전했다. 두 매체 모두 화상을 입은 사람이 있다고 보도했지만 피해 인원 집계는 서로 다르다. 폭발 원인은 아직 밝혀지지 않았다.\n\n자료 사진에 보이는 베르티에르 기념비는 구조대가 출동한 카파이시앵 지역의 위치를 알려주는 지표다.",
+          "photoAlt": "2023년 5월 4일 촬영한 카파이시앵 베르티에르 기념비의 흰 받침대 위 조각상들.",
+          "photoCaption": "2023년 5월 4일 자료 사진. 카파이시앵의 베르티에르 기념비는 화재가 발생한 지역의 위치를 보여준다. 사진 Wilmeus Tamar, 위키미디어 공용, CC BY-SA 4.0."
+        }
+      }
+    },
+    {
+      "eventKey": "floride-tampa-buccaneers-victoire-chargers-six-decembre-2026",
+      "title": "En Floride, Tampa Bay bat les Chargers et met fin à trois défaites de suite",
+      "summary": "Au Raymond James Stadium de Tampa, les Buccaneers ont battu les Chargers de Los Angeles 20 à 12 dimanche 6 décembre. Baker Mayfield a signé un touché à la passe et un autre au sol.",
+      "body": "Les Buccaneers de Tampa Bay ont mis fin à une série de trois défaites dimanche 6 décembre, en Floride. Leur quart-arrière Baker Mayfield a lancé une passe de touché de 16 verges à Bucky Irving, puis a marqué lui-même au sol dans la victoire de 20 à 12 contre les Chargers de Los Angeles, selon le compte rendu du club et Associated Press.\n\nLe deuxième touché s’est joué à une verge de la ligne de but. Sur un quatrième essai, Mayfield a sauté derrière sa ligne offensive et tendu le ballon jusque dans la zone des buts. Le quart-arrière a réussi 19 de ses 27 passes au cours du match.",
+      "category": "Sports",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Tampa Bay Buccaneers",
+          "url": "https://www.buccaneers.com/news/chargers-bucs-week-13-recap-postgame-report-2026",
+          "publishedAt": "2026-12-06T17:15:00-05:00"
+        },
+        {
+          "name": "Associated Press, via WUSF",
+          "url": "https://www.wusf.org/sports/2026-12-06/a-bright-day-for-the-bucs-20-12-victory-over-chargers-ends-3-game-losing-skid",
+          "publishedAt": "2026-12-06T16:35:00-05:00"
+        }
+      ],
+      "photo": {
+        "subject": "Baker Mayfield",
+        "context": "Buccaneers de Tampa Bay",
+        "capturedOn": "2025-11-16",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bucs-Bills-TB-redzone-push_%28cropped_Baker_and_DEs%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bucs-Bills-TB-redzone-push_(cropped_Baker_and_DEs).jpg",
+        "credit": "WuTang94 / Wikimedia Commons",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "alt": "Baker Mayfield, numéro 6 en rouge des Buccaneers de Tampa Bay, derrière sa ligne face aux Bills le 16 novembre 2025.",
+        "caption": "Archive du 16 novembre 2025. Baker Mayfield dirige l’attaque des Buccaneers de Tampa Bay face aux Bills de Buffalo. Photo de WuTang94, Wikimedia Commons, CC0 1.0."
+      },
+      "translations": {
+        "en": {
+          "title": "Tampa Bay beats the Chargers in Florida to end a three-game losing streak",
+          "summary": "The Buccaneers beat the Los Angeles Chargers 20–12 at Raymond James Stadium in Tampa on Sunday, December 6. Baker Mayfield threw for one touchdown and ran for another.",
+          "body": "The Tampa Bay Buccaneers ended a three-game losing streak in Florida on Sunday, December 6. Quarterback Baker Mayfield threw a 16-yard touchdown pass to Bucky Irving, then scored on the ground himself in the 20–12 win over the Los Angeles Chargers, according to the club’s game report and the Associated Press.\n\nThe second touchdown came from a yard out. On fourth down, Mayfield leaped behind his offensive line and reached the ball into the end zone. He completed 19 of his 27 passes in the game.",
+          "photoAlt": "Baker Mayfield, wearing the Tampa Bay Buccaneers’ red number 6 jersey, behind his line against the Bills on November 16, 2025.",
+          "photoCaption": "Archive photograph, November 16, 2025. Baker Mayfield leads the Tampa Bay Buccaneers’ offense against the Buffalo Bills. Photo by WuTang94, Wikimedia Commons, CC0 1.0."
+        },
+        "es": {
+          "title": "Tampa Bay vence a los Chargers en Florida y corta una racha de tres derrotas",
+          "summary": "Los Buccaneers derrotaron 20-12 a los Chargers de Los Ángeles el domingo 6 de diciembre en el Raymond James Stadium de Tampa. Baker Mayfield logró un touchdown por pase y otro por carrera.",
+          "body": "Los Buccaneers de Tampa Bay pusieron fin a tres derrotas consecutivas el domingo 6 de diciembre en Florida. Su mariscal de campo, Baker Mayfield, lanzó un pase de touchdown de 16 yardas a Bucky Irving y luego anotó por tierra en el triunfo por 20-12 ante los Chargers de Los Ángeles, según la crónica del club y Associated Press.\n\nEl segundo touchdown llegó a una yarda de la línea de gol. En cuarta oportunidad, Mayfield saltó detrás de su línea ofensiva y extendió el balón hasta la zona de anotación. Completó 19 de sus 27 pases en el partido.",
+          "photoAlt": "Baker Mayfield, con el número 6 y la camiseta roja de los Buccaneers de Tampa Bay, detrás de su línea ante los Bills el 16 de noviembre de 2025.",
+          "photoCaption": "Archivo del 16 de noviembre de 2025. Baker Mayfield dirige el ataque de los Buccaneers de Tampa Bay ante los Bills de Búfalo. Foto de WuTang94, Wikimedia Commons, CC0 1.0."
+        },
+        "ar": {
+          "title": "تامبا باي يهزم تشارجرز في فلوريدا وينهي سلسلة من ثلاث هزائم",
+          "summary": "فاز بوكانيرز على لوس أنجلوس تشارجرز 20-12 الأحد 6 ديسمبر على ملعب ريموند جيمس في تامبا. وصنع بيكر مايفيلد هبوطاً بتمريرة وسجل آخر بنفسه.",
+          "body": "أنهى تامبا باي بوكانيرز سلسلة من ثلاث هزائم الأحد 6 ديسمبر في فلوريدا. ووفقاً لتقرير النادي ووكالة أسوشيتد برس، أرسل لاعب الوسط بيكر مايفيلد تمريرة هبوط من مسافة 16 ياردة إلى باكي إيرفينغ، ثم سجل بنفسه من لعبة أرضية في الفوز 20-12 على لوس أنجلوس تشارجرز.\n\nبدأت لعبة الهبوط الثاني على بُعد ياردة من خط المرمى. وفي المحاولة الرابعة قفز مايفيلد من خلف خط هجومه ومد الكرة إلى داخل منطقة التسجيل. وأكمل لاعب الوسط 19 تمريرة من أصل 27 خلال المباراة.",
+          "photoAlt": "بيكر مايفيلد بقميص تامبا باي بوكانيرز الأحمر رقم 6 خلف خط هجومه أمام بيلز في 16 نوفمبر 2025.",
+          "photoCaption": "صورة أرشيفية من 16 نوفمبر 2025. يقود بيكر مايفيلد هجوم تامبا باي بوكانيرز أمام بوفالو بيلز. تصوير WuTang94، ويكيميديا كومنز، CC0 1.0."
+        },
+        "zh-CN": {
+          "title": "坦帕湾海盗在佛罗里达击败闪电，结束三连败",
+          "summary": "12月6日星期日，海盗队在坦帕的雷蒙德·詹姆斯体育场以20比12击败洛杉矶闪电队。贝克·梅菲尔德传球达阵一次，并亲自持球达阵一次。",
+          "body": "12月6日星期日，坦帕湾海盗队在佛罗里达州终结三连败。据球队战报和美联社报道，四分卫贝克·梅菲尔德先送出一记16码达阵传球，由巴基·欧文接球得分，随后又亲自持球达阵，帮助海盗以20比12战胜洛杉矶闪电队。\n\n第二次达阵的进攻从距球门线一码处发起。第四档时，梅菲尔德从进攻线身后跃起，将球伸进达阵区。他全场27次传球，成功19次。",
+          "photoAlt": "2025年11月16日对阵比尔队时，身穿坦帕湾海盗队红色6号球衣的贝克·梅菲尔德站在进攻线后方。",
+          "photoCaption": "资料照片，摄于2025年11月16日。贝克·梅菲尔德指挥坦帕湾海盗队进攻，对手是布法罗比尔队。摄影：WuTang94，维基共享资源，CC0 1.0。"
+        },
+        "ru": {
+          "title": "«Тампа-Бэй» обыграла «Чарджерс» во Флориде и прервала серию из трёх поражений",
+          "summary": "В воскресенье, 6 декабря, «Бакканирс» обыграли «Лос-Анджелес Чарджерс» со счётом 20:12 на стадионе «Рэймонд Джеймс» в Тампе. Бейкер Мэйфилд отдал один тачдаун-пас и сам занёс ещё один тачдаун.",
+          "body": "В воскресенье, 6 декабря, во Флориде «Тампа-Бэй Бакканирс» прервали серию из трёх поражений. Как сообщают клуб и Associated Press, квотербек Бейкер Мэйфилд отдал 16-ярдовый тачдаун-пас Баки Ирвингу, а затем сам занёс мяч в зачётную зону. Матч с «Лос-Анджелес Чарджерс» завершился со счётом 20:12.\n\nВторой тачдаун начался с розыгрыша в одном ярде от зачётной зоны. На четвёртой попытке Мэйфилд прыгнул из-за спин игроков своей линии нападения и вытянул руку с мячом за линию. Всего он выполнил 19 точных передач из 27.",
+          "photoAlt": "Бейкер Мэйфилд в красной форме «Тампа-Бэй Бакканирс» под номером 6 за линией нападения в игре с «Биллс» 16 ноября 2025 года.",
+          "photoCaption": "Архивный снимок от 16 ноября 2025 года. Бейкер Мэйфилд руководит атакой «Тампа-Бэй Бакканирс» в матче с «Баффало Биллс». Фото WuTang94, Wikimedia Commons, CC0 1.0."
+        },
+        "ko": {
+          "title": "탬파베이, 플로리다에서 차저스 꺾고 3연패 탈출",
+          "summary": "12월 6일 일요일 탬파 레이먼드 제임스 스타디움에서 버커니어스가 로스앤젤레스 차저스를 20대 12로 꺾었다. 베이커 메이필드가 터치다운 패스 한 개와 러싱 터치다운 한 개를 기록했다.",
+          "body": "탬파베이 버커니어스가 12월 6일 일요일 플로리다에서 3연패를 끊었다. 구단 경기 보고서와 AP통신에 따르면 쿼터백 베이커 메이필드는 버키 어빙에게 16야드 터치다운 패스를 연결한 뒤 직접 공을 들고 터치다운을 추가해 로스앤젤레스 차저스를 상대로 20대 12 승리를 이끌었다.\n\n두 번째 터치다운은 골라인을 1야드 앞둔 지점에서 나왔다. 네 번째 다운에서 메이필드는 공격 라인 뒤에서 뛰어올라 공을 엔드존 안으로 뻗었다. 메이필드는 이날 패스 27개를 시도해 19개를 성공시켰다.",
+          "photoAlt": "2025년 11월 16일 빌스전에서 탬파베이 버커니어스의 빨간색 6번 유니폼을 입고 공격 라인 뒤에 선 베이커 메이필드.",
+          "photoCaption": "2025년 11월 16일 자료 사진. 베이커 메이필드가 버펄로 빌스를 상대로 탬파베이 버커니어스의 공격을 지휘하고 있다. 사진 WuTang94, 위키미디어 공용, CC0 1.0."
+        }
+      }
+    }
+  ]
+}
