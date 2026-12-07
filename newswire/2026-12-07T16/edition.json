@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-07T16",
+  "articles": [
+    {
+      "eventKey": "delaware-new-castle-projet-moratoire-logement-2026",
+      "title": "Delaware : à Wilmington, un moratoire sur certains projets de logements arrive devant le conseil du comté",
+      "category": "États-Unis",
+      "summary": "Le 8 décembre, le conseiller Dave Carter présentera un texte qui suspendrait l’examen de certaines demandes résidentielles dans le comté de New Castle. Le conseil en débattra ultérieurement.",
+      "body": "Dans le Delaware, le conseil du comté de New Castle a ajouté le projet d’ordonnance 26-155 à sa séance du mardi 8 décembre. Le texte de Dave Carter figure parmi les ordonnances à présenter. Selon Spotlight Delaware, le débat aura lieu à une date ultérieure. Les demandes de logements continuent donc d’être examinées selon les règles en vigueur.\n\nLe comté veut se donner le temps de revoir son plan d’aménagement, ses règles d’urbanisme et ses exigences en matière d’infrastructures à la lumière de nouvelles lois de l’État, indique l’ordre du jour. Selon Spotlight Delaware, la pause proposée durerait un an et viserait certaines nouvelles demandes. Les dossiers déjà en cours d’examen en seraient exclus.\n\nLa séance publique est prévue à 18 h 30, heure locale, au Louis L. Redding City/County Building, au 800 North French Street à Wilmington. L’ordre du jour indique aussi comment y assister à distance.",
+      "sources": [
+        {
+          "name": "New Castle County Council — ordre du jour révisé du 8 décembre",
+          "url": "https://newcastlecode.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=8666,plainText=false)",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Spotlight Delaware",
+          "url": "https://spotlightdelaware.org/2026/12/07/get-involved-new-castle-county-special-election-housing-moratorium-and-new-money-for-ud/",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/John_Newell%2Cphotographer%2C1981%2Cmain_elevation_-_New_City-County_Building%2C_800_French_Street%2C_Wilmington%2C_New_Castle_County%2C_DE_HABS_DEL%2C2-WILM%2C42-1.tif/lossy-page1-1280px-John_Newell%2Cphotographer%2C1981%2Cmain_elevation_-_New_City-County_Building%2C_800_French_Street%2C_Wilmington%2C_New_Castle_County%2C_DE_HABS_DEL%2C2-WILM%2C42-1.tif.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Newell,photographer,1981,main_elevation_-_New_City-County_Building,_800_French_Street,_Wilmington,_New_Castle_County,_DE_HABS_DEL,2-WILM,42-1.tif",
+        "subject": "Louis L. Redding City/County Building",
+        "context": "Wilmington",
+        "capturedOn": "1981",
+        "credit": "John Newell / Historic American Buildings Survey / Library of Congress",
+        "license": "Domaine public aux États-Unis (National Park Service)",
+        "licenseUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+        "alt": "Façade du Louis L. Redding City/County Building à Wilmington, photographiée depuis la rue en 1981.",
+        "caption": "Archive de 1981. Le bâtiment où siège le conseil du comté, au 800 North French Street à Wilmington. Photo : John Newell / Historic American Buildings Survey / Library of Congress."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Delaware county council to take up proposed pause on some housing applications in Wilmington",
+          "summary": "On December 8, Councilman Dave Carter will introduce a measure that would suspend review of some residential applications in New Castle County. The council will debate it at a later date.",
+          "body": "Delaware’s New Castle County Council has added proposed ordinance 26-155 to its Tuesday, December 8 meeting. Dave Carter’s measure is listed for introduction. Spotlight Delaware reports that debate will take place later. Housing applications therefore continue to be reviewed under the existing rules.\n\nThe agenda says the county wants time to review its development plan, zoning rules and infrastructure requirements in light of new state laws. According to Spotlight Delaware, the proposed pause would last a year and apply to certain new applications. It would exempt projects already under review.\n\nThe public meeting is scheduled for 6:30 p.m. local time at the Louis L. Redding City/County Building, 800 North French Street in Wilmington. The agenda also explains how to attend remotely.",
+          "photoAlt": "Street view of the Louis L. Redding City/County Building in Wilmington in 1981.",
+          "photoCaption": "Archive photograph, 1981. The building where the county council meets, at 800 North French Street in Wilmington. Photo by John Newell / Historic American Buildings Survey / Library of Congress."
+        },
+        "es": {
+          "title": "Delaware: una moratoria sobre ciertos proyectos de vivienda llega al consejo del condado en Wilmington",
+          "summary": "El 8 de diciembre, el concejal Dave Carter presentará una propuesta para suspender la revisión de ciertas solicitudes de vivienda en el condado de New Castle. El debate tendrá lugar más adelante.",
+          "body": "El consejo del condado de New Castle, en Delaware, incorporó el proyecto de ordenanza 26-155 a la sesión del martes 8 de diciembre. La propuesta de Dave Carter figura entre las ordenanzas que se presentarán ese día. Según Spotlight Delaware, el debate se celebrará en una fecha posterior. Por tanto, las solicitudes de vivienda siguen tramitándose con las normas vigentes.\n\nSegún el orden del día, el condado busca tiempo para revisar su plan de ordenación, sus normas urbanísticas y sus requisitos de infraestructura a la luz de nuevas leyes estatales. Spotlight Delaware señala que la pausa propuesta duraría un año y se aplicaría a determinadas solicitudes nuevas. Los expedientes en trámite quedarían exentos.\n\nLa sesión pública está prevista para las 18:30, hora local, en el Louis L. Redding City/County Building, en el 800 de North French Street, Wilmington. El orden del día explica también cómo asistir a distancia.",
+          "photoAlt": "Fachada del Louis L. Redding City/County Building en Wilmington, vista desde la calle en 1981.",
+          "photoCaption": "Fotografía de archivo de 1981. Edificio donde se reúne el consejo del condado, en el 800 de North French Street, Wilmington. Foto: John Newell / Historic American Buildings Survey / Biblioteca del Congreso."
+        },
+        "ar": {
+          "title": "ديلاوير: مقترح لتعليق النظر في بعض مشاريع الإسكان أمام مجلس المقاطعة في ويلمنغتون",
+          "summary": "يقدّم عضو مجلس مقاطعة نيو كاسل ديف كارتر في 8 ديسمبر مقترحاً لتعليق دراسة بعض طلبات التطوير السكني. وسيجري النقاش في موعد لاحق.",
+          "body": "أدرج مجلس مقاطعة نيو كاسل في ولاية ديلاوير مشروع اللائحة رقم 26-155 على جدول جلسة الثلاثاء 8 ديسمبر. ويقع المشروع الذي تقدم به ديف كارتر ضمن بند تقديم اللوائح. ووفقاً لموقع «سبوتلايت ديلاوير»، ستُجرى المناقشة في موعد لاحق. ولذلك تتواصل دراسة طلبات الإسكان بموجب القواعد السارية.\n\nويشير جدول الأعمال إلى أن المقاطعة تسعى إلى مهلة لمراجعة خطة التنمية وقواعد تنظيم الأراضي ومتطلبات البنية التحتية في ضوء قوانين جديدة أقرتها الولاية. وبحسب «سبوتلايت ديلاوير»، يدعو المقترح إلى تعليق النظر في بعض الطلبات الجديدة لمدة سنة مع استثناء الملفات قيد المراجعة.\n\nتُعقد الجلسة العلنية في السادسة والنصف مساءً بالتوقيت المحلي في مبنى لويس إل. ريدينغ للمدينة والمقاطعة، في 800 شارع نورث فرينش في ويلمنغتون. ويتضمن جدول الأعمال إرشادات لحضورها عن بُعد.",
+          "photoAlt": "واجهة مبنى لويس إل. ريدينغ للمدينة والمقاطعة في ويلمنغتون كما بدت من الشارع عام 1981.",
+          "photoCaption": "صورة أرشيفية من عام 1981 للمبنى الذي يجتمع فيه مجلس المقاطعة، في 800 شارع نورث فرينش في ويلمنغتون. تصوير جون نيويل / المسح الأميركي للمباني التاريخية / مكتبة الكونغرس."
+        },
+        "zh-CN": {
+          "title": "美国特拉华州纽卡斯尔县议会将在威尔明顿听取部分住宅项目暂停审查提案",
+          "summary": "纽卡斯尔县议员戴夫·卡特将于12月8日提出一项条例草案，拟暂停审查部分住宅开发申请。县议会将在之后的会议上辩论。",
+          "body": "美国特拉华州纽卡斯尔县议会已将第26-155号条例草案列入12月8日星期二的会议议程。卡特的草案被列在提交新条例的环节。据当地媒体Spotlight Delaware报道，辩论将另择日期举行。因此，住宅开发申请目前仍按现行规则审查。\n\n议程显示，州政府近期出台新法，县政府希望有时间重新审视开发规划、土地使用规则和基础设施要求。据Spotlight Delaware报道，草案提出暂停审查一年，范围限于部分新申请，已进入审查程序的项目将获豁免。\n\n公开会议定于当地时间下午6时30分在威尔明顿北弗伦奇街800号的路易斯·L·雷丁市县办公楼举行。议程中也列有远程参会方式。",
+          "photoAlt": "1981年从街上拍摄的威尔明顿路易斯·L·雷丁市县办公楼正面。",
+          "photoCaption": "1981年档案照片。县议会开会的办公楼位于威尔明顿北弗伦奇街800号。摄影：约翰·纽厄尔／美国历史建筑调查／美国国会图书馆。"
+        },
+        "ru": {
+          "title": "В Уилмингтоне совет округа рассмотрит предложение о приостановке рассмотрения части жилищных заявок",
+          "summary": "8 декабря член совета округа Нью-Касл в штате Делавэр Дейв Картер внесёт проект о приостановке рассмотрения отдельных заявок на жилищное строительство. Обсуждение состоится позднее.",
+          "body": "Совет округа Нью-Касл в штате Делавэр включил проект постановления № 26-155 в повестку заседания во вторник, 8 декабря. Инициатива Дейва Картера внесена в раздел для представления новых проектов. По данным Spotlight Delaware, обсуждение пройдёт позднее. Пока заявки на жилищное строительство продолжают рассматривать по действующим правилам.\n\nКак следует из повестки, округу требуется время, чтобы пересмотреть план развития, нормы землепользования и требования к инфраструктуре с учётом новых законов штата. По данным Spotlight Delaware, приостановка рассчитана на год и коснётся части новых заявок. Проекты, уже находящиеся на рассмотрении, под неё не подпадут.\n\nОткрытое заседание назначено на 18:30 по местному времени в здании городских и окружных органов власти имени Луиса Л. Реддинга по адресу: Норт-Френч-стрит, 800, Уилмингтон. В повестке также указано, как подключиться дистанционно.",
+          "photoAlt": "Вид с улицы на фасад здания имени Луиса Л. Реддинга в Уилмингтоне, 1981 год.",
+          "photoCaption": "Архивный снимок 1981 года. Здание на Норт-Френч-стрит, 800, в Уилмингтоне, где заседает совет округа. Фото: Джон Ньюэлл / Служба обследования исторических зданий США / Библиотека Конгресса."
+        },
+        "ko": {
+          "title": "미국 델라웨어주 뉴캐슬 카운티 의회, 윌밍턴 회의서 일부 주택 개발 심사 유예안 접수",
+          "summary": "데이브 카터 뉴캐슬 카운티 의원은 12월 8일 일부 주택 개발 신청의 심사를 중단하는 조례안을 제출한다. 의회 토론은 추후 열릴 예정이다.",
+          "body": "미국 델라웨어주 뉴캐슬 카운티 의회는 12월 8일 화요일 회의 안건에 조례안 제26-155호를 추가했다. 데이브 카터 의원의 조례안은 신규 조례안 제출 항목에 올라 있다. 지역 매체 스포트라이트 델라웨어에 따르면 토론은 추후 진행된다. 따라서 현재 주택 개발 신청은 기존 규정대로 심사한다.\n\n의회 안건 자료에 따르면 카운티는 새로운 주법에 맞춰 개발 계획과 토지 이용 규정, 기반 시설 요건을 검토할 시간을 확보하려 한다. 스포트라이트 델라웨어는 유예 기간이 1년이며 일부 신규 신청에 적용될 것이라고 전했다. 이미 심사에 들어간 사업은 대상에서 제외된다.\n\n공개 회의는 현지 시각 오후 6시 30분 윌밍턴 노스 프렌치 스트리트 800번지의 루이스 L. 레딩 시·카운티 청사에서 열린다. 안건 자료에는 원격 참석 방법도 안내돼 있다.",
+          "photoAlt": "1981년 윌밍턴 거리에서 촬영한 루이스 L. 레딩 시·카운티 청사 정면.",
+          "photoCaption": "1981년 자료 사진. 윌밍턴 노스 프렌치 스트리트 800번지에 자리한 카운티 의회 회의 장소. 사진: 존 뉴얼 / 미국 역사 건축물 조사 / 미국 의회도서관."
+        }
+      }
+    },
+    {
+      "eventKey": "allemagne-commandes-industrie-octobre-2026",
+      "title": "Allemagne : les commandes industrielles reculent de 3,1 % en octobre",
+      "category": "Économie",
+      "summary": "En Allemagne, les nouvelles commandes de l’industrie ont baissé de 3,1 % entre septembre et octobre. Le recul atteint 7,9 % dans l’automobile et 8,6 % chez les fabricants de machines et d’équipements.",
+      "body": "Les industriels allemands ont reçu moins de commandes en octobre. Selon les données provisoires publiées le 7 décembre par l’office fédéral de la statistique, Destatis, la baisse atteint 3,1 % sur un mois, après correction des prix, des variations saisonnières et des effets de calendrier. Les économistes interrogés par Reuters tablaient sur une hausse de 1 %.\n\nDeux branches ont particulièrement pesé sur le résultat. Les commandes ont diminué de 7,9 % dans l’industrie automobile et de 8,6 % dans la fabrication de machines et d’équipements. Ces chiffres portent sur l’ensemble des branches concernées en Allemagne. L’usine Volkswagen de Wolfsburg, en Basse-Saxe, illustre ce secteur automobile.\n\nLes très grosses commandes ont amorti la baisse du mois. Une fois ces contrats écartés, le recul atteint 5,9 %. L’indicateur mesure les nouvelles commandes reçues par les fabricants, en amont de la production.",
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "Reuters — Maria Martinez",
+          "url": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg",
+        "subject": "usine Volkswagen",
+        "context": "Wolfsburg",
+        "capturedOn": "2025-06-21",
+        "credit": "Jorge Franganillo / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "alt": "À Wolfsburg, quatre cheminées de l’usine Volkswagen se dressent derrière le canal, le 21 juin 2025.",
+        "caption": "Archive du 21 juin 2025. L’usine Volkswagen de Wolfsburg en Basse-Saxe, vue depuis le canal. Photo : Jorge Franganillo / Wikimedia Commons, CC BY 4.0."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "German manufacturing orders fell 3.1% in October",
+          "summary": "New orders in German manufacturing fell 3.1% from September to October. Orders dropped 7.9% in the automotive industry and 8.6% among machinery and equipment manufacturers.",
+          "body": "German manufacturers received fewer orders in October. Provisional figures released on December 7 by the federal statistics office, Destatis, show a 3.1% monthly decline after adjusting for prices, seasonal patterns and calendar effects. Economists polled by Reuters had expected a 1% increase.\n\nTwo industries weighed particularly heavily on the result. Automotive orders fell 7.9%, and orders for machinery and equipment fell 8.6%. The figures cover each industry across Germany. Volkswagen’s Wolfsburg plant in Lower Saxony is pictured as an example of the automotive sector.\n\nLarge contracts cushioned the monthly decline. With those contracts excluded, new orders fell 5.9%. The indicator tracks new orders received by manufacturers before production takes place.",
+          "photoAlt": "Four chimneys rise above the canal at Volkswagen’s Wolfsburg plant on June 21, 2025.",
+          "photoCaption": "Archive photograph from June 21, 2025. Volkswagen’s Wolfsburg plant in Lower Saxony, seen from the canal. Photo by Jorge Franganillo / Wikimedia Commons, CC BY 4.0."
+        },
+        "es": {
+          "title": "Los pedidos de la industria alemana cayeron un 3,1 % en octubre",
+          "summary": "Los nuevos pedidos industriales en Alemania bajaron un 3,1 % entre septiembre y octubre. El descenso fue del 7,9 % en la industria automovilística y del 8,6 % entre los fabricantes de maquinaria y equipos.",
+          "body": "Los fabricantes alemanes recibieron menos pedidos en octubre. Según los datos provisionales publicados el 7 de diciembre por la Oficina Federal de Estadística, Destatis, la caída mensual fue del 3,1 %, una vez corregidos los efectos de los precios, la estacionalidad y el calendario. Los economistas consultados por Reuters esperaban un aumento del 1 %.\n\nDos ramas pesaron especialmente en el resultado. Los pedidos bajaron un 7,9 % en la industria automovilística y un 8,6 % en la fabricación de maquinaria y equipos. Los porcentajes abarcan el conjunto de cada rama en Alemania. La planta de Volkswagen en Wolfsburgo, en Baja Sajonia, ilustra el sector del automóvil.\n\nLos grandes contratos amortiguaron el descenso mensual. Sin ellos, los pedidos cayeron un 5,9 %. El indicador mide los nuevos encargos recibidos por los fabricantes antes de la producción.",
+          "photoAlt": "Cuatro chimeneas de la planta de Volkswagen en Wolfsburgo se alzan junto al canal el 21 de junio de 2025.",
+          "photoCaption": "Fotografía de archivo del 21 de junio de 2025. La fábrica de Volkswagen en Wolfsburgo, Baja Sajonia, vista desde el canal. Foto: Jorge Franganillo / Wikimedia Commons, CC BY 4.0."
+        },
+        "ar": {
+          "title": "طلبات المصانع الألمانية تنخفض بنسبة 3.1% في أكتوبر",
+          "summary": "تراجعت الطلبات الصناعية الجديدة في ألمانيا بنسبة 3.1% بين سبتمبر وأكتوبر. وبلغ الانخفاض 7.9% في صناعة السيارات و8.6% لدى مصنّعي الآلات والمعدات.",
+          "body": "تلقّت المصانع الألمانية طلبات أقل في أكتوبر. وأظهرت بيانات أولية نشرها مكتب الإحصاء الاتحادي الألماني «ديستاتيس» في 7 ديسمبر انخفاضاً شهرياً بنسبة 3.1% بعد تصحيح آثار الأسعار والعوامل الموسمية والتقويمية. وكان اقتصاديون استطلعت رويترز آراءهم يتوقعون ارتفاعاً بنسبة 1%.\n\nوساهم قطاعان بوجه خاص في التراجع. فقد انخفضت طلبات صناعة السيارات بنسبة 7.9% وطلبات صناعة الآلات والمعدات بنسبة 8.6%. وتشمل الأرقام كل قطاع على مستوى ألمانيا. ويظهر في الصورة مصنع فولكسفاغن في فولفسبورغ بولاية ساكسونيا السفلى مثالاً على قطاع السيارات.\n\nوخففت العقود الكبيرة من حدة الانخفاض الشهري. فباستبعادها بلغ تراجع الطلبات الجديدة 5.9%. ويقيس المؤشر الطلبات الجديدة التي تتلقاها المصانع قبل بدء الإنتاج.",
+          "photoAlt": "أربع مداخن لمصنع فولكسفاغن في فولفسبورغ ترتفع خلف القناة المائية في 21 يونيو 2025.",
+          "photoCaption": "صورة أرشيفية بتاريخ 21 يونيو 2025 لمصنع فولكسفاغن في فولفسبورغ بولاية ساكسونيا السفلى كما يبدو من القناة. تصوير خورخي فرانغانيو / ويكيميديا كومنز، CC BY 4.0."
+        },
+        "zh-CN": {
+          "title": "德国10月制造业新订单环比下降3.1%",
+          "summary": "德国制造业10月新订单比9月减少3.1%。汽车行业订单下降7.9%，机械设备制造业订单下降8.6%。",
+          "body": "德国制造商10月接到的订单减少。德国联邦统计局12月7日公布的初步数据显示，剔除价格变化、季节性因素和工作日差异的影响后，制造业新订单环比下降3.1%。路透社此前调查的经济学家预计新订单将增长1%。\n\n汽车和机械设备两大行业对整体数据影响尤其明显。汽车行业订单减少7.9%，机械设备制造业订单减少8.6%。这些数字分别反映德国各相关行业的整体情况。配图展示的是位于下萨克森州沃尔夫斯堡的大众汽车工厂，是德国汽车工业的一处生产基地。\n\n大额订单缓和了全月的降幅。剔除这类合同后，新订单环比下降5.9%。这一指标衡量制造商在生产之前收到的新订单。",
+          "photoAlt": "2025年6月21日，沃尔夫斯堡大众汽车工厂的四根烟囱矗立在运河后方。",
+          "photoCaption": "摄于2025年6月21日的档案照片。从运河望向下萨克森州的大众汽车沃尔夫斯堡工厂。摄影：Jorge Franganillo／维基共享资源，CC BY 4.0。"
+        },
+        "ru": {
+          "title": "В октябре заказы немецкой промышленности сократились на 3,1%",
+          "summary": "С сентября по октябрь новые заказы в обрабатывающей промышленности Германии сократились на 3,1%. В автомобилестроении спад составил 7,9%, а в производстве машин и оборудования — 8,6%.",
+          "body": "В октябре немецкие производители получили меньше заказов. Согласно предварительным данным Федерального статистического ведомства Германии (Destatis), опубликованным 7 декабря, месячное снижение составило 3,1% с поправкой на изменение цен, сезонные и календарные факторы. Экономисты, опрошенные Reuters, ожидали роста на 1%.\n\nОсобенно заметный вклад в снижение внесли две отрасли. В автомобилестроении заказы сократились на 7,9%, а в производстве машин и оборудования — на 8,6%. Показатели относятся к соответствующим отраслям по всей Германии. На фотографии показан один из автозаводов страны — предприятие Volkswagen в Вольфсбурге, в земле Нижняя Саксония.\n\nКрупные контракты смягчили месячный спад. Без них объём новых заказов снизился на 5,9%. Показатель отражает заказы, полученные производителями до начала выпуска продукции.",
+          "photoAlt": "Четыре трубы завода Volkswagen в Вольфсбурге за каналом, 21 июня 2025 года.",
+          "photoCaption": "Архивный снимок от 21 июня 2025 года. Вид с канала на завод Volkswagen в Вольфсбурге, Нижняя Саксония. Фото: Хорхе Франганильо / Wikimedia Commons, CC BY 4.0."
+        },
+        "ko": {
+          "title": "독일 10월 제조업 신규 주문, 전월보다 3.1% 감소",
+          "summary": "독일의 제조업 신규 주문은 9월에서 10월 사이 3.1% 줄었다. 자동차 산업에서는 7.9%, 기계·장비 제조업에서는 8.6% 감소했다.",
+          "body": "독일 제조업체들이 10월에 받은 주문이 줄었다. 독일 연방통계청이 12월 7일 발표한 잠정치에 따르면 가격 변동과 계절 요인, 달력 효과를 조정한 신규 주문은 전월보다 3.1% 감소했다. 로이터가 조사한 경제 전문가들은 1% 증가를 예상했다.\n\n두 업종의 하락이 두드러졌다. 자동차 산업의 주문은 7.9%, 기계·장비 제조업의 주문은 8.6% 줄었다. 이 수치는 독일 전역의 해당 업종 전체를 집계한 것이다. 사진은 자동차 산업의 한 예인 니더작센주 볼프스부르크의 폭스바겐 공장을 보여준다.\n\n대형 계약은 월간 감소 폭을 줄였다. 대형 계약을 제외하면 신규 주문은 5.9% 감소했다. 이 지표는 실제 생산에 앞서 제조업체가 새로 받은 주문을 측정한다.",
+          "photoAlt": "2025년 6월 21일 볼프스부르크의 운하 너머로 폭스바겐 공장의 굴뚝 네 개가 서 있다.",
+          "photoCaption": "2025년 6월 21일 자료 사진. 운하에서 바라본 니더작센주 볼프스부르크의 폭스바겐 공장. 사진: 호르헤 프랑가니요 / 위키미디어 공용, CC BY 4.0."
+        }
+      }
+    }
+  ]
+}
