@@ -1,0 +1,157 @@
+{
+  "hour": "2026-12-07T13",
+  "articles": [
+    {
+      "eventKey": "californie-manhattan-beach-replique-six-decembre-2026",
+      "title": "En Californie, une réplique de magnitude 3,2 au large de Manhattan Beach",
+      "category": "États-Unis",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Magnitude 3.2 aftershock strikes off Manhattan Beach, California",
+          "summary": "The quake was recorded on Sunday, December 6 at about 7:20 p.m. local time, eight kilometres off Manhattan Beach in Los Angeles County.",
+          "body": "Another aftershock struck off the Los Angeles County coast on Sunday evening. The Southern California seismic network placed its epicentre at sea, eight kilometres west-southwest of Manhattan Beach. Its report, reviewed by a seismologist, puts the magnitude at 3.2 and the depth at about eleven kilometres.\n\nThe quake struck at 7:20 p.m. local time on December 6, or 03:20 UTC on December 7. CBS Los Angeles described it as part of the sequence that followed the magnitude 5.0 earthquake on November 28. Manhattan Beach Pier, shown in the archival photo, marks the stretch of coastline off which the quake was recorded.",
+          "photoAlt": "Manhattan Beach Pier extends from the sandy beach into the Pacific.",
+          "photoCaption": "Archive, August 24, 2014. Manhattan Beach Pier seen from the beach in California. Photo: Jacob Gelman / Wikimedia Commons."
+        },
+        "es": {
+          "title": "Una réplica de magnitud 3,2 se registra frente a Manhattan Beach, California",
+          "summary": "El sismo se registró el domingo 6 de diciembre hacia las 19:20, hora local, a ocho kilómetros de Manhattan Beach, en el condado de Los Ángeles.",
+          "body": "Una nueva réplica sacudió el litoral del condado de Los Ángeles el domingo por la noche. La red sísmica del sur de California situó el epicentro en el mar, a ocho kilómetros al oeste-suroeste de Manhattan Beach. Su informe, revisado por un sismólogo, cifra la magnitud en 3,2 y la profundidad en unos once kilómetros.\n\nEl temblor ocurrió el 6 de diciembre a las 19:20 locales, las 03:20 UTC del 7 de diciembre. CBS Los Angeles lo incluye en la serie de réplicas del sismo de magnitud 5,0 del 28 de noviembre. El muelle de Manhattan Beach, visible en la foto de archivo, permite ubicar el tramo de costa frente al cual se registró el temblor.",
+          "photoAlt": "El muelle de Manhattan Beach se adentra en el Pacífico desde la playa de arena.",
+          "photoCaption": "Archivo del 24 de agosto de 2014. El muelle de Manhattan Beach visto desde la playa, en California. Foto: Jacob Gelman / Wikimedia Commons."
+        },
+        "ar": {
+          "title": "هزة ارتدادية بقوة 3.2 قبالة مانهاتن بيتش في كاليفورنيا",
+          "summary": "سُجلت الهزة الأحد 6 ديسمبر نحو الساعة 7:20 مساء بالتوقيت المحلي، على بعد ثمانية كيلومترات من مانهاتن بيتش في مقاطعة لوس أنجلوس.",
+          "body": "ضربت هزة ارتدادية جديدة ساحل مقاطعة لوس أنجلوس مساء الأحد. وحددت شبكة رصد الزلازل في جنوب كاليفورنيا مركزها في البحر، على بعد ثمانية كيلومترات غرب جنوب غرب مانهاتن بيتش. وذكر تقرير راجعه اختصاصي زلازل أن قوتها بلغت 3.2 وأن عمقها نحو أحد عشر كيلومتراً.\n\nوقعت الهزة في 6 ديسمبر الساعة 7:20 مساء بالتوقيت المحلي، أي 03:20 بالتوقيت العالمي في 7 ديسمبر. وأدرجتها قناة CBS Los Angeles ضمن الهزات الارتدادية التي أعقبت زلزال 28 نوفمبر البالغة قوته 5.0. ويحدد رصيف مانهاتن بيتش الظاهر في الصورة الأرشيفية الجزء من الساحل الذي سُجلت الهزة قبالته.",
+          "photoAlt": "يمتد رصيف مانهاتن بيتش من الشاطئ الرملي إلى مياه المحيط الهادئ.",
+          "photoCaption": "صورة أرشيفية من 24 أغسطس 2014 لرصيف مانهاتن بيتش من الشاطئ في كاليفورنيا. تصوير: Jacob Gelman / Wikimedia Commons."
+        },
+        "zh-CN": {
+          "title": "美国加州曼哈顿海滩近海发生3.2级余震",
+          "summary": "当地时间12月6日星期日晚约7时20分，洛杉矶县曼哈顿海滩附近海域发生地震，震中距该市约8公里。",
+          "body": "星期日晚，洛杉矶县沿海再次发生余震。南加州地震监测网将震中定位在曼哈顿海滩西南偏西8公里处的海域。经地震学家复核，震级为3.2级，震源深度约11公里。\n\n地震发生在当地时间12月6日晚7时20分，即协调世界时12月7日凌晨3时20分。CBS洛杉矶报道称，这是11月28日5.0级地震后的系列余震之一。档案照片中的曼哈顿海滩码头可帮助读者辨认此次地震发生海域附近的海岸线。",
+          "photoAlt": "曼哈顿海滩码头从沙滩伸向太平洋。",
+          "photoCaption": "2014年8月24日档案照片。从加州海滩望向曼哈顿海滩码头。摄影： Jacob Gelman / Wikimedia Commons."
+        },
+        "ru": {
+          "title": "У побережья Манхэттен-Бич в Калифорнии произошёл афтершок магнитудой 3,2",
+          "summary": "Толчок зарегистрировали в воскресенье, 6 декабря, около 19:20 по местному времени в восьми километрах от Манхэттен-Бич в округе Лос-Анджелес.",
+          "body": "В воскресенье вечером у берегов округа Лос-Анджелес произошёл очередной афтершок. Сейсмическая сеть Южной Калифорнии определила эпицентр в океане в восьми километрах к западу-юго-западу от Манхэттен-Бич. По проверенным сейсмологом данным, магнитуда составила 3,2, а глубина очага — около одиннадцати километров.\n\nТолчок произошёл 6 декабря в 19:20 по местному времени, то есть 7 декабря в 03:20 UTC. По данным CBS Los Angeles, он относится к серии афтершоков после землетрясения магнитудой 5,0 от 28 ноября. Пирс Манхэттен-Бич на архивной фотографии служит ориентиром на участке побережья, у которого зафиксировали толчок.",
+          "photoAlt": "Пирс Манхэттен-Бич тянется от песчаного пляжа в Тихий океан.",
+          "photoCaption": "Архивный снимок от 24 августа 2014 года. Вид с пляжа на пирс Манхэттен-Бич в Калифорнии. Фото: Jacob Gelman / Wikimedia Commons."
+        },
+        "ko": {
+          "title": "미국 캘리포니아주 맨해튼비치 앞바다에서 규모 3.2 여진",
+          "summary": "현지 시각 12월 6일 일요일 오후 7시 20분께 로스앤젤레스 카운티 맨해튼비치에서 8km 떨어진 바다에서 지진이 관측됐다.",
+          "body": "일요일 저녁 로스앤젤레스 카운티 연안에서 여진이 다시 발생했다. 남부 캘리포니아 지진관측망은 진앙을 맨해튼비치에서 서남서쪽으로 8km 떨어진 해상으로 파악했다. 지진학자가 검토한 관측 기록에 따르면 규모는 3.2, 진원 깊이는 약 11km다.\n\n발생 시각은 현지 시각 12월 6일 오후 7시 20분으로, 협정세계시로는 12월 7일 오전 3시 20분이다. CBS 로스앤젤레스는 이번 지진이 11월 28일 규모 5.0 지진 이후 이어진 여진 가운데 하나라고 전했다. 자료 사진에 보이는 맨해튼비치 부두는 여진이 발생한 해역과 가까운 해안의 위치를 보여준다.",
+          "photoAlt": "맨해튼비치 부두가 모래사장에서 태평양 쪽으로 뻗어 있다.",
+          "photoCaption": "2014년 8월 24일 자료 사진. 캘리포니아주 해변에서 바라본 맨해튼비치 부두. 사진: Jacob Gelman / Wikimedia Commons."
+        }
+      },
+      "summary": "La secousse a été enregistrée dimanche 6 décembre vers 19 h 20, heure locale, à huit kilomètres de Manhattan Beach, dans le comté de Los Angeles.",
+      "body": "Une nouvelle réplique a secoué la côte du comté de Los Angeles dimanche soir. Le réseau sismologique du sud de la Californie a situé son épicentre en mer, à huit kilomètres à l’ouest-sud-ouest de Manhattan Beach. Sa fiche, revue par un sismologue, retient une magnitude de 3,2 et une profondeur d’environ onze kilomètres.\n\nLa secousse s’est produite le 6 décembre à 19 h 20, heure locale, soit le 7 décembre à 3 h 20 UTC. CBS Los Angeles la replace dans la série de répliques qui a suivi le séisme de magnitude 5,0 du 28 novembre. La jetée de Manhattan Beach, visible sur la photo d’archive, situe la portion de littoral au large de laquelle la secousse a été enregistrée.",
+      "sources": [
+        {
+          "name": "Southern California Earthquake Data Center (Caltech/USGS)",
+          "url": "https://scedc.caltech.edu/recent/Quakes/ci41586640.html",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "name": "CBS Los Angeles",
+          "url": "https://www.cbsnews.com/losangeles/news/manhattan-beach-earthquake-3-2-magnitude-usgs/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Manhattan_Beach_Pier.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Manhattan_Beach_Pier.jpg",
+        "credit": "Jacob Gelman / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "subject": "jetée de Manhattan Beach",
+        "context": "Manhattan Beach",
+        "capturedOn": "2014-08-24",
+        "alt": "La jetée de Manhattan Beach s’avance dans le Pacifique depuis la plage de sable.",
+        "caption": "Archive du 24 août 2014. La jetée de Manhattan Beach vue depuis la plage, en Californie. Photo : Jacob Gelman / Wikimedia Commons."
+      }
+    },
+    {
+      "eventKey": "australie-melbourne-niemann-open-golf-decembre-2026",
+      "title": "À Melbourne, Joaquín Niemann remporte son deuxième Open d’Australie de golf",
+      "category": "Golf",
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "Joaquín Niemann wins his second Australian Open golf title in Melbourne",
+          "summary": "The Chilean beat Japan’s Ryo Hisatsune on the first playoff hole at Kingston Heath on Sunday after losing his lead on the final hole of regulation.",
+          "body": "Joaquín Niemann won his second Australian Open golf title in Melbourne on Sunday, December 6. The Chilean led by four strokes going into the final round but had to play the 18th hole at Kingston Heath Golf Club again to break the tie, the DP World Tour reported.\n\nHisatsune had set a course record with a 63. According to ABC, Niemann still held a one-stroke lead on the 18th tee but three-putted for bogey. Back on the same hole for the playoff, he made birdie to take the title. He first won the tournament in 2023. The archival photograph shows him at the Paris Games in 2024.",
+          "photoAlt": "Joaquín Niemann finishes his swing at the Paris Games with his club behind his shoulders.",
+          "photoCaption": "Archive, August 3, 2024. Joaquín Niemann at the Paris Games, two years before his win in Melbourne. Photo: Comité Olímpico de Chile / Estado de Chile."
+        },
+        "es": {
+          "title": "Joaquín Niemann gana su segundo Abierto de Australia de golf en Melbourne",
+          "summary": "El chileno venció al japonés Ryo Hisatsune el domingo en el primer hoyo de desempate en Kingston Heath después de perder la ventaja en el último hoyo de la vuelta.",
+          "body": "Joaquín Niemann ganó el domingo 6 de diciembre en Melbourne su segundo Abierto de Australia de golf. El chileno, que comenzó la jornada final con cuatro golpes de ventaja, tuvo que volver a jugar el hoyo 18 del Kingston Heath Golf Club para deshacer el empate, según el DP World Tour.\n\nHisatsune había firmado una tarjeta de 63 golpes, récord del campo. Según ABC, Niemann aún llevaba un golpe de ventaja en el tee del 18, pero necesitó tres putts y acabó con bogey. De vuelta en el mismo hoyo para el desempate, hizo un birdie que le dio el título. Ya había ganado el torneo en 2023. La fotografía de archivo lo muestra en los Juegos de París de 2024.",
+          "photoAlt": "Joaquín Niemann termina su swing con el palo detrás de los hombros en los Juegos de París.",
+          "photoCaption": "Archivo del 3 de agosto de 2024. Joaquín Niemann en los Juegos de París, dos años antes de su victoria en Melbourne. Foto: Comité Olímpico de Chile / Estado de Chile."
+        },
+        "ar": {
+          "title": "خواكين نيمان يحرز لقبه الثاني في بطولة أستراليا المفتوحة للغولف في ملبورن",
+          "summary": "تغلب التشيلي على الياباني ريو هيساتسوني الأحد في أول حفرة فاصلة بملعب كينغستون هيث، بعدما فقد تقدمه في الحفرة الأخيرة من الجولة.",
+          "body": "فاز خواكين نيمان الأحد 6 ديسمبر في ملبورن ببطولة أستراليا المفتوحة للغولف للمرة الثانية. وأفادت جولة دي بي وورلد بأن التشيلي، الذي بدأ الجولة الأخيرة متقدماً بأربع ضربات، اضطر إلى لعب الحفرة الثامنة عشرة في نادي كينغستون هيث مرة أخرى لكسر التعادل.\n\nوكان هيساتسوني قد سجل 63 ضربة، وهو رقم قياسي للملعب. ووفقاً لهيئة البث الأسترالية، ظل نيمان متقدماً بضربة عند بداية الحفرة الثامنة عشرة، لكنه احتاج إلى ثلاث ضربات على المسطح الأخضر فأنهى الحفرة بضربة فوق المعدل. وعندما عاد إلى الحفرة نفسها للفصل بينهما، أنجزها بضربة تحت المعدل وحسم اللقب. وكان قد فاز بالبطولة عام 2023. وتظهره الصورة الأرشيفية في ألعاب باريس عام 2024.",
+          "photoAlt": "خواكين نيمان ينهي ضربته والمضرب خلف كتفيه في ألعاب باريس.",
+          "photoCaption": "صورة أرشيفية من 3 أغسطس 2024. خواكين نيمان في ألعاب باريس قبل عامين من فوزه في ملبورن. تصوير: Comité Olímpico de Chile / Estado de Chile."
+        },
+        "zh-CN": {
+          "title": "华金·涅曼在墨尔本第二次夺得澳大利亚高尔夫公开赛冠军",
+          "summary": "周日，智利选手涅曼在金斯顿希思球场常规赛最后一洞失去领先优势，随后在加洞赛首洞击败日本选手久常凉。",
+          "body": "12月6日星期日，华金·涅曼在墨尔本第二次赢得澳大利亚高尔夫公开赛。据DP世界巡回赛报道，这名智利球员带着四杆领先优势进入最后一轮，但最终不得不重打金斯顿希思高尔夫俱乐部的第18洞，以决出胜负。\n\n久常凉打出63杆，创下球场纪录。据澳大利亚广播公司报道，涅曼在第18洞开球时仍领先一杆，但随后三推吞下柏忌。两人回到同一洞进行加赛，涅曼抓到小鸟，夺得冠军。他曾在2023年赢得这项赛事。档案照片拍摄于他参加2024年巴黎奥运会时。",
+          "photoAlt": "巴黎奥运会上，华金·涅曼完成挥杆动作，球杆停在双肩后方。",
+          "photoCaption": "2024年8月3日档案照片。华金·涅曼参加巴黎奥运会，两年后他在墨尔本获胜。摄影： Comité Olímpico de Chile / Estado de Chile."
+        },
+        "ru": {
+          "title": "Хоакин Ниман во второй раз выиграл Открытый чемпионат Австралии по гольфу",
+          "summary": "В воскресенье в Кингстон-Хит чилиец уступил преимущество на последней лунке основного раунда, но победил японца Рё Хисацунэ на первой дополнительной лунке.",
+          "body": "В воскресенье, 6 декабря, в Мельбурне Хоакин Ниман во второй раз выиграл Открытый чемпионат Австралии по гольфу. По данным DP World Tour, чилиец начал заключительный раунд с преимуществом в четыре удара, но для определения победителя ему пришлось ещё раз сыграть 18-ю лунку клуба Кингстон-Хит.\n\nХисацунэ прошёл раунд за 63 удара, установив рекорд поля. Как сообщает ABC, перед началом 18-й лунки Ниман ещё лидировал с преимуществом в один удар, но на грине ему понадобились три патта, и он сделал богги. На той же лунке в переигровке он сделал бёрди и завоевал титул. Впервые Ниман выиграл этот турнир в 2023 году. На архивном фото он выступает на Играх в Париже в 2024 году.",
+          "photoAlt": "Хоакин Ниман завершает замах на Играх в Париже, клюшка за плечами.",
+          "photoCaption": "Архивное фото от 3 августа 2024 года. Хоакин Ниман на Играх в Париже за два года до победы в Мельбурне. Фото: Comité Olímpico de Chile / Estado de Chile."
+        },
+        "ko": {
+          "title": "호아킨 니만, 멜버른에서 호주오픈 골프 두 번째 우승",
+          "summary": "칠레의 니만은 일요일 킹스턴 히스에서 정규 라운드 마지막 홀에 선두를 내줬지만 연장 첫 홀에서 일본의 히사쓰네 료를 꺾었다.",
+          "body": "호아킨 니만이 12월 6일 일요일 멜버른에서 열린 호주오픈 골프 대회에서 두 번째 우승을 차지했다. DP 월드투어에 따르면 칠레의 니만은 네 타 앞선 채 최종 라운드를 시작했지만 우승자를 가리기 위해 킹스턴 히스 골프클럽의 18번 홀을 다시 치러야 했다.\n\n히사쓰네는 63타로 코스 기록을 세웠다. 호주 ABC에 따르면 니만은 18번 홀 티샷 때까지 한 타 앞섰지만 그린에서 세 번 퍼트해 보기를 기록했다. 연장전에서 같은 홀로 돌아온 니만은 버디로 우승을 확정했다. 그는 2023년에도 이 대회에서 우승했다. 자료 사진은 2024년 파리 올림픽에 출전한 모습이다.",
+          "photoAlt": "파리 올림픽에서 호아킨 니만이 클럽을 어깨 뒤로 넘기며 스윙을 마무리한다.",
+          "photoCaption": "2024년 8월 3일 자료 사진. 멜버른 우승 2년 전 파리 올림픽에 출전한 호아킨 니만. 사진: Comité Olímpico de Chile / Estado de Chile."
+        }
+      },
+      "summary": "Le Chilien a battu le Japonais Ryo Hisatsune au premier trou de barrage dimanche à Kingston Heath, après avoir perdu son avance au dernier trou du parcours.",
+      "body": "Joaquín Niemann a gagné dimanche 6 décembre à Melbourne son deuxième Open d’Australie de golf. Le Chilien, qui comptait quatre coups d’avance avant le dernier tour, a dû rejouer le 18e trou du Kingston Heath Golf Club pour départager les deux premiers, rapporte le circuit DP World Tour.\n\nRyo Hisatsune avait signé une carte de 63, record du parcours. Selon ABC, Niemann avait encore un coup d’avance au départ du 18, mais il a pris trois putts et concédé un bogey. De retour sur ce même trou pour le barrage, il a réussi un birdie et remporté le titre. Il avait déjà gagné le tournoi en 2023. La photo d’archive le montre aux Jeux de Paris en 2024.",
+      "sources": [
+        {
+          "name": "DP World Tour",
+          "url": "https://www.europeantour.com/dpworld-tour/news/articles/detail/capital-com-australian-open-follow-the-play-off-live/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/be/Joaqu%C3%ADn_Niemann_2024.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Niemann_2024.jpg",
+        "credit": "Comité Olímpico de Chile / Estado de Chile",
+        "license": "CC BY 3.0 CL",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/cl/",
+        "subject": "Joaquín Niemann",
+        "context": "Jeux de Paris",
+        "capturedOn": "2024-08-03",
+        "alt": "Joaquín Niemann termine son geste, club derrière les épaules, aux Jeux de Paris.",
+        "caption": "Archive du 3 août 2024. Joaquín Niemann aux Jeux de Paris, deux ans avant sa victoire à Melbourne. Photo : Comité Olímpico de Chile / Estado de Chile."
+      }
+    }
+  ]
+}
