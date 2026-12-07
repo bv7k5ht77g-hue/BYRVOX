@@ -1,0 +1,86 @@
+{
+  "hour": "2026-12-07T11",
+  "articles": [
+    {
+      "eventKey": "californie-sacramento-ouverture-session-legislative-decembre-2026",
+      "title": "À Sacramento, les élus de Californie doivent prêter serment à l’ouverture de la session 2027-2028",
+      "category": "États-Unis",
+      "summary": "Le Sénat et l’Assemblée de Californie sont convoqués lundi 7 décembre à midi, heure locale. À l’Assemblée, l’élection à la présidence figure parmi les premiers actes de la séance.",
+      "body": "À Sacramento, les élus des deux chambres sont attendus au Capitole de Californie lundi 7 décembre à midi, soit 20 h UTC. Cette séance ouvre la session législative 2027-2028 dès décembre 2026. La Constitution de l’État fixe le rendez-vous au premier lundi de décembre de chaque année paire et prévoit que chaque chambre organise aussitôt ses travaux.\n\nÀ l’Assemblée, le greffier en chef doit normalement ouvrir la séance. Les élus sont appelés par comté, dans l’ordre alphabétique. Ils présentent leur certificat d’élection, prêtent serment et prennent place. Si le quorum est atteint, l’Assemblée peut alors élire sa présidence. Comme le rappelle le juriste Chris Micheli dans Capitol Weekly, seuls une motion d’ajournement ou un appel des membres peuvent précéder cette élection une fois ce stade atteint.\n\nLe Sénat annonce lui aussi une séance à midi dans sa propre salle. Les deux chambres commencent ainsi le même jour un cycle de deux ans, chacune selon sa procédure.",
+      "sources": [
+        {
+          "name": "Assemblée de Californie — calendrier législatif dans le Daily File du 29 juin",
+          "url": "https://www.assembly.ca.gov/sites/assembly.ca.gov/files/dailyfile/archive/ASM_STD_2025_R_20260629.PDF",
+          "publishedAt": "2026-06-29"
+        },
+        {
+          "name": "Capitol Weekly — Chris Micheli, procédure d’ouverture",
+          "url": "https://capitolweekly.net/convening-the-next-legislative-session/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "name": "Capitol Daybook — édition de Sacramento du 6 décembre",
+          "url": "https://capitoldaybook.com/news/2026-12-06/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/ed/California_State_Capitol_building.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_building.jpg",
+        "credit": "Quintin Soloviev / Wikimedia Commons",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "subject": "Capitole de Californie",
+        "context": "Sacramento",
+        "capturedOn": "2026-04-02",
+        "alt": "Le dôme et la façade à colonnes du Capitole de Californie à Sacramento, le 2 avril 2026.",
+        "caption": "Archive du 2 avril 2026. Le Capitole de Californie à Sacramento, photographié par Quintin Soloviev (CC BY 4.0)."
+      },
+      "verified": true,
+      "translations": {
+        "en": {
+          "title": "California lawmakers to take the oath in Sacramento as the 2027–28 session opens",
+          "summary": "California’s Senate and Assembly are scheduled to meet at noon local time on Monday, December 7. Electing the Speaker is among the Assembly’s first orders of business.",
+          "body": "Lawmakers from both chambers are due at the California State Capitol in Sacramento at noon on Monday, December 7, or 20:00 UTC. The meeting opens the 2027–28 legislative session in December 2026. The state constitution sets the opening for the first Monday in December of each even-numbered year and directs each chamber to organize immediately.\n\nIn the Assembly, the chief clerk normally calls the meeting to order. Members-elect are called by county in alphabetical order. They present their election certificates, take the oath of office and take their seats. If a quorum is present, the Assembly can then elect its Speaker. As legal analyst Chris Micheli explains in Capitol Weekly, the only motions that can precede that election at this stage are a motion to adjourn or a motion for a call of the house.\n\nThe Senate has also scheduled a noon meeting in its own chamber. Both houses will therefore begin the same two-year cycle on the same day, each following its own procedure.",
+          "photoAlt": "The dome and columned facade of the California State Capitol in Sacramento on April 2, 2026.",
+          "photoCaption": "Archive photograph, April 2, 2026. The California State Capitol in Sacramento, photographed by Quintin Soloviev (CC BY 4.0)."
+        },
+        "es": {
+          "title": "Los legisladores de California prestarán juramento en Sacramento al abrirse el período de sesiones 2027-2028",
+          "summary": "El Senado y la Asamblea de California están convocados para el lunes 7 de diciembre a mediodía, hora local. La elección de la presidencia será uno de los primeros actos de la Asamblea.",
+          "body": "Los legisladores de ambas cámaras están citados en el Capitolio de California, en Sacramento, el lunes 7 de diciembre a mediodía, las 20:00 UTC. La reunión da inicio en diciembre de 2026 al período legislativo 2027-2028. La Constitución estatal fija la apertura para el primer lunes de diciembre de cada año par y dispone que cada cámara se organice de inmediato.\n\nEn la Asamblea, normalmente corresponde al secretario principal abrir la sesión. Se llama a los legisladores electos por condado, en orden alfabético. Presentan sus credenciales electorales, prestan juramento y ocupan sus escaños. Si hay cuórum, la Asamblea puede elegir a quien la presidirá. Como explica el jurista Chris Micheli en Capitol Weekly, llegados a ese punto solo pueden preceder a la elección una moción para levantar la sesión o una moción para requerir la presencia de los miembros.\n\nEl Senado también anuncia una sesión al mediodía en su propio salón. Las dos cámaras comenzarán así el mismo día un ciclo de dos años, cada una con su propio procedimiento.",
+          "photoAlt": "Cúpula y fachada con columnas del Capitolio de California en Sacramento el 2 de abril de 2026.",
+          "photoCaption": "Fotografía de archivo del 2 de abril de 2026. El Capitolio de California en Sacramento, fotografiado por Quintin Soloviev (CC BY 4.0)."
+        },
+        "ar": {
+          "title": "مشرّعو كاليفورنيا يستعدون لأداء اليمين في ساكرامنتو مع افتتاح دورة 2027–2028",
+          "summary": "دُعي مجلسا الشيوخ والنواب في كاليفورنيا للانعقاد ظهر الاثنين 7 ديسمبر بالتوقيت المحلي. ومن أول أعمال مجلس النواب انتخاب رئيسه.",
+          "body": "من المقرر أن يجتمع أعضاء المجلسين في مبنى كابيتول كاليفورنيا بساكرامنتو ظهر الاثنين 7 ديسمبر، الموافق الساعة 20:00 بالتوقيت العالمي المنسق. وتفتتح الجلسة في ديسمبر 2026 الدورة التشريعية لعامي 2027 و2028. ويحدد دستور الولاية موعد الافتتاح في أول اثنين من ديسمبر من كل سنة زوجية، ويلزم كل مجلس بتنظيم أعماله فوراً.\n\nيفتتح كبير كتّاب مجلس النواب الجلسة في العادة. ويُنادى على الأعضاء المنتخبين بحسب الترتيب الأبجدي لأسماء المقاطعات. ويقدمون شهادات انتخابهم ويؤدون اليمين ثم يتخذون مقاعدهم. وإذا اكتمل النصاب، يمكن للمجلس أن ينتخب رئيسه. ويوضح الخبير القانوني كريس ميكيلي في «كابيتول ويكلي» أن الاقتراحين الوحيدين اللذين يمكن النظر فيهما قبل الانتخاب في هذه المرحلة هما رفع الجلسة أو استدعاء الأعضاء للحضور.\n\nوأعلن مجلس الشيوخ بدوره عن جلسة ظهر اليوم نفسه في قاعته. وبذلك يبدأ المجلسان دورة العامين في يوم واحد، وفق إجراءات كل منهما.",
+          "photoAlt": "قبة مبنى كابيتول كاليفورنيا وواجهته ذات الأعمدة في ساكرامنتو يوم 2 أبريل 2026.",
+          "photoCaption": "صورة أرشيفية من 2 أبريل 2026 لمبنى كابيتول كاليفورنيا في ساكرامنتو. تصوير كوينتين سولوفييف (CC BY 4.0)."
+        },
+        "zh-CN": {
+          "title": "加州议员将在萨克拉门托宣誓就职，开启2027至2028年会期",
+          "summary": "加州参众两院定于当地时间12月7日星期一中午开会。选举议长是州众议院开会后的首批议程之一。",
+          "body": "加州两院议员定于12月7日星期一当地时间中午，即协调世界时20时，在萨克拉门托的州议会大厦开会。此次会议将在2026年12月开启2027至2028年立法会期。州宪法规定，逢偶数年，两院在12月的第一个星期一开会，并立即各自完成组织程序。\n\n州众议院通常由首席书记员主持开场。候任议员依所属县名的字母顺序接受点名，出示当选证明，宣誓并就座。达到法定人数后，众议院即可选举议长。法律专家克里斯·米凯利在《国会山周刊》（Capitol Weekly）解释，到这一阶段，只有休会动议或要求议员到场的动议可以先于议长选举处理。\n\n州参议院也宣布中午在本院议事厅开会。两院将在同一天依各自程序开启为期两年的立法周期。",
+          "photoAlt": "2026年4月2日，萨克拉门托的加州议会大厦，图中可见穹顶和带立柱的正面。",
+          "photoCaption": "档案照片摄于2026年4月2日。昆廷·索洛维约夫拍摄的萨克拉门托加州议会大厦（CC BY 4.0）。"
+        },
+        "ru": {
+          "title": "Законодатели Калифорнии принесут присягу в Сакраменто на открытии сессии 2027–2028 годов",
+          "summary": "Сенат и Ассамблея Калифорнии созваны на полдень понедельника, 7 декабря, по местному времени. В числе первых пунктов повестки Ассамблеи — выборы спикера.",
+          "body": "Депутаты обеих палат должны собраться в Капитолии штата Калифорния в Сакраменто в понедельник, 7 декабря, в полдень, или в 20:00 UTC. Заседание открывает законодательную сессию 2027–2028 годов уже в декабре 2026 года. Конституция штата предписывает собираться в первый понедельник декабря каждого чётного года и сразу приступать к организационным процедурам в каждой палате.\n\nВ Ассамблее заседание обычно открывает главный секретарь. Избранных депутатов вызывают по округам в алфавитном порядке названий округов. Они предъявляют удостоверения об избрании, приносят присягу и занимают свои места. При наличии кворума палата может избрать спикера. Как поясняет юрист Крис Микели в издании Capitol Weekly, на этом этапе до выборов спикера допускаются только предложения о закрытии заседания или о вызове членов палаты.\n\nСенат также назначил заседание на полдень в своём зале. Обе палаты начнут двухлетний цикл в один день, каждая по своей процедуре.",
+          "photoAlt": "Купол и колонны фасада Капитолия штата Калифорния в Сакраменто, 2 апреля 2026 года.",
+          "photoCaption": "Архивный снимок от 2 апреля 2026 года. Капитолий штата Калифорния в Сакраменто. Фото Квинтина Соловьёва (CC BY 4.0)."
+        },
+        "ko": {
+          "title": "캘리포니아 주의회, 새크라멘토에서 의원 선서와 함께 2027~2028년 회기 개회 예정",
+          "summary": "캘리포니아 주 상원과 하원은 현지 시간 12월 7일 월요일 정오에 소집된다. 하원에서는 의장 선출이 첫 안건 가운데 하나다.",
+          "body": "양원 의원들은 현지 시간 12월 7일 월요일 정오(협정세계시 20시)에 새크라멘토의 캘리포니아 주의회 의사당에 모일 예정이다. 이날 회의로 2027~2028년 회기가 2026년 12월에 시작된다. 주 헌법은 짝수 해 12월 첫째 월요일에 개회하고 각 원이 즉시 원 구성 절차를 밟도록 규정한다.\n\n하원에서는 통상 수석 서기가 개회를 주재한다. 당선인들은 카운티 이름의 알파벳 순서에 따라 호명되면 당선 증서를 제시하고 선서한 뒤 착석한다. 의사정족수가 충족되면 하원의장을 선출할 수 있다. 법률 전문가 크리스 미켈리는 캐피톨 위클리에서 이 단계에서는 산회 동의나 의원 출석을 요구하는 동의만 의장 선거에 앞서 처리할 수 있다고 설명했다.\n\n상원도 자체 본회의장에서 정오에 회의를 연다고 예고했다. 두 원은 각자의 절차에 따라 같은 날 2년간의 회기를 시작한다.",
+          "photoAlt": "2026년 4월 2일 새크라멘토에서 촬영한 캘리포니아 주의회 의사당의 돔과 기둥이 늘어선 정면.",
+          "photoCaption": "2026년 4월 2일 자료 사진. 새크라멘토의 캘리포니아 주의회 의사당. 촬영 퀸틴 솔로비예프(CC BY 4.0)."
+        }
+      }
+    }
+  ]
+}
