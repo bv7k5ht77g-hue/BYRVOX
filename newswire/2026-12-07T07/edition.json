@@ -1,0 +1,81 @@
+{
+  "hour": "2026-12-07T07",
+  "articles": [
+    {
+      "eventKey": "pittsburgh-steelers-boswell-placement-texans-decembre-2026",
+      "title": "À Pittsburgh, un placement de Chris Boswell au dernier jeu donne la victoire aux Steelers",
+      "category": "Football américain",
+      "summary": "En Pennsylvanie, les Steelers ont battu les Texans de Houston 13-10 dimanche soir. À égalité dans les dernières secondes, Pittsburgh a confié le dernier coup de pied à Chris Boswell.",
+      "body": "Chris Boswell a réussi un placement de 32 verges à l’expiration du temps réglementaire, dimanche 6 décembre à l’Acrisure Stadium de Pittsburgh. Les trois points du botteur ont départagé les Steelers et les Texans, qui étaient à égalité 10-10. Dans son compte rendu, Pittsburgh souligne le rôle du jeu au sol en fin de rencontre.\n\nLe quart-arrière Mason Rudolph a aussi obtenu deux premiers essais pour placer son équipe à portée du coup de pied décisif, rapporte l’Associated Press. Il a terminé la soirée avec 286 verges par la passe. Les Steelers portent leur fiche à huit victoires et quatre défaites et rejoignent Cincinnati en tête de la division Nord de l’AFC.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "Pittsburgh Steelers",
+          "url": "https://www.steelers.com/news/steelers-beat-texans-13-10",
+          "publishedAt": "2026-12-06T23:10:00-05:00"
+        },
+        {
+          "name": "Associated Press via The Washington Post",
+          "url": "https://www.washingtonpost.com/sports/nfl/2026/12/06/texans-steelers-score/e168ba38-f1f6-11f1-86fa-1c77a3d526b5_story.html",
+          "publishedAt": "2026-12-06T23:30:00-05:00"
+        }
+      ],
+      "photo": {
+        "download": "https://upload.wikimedia.org/wikipedia/commons/2/29/Steelers_vs_Bucs_10.18.2026_16_%28cropped%29.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steelers_vs_Bucs_10.18.2026_16_(cropped).jpg",
+        "subject": "Chris Boswell",
+        "context": "Steelers",
+        "capturedOn": "2026-10-18",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "ANTbook365",
+        "alt": "Chris Boswell, en maillot blanc numéro 9 des Steelers, lève la jambe après avoir frappé le ballon.",
+        "caption": "Archives du 18 octobre 2026. Chris Boswell donne un coup d’envoi pour les Steelers contre les Buccaneers de Tampa Bay. Photo : ANTbook365, CC0 1.0."
+      },
+      "translations": {
+        "en": {
+          "title": "Boswell’s field goal on the final play lifts Pittsburgh past Houston",
+          "summary": "The Steelers beat the Houston Texans 13–10 in Pennsylvania on Sunday night. With the score tied in the closing seconds, Pittsburgh turned to Chris Boswell for the final kick.",
+          "body": "Chris Boswell made a 32-yard field goal as time expired on Sunday, December 6, at Acrisure Stadium in Pittsburgh. His three points broke a 10–10 tie between the Steelers and the Texans. In its game report, Pittsburgh highlighted the role of its running game late in the contest.\n\nQuarterback Mason Rudolph also picked up two first downs to put his team in range for the winning kick, the Associated Press reported. He finished with 286 passing yards. The Steelers improved to eight wins and four losses, joining Cincinnati atop the AFC North.",
+          "photoAlt": "Chris Boswell, in the Steelers’ white number 9 jersey, swings his leg high after striking the ball.",
+          "photoCaption": "Archive photo, October 18, 2026. Chris Boswell kicks off for the Steelers against the Tampa Bay Buccaneers. Photo: ANTbook365, CC0 1.0."
+        },
+        "es": {
+          "title": "Un gol de campo de Boswell en la última jugada da la victoria a Pittsburgh ante Houston",
+          "summary": "Los Steelers derrotaron el domingo por la noche a los Texans de Houston por 13-10 en Pensilvania. Con el marcador empatado en los últimos segundos, Pittsburgh confió la patada final a Chris Boswell.",
+          "body": "Chris Boswell convirtió un gol de campo de 32 yardas al agotarse el tiempo reglamentario el domingo 6 de diciembre en el Acrisure Stadium de Pittsburgh. Sus tres puntos rompieron el empate a diez entre Steelers y Texans. En su crónica, Pittsburgh destacó el papel del juego terrestre en la recta final.\n\nEl mariscal de campo Mason Rudolph consiguió además dos primeros downs para acercar a su equipo a distancia de tiro, según Associated Press. Terminó con 286 yardas por aire. Los Steelers suman ocho victorias y cuatro derrotas e igualan a Cincinnati en la cima de la División Norte de la AFC.",
+          "photoAlt": "Chris Boswell, con la camiseta blanca número 9 de los Steelers, levanta la pierna tras golpear el balón.",
+          "photoCaption": "Archivo del 18 de octubre de 2026. Chris Boswell ejecuta una patada de salida para los Steelers contra los Buccaneers de Tampa Bay. Foto: ANTbook365, CC0 1.0."
+        },
+        "ar": {
+          "title": "ركلة بوسويل في اللعبة الأخيرة تمنح بيتسبرغ الفوز على هيوستن",
+          "summary": "فاز ستيلرز على هيوستن تكسانز 13-10 مساء الأحد في بنسلفانيا. ومع تعادل الفريقين في الثواني الأخيرة، أوكل بيتسبرغ الركلة الحاسمة إلى كريس بوسويل.",
+          "body": "سجل كريس بوسويل هدفاً ميدانياً من مسافة 32 ياردة مع انتهاء الوقت الأصلي مساء الأحد 6 ديسمبر في ملعب أكريشور في بيتسبرغ. وكسرت نقاطه الثلاث التعادل 10-10 بين ستيلرز وتكسانز. وأبرز بيتسبرغ في تقريره عن المباراة دور الهجمات الأرضية في الدقائق الأخيرة.\n\nكما حقق لاعب الوسط ميسون رودولف محاولتين أوليين جديدتين ليضع فريقه ضمن مدى الركلة الحاسمة، وفقاً لوكالة أسوشيتد برس. وأنهى المباراة برصيد 286 ياردة تمريراً. ورفع ستيلرز رصيده إلى ثمانية انتصارات وأربع هزائم ليتقاسم مع سينسيناتي صدارة القسم الشمالي من المؤتمر الأميركي.",
+          "photoAlt": "كريس بوسويل بقميص ستيلرز الأبيض رقم 9 يرفع ساقه بعد ركل الكرة.",
+          "photoCaption": "صورة أرشيفية من 18 أكتوبر 2026. كريس بوسويل ينفذ ركلة بداية لستيلرز أمام تامبا باي بوكانيرز. تصوير ANTbook365، بترخيص CC0 1.0."
+        },
+        "zh-CN": {
+          "title": "博斯韦尔终场射门，匹兹堡钢人险胜休斯敦",
+          "summary": "周日晚，钢人在宾夕法尼亚州以13比10战胜休斯敦得州人。终场前几秒双方仍打平，匹兹堡将最后一踢交给了克里斯·博斯韦尔。",
+          "body": "12月6日星期日，在匹兹堡的阿克里苏尔球场，博斯韦尔在常规时间耗尽之际踢进一记32码任意球。这三分打破了钢人与得州人10比10的平局。钢人在赛后报道中强调了地面进攻在比赛末段的作用。\n\n据美联社报道，四分卫梅森·鲁道夫还拿下两次首攻，让球队推进到足以尝试制胜射门的位置。他全场传球推进286码。钢人的战绩升至八胜四负，与辛辛那提并列美联北区榜首。",
+          "photoAlt": "身穿钢人队白色9号球衣的克里斯·博斯韦尔踢球后高高抬起腿。",
+          "photoCaption": "资料照片，摄于2026年10月18日。钢人队的克里斯·博斯韦尔在对阵坦帕湾海盗时开球。摄影：ANTbook365，CC0 1.0。"
+        },
+        "ru": {
+          "title": "Филд-гол Босуэлла в последнем розыгрыше принёс «Питтсбургу» победу над «Хьюстоном»",
+          "summary": "В воскресенье вечером в Пенсильвании «Стилерс» победили «Хьюстон Тексанс» со счётом 13:10. За несколько секунд до конца счёт был равным, и решающий удар «Питтсбург» доверил Крису Босуэллу.",
+          "body": "В воскресенье, 6 декабря, на стадионе «Акришур» в Питтсбурге Крис Босуэлл забил филд-гол с 32 ярдов на исходе основного времени. Три очка кикера нарушили равновесие при счёте 10:10. В отчёте о матче «Питтсбург» отметил роль выносной игры в концовке.\n\nКвотербек Мейсон Рудольф также заработал два первых дауна, выведя команду на дистанцию решающего удара, сообщает Associated Press. За матч он набрал 286 ярдов пасом. Теперь у «Стилерс» восемь побед и четыре поражения. Команда делит с «Цинциннати» первое место в Северном дивизионе АФК.",
+          "photoAlt": "Крис Босуэлл в белой форме «Стилерс» под номером 9 высоко поднял ногу после удара по мячу.",
+          "photoCaption": "Архивное фото от 18 октября 2026 года. Крис Босуэлл выполняет начальный удар за «Стилерс» в матче против «Тампа-Бэй Бакканирс». Фото: ANTbook365, CC0 1.0."
+        },
+        "ko": {
+          "title": "보즈웰의 종료 순간 필드골로 피츠버그가 휴스턴에 승리",
+          "summary": "스틸러스는 일요일 밤 펜실베이니아에서 휴스턴 텍선스를 13-10으로 꺾었다. 종료 직전까지 동점이 이어지자 피츠버그는 마지막 킥을 크리스 보즈웰에게 맡겼다.",
+          "body": "12월 6일 일요일 피츠버그 애크리슈어 스타디움에서 보즈웰이 정규시간 종료와 동시에 32야드 필드골을 성공시켰다. 이 3점으로 두 팀의 10-10 균형이 깨졌다. 피츠버그는 경기 보고에서 막판 러닝 게임의 역할을 강조했다.\n\nAP통신에 따르면 쿼터백 메이슨 루돌프도 퍼스트다운을 두 차례 따내 팀을 결승 필드골 사정권에 올려놓았다. 그는 이날 패스로 286야드를 기록했다. 스틸러스는 8승 4패로 신시내티와 아메리칸풋볼콘퍼런스 북부지구 공동 선두에 섰다.",
+          "photoAlt": "스틸러스의 흰색 9번 유니폼을 입은 크리스 보즈웰이 공을 찬 뒤 다리를 높이 들어 올리고 있다.",
+          "photoCaption": "2026년 10월 18일 자료 사진. 스틸러스의 크리스 보즈웰이 탬파베이 버커니어스와의 경기에서 킥오프하고 있다. 촬영 ANTbook365, CC0 1.0."
+        }
+      }
+    }
+  ]
+}
