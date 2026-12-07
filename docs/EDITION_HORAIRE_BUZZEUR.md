@@ -1,9 +1,21 @@
 # Rédaction et publication BUZZEUR
 
-BUZZEUR est le média de divertissement de BYRVOX : insolite, culture pop, stars, musique, web, animaux et petits bonheurs. Karl a autorisé sa publication publique et un agent horaire visant quinze articles originaux par édition. La vérification prime sur le nombre : publier une sélection plus courte si les faits, les droits ou les traductions ne sont pas prêts. Ne jamais inventer une actualité pour remplir le quota.
+## Révision humaine — règle prioritaire du 7 décembre 2026
+
+La veille, la recherche, la rédaction et les traductions restent automatiques. Tout nouveau contenu généré par IA est enregistré en **review**, en attente d’une véritable révision humaine de la version et de chaque langue à publier, titres, résumés, textes alternatifs et légendes compris. Les contrôles d’un agent, `verified:true`, un commit GitHub, une préparation MCP et les anciens champs `approved_by` ne constituent jamais cette révision. Ne jamais inventer une identité, une signature ou un événement d’approbation humaine.
+
+Avant toute livraison, le contexte serveur doit exposer `publicationPolicy.humanReviewRequired:true`, `agentCanApprove:false` et `deliveryCreates:"review"`. Si ce marqueur manque, conserver la proposition privée et signaler le déploiement incomplet ; ne pas appeler un ancien publieur. Le reçu **awaiting_review** confirme uniquement un brouillon persistant. Un reçu **recorded** doit être interprété avec `originalStatus` ; **duplicate** ne prouve pas une publication. Un passage avec zéro publication est normal et doit être signalé sans forcer de quota.
+
+La publication se fait par la rédaction authentifiée dans Rockhaven One après la révision réelle. Les créneaux de l’agent règlent la préparation ; aucun ordonnanceur de publication différée validée par un humain n’a été identifié dans cette version. Ne pas prétendre qu’un `plannedFor`, un manifeste ou une préparation programme une publication. Si un tel circuit est ajouté, il devra vérifier la preuve humaine de la version et de la langue effectivement publiées. L’admissibilité **AdSense est distincte** et ne doit jamais empêcher la publication d’un contenu validé éditorialement.
+
+L’apport du média doit être identifiable au-delà de la source : comparaison documentée, chronologie vérifiée, explication ou conséquences utiles. Éviter les simples reformulations de tweets, dépêches et communiqués ; séparer faits, interprétations et éléments non confirmés. Privilégier les sources primaires et vérifier l’indépendance des confirmations. Comparer les doublons dans chaque média et entre BYRVOX et BUZZEUR, sans modifier ADN. Ne pas ajouter du remplissage pour atteindre une longueur.
+
+BUZZEUR est le média de divertissement de BYRVOX : insolite, culture pop, stars, musique, web, animaux et petits bonheurs. Le mandat actuel maintient un agent de recherche et de préparation, avec le plafond enregistré au portail. Les nouvelles productions attendent une révision humaine réelle avant publication. Ne jamais inventer une actualité ou ajouter du remplissage pour atteindre un quota.
+
+**Circuit automatique depuis 0.44.0 :** utiliser les outils privés décrits dans [BUZZEUR_MCP.md](BUZZEUR_MCP.md). `buzzeur_get_context` fournit l’heure, les consignes, le calendrier, le plafond réellement enregistré et le schéma exact. L’édition vérifiée est préparée dans le stockage privé puis livrée avec ces outils. Les références GitHub et HTTP ci-dessous restent la documentation du circuit historique manuel ; elles ne bloquent pas le circuit natif.
 
 - Site public : https://buzzeur.byrvox.today/
-- Portail : https://byrvox.noventra.ca/admin (section BUZZEUR).
+- Portail : https://rockhavenone.noventra.ca/admin?site=buzzeur (section BUZZEUR).
 - Configuration publique de l’agent : https://byrvox.noventra.ca/api/buzzeur/config
 - Articles publiés : https://byrvox.noventra.ca/api/buzzeur/feed?lang=fr&limit=200
 - Registre : https://byrvox.noventra.ca/api/buzzeur/newswire
@@ -13,18 +25,18 @@ Les tables, médias, réglages et éditions de BUZZEUR sont indépendants de ceu
 
 ## Suivi privé dans le portail
 
-Depuis le 28 novembre 2026, commencer le passage par [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Lire les consignes privées et signaler les étapes réelles dans l’espace Agent BUZZEUR. Le portail règle la pause, les créneaux, le plafond, le ton, la longueur, les zones et les thèmes. Le plafond initial reste quinze ; appliquer la valeur effectivement enregistrée. Une configuration privée lue et validée remplace le contrôle de la configuration publique pour ce passage. La session HTTP du workflow hébergé fournit cette configuration à chaque passage.
+Depuis le 28 novembre 2026, commencer le passage par [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Lire les consignes privées et signaler les étapes réelles dans l’espace Agent BUZZEUR. Le portail règle la pause, les créneaux, le plafond, le ton, la longueur, les zones et les thèmes. Le plafond initial reste quinze ; appliquer la valeur effectivement enregistrée. Une configuration privée lue et validée remplace le contrôle de la configuration publique pour ce passage. Le contexte MCP privé fournit cette configuration aux passages actifs. La session HTTP du workflow historique reste documentée pour les opérations manuelles et diagnostics autorisés.
 
 ## Commencer un passage
 
-1. L’unique tâche horaire « Publier BUZZEUR chaque heure » se réveille en `America/Toronto`. Son `scheduled_for` en UTC donne l’identifiant `YYYY-MM-DDTHH`, stable lors des changements d’heure. Le commit `BUZZEUR clock YYYY-MM-DDTHH` sur `main` reprend l’arbre de son parent et transmet ce créneau au workflow hébergé **BUZZEUR · Édition horaire**. En cas de reprise, conserver l’identifiant et les rangs existants.
+1. Utiliser l’heure UTC fournie par `buzzeur_get_context`, ou l’heure déjà retenue pour une reprise, comme identifiant `YYYY-MM-DDTHH`. L’unique réveil actif utilise `America/Toronto` et le circuit MCP privé ; ne plus émettre de commit `BUZZEUR clock` ni déclencher une seconde horloge GitHub Actions. Le `scheduled_for` et les anciens commits clock restent des repères historiques. En cas de reprise, conserver l’identifiant et les rangs existants.
 2. Lire les consignes privées selon AGENT_BUZZEUR.md. Si `settings.value.enabled` est `false` ou `due` est `false`, signaler `skipped` puis s’arrêter. Si les consignes sont inaccessibles, signaler l’obstacle sans supposer l’agent actif. Respecter `settings.value.regionPriority`, les thèmes, le ton, la longueur et `maxArticles` effectivement enregistrés.
 3. Lire le registre, le flux français (avec pagination) et les manifestes récents sur GitHub. Vérifier les doublons par événement, URL de source principale et titre, au minimum sur les dernières 72 heures. Un sujet ancien ne redevient publiable qu’avec un développement substantiel, explicitement expliqué et doté d’une source précise nouvelle.
-4. Vérifier que le connecteur GitHub peut lire et écrire dans le dépôt approuvé. Il s’agit du droit de publication. Ne stocker aucun jeton, mot de passe ou cookie dans les fichiers, les instructions ou les rapports.
+4. Vérifier que le connecteur GitHub peut lire et écrire dans le dépôt approuvé. Ce droit concerne le transport historique et ne constitue aucune approbation humaine ; il n’est pas nécessaire au circuit MCP privé. Ne stocker aucun jeton, mot de passe ou cookie dans les fichiers, les instructions ou les rapports.
 
-### Accès à la liaison, au registre et à la livraison
+### Accès historique à la liaison HTTP, au registre et à la livraison
 
-Sur GitHub Actions, ouvrir la session HTTP officielle avec `scripts/byrvox-agent-session.py --media buzzeur --hour YYYY-MM-DDTHH` et suivre [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Le secret reste en mémoire du client. Garder les préférences et les sujets en préparation hors des journaux publics. Respecter tout refus 401/403. Si les consignes sont inaccessibles, consigner l’étape, l’outil et l’erreur observée, puis terminer.
+Pour un diagnostic ou une reprise manuelle du circuit historique, ouvrir sur GitHub Actions la session HTTP officielle avec `scripts/byrvox-agent-session.py --media buzzeur --hour YYYY-MM-DDTHH` et suivre [AGENT_BUZZEUR.md](AGENT_BUZZEUR.md). Le secret reste en mémoire du client. Garder les préférences et les sujets en préparation hors des journaux publics. Respecter tout refus 401/403. Si les consignes sont inaccessibles, consigner l’étape, l’outil et l’erreur observée, puis terminer.
 
 En mode diagnostic, lire la configuration et obtenir le reçu `manual-check` dans la même session, puis la fermer. Le contrôle s’arrête avant la veille, la rédaction du manifeste et la livraison. En mode édition, employer `origin=automation`. Le portail fixe `enabled`, `due` et le plafond effectif de 1 à 15. Relire la version avant livraison. Si elle a changé ou si le portail renvoie 409, relire les consignes et adapter l’édition avant de poursuivre.
 
@@ -76,33 +88,34 @@ Couvrir le Super Bowl sous ses angles événement, spectacle de la mi-temps, art
 
 Conserver les faits vérifiés précédemment : « Una Locura » appartient à ENOC (2020) et réunit Ozuna, J Balvin et Chencho Corleone. L’édition BAYO du 22 novembre 2026 s’est tenue à Little Haiti, dans la ville de Miami ; ne pas la déplacer dans la municipalité de North Miami.
 
-Les articles déjà publiés gardent leur identifiant et leur date. Corriger un fait existant à partir de nouvelles preuves par le portail et son historique ; l’agent ne remplace pas une correction manuelle et ne republie pas un ancien sujet comme s’il était nouveau. Les huit traductions intégrales, les sources, les photos réelles réutilisables et leurs légendes restent obligatoires pour tous ces formats.
+Les articles déjà publiés gardent leur identifiant et leur date. Corriger un fait existant à partir de nouvelles preuves par le portail et son historique ; l’agent ne remplace pas une correction manuelle et ne republie pas un ancien sujet comme s’il était nouveau. Les trois versions intégrales, les sources, les photos réelles réutilisables et leurs légendes restent obligatoires pour tous ces formats.
 
 ## Vérifier et écrire
 
 - Ouvrir les sources, vérifier lieu, date de l’événement, date de publication, noms, chiffres et contexte. Privilégier la source primaire et chercher une confirmation indépendante. Deux reprises d’une dépêche, deux communiqués du même organisme, ou un communiqué et l’étude qu’il présente ne constituent pas deux confirmations indépendantes. Si une information non controversée repose sur une annonce officielle, l’attribuer clairement et ne pas affirmer davantage que la source.
 - Écarter les rumeurs privées, accusations non étayées, canulars présentés comme des faits, humiliations et détails personnels sans intérêt public. Pour les stars, privilégier événements publics, œuvres, annonces confirmées et anecdotes documentées.
 - Pour les extraterrestres, la Zone 51 et les UAP, distinguer observation, identification, hypothèse, témoignage, légende et fiction. « Non identifié » ne signifie pas « extraterrestre ». Ne pas transformer une étude chimique, un effet de perspective ou une déclaration invérifiable en preuve de vie alien. Les sources gouvernementales ou locales, notamment en Corée du Nord et en Russie, doivent être contextualisées et recoupées lorsque les faits sont contestés.
-- Rédiger un titre précis et vivant, un résumé et au moins quatre paragraphes originaux en français, généralement 180 à 300 mots. Les citations éventuelles restent brèves, exactes et attribuées. Les liens vers les sources accompagnent l’article ; ne pas reproduire un article de presse.
-- Traduire intégralement en **anglais, espagnol, italien, chinois simplifié, coréen, russe et arabe**. Les huit versions conservent les mêmes faits, dates, réserves, sources et identifiants. Traduire aussi les textes alternatifs et légendes. Ne pas afficher de français sous une étiquette de langue différente et ne pas publier une traduction tronquée pour finir le quota.
+- Rédiger un titre précis et vivant, un résumé et au moins quatre paragraphes originaux en français. Appliquer la longueur `articleLength` enregistrée dans le portail et rappelée par le contexte. Les citations éventuelles restent brèves, exactes et attribuées. Les liens vers les sources accompagnent l’article ; ne pas reproduire un article de presse.
+- Traduire intégralement en **anglais et espagnol**. Les trois versions conservent les mêmes faits, dates, réserves, sources et identifiants. Traduire aussi les textes alternatifs et légendes. L’italien, le chinois simplifié, le coréen, le russe, l’arabe et le swahili sont retirés des nouvelles éditions ; leurs versions historiques restent conservées. Ne pas afficher de français sous une étiquette de langue différente et ne pas publier une traduction tronquée pour finir le quota.
 
-Le swahili (`sw`) est retiré du contrat éditorial à compter du 1er décembre 2026. Les anciens manifestes et reçus restent immuables ; les nouvelles éditions ne contiennent que les huit langues actives. Le CMS de production et le sélecteur public de BUZZEUR doivent appliquer le même contrat avant de confirmer le retour des publications.
+Le retrait du swahili (`sw`) au 1er décembre 2026 et l’ancien contrat à huit langues restent des étapes historiques. Depuis la migration du 4 décembre, les nouvelles productions utilisent uniquement `fr/en/es`. Les anciens manifestes, reçus et traductions restent immuables et conservés ; ne pas réétiqueter une ancienne édition pour contourner son contrat. Les liens d’archives servent seulement une traduction complète réellement disponible.
 
 ## Photographies et droits
 
 Chercher d’abord une photographie réelle du fait précis. À défaut, choisir une photo pertinente du sujet dans le même contexte et privilégier la prise de vue la plus récente lorsque la date compte. Vérifier l’image à taille lisible et sa page d’origine. Ne pas prendre la date de republication pour la date de prise de vue.
 
-Consigner auteur, source, licence, lien de licence et contexte réel. Les archives et images d’illustration doivent être clairement décrites dans les huit langues. Une girafe adulte d’un autre zoo ne devient pas la girafonne de l’article ; la photo d’un musée n’est pas celle du fossile. Ne pas générer ou retoucher une fausse photo d’actualité. Une image trouvée sur le Web n’est pas automatiquement réutilisable. Si aucun visuel adéquat n’est publiable, remplacer le sujet ou réduire l’édition.
+Consigner auteur, source, licence, lien de licence et contexte réel. Les archives et images d’illustration doivent être clairement décrites dans les trois langues. Une girafe adulte d’un autre zoo ne devient pas la girafonne de l’article ; la photo d’un musée n’est pas celle du fossile. Ne pas générer ou retoucher une fausse photo d’actualité. Une image trouvée sur le Web n’est pas automatiquement réutilisable. Si aucun visuel adéquat n’est publiable, remplacer le sujet ou réduire l’édition.
 
-Déposer les fichiers JPEG, PNG ou WebP de huit Mio maximum sous `buzzeur-newswire/<hour>/media/`. Privilégier une largeur adaptée à la lecture Web. Les fichiers sont ensuite copiés dans le stockage BUZZEUR, avec une adresse indépendante du dépôt GitHub. Aucun code publicitaire, traceur ou script externe ne doit être inclus dans un article.
+Les nouveaux brouillons conservent leurs photographies dans le circuit privé MCP, avec les références et preuves d’inspection requises par [BUZZEUR_MCP.md](BUZZEUR_MCP.md), sans dépôt public. Dans le transport historique seulement, les fichiers JPEG, PNG ou WebP de huit Mio maximum se trouvent sous `buzzeur-newswire/<hour>/media/`. Privilégier une largeur adaptée à la lecture Web. Les fichiers sont ensuite copiés dans le stockage BUZZEUR, avec une adresse indépendante du dépôt GitHub. Aucun code publicitaire, traceur ou script externe ne doit être inclus dans un article.
 
-## Manifeste approuvé
+## Manifeste historique et préparation privée
 
-Écrire `buzzeur-newswire/YYYY-MM-DDTHH/edition.json` sur `main`, avec les images dans le même commit ou avant le manifeste. Une écriture sur `main` constitue l’approbation éditoriale de cette édition. Utiliser les outils GitHub autorisés et préserver la dernière tête de branche ; en cas de conflit, relire la branche et rebaser les nouveaux fichiers sans écraser les autres éditions.
+Les nouveaux brouillons passent par `buzzeur_prepare_edition` puis `buzzeur_deliver`, sans contenu sur le dépôt public. Les manifestes historiques restent au chemin `buzzeur-newswire/YYYY-MM-DDTHH/edition.json` sur `main`. Une écriture sur `main` ne constitue jamais une approbation éditoriale humaine. Utiliser les outils GitHub autorisés et préserver la dernière tête de branche ; en cas de conflit, relire la branche et rebaser les nouveaux fichiers sans écraser les autres éditions.
 
 ```json
 {
   "hour": "YYYY-MM-DDTHH",
+  "settingsVersion": 1,
   "articles": [{
     "eventKey": "identifiant-stable-et-unique",
     "category": "insolite",
@@ -115,7 +128,7 @@ Déposer les fichiers JPEG, PNG ou WebP de huit Mio maximum sous `buzzeur-newswi
     "photo": {"download": "media/image.jpg", "sourceUrl": "https://...", "credit": "Auteur et contexte", "license": "Licence", "licenseUrl": "https://..."},
     "translations": {
       "fr": {"title": "Titre", "excerpt": "Résumé", "body": ["Paragraphe 1", "Paragraphe 2", "Paragraphe 3", "Paragraphe 4"], "alt": "Description réelle de l’image", "imageCredit": "Auteur, contexte et date de la photo"},
-      "en": {}, "es": {}, "it": {}, "zh": {}, "ko": {}, "ru": {}, "ar": {}
+      "en": {}, "es": {}
     }
   }]
 }
@@ -127,16 +140,16 @@ Rubriques autorisées : `buzz`, `stars`, `insolite`, `pop-culture`, `petits-bonh
 
 Les suffixes `-initial-1`, `-initial-2` et `-lancement` sont réservés à l’amorçage autorisé du site, jamais aux quotas horaires courants. Le serveur accepte une livraison dans les 72 heures suivant l’heure UTC. La tâche conserve les corrections manuelles : un identifiant ou une source principale déjà présent n’est pas réécrit par l’agent, y compris après retrait.
 
-## Livrer et relire
+## Livrer et relire un manifeste historique
 
-Le livreur hébergé utilise `scripts/publish-buzzeur.py`. La page https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N reste disponible pour une livraison manuelle du même manifeste avec ses rangs approuvés. Signaler les étapes et le résultat via la liaison privée avant de fermer la session.
+Le livreur historique utilise `scripts/publish-buzzeur.py`. La page https://byrvox.today/buzzeur-newswire?hour=YYYY-MM-DDTHH&count=N reste disponible pour une reprise manuelle du même manifeste déjà public, avec ses rangs et le nombre réel d’articles dans le plafond autorisé. Sa présence sur `main` ne prouve aucune révision humaine. Signaler les étapes et le résultat via la liaison privée avant de fermer la session.
 
-Après avoir écrit l’édition et vérifié son contenu sur `main` :
+Pour reprendre un manifeste historique déjà public, après avoir vérifié son contenu sur `main` et le contrat `publicationPolicy` courant :
 
 1. Envoyer `POST https://byrvox.noventra.ca/api/buzzeur/newswire` avec `Content-Type: application/json` et `{"hour":"YYYY-MM-DDTHH","rank":N}` pour chaque rang, du dernier au premier. Le serveur lit exclusivement les fichiers du dépôt approuvé ; ce point d’entrée n’accepte aucun texte arbitraire ni secret de session.
-2. Le serveur contrôle de nouveau l’état activé/en pause et valide sources, huit langues, photo et taille. Il conserve les articles et images dans les tables et le stockage dédiés BUZZEUR. `published` signifie une nouvelle insertion, `duplicate` ou `recorded` une reprise déjà traitée, `no_entry` un rang absent et `paused` un arrêt demandé par l’éditeur. Vérifier la réponse JSON ; un simple succès HTTP ne prouve pas une nouvelle publication.
+2. Le serveur contrôle de nouveau l’état activé/en pause et valide sources, trois langues, photo et taille. Il conserve les articles et images dans les tables et le stockage dédiés BUZZEUR. `awaiting_review` signifie un nouveau brouillon privé, `duplicate` ou `recorded` une reprise déjà traitée, `no_entry` un rang absent et `paused` un arrêt demandé par l’éditeur. Vérifier la réponse JSON ; un simple succès HTTP ne prouve pas une nouvelle publication.
 3. En cas d’interruption réseau ou d’erreur temporaire 503, réessayer le même rang sans changer son contenu. Une erreur 400/422 demande une correction de données, pas une boucle de tentatives. Les manifestes peuvent être mis en cache jusqu’à une minute. Un conflit GitHub demande de relire la branche. Ne contourner aucune limite ni aucun contrôle d’accès.
-4. Relire le registre puis les huit versions de chaque article dans le flux public, par exemple `/api/buzzeur/feed?lang=fr&id=<eventKey>`. Vérifier les sources et la photographie, et ouvrir le lien public `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Compter un rang comme nouvellement publié après son reçu `published` et la réussite de toutes ces relectures. Consigner séparément `duplicate`, `recorded`, `paused`, `no_entry` et les vérifications incomplètes. Les 25 articles historiques conservent aussi leur ancien chemin.
-5. Consigner dans `buzzeur-newswire/<hour>/report.json` l’heure, les zones consultées, les sujets retenus et écartés, les sources, les publications réellement obtenues, les doublons et obstacles. Si aucun sujet n’est suffisamment prêt, écrire un rapport sans inventer de manifeste vide. Le portail conserve également le journal des opérations réellement effectuées.
+4. Après publication humaine confirmée seulement, relire le registre puis les trois versions actives de chaque article dans le flux public, par exemple `/api/buzzeur/feed?lang=fr&id=<eventKey>`. Vérifier les sources et la photographie, et ouvrir le lien public `https://buzzeur.byrvox.today/article/?id=<eventKey>&lang=fr`. Compter une publication après cette confirmation et la réussite des relectures ; `awaiting_review` n’est pas une publication. Consigner séparément `duplicate`, `recorded` avec `originalStatus`, `paused`, `no_entry` et les vérifications incomplètes. Les 25 articles historiques conservent leur ancien chemin et leurs traductions conservées.
+5. Consigner dans `buzzeur-newswire/<hour>/report.json` l’heure, les zones consultées, les sources publiques, les publications réellement obtenues, les doublons et obstacles. Garder les titres, angles, textes et raisons privées de sélection ou d’écart des brouillons non publiés dans le compte rendu privé. Si aucun sujet n’est suffisamment prêt, écrire un rapport sans inventer de manifeste vide. Le portail conserve également le journal des opérations réellement effectuées.
 
-Le processus ne requiert aucun accès interactif au portail éditeur : l’écriture approuvée sur GitHub autorise les données, et le serveur assure leur livraison. En cas de connexion GitHub manquante ou d’accès refusé, conserver les brouillons et signaler l’action nécessaire au lieu de prétendre avoir publié.
+La préparation ne requiert aucune session interactive au portail ; la publication exige en revanche une révision humaine réelle dans le circuit authentifié. Le transport GitHub ou MCP ne remplace pas cette décision. En cas de connexion GitHub manquante ou d’accès refusé, conserver les brouillons et signaler l’action nécessaire au lieu de prétendre avoir publié.

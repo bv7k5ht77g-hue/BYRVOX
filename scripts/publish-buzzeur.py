@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deliver approved BUZZEUR ranks and verify the localized articles and images."""
+"""Import historical public BUZZEUR manifests into the human review queue."""
 import argparse
 import json
 import re
@@ -155,7 +155,7 @@ def verify_language(language, article_id, origin, newly_inserted):
         raise RequestFailure(f'Unexpected article in the public {language} feed')
     body, sources = article.get('body'), article.get('sources')
     # The feed historically exposes a projection of the stored translation.
-    # Caption and excerpt completeness are also checked in the approved manifest.
+    # Caption and excerpt completeness are also checked in the historical manifest.
     minimum = 4 if newly_inserted else 3
     if (not isinstance(body, list) or len(body) < minimum or not all(isinstance(p, str) and p.strip() for p in body)
             or not isinstance(sources, list) or not sources or not all(https_source(s) for s in sources)
@@ -191,6 +191,10 @@ def verify_image(image):
 
 
 def verify_deliveries(deliveries, origin=ORIGIN):
+    deliveries = [item for item in deliveries
+                  if item.get('status') != 'awaiting_review'
+                  and not item.get('pendingReview')
+                  and not (item.get('status') == 'recorded' and item.get('originalStatus') == 'awaiting_review')]
     if not deliveries:
         return []
     errors = []
@@ -241,6 +245,8 @@ def verify_deliveries(deliveries, origin=ORIGIN):
         for rank in ranks:
             rank.update(languages=sum(v['verified'] for v in checks.values()), languageChecks=checks,
                         imageVerified=image_verified, verified=not problems, verificationErrors=problems)
+            if not problems:
+                rank['url'] = public_url(article_id)
             if problems and rank['status'] == 'published':
                 errors.append({'rank': rank['rank'], 'phase': 'verification', 'error': 'Public verification incomplete',
                                'details': problems})
@@ -272,12 +278,19 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None, on_receipt=None):
             manifest = request_json(REPOSITORY + hour + '/edition.json')
             articles = manifest.get('articles')
             if manifest.get('hour') != hour or not isinstance(articles, list) or not 1 <= len(articles) <= 15:
-                raise RequestFailure('Invalid approved edition')
+                raise RequestFailure('Invalid historical edition')
             for rank in range(len(articles), 0, -1):
                 def preflight():
                     nonlocal phase
                     phase = 'preflight'
                     allowed = before_rank is None or before_rank(rank) is not False
+                    if allowed:
+                        phase = 'publication-policy'
+                        context = request_json(origin + '/api/buzzeur/newswire')
+                        policy = context.get('publicationPolicy') if isinstance(context, dict) else None
+                        if (not isinstance(policy, dict) or policy.get('humanReviewRequired') is not True
+                                or policy.get('agentCanApprove') is not False or policy.get('deliveryCreates') != 'review'):
+                            raise RequestFailure('Human-review contract unavailable; no draft delivery was sent.')
                     phase = 'delivery'
                     return allowed
 
@@ -298,14 +311,23 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None, on_receipt=None):
                     report['results'].append({'rank': rank, 'status': status, 'verified': False})
                     if on_receipt is not None:
                         on_receipt(report['results'][-1])
-                    raise RequestFailure('Writer reported no entry for approved rank')
-                if status not in ('published', 'duplicate', 'recorded') or not isinstance(article_id, str) or not ARTICLE_ID.fullmatch(article_id):
+                    raise RequestFailure('Writer reported no entry for historical rank')
+                if status not in ('awaiting_review', 'duplicate', 'recorded'):
                     raise RequestFailure('Writer did not confirm this delivery')
-                report['results'].append({'rank': rank, 'status': status, 'id': article_id,
-                                          'url': public_url(article_id), 'verified': False})
-                if status == 'published' and articles[rank - 1].get('eventKey') != article_id:
+                original_status = receipt.get('originalStatus')
+                pending_review = status == 'awaiting_review' or status == 'recorded' and original_status == 'awaiting_review'
+                valid_id = isinstance(article_id, str) and ARTICLE_ID.fullmatch(article_id)
+                if not valid_id and not (pending_review and article_id is None):
+                    raise RequestFailure('Writer returned an invalid article identifier')
+                result = {'rank': rank, 'status': status, 'verified': False, 'pendingReview': pending_review}
+                if valid_id:
+                    result['id'] = article_id
+                if status == 'recorded':
+                    result['originalStatus'] = original_status
+                report['results'].append(result)
+                if status == 'awaiting_review' and valid_id and articles[rank - 1].get('eventKey') != article_id:
                     report['results'][-1]['unexpectedId'] = True
-                    raise RequestFailure('Published identifier does not match the approved rank')
+                    raise RequestFailure('Review identifier does not match the historical rank')
                 if on_receipt is not None:
                     phase = 'checkpoint'
                     on_receipt(report['results'][-1])
@@ -313,7 +335,8 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None, on_receipt=None):
         denied = getattr(exc, 'status', None) in (401, 403)
         message = 'Private settings check interrupted delivery' if phase == 'preflight' else str(exc)
         report['errors'].append({'rank': rank, 'phase': phase, 'error': message})
-    delivered = [r for r in report['results'] if r.get('id')]
+    # Pending review receipts have no public page to verify or advertise.
+    delivered = [r for r in report['results'] if r.get('id') and not r.get('pendingReview')]
     if delivered and not denied:
         try:
             report['errors'].extend(verify_deliveries([r for r in delivered if not r.get('unexpectedId')], origin))
@@ -322,11 +345,12 @@ def run_edition(hour, *, origin=ORIGIN, before_rank=None, on_receipt=None):
             report['errors'].append({'phase': 'verification', 'error': str(exc)})
     report.update(
         completedAt=datetime.now(timezone.utc).isoformat(), accessDenied=denied,
+        awaitingReview=sum(bool(r.get('pendingReview')) for r in report['results']),
         newlyPublished=sum(r['status'] == 'published' and r['verified'] for r in delivered),
         publishedReceipts=sum(r['status'] == 'published' for r in delivered),
         previousWithoutPublicReadback=sum(r['status'] in ('duplicate', 'recorded') and not r['verified']
                                           for r in delivered),
-        recorded=sum(r['status'] == 'recorded' for r in delivered),
+        recorded=sum(r['status'] == 'recorded' for r in report['results']),
         duplicates=sum(r['status'] == 'duplicate' for r in delivered),
         verifiedPublic=sum(bool(r['verified']) for r in delivered))
     return report

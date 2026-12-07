@@ -1,4 +1,4 @@
-"""Deliver approved hourly editions from the BYRVOX main branch."""
+"""Import historical public BYRVOX manifests into the human review queue."""
 import argparse
 import json
 import re
@@ -52,13 +52,18 @@ def publish(hour, rank, photo_correction=False):
     for attempt in range(3):
         for endpoint in ENDPOINTS:
             try:
+                context = call(endpoint)
+                policy = context.get('publicationPolicy', {})
+                if (policy.get('humanReviewRequired') is not True or policy.get('agentCanApprove') is not False
+                        or policy.get('deliveryCreates') != 'review'):
+                    raise RuntimeError('Human-review contract unavailable; no draft delivery was sent.')
                 data = call(endpoint, payload)
-                if data.get('status') not in ('published', 'recorded', 'duplicate', 'photo_corrected'):
+                if data.get('status') not in ('awaiting_review', 'recorded', 'duplicate'):
                     raise RuntimeError('Unexpected delivery status: ' + str(data))
-                print(hour, rank, data['status'], data['slug'], flush=True)
+                print(hour, rank, data['status'], data.get('originalStatus', ''), 'No new publication.', flush=True)
                 return
             except HTTPError as err:
-                if err.code in (400, 422):
+                if err.code in (400, 401, 403, 409, 422, 423):
                     try:
                         message = json.loads(err.read(4096)).get('error')
                     except (ValueError, AttributeError):

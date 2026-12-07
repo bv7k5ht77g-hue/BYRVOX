@@ -1,6 +1,16 @@
 # Édition horaire BYRVOX
 
-La rédaction a autorisé la publication automatique des nouvelles vérifiées sur https://byrvox.noventra.ca. Le CMS conserve chaque article et sa photo. Un éditeur peut ensuite le corriger sur le portail habituel.
+## Révision humaine — règle prioritaire du 7 décembre 2026
+
+La veille, la recherche, la rédaction et les traductions restent automatiques. Tout nouveau contenu généré par IA est enregistré en **review**, en attente d’une véritable révision humaine de la version et de chaque langue à publier, titres, résumés, textes alternatifs et légendes compris. Les contrôles d’un agent, `verified:true`, un commit GitHub, une préparation MCP et les anciens champs `approved_by` ne constituent jamais cette révision. Ne jamais inventer une identité, une signature ou un événement d’approbation humaine.
+
+Avant toute livraison, le contexte serveur doit exposer `publicationPolicy.humanReviewRequired:true`, `agentCanApprove:false` et `deliveryCreates:"review"`. Si ce marqueur manque, conserver la proposition privée et signaler le déploiement incomplet ; ne pas appeler un ancien publieur. Le reçu **awaiting_review** confirme uniquement un brouillon persistant. Un reçu **recorded** doit être interprété avec `originalStatus` ; **duplicate** ne prouve pas une publication. Un passage avec zéro publication est normal et doit être signalé sans forcer de quota.
+
+La publication se fait par la rédaction authentifiée dans Rockhaven One après la révision réelle. Les créneaux de l’agent règlent la préparation ; aucun ordonnanceur de publication différée validée par un humain n’a été identifié dans cette version. Ne pas prétendre qu’un `plannedFor`, un manifeste ou une préparation programme une publication. Si un tel circuit est ajouté, il devra vérifier la preuve humaine de la version et de la langue effectivement publiées. L’admissibilité **AdSense est distincte** et ne doit jamais empêcher la publication d’un contenu validé éditorialement.
+
+L’apport du média doit être identifiable au-delà de la source : comparaison documentée, chronologie vérifiée, explication ou conséquences utiles. Éviter les simples reformulations de tweets, dépêches et communiqués ; séparer faits, interprétations et éléments non confirmés. Privilégier les sources primaires et vérifier l’indépendance des confirmations. Comparer les doublons dans chaque média et entre BYRVOX et BUZZEUR, sans modifier ADN. Ne pas ajouter du remplissage pour atteindre une longueur.
+
+La rédaction autorise la préparation automatique de nouvelles vérifiées. Le CMS conserve chaque brouillon et sa photo ; un humain examine réellement la version et les langues avant publication sur BYRVOX.
 
 ## Choisir les nouvelles de l’heure
 
@@ -29,9 +39,13 @@ Conserve les catégories reconnues : États-Unis pour une nouvelle géographique
 
 Après livraison, consigne dans newswire/YYYY-MM-DDTHH/coverage.md les zones et sources réellement consultées, les pistes retenues et écartées avec leur raison, la fenêtre historique examinée, les nombres réellement publiés US/Canada/autres et par État américain, les écarts à la cible et les priorités du prochain passage. Utilise un seul pays principal par article et indique séparément les liens transfrontaliers sans double comptage. Ne place aucun secret, aucune donnée privée ni aucune affirmation non vérifiée dans ce bilan public. Ne change pas le schéma d'edition.json. Si le bilan ne peut pas être enregistré, indique l'obstacle dans le résultat de la tâche ; ne prétends pas l'avoir sauvegardé.
 
-## Enregistrer l’édition
+## Préparation automatique privée
 
-Sur la branche main de bv7k5ht77g-hue/BYRVOX, écrire une édition approuvée pour publication au chemin `newswire/YYYY-MM-DDTHH/edition.json`. Le dossier et la propriété `hour` utilisent la même heure UTC, afin d’éviter les ambiguïtés de changement d’heure à Toronto. Toute édition est publique dès son dépôt sur GitHub.
+Les nouveaux brouillons ne sont pas écrits sur le dépôt GitHub public. Utiliser le client de session existant avec l’action `prepare` et `{settingsVersion,rank,story}`, ou `POST /api/agent/byrvox/drafts` sous la même authentification temporaire. Le contrat de chaque `story` est détaillé ci-dessous ; le résultat attendu est `awaiting_review`. Les seules données publiques de session sont l’empreinte et sa validité, jamais le texte en préparation.
+
+## Transport GitHub historique
+
+Pour reprendre un manifeste historique déjà public sur main de bv7k5ht77g-hue/BYRVOX, utiliser le chemin `newswire/YYYY-MM-DDTHH/edition.json`. Le dossier et la propriété `hour` utilisent la même heure UTC, afin d’éviter les ambiguïtés de changement d’heure à Toronto. Toute édition est publique dès son dépôt sur GitHub : ce transport ne convient pas aux nouveaux brouillons IA non relus. Aucun dépôt ou ancien marqueur ne devient une preuve de révision humaine.
 
 Le JSON comporte `hour` et `articles`, tableau ordonné de un à sept articles. Chaque objet comporte les champs ci-dessous.
 
@@ -52,11 +66,11 @@ Si l’édition existe, reprendre sa livraison sans réordonner les rangs. Une p
 
 ## Livrer et vérifier
 
-Le workflow GitHub « Publish BYRVOX hourly edition » livre chaque rang de la branche main. La tâche horaire doit vérifier le résultat et suivre la procédure de repli si la publication tarde ou si ce workflow est indisponible :
+Le workflow GitHub historique livre chaque rang de la branche main en review. Pour un manifeste déjà public, les commandes suivantes importent des brouillons et ne publient plus automatiquement :
 
-1. Envoyer POST https://byrvox.noventra.ca/api/newswire avec le JSON `{"hour":"YYYY-MM-DDTHH","rank":1}` pour chaque rang du manifeste. Traiter les rangs du dernier au premier pour livrer la manchette en dernier. Pour une correction de photo renseignée dans le manifeste, ajouter `"photoCorrection":true`. Le site lit lui-même les données du dépôt autorisé et conserve la photo dans son propre stockage.
-2. Le même traitement se lance depuis le navigateur en ouvrant https://byrvox.noventra.ca/newswire?hour=YYYY-MM-DDTHH et en choisissant « Publier l’édition GitHub ». Cette page n’exige aucune session personnelle. La publication ne peut porter que sur le contenu déjà approuvé sur main.
-3. Contrôler le registre public, le flux RSS et les liens des articles. Réessayer le rang après une interruption de réseau. Le serveur accepte les reprises pendant 72 heures et conserve les corrections manuelles. Consigner les succès, les doublons et les obstacles réels.
+1. Envoyer POST https://byrvox.noventra.ca/api/newswire avec le JSON `{"hour":"YYYY-MM-DDTHH","rank":1}` pour chaque rang du manifeste. Traiter les rangs du dernier au premier pour livrer la manchette en dernier. Pour une proposition de correction de photo renseignée dans le manifeste, ajouter `"photoCorrection":true` : elle crée une révision privée, sans changer la photo ou les traductions en ligne. Le site lit lui-même les données du dépôt autorisé et conserve la photo dans son propre stockage.
+2. Le même traitement se lance depuis le navigateur en ouvrant https://byrvox.noventra.ca/newswire?hour=YYYY-MM-DDTHH et en choisissant « Publier l’édition GitHub ». Cette page n’exige aucune session personnelle. L’import ne lit que le manifeste autorisé ; sa présence sur main n’atteste aucune révision humaine.
+3. Vérifier le reçu awaiting_review et la file privée. Contrôler RSS et liens publics uniquement après publication humaine confirmée. Réessayer le rang après une interruption de réseau. Le serveur accepte les reprises pendant 72 heures et conserve les corrections manuelles. Consigner les succès, les doublons et les obstacles réels.
 
 L’agent de recherche et de rédaction est la tâche horaire liée au site. Ce workflow GitHub assure la livraison des éditions déjà rédigées. Le serveur ne reçoit ni jeton GitHub ni clé d’un service d’IA pour cette opération.
 

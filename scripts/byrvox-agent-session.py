@@ -44,8 +44,8 @@ def main():
             if dt.datetime.now(dt.timezone.utc) >= expiry:
                 emit({'ok':False,'error':'Session expirée. Ouvre une nouvelle session approuvée.'})
                 return
-            if action not in ('config','report'):
-                emit({'ok':False,'error':'Commande attendue : config, report ou close.'})
+            if action not in ('config','report','prepare'):
+                emit({'ok':False,'error':'Commande attendue : config, report, prepare (BYRVOX) ou close.'})
                 continue
             payload = None
             if action == 'report':
@@ -55,9 +55,19 @@ def main():
                 payload = json.dumps({**data,'hour':args.hour},ensure_ascii=False).encode()
                 if len(payload) > 40000:
                     raise ValueError('Compte rendu trop volumineux.')
+            if action == 'prepare':
+                if args.media != 'byrvox':
+                    raise ValueError('BUZZEUR utilise ses outils privés prepare_edition et deliver.')
+                data = command.get('data')
+                if not isinstance(data,dict) or set(data) != {'settingsVersion','rank','story'}:
+                    raise ValueError('Préparation privée : settingsVersion, rank et story sont requis.')
+                payload = json.dumps(data,ensure_ascii=False).encode()
+                if len(payload) > 600000:
+                    raise ValueError('Brouillon trop volumineux.')
             headers = {'User-Agent':args.media.upper()+'-Agent/1.0','Authorization':'Bearer '+secret,
                        'X-'+args.media.upper()+'-Edition':args.hour,'Content-Type':'application/json'}
-            request = urllib.request.Request(args.origin+'/api/agent/'+args.media,data=payload,headers=headers,
+            path = '/api/agent/'+args.media+('/drafts' if action == 'prepare' else '')
+            request = urllib.request.Request(args.origin+path,data=payload,headers=headers,
                                              method='POST' if payload is not None else 'GET')
             try:
                 with urllib.request.urlopen(request,timeout=35) as response:
