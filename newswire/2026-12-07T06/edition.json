@@ -1,0 +1,162 @@
+{
+  "hour": "2026-12-07T06",
+  "articles": [
+    {
+      "eventKey": "californie-marees-avis-submersion-baies-san-francisco-san-pablo-decembre-2026",
+      "title": "En Californie, les grandes marées menacent les rives basses de deux baies jusqu’à jeudi",
+      "category": "États-Unis",
+      "summary": "Dans les baies de San Francisco et de San Pablo, le service météo américain prévoit jusqu’à 40 cm d’eau sur les terrains les plus exposés. À San Francisco, la pleine mer est attendue lundi à 9 h 32.",
+      "body": "Le National Weather Service maintient son avis de submersion côtière jusqu’au jeudi 10 décembre à 14 h, heure locale. L’eau pourrait recouvrir des portions de route proches des rives ou des chenaux soumis aux marées. Le service recommande de prévoir plus de temps pour les déplacements et de renoncer à traverser si la profondeur de l’eau est inconnue.\n\nL’heure de pleine mer publiée pour lundi 7 décembre correspond au marégraphe de San Francisco. Le pic peut survenir plus tard ailleurs dans la baie. Le Bay Tribune signale que le risque se concentre dans les points bas du littoral. La photo d’archives montre le Ferry Building sur le front de mer de San Francisco en juillet.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "National Weather Service, San Francisco Bay Area",
+          "url": "https://forecast.weather.gov/product.php?format=CI&glossary=1&issuedby=MTR&product=CFW&site=KEY&version=1",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Bay Tribune",
+          "url": "https://www.baytribune.com/metro/bay-shoreline-coastal-flood-advisory-through-thursday-cold-mornings/",
+          "publishedAt": "2026-12-06"
+        }
+      ],
+      "photo": {
+        "download": "media/ferry-building.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_San_Francisco_from_Hyatt_Regency_with_R-Evolution_and_Bay_Bridge_2026_dllu.jpg",
+        "credit": "Daniel Lu (Dllu)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "subject": "Ferry Building",
+        "context": "front de mer de San Francisco",
+        "capturedOn": "2026-07-23",
+        "alt": "Le Ferry Building et sa tour au bord de la baie, avec des palmiers au premier plan et le Bay Bridge à l’arrière-plan.",
+        "caption": "Archives du 23 juillet 2026. Le Ferry Building sur le front de mer de San Francisco, vu depuis le Hyatt Regency. Daniel Lu (Dllu), CC BY-SA 4.0."
+      },
+      "translations": {
+        "en": {
+          "title": "High tides threaten low-lying shores of two California bays through Thursday",
+          "summary": "The US weather service expects up to 16 inches of water on the most exposed ground along San Francisco and San Pablo bays. Monday’s high tide in San Francisco is forecast for 9:32 a.m.",
+          "body": "The National Weather Service has kept its coastal flood advisory in effect through Thursday, December 10, at 2 p.m. local time. Water could cover stretches of road near the shore or tidal channels. The service advises travelers to allow extra time and avoid driving through water of unknown depth.\n\nThe high tide forecast for Monday, December 7, gives the time at the San Francisco tide gauge. The water can peak later elsewhere in the bay. The Bay Tribune reports that low spots along the shore are most at risk. The archive photo shows the Ferry Building on San Francisco’s waterfront in July.",
+          "photoAlt": "The Ferry Building and its tower beside the bay, with palm trees in the foreground and the Bay Bridge behind it.",
+          "photoCaption": "Archive photo, July 23, 2026. The Ferry Building on San Francisco’s waterfront seen from the Hyatt Regency. Daniel Lu (Dllu), CC BY-SA 4.0."
+        },
+        "es": {
+          "title": "Las mareas altas amenazan hasta el jueves las zonas bajas de dos bahías de California",
+          "summary": "El servicio meteorológico de Estados Unidos prevé hasta 40 cm de agua en las zonas más expuestas de las bahías de San Francisco y San Pablo. La pleamar del lunes en San Francisco se espera a las 9:32.",
+          "body": "El Servicio Meteorológico Nacional mantiene vigente el aviso de inundación costera hasta el jueves 10 de diciembre a las 14:00, hora local. El agua podría cubrir tramos de carretera cercanos a la orilla o a canales de marea. El servicio aconseja prever más tiempo para los desplazamientos y evitar atravesar en coche zonas inundadas de profundidad desconocida.\n\nLa hora prevista para la pleamar del lunes 7 de diciembre corresponde al mareógrafo de San Francisco. En otros puntos de la bahía, el agua puede alcanzar su nivel máximo más tarde. Según el Bay Tribune, el mayor riesgo se concentra en las zonas bajas de la costa. La foto de archivo muestra el Ferry Building en el frente marítimo de San Francisco en julio.",
+          "photoAlt": "El Ferry Building y su torre junto a la bahía, con palmeras en primer plano y el Bay Bridge al fondo.",
+          "photoCaption": "Archivo del 23 de julio de 2026. El Ferry Building en el frente marítimo de San Francisco, visto desde el Hyatt Regency. Daniel Lu (Dllu), CC BY-SA 4.0."
+        },
+        "ar": {
+          "title": "المد المرتفع يهدد المناطق الساحلية المنخفضة في خليجين بولاية كاليفورنيا حتى الخميس",
+          "summary": "تتوقع هيئة الأرصاد الجوية الأميركية أن تغمر المياه الأراضي الأكثر عرضة للفيضانات على خليجي سان فرانسيسكو وسان بابلو بعمق يصل إلى 40 سنتيمتراً. ومن المتوقع أن يبلغ المد ذروته في سان فرانسيسكو الاثنين الساعة 9:32 صباحاً.",
+          "body": "أبقت هيئة الأرصاد الجوية الوطنية التنبيه من الفيضانات الساحلية سارياً حتى الثانية من بعد ظهر الخميس 10 ديسمبر بالتوقيت المحلي. وقد تغمر المياه أجزاء من الطرق قرب الشاطئ أو قنوات المد والجزر. وتنصح الهيئة بتخصيص وقت إضافي للتنقل وتجنب عبور المياه بالسيارة إذا كان عمقها مجهولاً.\n\nيخص توقيت ذروة المد الاثنين 7 ديسمبر محطة قياس المد في سان فرانسيسكو. وقد تأتي الذروة لاحقاً في أماكن أخرى من الخليج. وتفيد صحيفة باي تريبيون بأن الخطر يتركز في المناطق الساحلية المنخفضة. وتظهر صورة أرشيفية مبنى العبّارات على الواجهة البحرية لسان فرانسيسكو في يوليو.",
+          "photoAlt": "مبنى العبّارات وبرجه على الخليج، وأمامه أشجار نخيل وخلفه جسر باي بريدج.",
+          "photoCaption": "صورة أرشيفية في 23 يوليو 2026 لمبنى العبّارات على الواجهة البحرية لسان فرانسيسكو، التُقطت من فندق حياة ريجنسي. تصوير Daniel Lu (Dllu)، بترخيص CC BY-SA 4.0."
+        },
+        "zh-CN": {
+          "title": "加州两处海湾低洼岸段面临涨潮淹水风险，预警持续至周四",
+          "summary": "美国国家气象局预计，旧金山湾和圣巴勃罗湾最易受潮水影响的地段，地面积水深度可达约40厘米。旧金山周一的高潮预计出现在上午9时32分。",
+          "body": "美国国家气象局维持沿海洪水提示，有效期至当地时间12月10日星期四下午2时。靠近岸边或潮汐水道的部分路段可能被淹。气象局建议出行者预留更多时间，遇到深度不明的积水时切勿驾车穿越。\n\n12月7日星期一的高潮预报时间以旧金山验潮站为准，湾内其他地点的潮位可能较晚才达到峰值。据《湾区论坛报》报道，风险主要集中在低洼岸段。资料照片展示了7月旧金山滨水区的渡轮大厦。",
+          "photoAlt": "渡轮大厦及其钟楼坐落在海湾边，前景是棕榈树，背景是海湾大桥。",
+          "photoCaption": "资料照片，摄于2026年7月23日。从凯悦酒店望向旧金山滨水区的渡轮大厦。摄影：Daniel Lu（Dllu），CC BY-SA 4.0。"
+        },
+        "ru": {
+          "title": "Высокие приливы угрожают низким берегам двух заливов Калифорнии до четверга",
+          "summary": "По прогнозу метеослужбы США, в самых уязвимых местах на побережье заливов Сан-Франциско и Сан-Пабло глубина воды на суше может достичь 40 см. В Сан-Франциско пик прилива в понедельник ожидается в 9:32.",
+          "body": "Национальная метеорологическая служба сохраняет предупреждение о прибрежном затоплении до 14:00 четверга, 10 декабря, по местному времени. Вода может покрыть участки дорог у берега и приливных проток. Служба советует закладывать больше времени на поездки и не проезжать через воду, если её глубина неизвестна.\n\nПрогноз времени полной воды на понедельник, 7 декабря, относится к приливному посту Сан-Франциско. В других частях залива вода может достичь максимума позднее. По данным Bay Tribune, наиболее уязвимы низменные участки берега. На архивном снимке показан паромный вокзал на набережной Сан-Франциско в июле.",
+          "photoAlt": "Здание паромного вокзала с башней на берегу залива. На переднем плане пальмы, вдали виден мост Бэй-Бридж.",
+          "photoCaption": "Архивный снимок от 23 июля 2026 года. Вид из гостиницы Hyatt Regency на паромный вокзал Сан-Франциско. Daniel Lu (Dllu), CC BY-SA 4.0."
+        },
+        "ko": {
+          "title": "캘리포니아 두 만의 저지대 해안, 목요일까지 밀물 침수 우려",
+          "summary": "미국 기상청은 샌프란시스코만과 샌패블로만 연안에서 침수에 가장 취약한 땅에 최대 약 40cm 깊이로 물이 찰 수 있다고 예보했다. 샌프란시스코의 월요일 만조 시각은 오전 9시 32분이다.",
+          "body": "미국 기상청은 현지 시각 12월 10일 목요일 오후 2시까지 연안 침수 주의보를 유지한다. 해안이나 조수의 영향을 받는 수로 주변에서는 도로 일부가 물에 잠길 수 있다. 기상청은 이동 시간을 넉넉히 잡고 깊이를 알 수 없는 물에는 차로 진입하지 말라고 당부했다.\n\n12월 7일 월요일의 만조 예보 시각은 샌프란시스코 조위관측소 기준이다. 만의 다른 지점에서는 물이 더 늦게 최고 수위에 이를 수 있다. 지역지 베이 트리뷴에 따르면 위험은 해안의 낮은 지대에 집중된다. 자료 사진은 지난 7월 샌프란시스코 해안의 페리 빌딩을 담았다.",
+          "photoAlt": "만을 따라 선 페리 빌딩과 시계탑. 앞쪽에 야자수가 있고 뒤로 베이 브리지가 보인다.",
+          "photoCaption": "2026년 7월 23일 자료 사진. 하얏트 리젠시 호텔에서 바라본 샌프란시스코 해안의 페리 빌딩. 촬영 Daniel Lu(Dllu), CC BY-SA 4.0."
+        }
+      }
+    },
+    {
+      "eventKey": "israel-eisenkot-quatre-partis-herzog-confiance-knesset-decembre-2026",
+      "title": "En Israël, Gadi Eisenkot réunit quatre partis et doit encore obtenir la confiance de la Knesset",
+      "category": "Politique",
+      "summary": "Le chef de l’opposition a annoncé dimanche au président Isaac Herzog que quatre partis formeraient le socle de son gouvernement. Il veut élargir la coalition avant de la présenter aux députés.",
+      "body": "Gadi Eisenkot a téléphoné à Isaac Herzog le 6 décembre, avant l’expiration à minuit de son mandat de formation du gouvernement. Selon la transcription publiée par le Times of Israel, il a dit au président qu’il comptait ouvrir de nouvelles négociations dans les jours suivants. L’enjeu est de rallier d’autres formations aux quatre partis de son bloc.\n\nLe président avait chargé le chef du parti Yashar de former un gouvernement le 8 novembre. Pour succéder à Benyamin Netanyahou, Eisenkot doit encore obtenir la confiance de la Knesset, le Parlement israélien, rappelle l’Associated Press. Le portrait d’archives qui accompagne l’article date de juin, avant le début de ces négociations.",
+      "verified": true,
+      "sources": [
+        {
+          "name": "The Times of Israel — transcription de l’appel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "name": "Présidence de l’État d’Israël",
+          "url": "https://www.president.gov.il/%D7%A0%D7%A9%D7%99%D7%90-%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94-%D7%94%D7%98%D7%99%D7%9C-%D7%90%D7%AA-%D7%9E%D7%9C%D7%90%D7%9B%D7%AA-%D7%94%D7%A8%D7%9B%D7%91%D7%AA-%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94/",
+          "publishedAt": "2026-11-08"
+        }
+      ],
+      "photo": {
+        "download": "media/gadi-eisenkot.webp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg",
+        "credit": "Yahav Trudler (Yahav Studio)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "subject": "Gadi Eisenkot",
+        "context": "portrait",
+        "capturedOn": "2026-06-07",
+        "alt": "Portrait de Gadi Eisenkot en veste sombre et chemise blanche, devant un fond bleu.",
+        "caption": "Archives du 7 juin 2026. Portrait de Gadi Eisenkot réalisé par Yahav Trudler (Yahav Studio), CC BY-SA 3.0."
+      },
+      "translations": {
+        "en": {
+          "title": "Israel’s Gadi Eisenkot brings four parties together and still faces a Knesset confidence vote",
+          "summary": "The opposition leader told President Isaac Herzog on Sunday that four parties would form the core of his government. He wants to broaden the coalition before presenting it to lawmakers.",
+          "body": "Gadi Eisenkot called Isaac Herzog on December 6 before his mandate to form a government expired at midnight. According to the transcript published by The Times of Israel, he told the president he planned to open new talks in the coming days. His aim is to bring other parties into the alliance alongside the four in his bloc.\n\nThe president tasked the Yashar party leader with forming a government on November 8. To succeed Benjamin Netanyahu, Eisenkot still needs the confidence of the Knesset, Israel’s parliament, the Associated Press reports. The archive portrait accompanying this article dates from June, before these negotiations began.",
+          "photoAlt": "Portrait of Gadi Eisenkot in a dark jacket and white shirt against a blue background.",
+          "photoCaption": "Archive photo, June 7, 2026. Portrait of Gadi Eisenkot by Yahav Trudler (Yahav Studio), CC BY-SA 3.0."
+        },
+        "es": {
+          "title": "En Israel, Gadi Eisenkot reúne a cuatro partidos y aún necesita la confianza de la Knéset",
+          "summary": "El líder de la oposición comunicó el domingo al presidente Isaac Herzog que cuatro partidos formarían el núcleo de su gobierno. Quiere ampliar la coalición antes de presentarla ante los diputados.",
+          "body": "Gadi Eisenkot llamó a Isaac Herzog el 6 de diciembre, antes de que venciera a medianoche el plazo para formar gobierno. Según la transcripción publicada por The Times of Israel, dijo al presidente que tenía previsto abrir nuevas negociaciones en los próximos días. Su objetivo es sumar otras formaciones a los cuatro partidos de su bloque.\n\nEl presidente había encomendado al líder del partido Yashar la formación de un gobierno el 8 de noviembre. Para suceder a Benjamín Netanyahu, Eisenkot aún debe obtener la confianza de la Knéset, el Parlamento israelí, según Associated Press. El retrato de archivo que acompaña al artículo es de junio, antes del inicio de estas negociaciones.",
+          "photoAlt": "Retrato de Gadi Eisenkot con chaqueta oscura y camisa blanca sobre fondo azul.",
+          "photoCaption": "Archivo del 7 de junio de 2026. Retrato de Gadi Eisenkot realizado por Yahav Trudler (Yahav Studio), CC BY-SA 3.0."
+        },
+        "ar": {
+          "title": "غادي آيزنكوت يجمع أربعة أحزاب في إسرائيل ولا يزال بحاجة إلى ثقة الكنيست",
+          "summary": "أبلغ زعيم المعارضة الرئيس إسحاق هرتسوغ الأحد أن أربعة أحزاب ستشكل نواة حكومته. ويريد توسيع الائتلاف قبل عرضه على النواب.",
+          "body": "اتصل غادي آيزنكوت بإسحاق هرتسوغ في 6 ديسمبر قبل انتهاء مهلته لتشكيل الحكومة عند منتصف الليل. وبحسب نص المكالمة الذي نشرته صحيفة تايمز أوف إسرائيل، قال للرئيس إنه يعتزم فتح مفاوضات جديدة خلال الأيام المقبلة. ويسعى بذلك إلى ضم قوى أخرى إلى أحزاب كتلته الأربعة.\n\nكان الرئيس قد كلف زعيم حزب «يشار» تشكيل حكومة في 8 نوفمبر. ولكي يخلف بنيامين نتنياهو، لا يزال على آيزنكوت أن ينال ثقة الكنيست، البرلمان الإسرائيلي، وفق وكالة أسوشيتد برس. وتعود الصورة الأرشيفية المرفقة بالمقال إلى يونيو، قبل بدء هذه المفاوضات.",
+          "photoAlt": "صورة شخصية لغادي آيزنكوت مرتدياً سترة داكنة وقميصاً أبيض أمام خلفية زرقاء.",
+          "photoCaption": "صورة أرشيفية لغادي آيزنكوت التقطها ياهاف ترودلر (Yahav Studio) في 7 يونيو 2026، بترخيص CC BY-SA 3.0."
+        },
+        "zh-CN": {
+          "title": "以色列反对派领袖艾森科特联合四党，仍须通过议会信任投票",
+          "summary": "反对派领袖周日告诉总统伊萨克·赫尔佐格，四个政党将构成新政府的核心。他希望在向议员提交组阁方案之前扩大联盟。",
+          "body": "12月6日，加迪·艾森科特在午夜组阁期限届满前致电赫尔佐格。据《以色列时报》刊登的通话实录，他告诉总统，计划在随后几天展开新一轮谈判，争取让其他政党加入其阵营中四个政党已达成的联盟。\n\n11月8日，总统委托亚沙尔党领袖艾森科特组阁。据美联社报道，艾森科特要接替本雅明·内塔尼亚胡，仍需赢得以色列议会的信任投票。随文资料肖像摄于6月，当时这场谈判尚未开始。",
+          "photoAlt": "加迪·艾森科特身穿深色西装外套和白衬衫，站在蓝色背景前。",
+          "photoCaption": "资料照片，摄于2026年6月7日。加迪·艾森科特肖像，摄影：Yahav Trudler（Yahav Studio），CC BY-SA 3.0。"
+        },
+        "ru": {
+          "title": "В Израиле Гади Айзенкот объединил четыре партии и ждёт голосования о доверии в кнессете",
+          "summary": "Лидер оппозиции в воскресенье сообщил президенту Ицхаку Герцогу, что четыре партии составят основу его правительства. Он намерен расширить коалицию, прежде чем представить её депутатам.",
+          "body": "Гади Айзенкот позвонил Ицхаку Герцогу 6 декабря, до полуночи, когда истекал срок его мандата на формирование правительства. Как следует из стенограммы разговора, опубликованной The Times of Israel, он сообщил президенту, что в ближайшие дни начнёт новые переговоры. Его цель — привлечь к четырём партиям своего блока другие политические силы.\n\nПрезидент поручил лидеру партии «Яшар» сформировать правительство 8 ноября. Чтобы сменить Биньямина Нетаньяху, Айзенкоту ещё предстоит получить вотум доверия в кнессете, парламенте Израиля, сообщает Associated Press. Архивный портрет, которым проиллюстрирована статья, снят в июне, до начала этих переговоров.",
+          "photoAlt": "Гади Айзенкот в тёмном пиджаке и белой рубашке на синем фоне.",
+          "photoCaption": "Архивный портрет Гади Айзенкота, 7 июня 2026 года. Фотограф Яхав Трудлер (Yahav Studio), CC BY-SA 3.0."
+        },
+        "ko": {
+          "title": "이스라엘 아이젠코트, 4개 정당 규합…의회 신임 표결 남아",
+          "summary": "야권 지도자 가디 아이젠코트는 일요일 이츠하크 헤르초그 대통령에게 4개 정당이 새 정부의 주축을 이룰 것이라고 밝혔다. 그는 의회에 정부 구성안을 내기 전에 연정을 확대할 계획이다.",
+          "body": "아이젠코트는 12월 6일 자정에 끝나는 정부 구성 시한을 앞두고 헤르초그 대통령에게 전화했다. 타임스 오브 이스라엘이 공개한 통화 기록에 따르면 그는 앞으로 며칠간 새로운 협상을 시작하겠다고 말했다. 자신이 이끄는 진영의 4개 정당에 다른 정당도 합류하도록 설득하겠다는 뜻이다.\n\n헤르초그 대통령은 11월 8일 야샤르당 대표인 아이젠코트에게 정부 구성을 맡겼다. AP통신에 따르면 아이젠코트가 베냐민 네타냐후 총리의 뒤를 이으려면 이스라엘 의회인 크네세트의 신임을 얻어야 한다. 기사에 실린 인물 사진은 이번 협상이 시작되기 전인 6월에 촬영됐다.",
+          "photoAlt": "짙은색 재킷과 흰 셔츠를 입은 가디 아이젠코트가 파란 배경 앞에 서 있다.",
+          "photoCaption": "2026년 6월 7일 자료 사진. 가디 아이젠코트의 초상. 촬영 야하브 트루들러(Yahav Studio), CC BY-SA 3.0."
+        }
+      }
+    }
+  ]
+}
