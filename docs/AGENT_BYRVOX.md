@@ -12,6 +12,16 @@ L’apport du média doit être identifiable au-delà de la source : comparaison
 
 L’espace **BYRVOX → Agent BYRVOX** affiche les signaux de préparation, les sujets annoncés, les reçus de publication, le calendrier éditorial et les consignes effectivement enregistrées. Propriétaire et approbateurs peuvent consulter ; seul le propriétaire modifie les réglages. Le portail reste sur son domaine éditeur et conserve les sessions et rôles existants.
 
+## Correspondance obligatoire entre photographie et sujet — 8 décembre 2026
+
+Pour chaque article, définir son sujet principal avant la recherche d’image. La photographie doit montrer directement la personne, l’entité ou l’événement qui constitue ce sujet principal. Un article centré sur une personne doit montrer cette personne, dont l’identité est confirmée par une source fiable et nommée. Ainsi, un article consacré à Kai Cenat doit montrer Kai Cenat : une image ou un logo de Twitch ne le remplace jamais.
+
+Ne jamais substituer au sujet principal un logo de plateforme, de partenaire ou de sponsor, un stade, un bâtiment, une ville, un drapeau ou un autre visuel générique au seul motif d’un lien secondaire. Un tel élément convient uniquement lorsqu’il est lui-même le sujet principal explicite de l’article. Une légende honnête ne rend pas pertinente une image hors sujet.
+
+Choisir une vraie photographie nette ; vérifier la source, l’identité, le contexte, les droits de réutilisation et la date de prise de vue disponible. Inspecter réellement l’image et ses cadrages ; les visages doivent rester visibles, nets et entiers dans les rendus utilisés. Identifier toute archive et son contexte réel dans les légendes de toutes les langues actives, sans lui attribuer l’événement rapporté. Préserver les crédits et les contrôles d’unicité existants.
+
+Si aucune photographie adéquate, autorisée et vérifiée n’est disponible, conserver le candidat en brouillon, signaler précisément le manque et poursuivre la recherche ou réduire l’édition. Ne jamais compléter l’article avec une illustration hors sujet. Cette consigne remplace toute tolérance antérieure de visuel de repli ; les horaires, pauses, contrôles techniques et règles de révision humaine existants restent applicables.
+
 ## Ce que les statuts signifient
 
 - Un import en révision est confirmé uniquement par le reçu D1 écrit avec le brouillon et sa révision. Un compte rendu « completed » ne prouve pas une publication.
