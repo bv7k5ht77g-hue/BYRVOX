@@ -18,13 +18,23 @@ La tâche hébergée utilise maintenant les outils `buzzeur_get_context`, `buzze
 
 Les instructions de session et de manifeste GitHub ci-dessous décrivent le circuit historique pour les opérations manuelles. Elles ne sont pas des prérequis des outils natifs. Les deux circuits conservent les mêmes protections de publication et ne peuvent remplacer leurs éditions respectives.
 
+## Correspondance obligatoire entre photographie et sujet — 8 décembre 2026
+
+Pour chaque article, définir son sujet principal avant la recherche d’image. La photographie doit montrer directement la personne, l’entité ou l’événement qui constitue ce sujet principal. Un article centré sur une personne doit montrer cette personne, dont l’identité est confirmée par une source fiable et nommée. Ainsi, un article consacré à Kai Cenat doit montrer Kai Cenat : une image ou un logo de Twitch ne le remplace jamais.
+
+Ne jamais substituer au sujet principal un logo de plateforme, de partenaire ou de sponsor, un stade, un bâtiment, une ville, un drapeau ou un autre visuel générique au seul motif d’un lien secondaire. Un tel élément convient uniquement lorsqu’il est lui-même le sujet principal explicite de l’article. Une légende honnête ne rend pas pertinente une image hors sujet.
+
+Choisir une vraie photographie nette ; vérifier la source, l’identité, le contexte, les droits de réutilisation et la date de prise de vue disponible. Inspecter réellement l’image et ses cadrages ; les visages doivent rester visibles, nets et entiers dans les rendus utilisés. Identifier toute archive et son contexte réel dans les légendes de toutes les langues actives, sans lui attribuer l’événement rapporté. Préserver les crédits et les contrôles d’unicité existants.
+
+Si aucune photographie adéquate, autorisée et vérifiée n’est disponible, conserver le candidat en brouillon, signaler précisément le manque et poursuivre la recherche ou réduire l’édition. Ne jamais compléter l’article avec une illustration hors sujet. Cette consigne remplace toute tolérance antérieure de visuel de repli ; les horaires, pauses, contrôles techniques et règles de révision humaine existants restent applicables.
+
 ## Visages et contrôle visuel du rendu final
 
 Pour toute photographie de personnes, confirmer par la source et le contexte qu’il s’agit des bonnes personnes liées au sujet. Leurs visages doivent être **visibles, nets et entiers dans le rendu final**. Refuser un visage coupé, masqué, flou, trop petit ou déformé par un agrandissement artificiel. La règle s’applique aux couvertures, aux images du corps et à chaque composante d’un collage.
 
 Avant les traductions, appeler `buzzeur_inspect_image` et examiner réellement l’original, les cadrages calculés d’article et de cartes sur **ordinateur et mobile**, ainsi que le fichier **OpenGraph**. Les limites sont détaillées dans [BUZZEUR_MCP.md](BUZZEUR_MCP.md) : ces vues ne sont pas des captures HTML ni Facebook. Un chargement HTTP réussi, une URL valide, une bonne définition du fichier ou un schéma valide ne prouvent pas la conformité. Un visage non conforme ou une inspection incomplète conserve le sujet non publié. Après inspection satisfaisante, recopier la preuve technique dans `photo.inspection` ; elle lie les octets et ne remplace pas la vérification éditoriale. Après publication humaine confirmée, relire les articles publics. Avant tout partage social déjà autorisé, contrôler séparément la correspondance du titre, du lien et de la photographie réellement servis ; aucun accès Facebook manquant ne doit suspendre la tâche de publication du site. Ne jamais prétendre qu’un aperçu Facebook inaccessible a été vu.
 
-Si aucun portrait conforme n’est disponible, une photographie réutilisable directement liée au sujet — lieu, équipe ou activité — peut convenir après son propre contrôle visuel. Sa légende décrit précisément ce qu’elle montre et ne prétend pas représenter une personne ou un événement absents. Ne jamais substituer une autre personne. Préserver droits, dédoublonnage des images et cohérence des légendes dans les trois langues. Sans image conforme et vérifiée, conserver le brouillon ou réduire l’édition. Cette exigence conserve les horaires, pauses, circuits de publication et approbations humaines existants.
+Préserver les droits, le dédoublonnage des images et la cohérence des légendes dans les trois langues. Sans image conforme à la correspondance obligatoire avec le sujet principal et aux contrôles visuels, conserver le brouillon ou réduire l’édition, en signalant le manque. Cette exigence conserve les horaires, pauses, circuits de publication et approbations humaines existants.
 
 Un passage éditorial ne doit jamais créer, modifier, suspendre ou supprimer sa tâche planifiée. Un refus photo écarte le sujet concerné ; une capacité manquante produit un rapport `blocked` précis. Les pauses demandées par le propriétaire et les demandes réelles de connexion ou d’approbation restent respectées.
 
