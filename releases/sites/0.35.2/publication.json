@@ -1,0 +1,49 @@
+{
+  "schema": "rockhavenone.sites-publication.v1",
+  "release": "0.35.2",
+  "project_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae",
+  "site_version_number": 81,
+  "saved_version_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae~appgver_28830dd3ed0c8191bd948857b3cb9045",
+  "deployment_id": "appgdep_6b0d289477e48191913aa099b3ba0dbb",
+  "status": "published",
+  "published_at": "2026-11-30T07:41:14.728346+00:00",
+  "source_commit": "6e9a7151df501f4672c4f3266efefef07fbae065",
+  "environment_revision": 11,
+  "portal_url": "https://rockhavenone.noventra.ca/admin?site=taktiboom&section=dashboard",
+  "platform_origin": "https://byrvox.h2y4xnnm6g.chatgpt.site",
+  "audience": "unchanged; existing public site with owner-authorized private administrative routes",
+  "intermediate_publications": [
+    {
+      "schema": "rockhavenone.sites-publication.v1",
+      "release": "0.35.0",
+      "project_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae",
+      "site_version_number": 79,
+      "saved_version_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae~appgver_2b1b9f105f388191861b9ee7c349283e",
+      "deployment_id": "appgdep_6b0d2648075c81919d62367eecf01942",
+      "status": "published",
+      "published_at": "2026-11-30T07:31:27.084861+00:00",
+      "source_commit": "edc799ab0fd7a732d5467ae76dbc89626efe03e2",
+      "environment_revision": 11,
+      "portal_url": "https://rockhavenone.noventra.ca/admin?site=taktiboom&section=dashboard",
+      "platform_origin": "https://byrvox.h2y4xnnm6g.chatgpt.site",
+      "audience": "unchanged; existing public site with owner-authorized private administrative routes",
+      "verification_note": "Première publication; lecture du pont refusée par le runtime Workers avec redirect:error; correction publiée dans 0.35.1."
+    },
+    {
+      "schema": "rockhavenone.sites-publication.v1",
+      "release": "0.35.1",
+      "project_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae",
+      "site_version_number": 80,
+      "saved_version_id": "appgprj_6adf45dde1008191a9d7b3521ff1e9ae~appgver_f52d80277b8881918d8cce85d6e5566a",
+      "deployment_id": "appgdep_6b0d27243b9c8191a50039835651f64f",
+      "status": "published",
+      "published_at": "2026-11-30T07:35:08.167065+00:00",
+      "source_commit": "4ff8be564004ab2a84b37647beabe09b3aaa1406",
+      "environment_revision": 11,
+      "portal_url": "https://rockhavenone.noventra.ca/admin?site=taktiboom&section=dashboard",
+      "platform_origin": "https://byrvox.h2y4xnnm6g.chatgpt.site",
+      "audience": "unchanged; existing public site with owner-authorized private administrative routes",
+      "verification_note": "Parcours métier réel vérifié avec le propriétaire : huit rubriques, audit/calibration, maintenance, comptes, publicités, tests fournisseurs et journal."
+    }
+  ]
+}
