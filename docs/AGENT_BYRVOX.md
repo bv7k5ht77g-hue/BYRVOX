@@ -1,5 +1,13 @@
 # Agent BYRVOX dans le portail éditeur
 
+## Titres accrocheurs et classement précis — 8 décembre 2026
+
+Appliquer les [critères éditoriaux du propriétaire](CRITERES_EDITORIAUX_MEDIAS.md) avant chaque sélection, rédaction, traduction et correction autorisée. Le titre met en avant le sujet, l’action et le fait le plus fort vérifié ; un ton factuel ne signifie pas une accroche fade. Préserver les devises, plafonds, attributions et contestations qui changent le sens. Ne pas masquer une annonce forte derrière une question pratique secondaire.
+
+Définir le sujet principal et l’angle avant le titre, la rubrique, les tags et la photo. Choisir la rubrique existante la plus précise et justifier chaque tag par le contenu réel. Pour BUZZEUR, les tags alimentent aussi les rubriques publiques : Pop culture est réservé à la culture populaire contemporaine et au divertissement, jamais un repli pour patrimoine, histoire, musée, sciences ou environnement. Ne pas déplacer artificiellement ces sujets vers Buzz ou Insolite.
+
+Les critères consolidés comprennent les photos fidèles au sujet principal, leurs droits et cadrages, la vérification et l’originalité des textes, les traductions intégrales et la cohérence des aperçus sociaux. Ils complètent les protocoles propres aux médias et ne modifient pas les règles de révision, de publication ni de publicité ci-dessous.
+
 ## Révision humaine — règle prioritaire du 7 décembre 2026
 
 La veille, la recherche, la rédaction et les traductions restent automatiques. Tout nouveau contenu généré par IA est enregistré en **review**, en attente d’une véritable révision humaine de la version et de chaque langue à publier, titres, résumés, textes alternatifs et légendes compris. Les contrôles d’un agent, `verified:true`, un commit GitHub, une préparation MCP et les anciens champs `approved_by` ne constituent jamais cette révision. Ne jamais inventer une identité, une signature ou un événement d’approbation humaine.
